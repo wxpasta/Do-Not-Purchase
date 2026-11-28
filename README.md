@@ -120,6 +120,7 @@
 | [kids-down-jacket.md](Spec/06-kids/kids-down-jacket.md) | 不能买 / 少买 | 儿童羽绒服专表：中消协 30 款比较试验（贝肽斯、PUMA、雅鹿绒子含量/绒丝+羽丝不达标；Dickies 未标绒子含量；ZARA 一半鸭毛走企业标准）；上海抽检 H&M、零到七贸易两款；总局羽绒校服/吊销执照案例 |
 | [primary-school.md](Spec/06-kids/primary-school.md) | 不能买 / 少买 | 小学生清单：书包（自然鱼邻苯、Uniker 缝合、ZUONU/VNINE CITY 震荡冲击）、作业本（湖南 11 万本召回、"森木设计"荧光亮度、防近视话术）、校服、文具 GB 21027 |
 | [study-desk.md](Spec/06-kids/study-desk.md) | 不能买 / 少买 | 学习桌 / 学习椅 / 台灯：卓酷 ZKZ-YXWX100 与松下 JF-TCJM7012A 孔及间隙不合格（广东 2025）、标达/诺森/赣宏/建派结构安全与警示标识、钢建家居书桌召回未封边、中山"护眼教室灯"三无套证；附 GB/T 48090—2026 新国标与六步核验 |
+| [wipes.md](Spec/06-kids/wipes.md) | 不能买 / 少买 | 婴幼儿手口湿巾：卡儿（MIT 46.6 mg/kg）、棉柔世家（13.3 mg/kg）违规添加；消促会 21 款监测甲醛最高 71.8（超 10 倍）、甲醇 626.42（超 30 倍）、3 款内装量短缺；小可伶/熙溪十月菌落超 1.25 万倍（合肥罚 2000 元）；"锑超标"系谣言；全棉时代/柔丫/爽然全合格 |
 | [toxic-textbooks.md](Spec/06-kids/toxic-textbooks.md) | 少买 | 问题儿童读物 / 教材：人教社数学插图、丁汝昌投降图、靖国神社封面、脏话读物等 |
 
 ### 07 · 服务（services）
