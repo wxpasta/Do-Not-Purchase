@@ -108,6 +108,7 @@
 | ---- | ---- | ---- |
 | [daily-items.md](Spec/05-daily-use/daily-items.md) | 少买 | 日常小物件：洗护、卫生巾纸尿裤、数据线充电器、小家电、厨房用品 |
 | [oem-licensed.md](Spec/05-daily-use/oem-licensed.md) | 少买 | 贴牌 / 卖吊牌（品牌授权）：同仁堂贴牌磷虾油、仁和、修正、五芳斋、南极人、恒源祥、回力等 |
+| [daily-chemical.md](Spec/05-daily-use/daily-chemical.md) | 不能买 / 少买 | 日化：洗衣液看总活性物（广东 19 款不合格、最低 2%，标准 ≥15%；水卫仕/韩植皙/贝洁/福骆星选、田园闺蜜、亲典）；佐伊洁 CMIT/MIT 超限、静颜/尽植沐浴液菌落超标；李博士牙膏菌落超 600 倍、名人砷超标 2.5 倍、舒王、NUDUUN；抑菌消毒查"卫消证字"备案 |
 | [women.md](Spec/05-daily-use/women.md) | 不能买 / 少买 | 女性用品：曲美卫生巾全长偏差被罚（蓟州 58 号）、淘淘氧棉虫体待定性；内衣纤维含量不符（雪茜曼/HORMOVE ACTIVE/米蕾兰/黛尔佳人/UVUR/千奈美/芬腾、tutuanna/俞兆林）；化妆品成分比对与禁用原料（馥珮、FLOWERWAY、茜妃、美琦诗、ICE LOVE）；私处洗液激素（南宁抽检、玉林吊销证） |
 
 ### 06 · 儿童（kids）
