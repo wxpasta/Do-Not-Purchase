@@ -1,22 +1,22 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **117** 页：✅ 完成 **90**｜🟡 部分点名 **2**｜📄 骨架 **25**，完成率 **77%**。
+> 自动生成：`python3 scripts/status.py`。共 **117** 页：✅ 完成 **93**｜🟡 部分点名 **4**｜📄 骨架 **20**，完成率 **79%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
 
 | 分类 | 总页 | ✅ 完成 | 🟡 部分 | 📄 骨架 | 完成率 |
 | ---- | ---: | ---: | ---: | ---: | ---: |
-| 食品 / 入口（`01-food`） | 18 | 11 | 0 | 7 | 61% |
+| 食品 / 入口（`01-food`） | 18 | 11 | 2 | 5 | 61% |
 | 服装（`02-clothing`） | 8 | 8 | 0 | 0 | 100% |
-| 居家 / 家电 / 出行硬件（`03-living`） | 37 | 24 | 0 | 13 | 65% |
+| 居家 / 家电 / 出行硬件（`03-living`） | 37 | 26 | 0 | 11 | 70% |
 | 出行（`04-travel`） | 1 | 1 | 0 | 0 | 100% |
-| 日化 / 日用（`05-daily-use`） | 12 | 7 | 0 | 5 | 58% |
+| 日化 / 日用（`05-daily-use`） | 12 | 8 | 0 | 4 | 67% |
 | 儿童（`06-kids`） | 15 | 13 | 2 | 0 | 87% |
 | 服务 / 预付（`07-services`） | 9 | 9 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 13 | 13 | 0 | 0 | 100% |
-| **合计** | **117** | **90** | **2** | **25** | **77%** |
+| **合计** | **117** | **93** | **4** | **20** | **79%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -28,11 +28,11 @@
 | P0 | 婴儿纸尿裤 | [diapers.md](Spec/06-kids/diapers.md) | 🟡 | v0.5 | 2026-11-30 |
 | P0 | 学生文具/书包/书皮 | [school-supplies.md](Spec/06-kids/school-supplies.md) | ✅ | v1.0 | 2026-11-30 |
 | P0 | 护眼台灯 | [study-lamp.md](Spec/06-kids/study-lamp.md) | ✅ | v1.0 | 2026-11-30 |
-| P0 | 充电宝/锂电池 | [power-bank.md](Spec/05-daily-use/power-bank.md) | 📄 | v0.1 | 2026-11-30 |
-| P0 | 燃气灶/热水器 | [gas-appliance.md](Spec/03-living/gas-appliance.md) | 📄 | v0.1 | 2026-11-30 |
-| P0 | 家用净水器 | [water-purifier.md](Spec/03-living/water-purifier.md) | 📄 | v0.1 | 2026-11-30 |
-| P0 | 保健品 | [supplements.md](Spec/01-food/supplements.md) | 📄 | v0.1 | 2026-11-30 |
-| P0 | 宠物食品 | [pet-food.md](Spec/01-food/pet-food.md) | 📄 | v0.1 | 2026-11-30 |
+| P0 | 充电宝/锂电池 | [power-bank.md](Spec/05-daily-use/power-bank.md) | ✅ | v1.0 | 2026-11-30 |
+| P0 | 燃气灶/热水器 | [gas-appliance.md](Spec/03-living/gas-appliance.md) | ✅ | v1.0 | 2026-11-30 |
+| P0 | 家用净水器 | [water-purifier.md](Spec/03-living/water-purifier.md) | ✅ | v1.0 | 2026-11-30 |
+| P0 | 保健品 | [supplements.md](Spec/01-food/supplements.md) | 🟡 | v0.5 | 2026-11-30 |
+| P0 | 宠物食品 | [pet-food.md](Spec/01-food/pet-food.md) | 🟡 | v0.5 | 2026-11-30 |
 | P1 | 食用油 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | 📄 | v0.1 | 2026-11-30 |
 | P1 | 大米 | [rice.md](Spec/01-food/rice.md) | 📄 | v0.1 | 2026-11-30 |
 | P1 | 酱油 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | 📄 | v0.1 | 2026-11-30 |
@@ -70,14 +70,14 @@
 | [infant-formula.md](Spec/01-food/infant-formula.md) | ✅ | v1.0 | 2026-11-28 |
 | [milk-tea.md](Spec/01-food/milk-tea.md) | ✅ | v1.0 | 2026-11-28 |
 | [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | 📄 | v0.1 | 2026-11-30 |
-| [pet-food.md](Spec/01-food/pet-food.md) | 📄 | v0.1 | 2026-11-30 |
+| [pet-food.md](Spec/01-food/pet-food.md) | 🟡 | v0.5 | 2026-11-30 |
 | [prepared-food.md](Spec/01-food/prepared-food.md) | ✅ | v1.0 | 2026-11-26 |
 | [qixian.md](Spec/01-food/qixian.md) | ✅ | v1.0 | 2026-11-26 |
 | [rice.md](Spec/01-food/rice.md) | 📄 | v0.1 | 2026-11-30 |
 | [sams.md](Spec/01-food/sams.md) | ✅ | v1.0 | 2026-11-26 |
 | [shanzhai-food.md](Spec/01-food/shanzhai-food.md) | ✅ | v1.0 | 2026-11-13 |
 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | 📄 | v0.1 | 2026-11-30 |
-| [supplements.md](Spec/01-food/supplements.md) | 📄 | v0.1 | 2026-11-30 |
+| [supplements.md](Spec/01-food/supplements.md) | 🟡 | v0.5 | 2026-11-30 |
 
 ### 服装（`02-clothing`）
 
@@ -106,7 +106,7 @@
 | [e-bike.md](Spec/03-living/e-bike.md) | ✅ | v1.0 | 2026-11-27 |
 | [ev-bankrupt-brands.md](Spec/03-living/ev-bankrupt-brands.md) | ✅ | v1.0 | 2026-11-27 |
 | [fuanna.md](Spec/03-living/fuanna.md) | ✅ | v1.0 | 2026-11-26 |
-| [gas-appliance.md](Spec/03-living/gas-appliance.md) | 📄 | v0.1 | 2026-11-30 |
+| [gas-appliance.md](Spec/03-living/gas-appliance.md) | ✅ | v1.0 | 2026-11-30 |
 | [heater.md](Spec/03-living/heater.md) | 📄 | v0.1 | 2026-11-30 |
 | [helmet.md](Spec/03-living/helmet.md) | 📄 | v0.1 | 2026-11-30 |
 | [hengyuanxiang.md](Spec/03-living/hengyuanxiang.md) | ✅ | v1.0 | 2026-11-26 |
@@ -129,7 +129,7 @@
 | [swim-ring.md](Spec/03-living/swim-ring.md) | 📄 | v0.1 | 2026-11-30 |
 | [taihuxue.md](Spec/03-living/taihuxue.md) | ✅ | v1.0 | 2026-11-26 |
 | [tile.md](Spec/03-living/tile.md) | 📄 | v0.1 | 2026-11-30 |
-| [water-purifier.md](Spec/03-living/water-purifier.md) | 📄 | v0.1 | 2026-11-30 |
+| [water-purifier.md](Spec/03-living/water-purifier.md) | ✅ | v1.0 | 2026-11-30 |
 | [xinyuan.md](Spec/03-living/xinyuan.md) | ✅ | v1.0 | 2026-11-26 |
 | [yadea.md](Spec/03-living/yadea.md) | ✅ | v1.0 | 2026-11-27 |
 | [yinsang.md](Spec/03-living/yinsang.md) | ✅ | v1.0 | 2026-11-26 |
@@ -153,7 +153,7 @@
 | [lion.md](Spec/05-daily-use/lion.md) | ✅ | v1.0 | 2026-11-28 |
 | [mask.md](Spec/05-daily-use/mask.md) | 📄 | v0.1 | 2026-11-30 |
 | [oem-licensed.md](Spec/05-daily-use/oem-licensed.md) | ✅ | v1.0 | 2026-11-13 |
-| [power-bank.md](Spec/05-daily-use/power-bank.md) | 📄 | v0.1 | 2026-11-30 |
+| [power-bank.md](Spec/05-daily-use/power-bank.md) | ✅ | v1.0 | 2026-11-30 |
 | [sunscreen.md](Spec/05-daily-use/sunscreen.md) | 📄 | v0.1 | 2026-11-30 |
 | [women.md](Spec/05-daily-use/women.md) | ✅ | v1.0 | 2026-11-28 |
 
