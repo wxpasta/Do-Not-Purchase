@@ -1,14 +1,62 @@
-# 状态总表（哪页完成、版本到几）
+# 全局进度看板
 
-> 版本规则：**v0.1 骨架**（有判断清单、无点名）→ **v0.5 部分点名**（1 个以上主体）→ **v1.0 完成**（≥3 个点名主体＋官方来源）→ **v1.1+** 每补一轮 +0.1。
-> 状态：📄 骨架｜🟡 部分点名｜✅ 完成。本表由 `git log` 取最近更新日期，提交后自动可查。
+> 自动生成：`python3 scripts/status.py`。共 **117** 页：✅ 完成 **86**｜🟡 部分点名 **1**｜📄 骨架 **30**，完成率 **74%**。
+> 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
-## 汇总
+## 一、按分类统计
 
-- 总页数 **117**：✅ 完成 **86**｜🟡 部分点名 **1**｜📄 骨架 **30**
-- 本轮新建 31 页全部在 `Spec/01-food`、`03-living`、`05-daily-use`、`06-kids` 四个目录（30 页骨架 + 1 页部分点名），路径与状态见下表。
+| 分类 | 总页 | ✅ 完成 | 🟡 部分 | 📄 骨架 | 完成率 |
+| ---- | ---: | ---: | ---: | ---: | ---: |
+| 食品 / 入口（`01-food`） | 18 | 11 | 0 | 7 | 61% |
+| 服装（`02-clothing`） | 8 | 8 | 0 | 0 | 100% |
+| 居家 / 家电 / 出行硬件（`03-living`） | 37 | 24 | 0 | 13 | 65% |
+| 出行（`04-travel`） | 1 | 1 | 0 | 0 | 100% |
+| 日化 / 日用（`05-daily-use`） | 12 | 7 | 0 | 5 | 58% |
+| 儿童（`06-kids`） | 15 | 9 | 1 | 5 | 60% |
+| 服务 / 预付（`07-services`） | 9 | 9 | 0 | 0 | 100% |
+| 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
+| 方法与索引（`09-reference`） | 13 | 13 | 0 | 0 | 100% |
+| **合计** | **117** | **86** | **1** | **30** | **74%** |
 
-## 01-food
+## 二、P0 / P1 任务完成情况
+
+| 优先级 | 专题 | 页面 | 状态 | 版本 | 更新 |
+| ---- | ---- | ---- | ---- | ---- | ---- |
+| P0 | 儿童安全座椅 | [safety-seat.md](Spec/06-kids/safety-seat.md) | 🟡 | v0.5 | 2026-11-30 |
+| P0 | 婴儿推车 | [stroller.md](Spec/06-kids/stroller.md) | 📄 | v0.1 | 2026-11-30 |
+| P0 | 儿童玩具 | [toys.md](Spec/06-kids/toys.md) | 📄 | v0.1 | 2026-11-30 |
+| P0 | 婴儿纸尿裤 | [diapers.md](Spec/06-kids/diapers.md) | 📄 | v0.1 | 2026-11-30 |
+| P0 | 学生文具/书包/书皮 | [school-supplies.md](Spec/06-kids/school-supplies.md) | 📄 | v0.1 | 2026-11-30 |
+| P0 | 护眼台灯 | [study-lamp.md](Spec/06-kids/study-lamp.md) | 📄 | v0.1 | 2026-11-30 |
+| P0 | 充电宝/锂电池 | [power-bank.md](Spec/05-daily-use/power-bank.md) | 📄 | v0.1 | 2026-11-30 |
+| P0 | 燃气灶/热水器 | [gas-appliance.md](Spec/03-living/gas-appliance.md) | 📄 | v0.1 | 2026-11-30 |
+| P0 | 家用净水器 | [water-purifier.md](Spec/03-living/water-purifier.md) | 📄 | v0.1 | 2026-11-30 |
+| P0 | 保健品 | [supplements.md](Spec/01-food/supplements.md) | 📄 | v0.1 | 2026-11-30 |
+| P0 | 宠物食品 | [pet-food.md](Spec/01-food/pet-food.md) | 📄 | v0.1 | 2026-11-30 |
+| P1 | 食用油 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | 📄 | v0.1 | 2026-11-30 |
+| P1 | 大米 | [rice.md](Spec/01-food/rice.md) | 📄 | v0.1 | 2026-11-30 |
+| P1 | 酱油 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | 📄 | v0.1 | 2026-11-30 |
+| P1 | 蜂蜜 | [honey.md](Spec/01-food/honey.md) | 📄 | v0.1 | 2026-11-30 |
+| P1 | 月饼粽子包装 | [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | 📄 | v0.1 | 2026-11-30 |
+| P1 | 空气炸锅 | [air-fryer.md](Spec/03-living/air-fryer.md) | 📄 | v0.1 | 2026-11-30 |
+| P1 | 电饭煲/压力锅 | [rice-cooker.md](Spec/03-living/rice-cooker.md) | 📄 | v0.1 | 2026-11-30 |
+| P1 | 取暖器 | [heater.md](Spec/03-living/heater.md) | 📄 | v0.1 | 2026-11-30 |
+| P1 | 加湿器 | [humidifier.md](Spec/03-living/humidifier.md) | 📄 | v0.1 | 2026-11-30 |
+| P1 | 洗手液/消毒液 | [hand-wash.md](Spec/05-daily-use/hand-wash.md) | 📄 | v0.1 | 2026-11-30 |
+| P1 | 防晒霜 | [sunscreen.md](Spec/05-daily-use/sunscreen.md) | 📄 | v0.1 | 2026-11-30 |
+| P1 | 面膜 | [mask.md](Spec/05-daily-use/mask.md) | 📄 | v0.1 | 2026-11-30 |
+| P1 | 儿童牙膏 | [kids-toothpaste.md](Spec/05-daily-use/kids-toothpaste.md) | 📄 | v0.1 | 2026-11-30 |
+| P1 | 头盔 | [helmet.md](Spec/03-living/helmet.md) | 📄 | v0.1 | 2026-11-30 |
+| P1 | 儿童泳圈 | [swim-ring.md](Spec/03-living/swim-ring.md) | 📄 | v0.1 | 2026-11-30 |
+| P1 | 滑板车/平衡车 | [scooter.md](Spec/03-living/scooter.md) | 📄 | v0.1 | 2026-11-30 |
+| P1 | 板材/涂料 | [board-paint.md](Spec/03-living/board-paint.md) | 📄 | v0.1 | 2026-11-30 |
+| P1 | 床垫 | [mattress.md](Spec/03-living/mattress.md) | 📄 | v0.1 | 2026-11-30 |
+| P1 | 瓷砖/石材 | [tile.md](Spec/03-living/tile.md) | 📄 | v0.1 | 2026-11-30 |
+| P1 | 智能门锁 | [smart-lock.md](Spec/03-living/smart-lock.md) | 📄 | v0.1 | 2026-11-30 |
+
+## 三、全部页面明细
+
+### 食品 / 入口（`01-food`）
 
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
@@ -31,7 +79,7 @@
 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | 📄 | v0.1 | 2026-11-30 |
 | [supplements.md](Spec/01-food/supplements.md) | 📄 | v0.1 | 2026-11-30 |
 
-## 02-clothing
+### 服装（`02-clothing`）
 
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
@@ -44,7 +92,7 @@
 | [sevenwolves.md](Spec/02-clothing/sevenwolves.md) | ✅ | v1.0 | 2026-11-27 |
 | [uniqlo.md](Spec/02-clothing/uniqlo.md) | ✅ | v1.0 | 2026-11-26 |
 
-## 03-living
+### 居家 / 家电 / 出行硬件（`03-living`）
 
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
@@ -86,13 +134,13 @@
 | [yadea.md](Spec/03-living/yadea.md) | ✅ | v1.0 | 2026-11-27 |
 | [yinsang.md](Spec/03-living/yinsang.md) | ✅ | v1.0 | 2026-11-26 |
 
-## 04-travel
+### 出行（`04-travel`）
 
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
 | [travel-pitfalls.md](Spec/04-travel/travel-pitfalls.md) | ✅ | v1.0 | 2026-11-13 |
 
-## 05-daily-use
+### 日化 / 日用（`05-daily-use`）
 
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
@@ -109,7 +157,7 @@
 | [sunscreen.md](Spec/05-daily-use/sunscreen.md) | 📄 | v0.1 | 2026-11-30 |
 | [women.md](Spec/05-daily-use/women.md) | ✅ | v1.0 | 2026-11-28 |
 
-## 06-kids
+### 儿童（`06-kids`）
 
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
@@ -129,7 +177,7 @@
 | [toys.md](Spec/06-kids/toys.md) | 📄 | v0.1 | 2026-11-30 |
 | [wipes.md](Spec/06-kids/wipes.md) | ✅ | v1.0 | 2026-11-28 |
 
-## 07-services
+### 服务 / 预付（`07-services`）
 
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
@@ -143,7 +191,7 @@
 | [wanda.md](Spec/07-services/wanda.md) | ✅ | v1.0 | 2026-11-27 |
 | [wanxianghui.md](Spec/07-services/wanxianghui.md) | ✅ | v1.0 | 2026-11-27 |
 
-## 08-boycott
+### 抵制类（`08-boycott`）
 
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
@@ -152,7 +200,7 @@
 | [pyramid-scheme.md](Spec/08-boycott/pyramid-scheme.md) | ✅ | v1.0 | 2026-11-13 |
 | [toxic-celebrities.md](Spec/08-boycott/toxic-celebrities.md) | ✅ | v1.0 | 2026-11-13 |
 
-## 09-reference
+### 方法与索引（`09-reference`）
 
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
