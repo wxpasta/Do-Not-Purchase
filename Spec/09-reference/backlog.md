@@ -12,7 +12,7 @@
 
 | # | 专题 | 文件 | 为什么排前面 | 状态 |
 | - | ---- | ---- | ---- | ---- |
-| 1 | 儿童安全座椅 | `Spec/06-kids/safety-seat.md` | 3C 强制，召回高发，出事致命 | 📄 骨架 |
+| 1 | 儿童安全座椅 | `Spec/06-kids/safety-seat.md` | 3C 强制，召回高发，出事致命 | 🟡 已补 4 条（Joolz/Bugaboo/Evenflo/2018 电商） |
 | 2 | 婴儿推车 | `Spec/06-kids/stroller.md` | 同上 | 📄 骨架 |
 | 3 | 儿童玩具（磁力珠/水晶泥/激光笔） | `Spec/06-kids/toys.md` | 误吞、硼砂、灼伤 | 📄 骨架 |
 | 4 | 婴儿纸尿裤 | `Spec/06-kids/diapers.md` | 贴身、菌落/渗漏 | 📄 骨架 |
