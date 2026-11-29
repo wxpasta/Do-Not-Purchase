@@ -1,0 +1,171 @@
+# 状态总表（哪页完成、版本到几）
+
+> 版本规则：**v0.1 骨架**（有判断清单、无点名）→ **v0.5 部分点名**（1 个以上主体）→ **v1.0 完成**（≥3 个点名主体＋官方来源）→ **v1.1+** 每补一轮 +0.1。
+> 状态：📄 骨架｜🟡 部分点名｜✅ 完成。本表由 `git log` 取最近更新日期，提交后自动可查。
+
+## 汇总
+
+- 总页数 **117**：✅ 完成 **86**｜🟡 部分点名 **1**｜📄 骨架 **30**
+- 骨架 31 页全部在 `Spec/01-food`、`03-living`、`05-daily-use`、`06-kids` 四个目录，路径与状态见下表。
+
+## 01-food
+
+| 页面 | 状态 | 版本 | 最近更新 |
+| ---- | ---- | ---- | ---- |
+| [additive-gap.md](Spec/01-food/additive-gap.md) | ✅ | v1.0 | 2026-11-21 |
+| [beef.md](Spec/01-food/beef.md) | ✅ | v1.0 | 2026-11-28 |
+| [cooking-oil.md](Spec/01-food/cooking-oil.md) | 📄 | v0.1 | 2026-11-30 |
+| [dairy-guide.md](Spec/01-food/dairy-guide.md) | ✅ | v1.0 | 2026-11-13 |
+| [food-safety.md](Spec/01-food/food-safety.md) | ✅ | v1.0 | 2026-11-20 |
+| [hema.md](Spec/01-food/hema.md) | ✅ | v1.0 | 2026-11-26 |
+| [honey.md](Spec/01-food/honey.md) | 📄 | v0.1 | 2026-11-30 |
+| [infant-formula.md](Spec/01-food/infant-formula.md) | ✅ | v1.0 | 2026-11-28 |
+| [milk-tea.md](Spec/01-food/milk-tea.md) | ✅ | v1.0 | 2026-11-28 |
+| [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | 📄 | v0.1 | 2026-11-30 |
+| [pet-food.md](Spec/01-food/pet-food.md) | 📄 | v0.1 | 2026-11-30 |
+| [prepared-food.md](Spec/01-food/prepared-food.md) | ✅ | v1.0 | 2026-11-26 |
+| [qixian.md](Spec/01-food/qixian.md) | ✅ | v1.0 | 2026-11-26 |
+| [rice.md](Spec/01-food/rice.md) | 📄 | v0.1 | 2026-11-30 |
+| [sams.md](Spec/01-food/sams.md) | ✅ | v1.0 | 2026-11-26 |
+| [shanzhai-food.md](Spec/01-food/shanzhai-food.md) | ✅ | v1.0 | 2026-11-13 |
+| [soy-sauce.md](Spec/01-food/soy-sauce.md) | 📄 | v0.1 | 2026-11-30 |
+| [supplements.md](Spec/01-food/supplements.md) | 📄 | v0.1 | 2026-11-30 |
+
+## 02-clothing
+
+| 页面 | 状态 | 版本 | 最近更新 |
+| ---- | ---- | ---- | ---- |
+| [bosideng.md](Spec/02-clothing/bosideng.md) | ✅ | v1.0 | 2026-11-26 |
+| [fashion-quality.md](Spec/02-clothing/fashion-quality.md) | ✅ | v1.0 | 2026-11-28 |
+| [hm.md](Spec/02-clothing/hm.md) | ✅ | v1.0 | 2026-11-26 |
+| [lining.md](Spec/02-clothing/lining.md) | ✅ | v1.0 | 2026-11-26 |
+| [nike.md](Spec/02-clothing/nike.md) | ✅ | v1.0 | 2026-11-26 |
+| [school-uniform.md](Spec/02-clothing/school-uniform.md) | ✅ | v1.0 | 2026-11-26 |
+| [sevenwolves.md](Spec/02-clothing/sevenwolves.md) | ✅ | v1.0 | 2026-11-27 |
+| [uniqlo.md](Spec/02-clothing/uniqlo.md) | ✅ | v1.0 | 2026-11-26 |
+
+## 03-living
+
+| 页面 | 状态 | 版本 | 最近更新 |
+| ---- | ---- | ---- | ---- |
+| [aima.md](Spec/03-living/aima.md) | ✅ | v1.0 | 2026-11-27 |
+| [air-fryer.md](Spec/03-living/air-fryer.md) | 📄 | v0.1 | 2026-11-30 |
+| [bicycle.md](Spec/03-living/bicycle.md) | ✅ | v1.0 | 2026-11-27 |
+| [board-paint.md](Spec/03-living/board-paint.md) | 📄 | v0.1 | 2026-11-30 |
+| [boyang.md](Spec/03-living/boyang.md) | ✅ | v1.0 | 2026-11-26 |
+| [canhuaniangniang.md](Spec/03-living/canhuaniangniang.md) | ✅ | v1.0 | 2026-11-26 |
+| [ciyun.md](Spec/03-living/ciyun.md) | ✅ | v1.0 | 2026-11-26 |
+| [e-bike.md](Spec/03-living/e-bike.md) | ✅ | v1.0 | 2026-11-27 |
+| [ev-bankrupt-brands.md](Spec/03-living/ev-bankrupt-brands.md) | ✅ | v1.0 | 2026-11-27 |
+| [fuanna.md](Spec/03-living/fuanna.md) | ✅ | v1.0 | 2026-11-26 |
+| [gas-appliance.md](Spec/03-living/gas-appliance.md) | 📄 | v0.1 | 2026-11-30 |
+| [heater.md](Spec/03-living/heater.md) | 📄 | v0.1 | 2026-11-30 |
+| [helmet.md](Spec/03-living/helmet.md) | 📄 | v0.1 | 2026-11-30 |
+| [hengyuanxiang.md](Spec/03-living/hengyuanxiang.md) | ✅ | v1.0 | 2026-11-26 |
+| [home-renovation.md](Spec/03-living/home-renovation.md) | ✅ | v1.0 | 2026-11-13 |
+| [humidifier.md](Spec/03-living/humidifier.md) | 📄 | v0.1 | 2026-11-30 |
+| [luolai.md](Spec/03-living/luolai.md) | ✅ | v1.0 | 2026-11-26 |
+| [mattress.md](Spec/03-living/mattress.md) | 📄 | v0.1 | 2026-11-30 |
+| [new-energy-car.md](Spec/03-living/new-energy-car.md) | ✅ | v1.0 | 2026-11-27 |
+| [ninebot.md](Spec/03-living/ninebot.md) | ✅ | v1.0 | 2026-11-27 |
+| [niu.md](Spec/03-living/niu.md) | ✅ | v1.0 | 2026-11-27 |
+| [qianhuang.md](Spec/03-living/qianhuang.md) | ✅ | v1.0 | 2026-11-26 |
+| [rice-cooker.md](Spec/03-living/rice-cooker.md) | 📄 | v0.1 | 2026-11-30 |
+| [ruibai.md](Spec/03-living/ruibai.md) | ✅ | v1.0 | 2026-11-26 |
+| [ruide.md](Spec/03-living/ruide.md) | ✅ | v1.0 | 2026-11-26 |
+| [scooter.md](Spec/03-living/scooter.md) | 📄 | v0.1 | 2026-11-30 |
+| [shanshui.md](Spec/03-living/shanshui.md) | ✅ | v1.0 | 2026-11-26 |
+| [shuixing.md](Spec/03-living/shuixing.md) | ✅ | v1.0 | 2026-11-26 |
+| [silk-quilt.md](Spec/03-living/silk-quilt.md) | ✅ | v1.0 | 2026-11-26 |
+| [smart-lock.md](Spec/03-living/smart-lock.md) | 📄 | v0.1 | 2026-11-30 |
+| [swim-ring.md](Spec/03-living/swim-ring.md) | 📄 | v0.1 | 2026-11-30 |
+| [taihuxue.md](Spec/03-living/taihuxue.md) | ✅ | v1.0 | 2026-11-26 |
+| [tile.md](Spec/03-living/tile.md) | 📄 | v0.1 | 2026-11-30 |
+| [water-purifier.md](Spec/03-living/water-purifier.md) | 📄 | v0.1 | 2026-11-30 |
+| [xinyuan.md](Spec/03-living/xinyuan.md) | ✅ | v1.0 | 2026-11-26 |
+| [yadea.md](Spec/03-living/yadea.md) | ✅ | v1.0 | 2026-11-27 |
+| [yinsang.md](Spec/03-living/yinsang.md) | ✅ | v1.0 | 2026-11-26 |
+
+## 04-travel
+
+| 页面 | 状态 | 版本 | 最近更新 |
+| ---- | ---- | ---- | ---- |
+| [travel-pitfalls.md](Spec/04-travel/travel-pitfalls.md) | ✅ | v1.0 | 2026-11-13 |
+
+## 05-daily-use
+
+| 页面 | 状态 | 版本 | 最近更新 |
+| ---- | ---- | ---- | ---- |
+| [daily-chemical.md](Spec/05-daily-use/daily-chemical.md) | ✅ | v1.0 | 2026-11-28 |
+| [daily-items.md](Spec/05-daily-use/daily-items.md) | ✅ | v1.0 | 2026-11-13 |
+| [gold.md](Spec/05-daily-use/gold.md) | ✅ | v1.0 | 2026-11-29 |
+| [hand-wash.md](Spec/05-daily-use/hand-wash.md) | 📄 | v0.1 | 2026-11-30 |
+| [kao.md](Spec/05-daily-use/kao.md) | ✅ | v1.0 | 2026-11-28 |
+| [kids-toothpaste.md](Spec/05-daily-use/kids-toothpaste.md) | 📄 | v0.1 | 2026-11-30 |
+| [lion.md](Spec/05-daily-use/lion.md) | ✅ | v1.0 | 2026-11-28 |
+| [mask.md](Spec/05-daily-use/mask.md) | 📄 | v0.1 | 2026-11-30 |
+| [oem-licensed.md](Spec/05-daily-use/oem-licensed.md) | ✅ | v1.0 | 2026-11-13 |
+| [power-bank.md](Spec/05-daily-use/power-bank.md) | 📄 | v0.1 | 2026-11-30 |
+| [sunscreen.md](Spec/05-daily-use/sunscreen.md) | 📄 | v0.1 | 2026-11-30 |
+| [women.md](Spec/05-daily-use/women.md) | ✅ | v1.0 | 2026-11-28 |
+
+## 06-kids
+
+| 页面 | 状态 | 版本 | 最近更新 |
+| ---- | ---- | ---- | ---- |
+| [diapers.md](Spec/06-kids/diapers.md) | 📄 | v0.1 | 2026-11-30 |
+| [kids-clothing.md](Spec/06-kids/kids-clothing.md) | ✅ | v1.0 | 2026-11-28 |
+| [kids-down-jacket.md](Spec/06-kids/kids-down-jacket.md) | ✅ | v1.0 | 2026-11-26 |
+| [kids-life.md](Spec/06-kids/kids-life.md) | ✅ | v1.0 | 2026-11-26 |
+| [kids-products.md](Spec/06-kids/kids-products.md) | ✅ | v1.0 | 2026-11-23 |
+| [kids-thermos.md](Spec/06-kids/kids-thermos.md) | ✅ | v1.0 | 2026-11-28 |
+| [primary-school.md](Spec/06-kids/primary-school.md) | ✅ | v1.0 | 2026-11-26 |
+| [safety-seat.md](Spec/06-kids/safety-seat.md) | 🟡 | v0.5 | 2026-11-30 |
+| [school-supplies.md](Spec/06-kids/school-supplies.md) | 📄 | v0.1 | 2026-11-30 |
+| [stroller.md](Spec/06-kids/stroller.md) | 📄 | v0.1 | 2026-11-30 |
+| [study-desk.md](Spec/06-kids/study-desk.md) | ✅ | v1.0 | 2026-11-26 |
+| [study-lamp.md](Spec/06-kids/study-lamp.md) | 📄 | v0.1 | 2026-11-30 |
+| [toxic-textbooks.md](Spec/06-kids/toxic-textbooks.md) | ✅ | v1.0 | 2026-11-28 |
+| [toys.md](Spec/06-kids/toys.md) | 📄 | v0.1 | 2026-11-30 |
+| [wipes.md](Spec/06-kids/wipes.md) | ✅ | v1.0 | 2026-11-28 |
+
+## 07-services
+
+| 页面 | 状态 | 版本 | 最近更新 |
+| ---- | ---- | ---- | ---- |
+| [blue-planet.md](Spec/07-services/blue-planet.md) | ✅ | v1.0 | 2026-11-29 |
+| [capitaland.md](Spec/07-services/capitaland.md) | ✅ | v1.0 | 2026-11-27 |
+| [courses.md](Spec/07-services/courses.md) | ✅ | v1.0 | 2026-11-27 |
+| [mall-prepaid.md](Spec/07-services/mall-prepaid.md) | ✅ | v1.0 | 2026-11-27 |
+| [membership.md](Spec/07-services/membership.md) | ✅ | v1.0 | 2026-11-28 |
+| [prepaid-scams.md](Spec/07-services/prepaid-scams.md) | ✅ | v1.0 | 2026-11-13 |
+| [runaway-brands.md](Spec/07-services/runaway-brands.md) | ✅ | v1.0 | 2026-11-27 |
+| [wanda.md](Spec/07-services/wanda.md) | ✅ | v1.0 | 2026-11-27 |
+| [wanxianghui.md](Spec/07-services/wanxianghui.md) | ✅ | v1.0 | 2026-11-27 |
+
+## 08-boycott
+
+| 页面 | 状态 | 版本 | 最近更新 |
+| ---- | ---- | ---- | ---- |
+| [boycott-discrimination.md](Spec/08-boycott/boycott-discrimination.md) | ✅ | v1.0 | 2026-11-13 |
+| [china-boycott.md](Spec/08-boycott/china-boycott.md) | ✅ | v1.0 | 2026-11-13 |
+| [pyramid-scheme.md](Spec/08-boycott/pyramid-scheme.md) | ✅ | v1.0 | 2026-11-13 |
+| [toxic-celebrities.md](Spec/08-boycott/toxic-celebrities.md) | ✅ | v1.0 | 2026-11-13 |
+
+## 09-reference
+
+| 页面 | 状态 | 版本 | 最近更新 |
+| ---- | ---- | ---- | ---- |
+| [315-exposed.md](Spec/09-reference/315-exposed.md) | ✅ | v1.0 | 2026-11-13 |
+| [acquired-foreign-brands.md](Spec/09-reference/acquired-foreign-brands.md) | ✅ | v1.0 | 2026-11-13 |
+| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v1.0 | 2026-11-30 |
+| [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.0 | 2026-11-26 |
+| [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-11-28 |
+| [guangdong-notices.md](Spec/09-reference/guangdong-notices.md) | ✅ | v1.0 | 2026-11-26 |
+| [hebei-notices.md](Spec/09-reference/hebei-notices.md) | ✅ | v1.0 | 2026-11-26 |
+| [jilin-notices.md](Spec/09-reference/jilin-notices.md) | ✅ | v1.0 | 2026-11-26 |
+| [jingzao.md](Spec/09-reference/jingzao.md) | ✅ | v1.0 | 2026-11-26 |
+| [mass-brands.md](Spec/09-reference/mass-brands.md) | ✅ | v1.0 | 2026-11-26 |
+| [muji.md](Spec/09-reference/muji.md) | ✅ | v1.0 | 2026-11-26 |
+| [official-sources.md](Spec/09-reference/official-sources.md) | ✅ | v1.0 | 2026-11-30 |
+| [shandong-notices.md](Spec/09-reference/shandong-notices.md) | ✅ | v1.0 | 2026-11-26 |
