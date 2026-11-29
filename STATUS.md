@@ -1,13 +1,13 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **117** 页：✅ 完成 **93**｜🟡 部分点名 **4**｜📄 骨架 **20**，完成率 **79%**。
+> 自动生成：`python3 scripts/status.py`。共 **117** 页：✅ 完成 **97**｜🟡 部分点名 **5**｜📄 骨架 **15**，完成率 **83%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
 
 | 分类 | 总页 | ✅ 完成 | 🟡 部分 | 📄 骨架 | 完成率 |
 | ---- | ---: | ---: | ---: | ---: | ---: |
-| 食品 / 入口（`01-food`） | 18 | 11 | 2 | 5 | 61% |
+| 食品 / 入口（`01-food`） | 18 | 15 | 3 | 0 | 83% |
 | 服装（`02-clothing`） | 8 | 8 | 0 | 0 | 100% |
 | 居家 / 家电 / 出行硬件（`03-living`） | 37 | 26 | 0 | 11 | 70% |
 | 出行（`04-travel`） | 1 | 1 | 0 | 0 | 100% |
@@ -16,7 +16,7 @@
 | 服务 / 预付（`07-services`） | 9 | 9 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 13 | 13 | 0 | 0 | 100% |
-| **合计** | **117** | **93** | **4** | **20** | **79%** |
+| **合计** | **117** | **97** | **5** | **15** | **83%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -33,11 +33,11 @@
 | P0 | 家用净水器 | [water-purifier.md](Spec/03-living/water-purifier.md) | ✅ | v1.0 | 2026-11-30 |
 | P0 | 保健品 | [supplements.md](Spec/01-food/supplements.md) | 🟡 | v0.5 | 2026-11-30 |
 | P0 | 宠物食品 | [pet-food.md](Spec/01-food/pet-food.md) | 🟡 | v0.5 | 2026-11-30 |
-| P1 | 食用油 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | 📄 | v0.1 | 2026-11-30 |
-| P1 | 大米 | [rice.md](Spec/01-food/rice.md) | 📄 | v0.1 | 2026-11-30 |
-| P1 | 酱油 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | 📄 | v0.1 | 2026-11-30 |
-| P1 | 蜂蜜 | [honey.md](Spec/01-food/honey.md) | 📄 | v0.1 | 2026-11-30 |
-| P1 | 月饼粽子包装 | [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | 📄 | v0.1 | 2026-11-30 |
+| P1 | 食用油 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.0 | 2026-11-30 |
+| P1 | 大米 | [rice.md](Spec/01-food/rice.md) | ✅ | v1.0 | 2026-11-30 |
+| P1 | 酱油 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.0 | 2026-11-30 |
+| P1 | 蜂蜜 | [honey.md](Spec/01-food/honey.md) | 🟡 | v0.5 | 2026-11-30 |
+| P1 | 月饼粽子包装 | [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 空气炸锅 | [air-fryer.md](Spec/03-living/air-fryer.md) | 📄 | v0.1 | 2026-11-30 |
 | P1 | 电饭煲/压力锅 | [rice-cooker.md](Spec/03-living/rice-cooker.md) | 📄 | v0.1 | 2026-11-30 |
 | P1 | 取暖器 | [heater.md](Spec/03-living/heater.md) | 📄 | v0.1 | 2026-11-30 |
@@ -62,21 +62,21 @@
 | ---- | ---- | ---- | ---- |
 | [additive-gap.md](Spec/01-food/additive-gap.md) | ✅ | v1.0 | 2026-11-21 |
 | [beef.md](Spec/01-food/beef.md) | ✅ | v1.0 | 2026-11-28 |
-| [cooking-oil.md](Spec/01-food/cooking-oil.md) | 📄 | v0.1 | 2026-11-30 |
+| [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.0 | 2026-11-30 |
 | [dairy-guide.md](Spec/01-food/dairy-guide.md) | ✅ | v1.0 | 2026-11-13 |
 | [food-safety.md](Spec/01-food/food-safety.md) | ✅ | v1.0 | 2026-11-20 |
 | [hema.md](Spec/01-food/hema.md) | ✅ | v1.0 | 2026-11-26 |
-| [honey.md](Spec/01-food/honey.md) | 📄 | v0.1 | 2026-11-30 |
+| [honey.md](Spec/01-food/honey.md) | 🟡 | v0.5 | 2026-11-30 |
 | [infant-formula.md](Spec/01-food/infant-formula.md) | ✅ | v1.0 | 2026-11-28 |
 | [milk-tea.md](Spec/01-food/milk-tea.md) | ✅ | v1.0 | 2026-11-28 |
-| [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | 📄 | v0.1 | 2026-11-30 |
+| [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | ✅ | v1.0 | 2026-11-30 |
 | [pet-food.md](Spec/01-food/pet-food.md) | 🟡 | v0.5 | 2026-11-30 |
 | [prepared-food.md](Spec/01-food/prepared-food.md) | ✅ | v1.0 | 2026-11-26 |
 | [qixian.md](Spec/01-food/qixian.md) | ✅ | v1.0 | 2026-11-26 |
-| [rice.md](Spec/01-food/rice.md) | 📄 | v0.1 | 2026-11-30 |
+| [rice.md](Spec/01-food/rice.md) | ✅ | v1.0 | 2026-11-30 |
 | [sams.md](Spec/01-food/sams.md) | ✅ | v1.0 | 2026-11-26 |
 | [shanzhai-food.md](Spec/01-food/shanzhai-food.md) | ✅ | v1.0 | 2026-11-13 |
-| [soy-sauce.md](Spec/01-food/soy-sauce.md) | 📄 | v0.1 | 2026-11-30 |
+| [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.0 | 2026-11-30 |
 | [supplements.md](Spec/01-food/supplements.md) | 🟡 | v0.5 | 2026-11-30 |
 
 ### 服装（`02-clothing`）
