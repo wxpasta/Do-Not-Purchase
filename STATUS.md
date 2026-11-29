@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **117** 页：✅ 完成 **86**｜🟡 部分点名 **1**｜📄 骨架 **30**，完成率 **74%**。
+> 自动生成：`python3 scripts/status.py`。共 **117** 页：✅ 完成 **90**｜🟡 部分点名 **2**｜📄 骨架 **25**，完成率 **77%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -12,22 +12,22 @@
 | 居家 / 家电 / 出行硬件（`03-living`） | 37 | 24 | 0 | 13 | 65% |
 | 出行（`04-travel`） | 1 | 1 | 0 | 0 | 100% |
 | 日化 / 日用（`05-daily-use`） | 12 | 7 | 0 | 5 | 58% |
-| 儿童（`06-kids`） | 15 | 9 | 1 | 5 | 60% |
+| 儿童（`06-kids`） | 15 | 13 | 2 | 0 | 87% |
 | 服务 / 预付（`07-services`） | 9 | 9 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 13 | 13 | 0 | 0 | 100% |
-| **合计** | **117** | **86** | **1** | **30** | **74%** |
+| **合计** | **117** | **90** | **2** | **25** | **77%** |
 
 ## 二、P0 / P1 任务完成情况
 
 | 优先级 | 专题 | 页面 | 状态 | 版本 | 更新 |
 | ---- | ---- | ---- | ---- | ---- | ---- |
 | P0 | 儿童安全座椅 | [safety-seat.md](Spec/06-kids/safety-seat.md) | 🟡 | v0.5 | 2026-11-30 |
-| P0 | 婴儿推车 | [stroller.md](Spec/06-kids/stroller.md) | 📄 | v0.1 | 2026-11-30 |
-| P0 | 儿童玩具 | [toys.md](Spec/06-kids/toys.md) | 📄 | v0.1 | 2026-11-30 |
-| P0 | 婴儿纸尿裤 | [diapers.md](Spec/06-kids/diapers.md) | 📄 | v0.1 | 2026-11-30 |
-| P0 | 学生文具/书包/书皮 | [school-supplies.md](Spec/06-kids/school-supplies.md) | 📄 | v0.1 | 2026-11-30 |
-| P0 | 护眼台灯 | [study-lamp.md](Spec/06-kids/study-lamp.md) | 📄 | v0.1 | 2026-11-30 |
+| P0 | 婴儿推车 | [stroller.md](Spec/06-kids/stroller.md) | ✅ | v1.0 | 2026-11-30 |
+| P0 | 儿童玩具 | [toys.md](Spec/06-kids/toys.md) | ✅ | v1.0 | 2026-11-30 |
+| P0 | 婴儿纸尿裤 | [diapers.md](Spec/06-kids/diapers.md) | 🟡 | v0.5 | 2026-11-30 |
+| P0 | 学生文具/书包/书皮 | [school-supplies.md](Spec/06-kids/school-supplies.md) | ✅ | v1.0 | 2026-11-30 |
+| P0 | 护眼台灯 | [study-lamp.md](Spec/06-kids/study-lamp.md) | ✅ | v1.0 | 2026-11-30 |
 | P0 | 充电宝/锂电池 | [power-bank.md](Spec/05-daily-use/power-bank.md) | 📄 | v0.1 | 2026-11-30 |
 | P0 | 燃气灶/热水器 | [gas-appliance.md](Spec/03-living/gas-appliance.md) | 📄 | v0.1 | 2026-11-30 |
 | P0 | 家用净水器 | [water-purifier.md](Spec/03-living/water-purifier.md) | 📄 | v0.1 | 2026-11-30 |
@@ -161,7 +161,7 @@
 
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
-| [diapers.md](Spec/06-kids/diapers.md) | 📄 | v0.1 | 2026-11-30 |
+| [diapers.md](Spec/06-kids/diapers.md) | 🟡 | v0.5 | 2026-11-30 |
 | [kids-clothing.md](Spec/06-kids/kids-clothing.md) | ✅ | v1.0 | 2026-11-28 |
 | [kids-down-jacket.md](Spec/06-kids/kids-down-jacket.md) | ✅ | v1.0 | 2026-11-26 |
 | [kids-life.md](Spec/06-kids/kids-life.md) | ✅ | v1.0 | 2026-11-26 |
@@ -169,12 +169,12 @@
 | [kids-thermos.md](Spec/06-kids/kids-thermos.md) | ✅ | v1.0 | 2026-11-28 |
 | [primary-school.md](Spec/06-kids/primary-school.md) | ✅ | v1.0 | 2026-11-26 |
 | [safety-seat.md](Spec/06-kids/safety-seat.md) | 🟡 | v0.5 | 2026-11-30 |
-| [school-supplies.md](Spec/06-kids/school-supplies.md) | 📄 | v0.1 | 2026-11-30 |
-| [stroller.md](Spec/06-kids/stroller.md) | 📄 | v0.1 | 2026-11-30 |
+| [school-supplies.md](Spec/06-kids/school-supplies.md) | ✅ | v1.0 | 2026-11-30 |
+| [stroller.md](Spec/06-kids/stroller.md) | ✅ | v1.0 | 2026-11-30 |
 | [study-desk.md](Spec/06-kids/study-desk.md) | ✅ | v1.0 | 2026-11-26 |
-| [study-lamp.md](Spec/06-kids/study-lamp.md) | 📄 | v0.1 | 2026-11-30 |
+| [study-lamp.md](Spec/06-kids/study-lamp.md) | ✅ | v1.0 | 2026-11-30 |
 | [toxic-textbooks.md](Spec/06-kids/toxic-textbooks.md) | ✅ | v1.0 | 2026-11-28 |
-| [toys.md](Spec/06-kids/toys.md) | 📄 | v0.1 | 2026-11-30 |
+| [toys.md](Spec/06-kids/toys.md) | ✅ | v1.0 | 2026-11-30 |
 | [wipes.md](Spec/06-kids/wipes.md) | ✅ | v1.0 | 2026-11-28 |
 
 ### 服务 / 预付（`07-services`）
