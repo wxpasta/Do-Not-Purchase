@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **262** 页：✅ 完成 **262**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
+> 自动生成：`python3 scripts/status.py`。共 **263** 页：✅ 完成 **263**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -11,12 +11,12 @@
 | 服装（`02-clothing`） | 15 | 15 | 0 | 0 | 100% |
 | 居家 / 家电 / 出行硬件（`03-living`） | 87 | 87 | 0 | 0 | 100% |
 | 出行（`04-travel`） | 3 | 3 | 0 | 0 | 100% |
-| 日化 / 日用（`05-daily-use`） | 47 | 47 | 0 | 0 | 100% |
+| 日化 / 日用（`05-daily-use`） | 48 | 48 | 0 | 0 | 100% |
 | 儿童（`06-kids`） | 34 | 34 | 0 | 0 | 100% |
 | 服务 / 预付（`07-services`） | 19 | 19 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 15 | 15 | 0 | 0 | 100% |
-| **合计** | **262** | **262** | **0** | **0** | **100%** |
+| **合计** | **263** | **263** | **0** | **0** | **100%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -256,6 +256,7 @@
 | [mask.md](Spec/05-daily-use/mask.md) | ✅ | v1.0 | 2026-11-30 |
 | [mosquito.md](Spec/05-daily-use/mosquito.md) | ✅ | v1.0 | 2026-11-30 |
 | [oem-licensed.md](Spec/05-daily-use/oem-licensed.md) | ✅ | v1.0 | 2026-11-30 |
+| [pc-parts.md](Spec/05-daily-use/pc-parts.md) | ✅ | v1.0 |  |
 | [phone-accessory.md](Spec/05-daily-use/phone-accessory.md) | ✅ | v1.0 | 2026-11-30 |
 | [power-bank.md](Spec/05-daily-use/power-bank.md) | ✅ | v1.0 | 2026-11-30 |
 | [power-strip.md](Spec/05-daily-use/power-strip.md) | ✅ | v1.0 | 2026-11-30 |
