@@ -188,6 +188,7 @@
 | [315-exposed.md](Spec/09-reference/315-exposed.md) | 少买 | 央视 3·15 晚会曝光：2019–2024 共 6 年点名企业与品牌；按年份索引，条目回各品类文件 |
 | [official-sources.md](Spec/09-reference/official-sources.md) | 方法 | 官方查询顺序：信用公示系统→总局国抽/处罚→全国食品抽检库→缺陷产品召回→消协；按品类补海关/药监/工信部；附 8 条检索模板、必拿字段、口径纪律 |
 | [live-commerce.md](Spec/09-reference/live-commerce.md) | 不能买 / 少买 | 直播假货：东海冰瑶 3600 件全假 罚 15 万、晶之硕 259/469 合成、瑞丽兆宸 假矿区假矿工、远浦帆归 假大师瓷 罚 20 万、双泰元 AI 虚拟人 罚 5000；鸭肉冒充牦牛肉判刑 |
+| [e-platforms.md](Spec/09-reference/e-platforms.md) | 不能买 / 少买 | 电商平台与直播间：总局 20 平台 2384 批网售 700 批不合格、67 家跟踪仍不合格、5 家拒检；拼多多/淘宝低价白牌维矿类含量不符；抖音 31 人被刑事强制；信阳周六福剧本直播 12052 单各罚 20 万；AI 虚拟人带货罚 5000 |
 | [backlog.md](Spec/09-reference/backlog.md) | 方法 | 覆盖地图与待办：P0 十一项、P1 五组共 31 页**骨架已建**（路径见该页），状态 📄→🟡→✅；无方向时按 P0 顺序自跑，建表门槛＝3 个点名主体＋官方来源 |
 | [acquired-foreign-brands.md](Spec/09-reference/acquired-foreign-brands.md) | 认知校准 | 原外国品牌现被中资收购 / 运营：品牌所有权转移 vs 仅运营权在中资，非抵制对象 |
 | [mass-brands.md](Spec/09-reference/mass-brands.md) | 不能买 / 少买 | 平价大众品牌速查：康师傅/统一老坛酸菜（土坑酸菜、插旗罚 548.8 万）、优衣库两款羽绒（充绒量少 20.4%、罚近百万）、无印良品等儿童服装色牢度（海关通报）、名创优品童鞋小附件与指甲油三氯甲烷超标 1470 倍 |

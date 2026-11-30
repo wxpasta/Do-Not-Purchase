@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **152** 页：✅ 完成 **142**｜🟡 部分点名 **10**｜📄 骨架 **0**，完成率 **93%**。
+> 自动生成：`python3 scripts/status.py`。共 **153** 页：✅ 完成 **143**｜🟡 部分点名 **10**｜📄 骨架 **0**，完成率 **93%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -15,8 +15,8 @@
 | 儿童（`06-kids`） | 26 | 21 | 5 | 0 | 81% |
 | 服务 / 预付（`07-services`） | 19 | 17 | 2 | 0 | 89% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
-| 方法与索引（`09-reference`） | 14 | 14 | 0 | 0 | 100% |
-| **合计** | **152** | **142** | **10** | **0** | **93%** |
+| 方法与索引（`09-reference`） | 15 | 15 | 0 | 0 | 100% |
+| **合计** | **153** | **143** | **10** | **0** | **93%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -61,10 +61,10 @@
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
 | [additive-gap.md](Spec/01-food/additive-gap.md) | ✅ | v1.0 | 2026-11-21 |
-| [bakery.md](Spec/01-food/bakery.md) | ✅ | v1.0 |  |
+| [bakery.md](Spec/01-food/bakery.md) | ✅ | v1.0 | 2026-11-30 |
 | [beef.md](Spec/01-food/beef.md) | ✅ | v1.0 | 2026-11-28 |
 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.0 | 2026-11-30 |
-| [cured-meat.md](Spec/01-food/cured-meat.md) | ✅ | v1.0 |  |
+| [cured-meat.md](Spec/01-food/cured-meat.md) | ✅ | v1.0 | 2026-11-30 |
 | [dairy-guide.md](Spec/01-food/dairy-guide.md) | ✅ | v1.0 | 2026-11-13 |
 | [food-safety.md](Spec/01-food/food-safety.md) | ✅ | v1.0 | 2026-11-20 |
 | [hema.md](Spec/01-food/hema.md) | ✅ | v1.0 | 2026-11-26 |
@@ -84,7 +84,7 @@
 | [shrimp.md](Spec/01-food/shrimp.md) | ✅ | v1.0 | 2026-11-30 |
 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.0 | 2026-11-30 |
 | [supplements.md](Spec/01-food/supplements.md) | ✅ | v1.0 | 2026-11-30 |
-| [tea.md](Spec/01-food/tea.md) | ✅ | v1.0 |  |
+| [tea.md](Spec/01-food/tea.md) | ✅ | v1.0 | 2026-11-30 |
 
 ### 服装（`02-clothing`）
 
@@ -118,7 +118,7 @@
 | [heater.md](Spec/03-living/heater.md) | ✅ | v1.0 | 2026-11-30 |
 | [helmet.md](Spec/03-living/helmet.md) | ✅ | v1.0 | 2026-11-30 |
 | [hengyuanxiang.md](Spec/03-living/hengyuanxiang.md) | ✅ | v1.0 | 2026-11-26 |
-| [home-appliance.md](Spec/03-living/home-appliance.md) | ✅ | v1.0 |  |
+| [home-appliance.md](Spec/03-living/home-appliance.md) | ✅ | v1.0 | 2026-11-30 |
 | [home-renovation.md](Spec/03-living/home-renovation.md) | ✅ | v1.0 | 2026-11-13 |
 | [humidifier.md](Spec/03-living/humidifier.md) | 🟡 | v1.2 | 2026-11-30 |
 | [luolai.md](Spec/03-living/luolai.md) | ✅ | v1.0 | 2026-11-26 |
@@ -154,7 +154,7 @@
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
 | [contact-lens.md](Spec/05-daily-use/contact-lens.md) | ✅ | v1.0 | 2026-11-30 |
-| [cosmetics.md](Spec/05-daily-use/cosmetics.md) | ✅ | v1.0 |  |
+| [cosmetics.md](Spec/05-daily-use/cosmetics.md) | ✅ | v1.0 | 2026-11-30 |
 | [daily-chemical.md](Spec/05-daily-use/daily-chemical.md) | ✅ | v1.0 | 2026-11-28 |
 | [daily-items.md](Spec/05-daily-use/daily-items.md) | ✅ | v1.0 | 2026-11-13 |
 | [disposable-tableware.md](Spec/05-daily-use/disposable-tableware.md) | 🟡 | v0.8 | 2026-11-30 |
@@ -243,6 +243,7 @@
 | [backlog.md](Spec/09-reference/backlog.md) | ✅ | v1.0 | 2026-11-30 |
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.0 | 2026-11-26 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-11-28 |
+| [e-platforms.md](Spec/09-reference/e-platforms.md) | ✅ | v1.0 |  |
 | [guangdong-notices.md](Spec/09-reference/guangdong-notices.md) | ✅ | v1.0 | 2026-11-26 |
 | [hebei-notices.md](Spec/09-reference/hebei-notices.md) | ✅ | v1.0 | 2026-11-26 |
 | [jilin-notices.md](Spec/09-reference/jilin-notices.md) | ✅ | v1.0 | 2026-11-26 |
