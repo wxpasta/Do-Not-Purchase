@@ -26,7 +26,7 @@
 | P0 | 婴儿推车 | [stroller.md](Spec/06-kids/stroller.md) | ✅ | v1.1 | 2026-11-30 |
 | P0 | 儿童玩具 | [toys.md](Spec/06-kids/toys.md) | ✅ | v1.0 | 2026-11-30 |
 | P0 | 婴儿纸尿裤 | [diapers.md](Spec/06-kids/diapers.md) | 🟡 | v0.7 | 2026-11-30 |
-| P0 | 学生文具/书包/书皮 | [school-supplies.md](Spec/06-kids/school-supplies.md) | ✅ | v1.0 | 2026-11-30 |
+| P0 | 学生文具/书包/书皮 | [school-supplies.md](Spec/06-kids/school-supplies.md) | ✅ | v1.1 | 2026-11-30 |
 | P0 | 护眼台灯 | [study-lamp.md](Spec/06-kids/study-lamp.md) | ✅ | v1.0 | 2026-11-30 |
 | P0 | 充电宝/锂电池 | [power-bank.md](Spec/05-daily-use/power-bank.md) | ✅ | v1.0 | 2026-11-30 |
 | P0 | 燃气灶/热水器 | [gas-appliance.md](Spec/03-living/gas-appliance.md) | ✅ | v1.0 | 2026-11-30 |
@@ -131,7 +131,7 @@
 | [dehumidifier.md](Spec/03-living/dehumidifier.md) | 🟡 | v0.7 | 2026-11-30 |
 | [dishwasher.md](Spec/03-living/dishwasher.md) | ✅ | v1.0 | 2026-11-30 |
 | [drying-rack.md](Spec/03-living/drying-rack.md) | ✅ | v1.0 | 2026-11-30 |
-| [e-bike-charger.md](Spec/03-living/e-bike-charger.md) | ✅ | v1.0 |  |
+| [e-bike-charger.md](Spec/03-living/e-bike-charger.md) | ✅ | v1.0 | 2026-11-30 |
 | [e-bike.md](Spec/03-living/e-bike.md) | ✅ | v1.0 | 2026-11-27 |
 | [electric-blanket.md](Spec/03-living/electric-blanket.md) | ✅ | v1.1 | 2026-11-30 |
 | [electric-fan.md](Spec/03-living/electric-fan.md) | ✅ | v1.0 | 2026-11-30 |
@@ -233,7 +233,7 @@
 | [oem-licensed.md](Spec/05-daily-use/oem-licensed.md) | ✅ | v1.0 | 2026-11-13 |
 | [phone-accessory.md](Spec/05-daily-use/phone-accessory.md) | ✅ | v1.0 | 2026-11-30 |
 | [power-bank.md](Spec/05-daily-use/power-bank.md) | ✅ | v1.0 | 2026-11-30 |
-| [power-strip.md](Spec/05-daily-use/power-strip.md) | ✅ | v1.0 |  |
+| [power-strip.md](Spec/05-daily-use/power-strip.md) | ✅ | v1.0 | 2026-11-30 |
 | [shampoo.md](Spec/05-daily-use/shampoo.md) | ✅ | v1.0 | 2026-11-30 |
 | [shaver.md](Spec/05-daily-use/shaver.md) | ✅ | v1.0 | 2026-11-30 |
 | [slippers.md](Spec/05-daily-use/slippers.md) | ✅ | v1.0 | 2026-11-30 |
@@ -270,7 +270,7 @@
 | [rain-gear.md](Spec/06-kids/rain-gear.md) | 🟡 | v0.5 | 2026-11-30 |
 | [safety-gate.md](Spec/06-kids/safety-gate.md) | 🟡 | v0.7 | 2026-11-30 |
 | [safety-seat.md](Spec/06-kids/safety-seat.md) | ✅ | v1.0 | 2026-11-30 |
-| [school-supplies.md](Spec/06-kids/school-supplies.md) | ✅ | v1.0 | 2026-11-30 |
+| [school-supplies.md](Spec/06-kids/school-supplies.md) | ✅ | v1.1 | 2026-11-30 |
 | [shoes.md](Spec/06-kids/shoes.md) | ✅ | v1.0 | 2026-11-30 |
 | [stroller.md](Spec/06-kids/stroller.md) | ✅ | v1.1 | 2026-11-30 |
 | [study-desk.md](Spec/06-kids/study-desk.md) | ✅ | v1.0 | 2026-11-26 |
