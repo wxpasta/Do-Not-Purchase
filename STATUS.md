@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **118** 页：✅ 完成 **101**｜🟡 部分点名 **6**｜📄 骨架 **11**，完成率 **86%**。
+> 自动生成：`python3 scripts/status.py`。共 **120** 页：✅ 完成 **104**｜🟡 部分点名 **8**｜📄 骨架 **8**，完成率 **87%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -9,14 +9,14 @@
 | ---- | ---: | ---: | ---: | ---: | ---: |
 | 食品 / 入口（`01-food`） | 18 | 15 | 3 | 0 | 83% |
 | 服装（`02-clothing`） | 8 | 8 | 0 | 0 | 100% |
-| 居家 / 家电 / 出行硬件（`03-living`） | 37 | 29 | 1 | 7 | 78% |
+| 居家 / 家电 / 出行硬件（`03-living`） | 37 | 32 | 1 | 4 | 86% |
 | 出行（`04-travel`） | 1 | 1 | 0 | 0 | 100% |
 | 日化 / 日用（`05-daily-use`） | 12 | 8 | 0 | 4 | 67% |
-| 儿童（`06-kids`） | 16 | 14 | 2 | 0 | 88% |
+| 儿童（`06-kids`） | 18 | 14 | 4 | 0 | 78% |
 | 服务 / 预付（`07-services`） | 9 | 9 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 13 | 13 | 0 | 0 | 100% |
-| **合计** | **118** | **101** | **6** | **11** | **86%** |
+| **合计** | **120** | **104** | **8** | **8** | **87%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -49,9 +49,9 @@
 | P1 | 头盔 | [helmet.md](Spec/03-living/helmet.md) | 📄 | v0.1 | 2026-11-30 |
 | P1 | 儿童泳圈 | [swim-ring.md](Spec/03-living/swim-ring.md) | 📄 | v0.1 | 2026-11-30 |
 | P1 | 滑板车/平衡车 | [scooter.md](Spec/03-living/scooter.md) | 📄 | v0.1 | 2026-11-30 |
-| P1 | 板材/涂料 | [board-paint.md](Spec/03-living/board-paint.md) | 📄 | v0.1 | 2026-11-30 |
-| P1 | 床垫 | [mattress.md](Spec/03-living/mattress.md) | 📄 | v0.1 | 2026-11-30 |
-| P1 | 瓷砖/石材 | [tile.md](Spec/03-living/tile.md) | 📄 | v0.1 | 2026-11-30 |
+| P1 | 板材/涂料 | [board-paint.md](Spec/03-living/board-paint.md) | ✅ | v1.0 | 2026-11-30 |
+| P1 | 床垫 | [mattress.md](Spec/03-living/mattress.md) | ✅ | v1.0 | 2026-11-30 |
+| P1 | 瓷砖/石材 | [tile.md](Spec/03-living/tile.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 智能门锁 | [smart-lock.md](Spec/03-living/smart-lock.md) | 📄 | v0.1 | 2026-11-30 |
 
 ## 三、全部页面明细
@@ -99,7 +99,7 @@
 | [aima.md](Spec/03-living/aima.md) | ✅ | v1.0 | 2026-11-27 |
 | [air-fryer.md](Spec/03-living/air-fryer.md) | ✅ | v1.0 | 2026-11-30 |
 | [bicycle.md](Spec/03-living/bicycle.md) | ✅ | v1.0 | 2026-11-27 |
-| [board-paint.md](Spec/03-living/board-paint.md) | 📄 | v0.1 | 2026-11-30 |
+| [board-paint.md](Spec/03-living/board-paint.md) | ✅ | v1.0 | 2026-11-30 |
 | [boyang.md](Spec/03-living/boyang.md) | ✅ | v1.0 | 2026-11-26 |
 | [canhuaniangniang.md](Spec/03-living/canhuaniangniang.md) | ✅ | v1.0 | 2026-11-26 |
 | [ciyun.md](Spec/03-living/ciyun.md) | ✅ | v1.0 | 2026-11-26 |
@@ -113,7 +113,7 @@
 | [home-renovation.md](Spec/03-living/home-renovation.md) | ✅ | v1.0 | 2026-11-13 |
 | [humidifier.md](Spec/03-living/humidifier.md) | 🟡 | v1.1 | 2026-11-30 |
 | [luolai.md](Spec/03-living/luolai.md) | ✅ | v1.0 | 2026-11-26 |
-| [mattress.md](Spec/03-living/mattress.md) | 📄 | v0.1 | 2026-11-30 |
+| [mattress.md](Spec/03-living/mattress.md) | ✅ | v1.0 | 2026-11-30 |
 | [new-energy-car.md](Spec/03-living/new-energy-car.md) | ✅ | v1.0 | 2026-11-27 |
 | [ninebot.md](Spec/03-living/ninebot.md) | ✅ | v1.0 | 2026-11-27 |
 | [niu.md](Spec/03-living/niu.md) | ✅ | v1.0 | 2026-11-27 |
@@ -128,7 +128,7 @@
 | [smart-lock.md](Spec/03-living/smart-lock.md) | 📄 | v0.1 | 2026-11-30 |
 | [swim-ring.md](Spec/03-living/swim-ring.md) | 📄 | v0.1 | 2026-11-30 |
 | [taihuxue.md](Spec/03-living/taihuxue.md) | ✅ | v1.0 | 2026-11-26 |
-| [tile.md](Spec/03-living/tile.md) | 📄 | v0.1 | 2026-11-30 |
+| [tile.md](Spec/03-living/tile.md) | ✅ | v1.0 | 2026-11-30 |
 | [water-purifier.md](Spec/03-living/water-purifier.md) | ✅ | v1.0 | 2026-11-30 |
 | [xinyuan.md](Spec/03-living/xinyuan.md) | ✅ | v1.0 | 2026-11-26 |
 | [yadea.md](Spec/03-living/yadea.md) | ✅ | v1.0 | 2026-11-27 |
@@ -162,7 +162,7 @@
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
 | [diapers.md](Spec/06-kids/diapers.md) | 🟡 | v0.5 | 2026-11-30 |
-| [helmet.md](Spec/06-kids/helmet.md) | ✅ | v1.0 |  |
+| [helmet.md](Spec/06-kids/helmet.md) | ✅ | v1.0 | 2026-11-30 |
 | [kids-clothing.md](Spec/06-kids/kids-clothing.md) | ✅ | v1.0 | 2026-11-28 |
 | [kids-down-jacket.md](Spec/06-kids/kids-down-jacket.md) | ✅ | v1.0 | 2026-11-26 |
 | [kids-life.md](Spec/06-kids/kids-life.md) | ✅ | v1.0 | 2026-11-26 |
@@ -171,9 +171,11 @@
 | [primary-school.md](Spec/06-kids/primary-school.md) | ✅ | v1.0 | 2026-11-26 |
 | [safety-seat.md](Spec/06-kids/safety-seat.md) | 🟡 | v0.5 | 2026-11-30 |
 | [school-supplies.md](Spec/06-kids/school-supplies.md) | ✅ | v1.0 | 2026-11-30 |
+| [scooter.md](Spec/06-kids/scooter.md) | 🟡 | v0.5 |  |
 | [stroller.md](Spec/06-kids/stroller.md) | ✅ | v1.0 | 2026-11-30 |
 | [study-desk.md](Spec/06-kids/study-desk.md) | ✅ | v1.0 | 2026-11-26 |
 | [study-lamp.md](Spec/06-kids/study-lamp.md) | ✅ | v1.0 | 2026-11-30 |
+| [swim-ring.md](Spec/06-kids/swim-ring.md) | 🟡 | v0.5 |  |
 | [toxic-textbooks.md](Spec/06-kids/toxic-textbooks.md) | ✅ | v1.0 | 2026-11-28 |
 | [toys.md](Spec/06-kids/toys.md) | ✅ | v1.0 | 2026-11-30 |
 | [wipes.md](Spec/06-kids/wipes.md) | ✅ | v1.0 | 2026-11-28 |
