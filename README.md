@@ -134,6 +134,8 @@
 | [oven.md](Spec/03-living/oven.md) | 不能买 / 少买 | 电烤箱：陕西 67批24批不合格（35.8%），非正常工作/电源线/接地/结构/防触电等9类；白牌小烤箱优先排除 |
 | [microwave.md](Spec/03-living/microwave.md) | 不能买 / 少买 | 微波炉：上海10批全合格、广东105款不合格中无微波炉；风险在门封/门联锁、金属器皿、带壳蛋与白牌三合一 |
 | [mite-cleaner.md](Spec/03-living/mite-cleaner.md) | 不能买 / 少买 | 除螨仪：江苏30批仅2批标志说明不合格；友望已下市机型无配件只能8折换新；紫外灯除螨属话术 |
+| [security-camera.md](Spec/03-living/security-camera.md) | 不能买 / 少买 | 家用摄像头：山东21批全合格、公安部行抽100%；Wyze WYZESCPWH 召回32万台（螺丝刺穿电池，6起起火），Shein 售 IP Camera K102 铅51%/DEHP20% |
+| [heating-pad.md](Spec/03-living/heating-pad.md) | 不能买 / 少买 | 电热垫：江苏49批13批不合格（26.5%），标志说明11批、电气间隙7批、耐潮湿与电气强度各3批；无防护等级却标“可水洗”即漏电 |
 
 ### 05 · 用（daily-use）
 
@@ -168,6 +170,7 @@
 | [laptop.md](Spec/05-daily-use/laptop.md) | 不能买 / 少买 | 笔记本/平板：上海25批平板全合格；爱尔轩“小轩Pro”用2016年乐视旧电芯、鼓包顶壳；续航18h实测5h属虚标 |
 | [foot-bath.md](Spec/05-daily-use/foot-bath.md) | 不能买 / 少买 | 足浴盆/按摩仪：江苏20批2批不合格（骚扰功率/端子骚扰）；苏宁宜品、尚格SG-ZDA、顺亿LC-663、南芯PX-P02、志高、创悦 防触电或结构不合格 |
 | [garment-steamer.md](Spec/05-daily-use/garment-steamer.md) | 不能买 / 少买 | 挂烫机：国抽63批10批不合格（15.9%）；普迩/琨驭/捷力/华心城/博焕 稳定性翻倒，宝客/艾贝丽/石崎秀儿 结构（排气孔1.39mm）；衣模缘罚没10.1万 |
+| [wearable.md](Spec/05-daily-use/wearable.md) | 不能买 / 少买 | 智能手表/儿童电话手表：总局20批3批不合格（2批无CCC、1批假冒、1批辐射杂散）；深圳一百分S35+ 辐射杂散；绑胶带也能测心率血氧 |
 | [bottles.md](Spec/06-kids/bottles.md) | 不能买 / 少买 | 奶瓶奶嘴：小狮王乔治硅胶奶嘴 挥发性物质不合、澳比亚安抚奶嘴召回（奶嘴头脱落）、假冒贝亲奶嘴；奶嘴风险高于奶瓶 |
 | [baby-crib.md](Spec/06-kids/baby-crib.md) | 不能买 / 少买 | 婴儿床：北京消协点名 金多喜（铅超 10 倍）、禧漫屋/惠千贝（R2 锐角＋脚轮不锁）、HXG/1号起点（护栏不足）、哈妙（绳带） |
 | [kids-bath.md](Spec/06-kids/kids-bath.md) | 不能买 / 少买 | 儿童洗护：兔头妈妈洗发水菌落超 48 倍（批号 EC039B）、万宁 CMIT/MIT 比例不符、17 款检出香料致敏物；认小金盾 |
@@ -188,6 +191,7 @@
 | [baby-laundry.md](Spec/06-kids/baby-laundry.md) | 不能买 / 少买 | 婴童洗衣液：相锦日化 JinBeiNuo/宝贝回家 活性物+去污力不合格（正面印汰渍集团）；广州 倍膳健 不合格、兔头妈妈 菌落、霸王 MIT/CMIT |
 | [high-chair.md](Spec/06-kids/high-chair.md) | 不能买 / 少买 | 儿童餐椅：beeshum 568 召回23台（泄漏电流/结构/耐热耐燃不符GB4706.1）；挂桌式勿用于玻璃桌/折叠桌 |
 | [baby-food-maker.md](Spec/06-kids/baby-food-maker.md) | 不能买 / 少买 | 辅食机：中山晨美CM-802 五项全不合格、中山聚宸YH-S08（英氏天猫店）稳定性罚7440、Grownsy BFP-5800E 假保险丝被英国拒收 |
+| [hair-clipper.md](Spec/06-kids/hair-clipper.md) | 不能买 / 少买 | 理发器：启漫QM2003 结构不合格并召回478件（可致过热起火）；盛发SH-3005 耐热耐燃不合格；婴儿款风险在配套适配器 |
 
 ### 07 · 服务（services）
 
