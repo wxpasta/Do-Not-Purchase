@@ -144,7 +144,7 @@
 | [drying-rack.md](Spec/03-living/drying-rack.md) | 不能买 / 少买 | 电动晾衣架：总局网售不合格率46.2%（18批电源线不合格）；上海 盼盼/宝优妮/TUTTI/PHILIPS/卡贝 5批不合格；江苏25款17款不达标（苏泊尔/好太太/箭牌） |
 | [induction-cooker.md](Spec/03-living/induction-cooker.md) | 不能买 / 少买 | 电磁灶：国抽95批33批不合格（34.7%）、5批CCC撤销、1批假冒；广东 北导/新功/新帝/尚朋堂/双喜；中山成强 35W-10 全项不合格 |
 | [oven.md](Spec/03-living/oven.md) | 不能买 / 少买 | 电烤箱：陕西 67批24批不合格（35.8%），非正常工作/电源线/接地/结构/防触电等9类；白牌小烤箱优先排除 |
-| [microwave.md](Spec/03-living/microwave.md) | 不能买 / 少买 | 微波炉：上海10批全合格、广东105款不合格中无微波炉；风险在门封/门联锁、金属器皿、带壳蛋与白牌三合一 |
+| [microwave.md](Spec/03-living/microwave.md) | 不能买 / 少买 | 微波炉整机干净（上海10批全合格、广东专项未发现不合格）；雷区在器具：Whatever Works K4001 烤架召回 8,709 台（3 起起火）、Kitchen HQ 保温碗 86,040 台（盖内金属弹簧起火）、GE 嵌入式门开关 92,000 台 |
 | [mite-cleaner.md](Spec/03-living/mite-cleaner.md) | 不能买 / 少买 | 除螨仪：江苏30批仅2批标志说明不合格；友望已下市机型无配件只能8折换新；紫外灯除螨属话术 |
 | [security-camera.md](Spec/03-living/security-camera.md) | 不能买 / 少买 | 家用摄像头：山东21批全合格、公安部行抽100%；Wyze WYZESCPWH 召回32万台（螺丝刺穿电池，6起起火），Shein 售 IP Camera K102 铅51%/DEHP20% |
 | [heating-pad.md](Spec/03-living/heating-pad.md) | 不能买 / 少买 | 电热垫：江苏49批13批不合格（26.5%），标志说明11批、电气间隙7批、耐潮湿与电气强度各3批；无防护等级却标“可水洗”即漏电 |
