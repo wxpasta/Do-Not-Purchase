@@ -121,7 +121,7 @@
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
 | [aima.md](Spec/03-living/aima.md) | ✅ | v1.0 | 2026-11-27 |
-| [air-conditioner.md](Spec/03-living/air-conditioner.md) | ✅ | v1.0 | 2026-11-30 |
+| [air-conditioner.md](Spec/03-living/air-conditioner.md) | ✅ | v1.1 | 2026-11-30 |
 | [air-freshener.md](Spec/03-living/air-freshener.md) | ✅ | v1.0 | 2026-11-30 |
 | [air-fryer.md](Spec/03-living/air-fryer.md) | ✅ | v1.1 | 2026-11-30 |
 | [air-purifier.md](Spec/03-living/air-purifier.md) | 🟡 | v0.7 | 2026-11-30 |
@@ -224,7 +224,7 @@
 | [cutting-board.md](Spec/05-daily-use/cutting-board.md) | ✅ | v1.0 | 2026-11-30 |
 | [daily-chemical.md](Spec/05-daily-use/daily-chemical.md) | ✅ | v1.0 | 2026-11-28 |
 | [daily-items.md](Spec/05-daily-use/daily-items.md) | ✅ | v1.0 | 2026-11-13 |
-| [detergent-liquid.md](Spec/05-daily-use/detergent-liquid.md) | ✅ | v1.0 | 2026-11-30 |
+| [detergent-liquid.md](Spec/05-daily-use/detergent-liquid.md) | ✅ | v1.1 | 2026-11-30 |
 | [disposable-tableware.md](Spec/05-daily-use/disposable-tableware.md) | 🟡 | v0.8 | 2026-11-30 |
 | [disposable-underwear.md](Spec/05-daily-use/disposable-underwear.md) | ✅ | v1.0 | 2026-11-30 |
 | [earphones.md](Spec/05-daily-use/earphones.md) | ✅ | v1.0 | 2026-11-30 |
