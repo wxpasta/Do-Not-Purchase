@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **251** 页：✅ 完成 **221**｜🟡 部分点名 **30**｜📄 骨架 **0**，完成率 **88%**。
+> 自动生成：`python3 scripts/status.py`。共 **252** 页：✅ 完成 **222**｜🟡 部分点名 **30**｜📄 骨架 **0**，完成率 **88%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -10,13 +10,13 @@
 | 食品 / 入口（`01-food`） | 38 | 37 | 1 | 0 | 97% |
 | 服装（`02-clothing`） | 12 | 11 | 1 | 0 | 92% |
 | 居家 / 家电 / 出行硬件（`03-living`） | 83 | 71 | 12 | 0 | 86% |
-| 出行（`04-travel`） | 2 | 2 | 0 | 0 | 100% |
+| 出行（`04-travel`） | 3 | 3 | 0 | 0 | 100% |
 | 日化 / 日用（`05-daily-use`） | 45 | 38 | 7 | 0 | 84% |
 | 儿童（`06-kids`） | 33 | 26 | 7 | 0 | 79% |
 | 服务 / 预付（`07-services`） | 19 | 17 | 2 | 0 | 89% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 15 | 15 | 0 | 0 | 100% |
-| **合计** | **251** | **221** | **30** | **0** | **88%** |
+| **合计** | **252** | **222** | **30** | **0** | **88%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -63,7 +63,7 @@
 | [additive-gap.md](Spec/01-food/additive-gap.md) | ✅ | v1.0 | 2026-11-21 |
 | [bakery.md](Spec/01-food/bakery.md) | ✅ | v1.1 | 2026-11-30 |
 | [beef.md](Spec/01-food/beef.md) | ✅ | v1.0 | 2026-11-28 |
-| [candy.md](Spec/01-food/candy.md) | ✅ | v1.0 | 2026-11-30 |
+| [candy.md](Spec/01-food/candy.md) | ✅ | v1.1 | 2026-11-30 |
 | [coffee.md](Spec/01-food/coffee.md) | 🟡 | v0.8 | 2026-11-30 |
 | [condiment.md](Spec/01-food/condiment.md) | ✅ | v1.1 | 2026-11-30 |
 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.0 | 2026-11-30 |
@@ -209,6 +209,7 @@
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
 | [car-fluids.md](Spec/04-travel/car-fluids.md) | ✅ | v1.1 | 2026-11-30 |
+| [lodging.md](Spec/04-travel/lodging.md) | ✅ | v1.0 |  |
 | [travel-pitfalls.md](Spec/04-travel/travel-pitfalls.md) | ✅ | v1.0 | 2026-11-13 |
 
 ### 日化 / 日用（`05-daily-use`）
