@@ -68,7 +68,7 @@
 4. **“多少帕”是最容易被造假的参数**：直播测评可掉包新机、延迟竞品开机；**看第三方实验室报告或官方抽检，不看直播间对比**。
 
 - [广东省市监局《关于 2025 年通信电缆等 23 种产品质量监督抽查情况的通告》（扫地机器人 3 款不合格，稳定性与机械危险）](https://amr.gd.gov.cn/zwgk/tzgg/content/post_4781634.html)
-- 上海市市监局《2025 年上海市扫地机器人产品质量监督抽查结果》（10 批 1 批不合格）（转载摘要，无官方原文链接，仅作线索）
+- [上海市质检院《2025年上海市真空吸尘器产品质量监督抽查结果》（30 批 6 批不合格；含云鲸 YJCC023 扫拖一体机器人、添可 FW12030ECN 洗地机合格样本）](https://www.sqi.com.cn/SQI_Web_new/SQI_Introduction_Details.aspx?ColumnGuid=sqiweb_QualityDynamics&NGUID=cc4606dddd3d4078abd1e14979fb20d5)
 - [上海市市监局《2023 年上海市扫地机器人产品质量监督抽查结果》（2 批不合格：标志说明＋结构残余电压）](http://scjgj.sh.gov.cn/923/20231026/2c984a728b476c21018b6a4ad9cf2b46.html)
 - [塞浦路斯机电服务局《Ανακοίνωση... απόσυρση προϊόντος》（X-FORCE FLEX 15.60 电池批次，341 台，2026-05-18）](https://www.gov.cy/metafores-epikoinonies-erga/anakoinosi-tou-tmimatos-ilektromichanologikon-ypiresion-gia-aposyrsi-proiontos-apo-tin-agora-18-maiou-2026/)
 - [上海市质检院《2025 年上海市真空吸尘器产品质量监督抽查结果》（云鲸 YJCC023／YJSC003 合格）](https://www.sqi.com.cn/SQI_Web_new/SQI_Introduction_Details.aspx?ColumnGuid=sqiweb_QualityDynamics&NGUID=cc4606dddd3d4078abd1e14979fb20d5)
