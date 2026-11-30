@@ -39,6 +39,7 @@
 - 12315 / 属地市场监管局；缺陷产品 → 缺陷产品召回中心（samrdprc.org.cn）；假货 → 可同时向平台与公安举报。
 
 ## 资料来源
+- [美国 CPSC《WonderStone 婴儿学步车召回》（2026-07-09）：型号 616／616-1，2026-04 在 Walmart.com 售出约 70 台、约 80 美元/台；可穿过标准门道且在台阶边缘无法停止，违反学步车强制标准，跌落可致重伤或死亡，CPSC 要求立即停用并全额退款](https://www.cpsc.gov/Recalls/2026/WonderStone-Infant-Walkers-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard-Violate-Mandatory-Standard-for-Infant-Walkers)
 
 - [吉林省市场监督管理厅《2026年防汛产品等16类产品质量监督抽查结果信息通告》婴儿学步车段（4 批 1 批不合格：邯郸童儿乐 BBT-618，学步车脚轮；2026-10-27）](http://scjg.jl.gov.cn/jianguan/zlcc/202610/t20261027_9734150.html)
 - [市场监管总局《2025年儿童及婴幼儿服装等41种产品质量国家监督抽查情况通报》：41 种共 4,972 批次、抽 660 批不合格（违法违规 52 批涉 13 种、检验不合格 608 批涉 40 种，逐款名单见总局附件1），2026-02-13](https://www.samr.gov.cn:3030/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_71f38343435e4a3e96d0910ccc16c085.html)
