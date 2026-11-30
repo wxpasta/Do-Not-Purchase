@@ -90,7 +90,7 @@
 | [qixian.md](Spec/01-food/qixian.md) | ✅ | v1.0 | 2026-11-26 |
 | [restaurant-food.md](Spec/01-food/restaurant-food.md) | ✅ | v1.0 | 2026-11-30 |
 | [rice.md](Spec/01-food/rice.md) | ✅ | v1.0 | 2026-11-30 |
-| [sams.md](Spec/01-food/sams.md) | ✅ | v1.0 | 2026-11-26 |
+| [sams.md](Spec/01-food/sams.md) | ✅ | v1.1 | 2026-11-26 |
 | [shanzhai-food.md](Spec/01-food/shanzhai-food.md) | ✅ | v1.0 | 2026-11-13 |
 | [shrimp.md](Spec/01-food/shrimp.md) | ✅ | v1.0 | 2026-11-30 |
 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.1 | 2026-11-30 |
@@ -131,7 +131,7 @@
 | [boyang.md](Spec/03-living/boyang.md) | ✅ | v1.0 | 2026-11-26 |
 | [canhuaniangniang.md](Spec/03-living/canhuaniangniang.md) | ✅ | v1.0 | 2026-11-26 |
 | [ciyun.md](Spec/03-living/ciyun.md) | ✅ | v1.0 | 2026-11-26 |
-| [clothes-dryer.md](Spec/03-living/clothes-dryer.md) | ✅ | v1.0 |  |
+| [clothes-dryer.md](Spec/03-living/clothes-dryer.md) | ✅ | v1.0 | 2026-11-30 |
 | [curtain-rug.md](Spec/03-living/curtain-rug.md) | 🟡 | v0.7 | 2026-11-30 |
 | [dehumidifier.md](Spec/03-living/dehumidifier.md) | 🟡 | v0.7 | 2026-11-30 |
 | [dishwasher.md](Spec/03-living/dishwasher.md) | ✅ | v1.0 | 2026-11-30 |
