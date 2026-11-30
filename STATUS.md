@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **186** 页：✅ 完成 **168**｜🟡 部分点名 **18**｜📄 骨架 **0**，完成率 **90%**。
+> 自动生成：`python3 scripts/status.py`。共 **186** 页：✅ 完成 **169**｜🟡 部分点名 **17**｜📄 骨架 **0**，完成率 **91%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -9,14 +9,14 @@
 | ---- | ---: | ---: | ---: | ---: | ---: |
 | 食品 / 入口（`01-food`） | 33 | 32 | 1 | 0 | 97% |
 | 服装（`02-clothing`） | 9 | 8 | 1 | 0 | 89% |
-| 居家 / 家电 / 出行硬件（`03-living`） | 47 | 41 | 6 | 0 | 87% |
+| 居家 / 家电 / 出行硬件（`03-living`） | 47 | 42 | 5 | 0 | 89% |
 | 出行（`04-travel`） | 1 | 1 | 0 | 0 | 100% |
 | 日化 / 日用（`05-daily-use`） | 31 | 28 | 3 | 0 | 90% |
 | 儿童（`06-kids`） | 27 | 22 | 5 | 0 | 81% |
 | 服务 / 预付（`07-services`） | 19 | 17 | 2 | 0 | 89% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 15 | 15 | 0 | 0 | 100% |
-| **合计** | **186** | **168** | **18** | **0** | **90%** |
+| **合计** | **186** | **169** | **17** | **0** | **91%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -30,7 +30,7 @@
 | P0 | 护眼台灯 | [study-lamp.md](Spec/06-kids/study-lamp.md) | ✅ | v1.0 | 2026-11-30 |
 | P0 | 充电宝/锂电池 | [power-bank.md](Spec/05-daily-use/power-bank.md) | ✅ | v1.0 | 2026-11-30 |
 | P0 | 燃气灶/热水器 | [gas-appliance.md](Spec/03-living/gas-appliance.md) | ✅ | v1.0 | 2026-11-30 |
-| P0 | 家用净水器 | [water-purifier.md](Spec/03-living/water-purifier.md) | 🟡 | v0.8 | 2026-11-30 |
+| P0 | 家用净水器 | [water-purifier.md](Spec/03-living/water-purifier.md) | ✅ | v1.1 | 2026-11-30 |
 | P0 | 保健品 | [supplements.md](Spec/01-food/supplements.md) | ✅ | v1.0 | 2026-11-30 |
 | P0 | 宠物食品 | [pet-food.md](Spec/01-food/pet-food.md) | ✅ | v1.1 | 2026-11-30 |
 | P1 | 食用油 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.0 | 2026-11-30 |
@@ -76,7 +76,7 @@
 | [ice-cream.md](Spec/01-food/ice-cream.md) | ✅ | v1.0 | 2026-11-30 |
 | [infant-food.md](Spec/01-food/infant-food.md) | ✅ | v1.0 | 2026-11-30 |
 | [infant-formula.md](Spec/01-food/infant-formula.md) | ✅ | v1.0 | 2026-11-28 |
-| [jelly.md](Spec/01-food/jelly.md) | ✅ | v1.0 |  |
+| [jelly.md](Spec/01-food/jelly.md) | ✅ | v1.0 | 2026-11-30 |
 | [kids-snacks.md](Spec/01-food/kids-snacks.md) | ✅ | v1.0 | 2026-11-30 |
 | [liquor.md](Spec/01-food/liquor.md) | ✅ | v1.0 | 2026-11-30 |
 | [milk-tea.md](Spec/01-food/milk-tea.md) | ✅ | v1.0 | 2026-11-28 |
@@ -113,7 +113,7 @@
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
 | [aima.md](Spec/03-living/aima.md) | ✅ | v1.0 | 2026-11-27 |
-| [air-freshener.md](Spec/03-living/air-freshener.md) | ✅ | v1.0 |  |
+| [air-freshener.md](Spec/03-living/air-freshener.md) | ✅ | v1.0 | 2026-11-30 |
 | [air-fryer.md](Spec/03-living/air-fryer.md) | ✅ | v1.0 | 2026-11-30 |
 | [air-purifier.md](Spec/03-living/air-purifier.md) | 🟡 | v0.7 | 2026-11-30 |
 | [bedding.md](Spec/03-living/bedding.md) | ✅ | v1.0 | 2026-11-30 |
@@ -155,7 +155,7 @@
 | [swim-ring.md](Spec/03-living/swim-ring.md) | ✅ | v1.0 | 2026-11-30 |
 | [taihuxue.md](Spec/03-living/taihuxue.md) | ✅ | v1.0 | 2026-11-26 |
 | [tile.md](Spec/03-living/tile.md) | ✅ | v1.0 | 2026-11-30 |
-| [water-purifier.md](Spec/03-living/water-purifier.md) | 🟡 | v0.8 | 2026-11-30 |
+| [water-purifier.md](Spec/03-living/water-purifier.md) | ✅ | v1.1 | 2026-11-30 |
 | [xinyuan.md](Spec/03-living/xinyuan.md) | ✅ | v1.0 | 2026-11-26 |
 | [yadea.md](Spec/03-living/yadea.md) | ✅ | v1.0 | 2026-11-27 |
 | [yinsang.md](Spec/03-living/yinsang.md) | ✅ | v1.0 | 2026-11-26 |
@@ -180,7 +180,7 @@
 | [detergent-liquid.md](Spec/05-daily-use/detergent-liquid.md) | ✅ | v1.0 | 2026-11-30 |
 | [disposable-tableware.md](Spec/05-daily-use/disposable-tableware.md) | 🟡 | v0.8 | 2026-11-30 |
 | [disposable-underwear.md](Spec/05-daily-use/disposable-underwear.md) | ✅ | v1.0 | 2026-11-30 |
-| [earphones.md](Spec/05-daily-use/earphones.md) | ✅ | v1.0 |  |
+| [earphones.md](Spec/05-daily-use/earphones.md) | ✅ | v1.0 | 2026-11-30 |
 | [food-container.md](Spec/05-daily-use/food-container.md) | ✅ | v1.0 | 2026-11-30 |
 | [food-wrap.md](Spec/05-daily-use/food-wrap.md) | 🟡 | v0.7 | 2026-11-30 |
 | [glasses.md](Spec/05-daily-use/glasses.md) | ✅ | v1.0 | 2026-11-30 |
