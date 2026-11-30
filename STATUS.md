@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **231** 页：✅ 完成 **203**｜🟡 部分点名 **28**｜📄 骨架 **0**，完成率 **88%**。
+> 自动生成：`python3 scripts/status.py`。共 **233** 页：✅ 完成 **205**｜🟡 部分点名 **28**｜📄 骨架 **0**，完成率 **88%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -9,14 +9,14 @@
 | ---- | ---: | ---: | ---: | ---: | ---: |
 | 食品 / 入口（`01-food`） | 35 | 34 | 1 | 0 | 97% |
 | 服装（`02-clothing`） | 10 | 9 | 1 | 0 | 90% |
-| 居家 / 家电 / 出行硬件（`03-living`） | 72 | 61 | 11 | 0 | 85% |
+| 居家 / 家电 / 出行硬件（`03-living`） | 73 | 62 | 11 | 0 | 85% |
 | 出行（`04-travel`） | 1 | 1 | 0 | 0 | 100% |
-| 日化 / 日用（`05-daily-use`） | 42 | 36 | 6 | 0 | 86% |
+| 日化 / 日用（`05-daily-use`） | 43 | 37 | 6 | 0 | 86% |
 | 儿童（`06-kids`） | 33 | 26 | 7 | 0 | 79% |
 | 服务 / 预付（`07-services`） | 19 | 17 | 2 | 0 | 89% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 15 | 15 | 0 | 0 | 100% |
-| **合计** | **231** | **203** | **28** | **0** | **88%** |
+| **合计** | **233** | **205** | **28** | **0** | **88%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -143,6 +143,7 @@
 | [gas-appliance.md](Spec/03-living/gas-appliance.md) | ✅ | v1.0 | 2026-11-30 |
 | [gas-stove.md](Spec/03-living/gas-stove.md) | ✅ | v1.0 | 2026-11-30 |
 | [gas-water-heater.md](Spec/03-living/gas-water-heater.md) | ✅ | v1.0 | 2026-11-30 |
+| [hand-warmer.md](Spec/03-living/hand-warmer.md) | ✅ | v1.0 |  |
 | [heater.md](Spec/03-living/heater.md) | ✅ | v1.0 | 2026-11-30 |
 | [heating-pad.md](Spec/03-living/heating-pad.md) | 🟡 | v0.7 | 2026-11-30 |
 | [helmet.md](Spec/03-living/helmet.md) | ✅ | v1.0 | 2026-11-30 |
@@ -182,7 +183,7 @@
 | [tile.md](Spec/03-living/tile.md) | ✅ | v1.0 | 2026-11-30 |
 | [ventilation-fan.md](Spec/03-living/ventilation-fan.md) | ✅ | v1.0 | 2026-11-30 |
 | [washing-machine.md](Spec/03-living/washing-machine.md) | ✅ | v1.0 | 2026-11-30 |
-| [water-dispenser.md](Spec/03-living/water-dispenser.md) | ✅ | v1.0 |  |
+| [water-dispenser.md](Spec/03-living/water-dispenser.md) | ✅ | v1.0 | 2026-11-30 |
 | [water-purifier.md](Spec/03-living/water-purifier.md) | ✅ | v1.1 | 2026-11-30 |
 | [xinyuan.md](Spec/03-living/xinyuan.md) | ✅ | v1.0 | 2026-11-26 |
 | [yadea.md](Spec/03-living/yadea.md) | ✅ | v1.0 | 2026-11-27 |
@@ -198,6 +199,7 @@
 
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
+| [beauty-device.md](Spec/05-daily-use/beauty-device.md) | ✅ | v1.0 |  |
 | [body-wash.md](Spec/05-daily-use/body-wash.md) | ✅ | v1.0 | 2026-11-30 |
 | [ceramics.md](Spec/05-daily-use/ceramics.md) | 🟡 | v0.7 | 2026-11-30 |
 | [contact-lens.md](Spec/05-daily-use/contact-lens.md) | ✅ | v1.0 | 2026-11-30 |
