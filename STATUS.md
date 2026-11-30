@@ -40,7 +40,7 @@
 | P1 | 月饼粽子包装 | [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 空气炸锅 | [air-fryer.md](Spec/03-living/air-fryer.md) | ✅ | v1.1 | 2026-11-30 |
 | P1 | 电饭煲/压力锅 | [rice-cooker.md](Spec/03-living/rice-cooker.md) | ✅ | v1.1 | 2026-11-30 |
-| P1 | 取暖器 | [heater.md](Spec/03-living/heater.md) | ✅ | v1.0 | 2026-11-30 |
+| P1 | 取暖器 | [heater.md](Spec/03-living/heater.md) | ✅ | v1.1 | 2026-11-30 |
 | P1 | 加湿器 | [humidifier.md](Spec/03-living/humidifier.md) | 🟡 | v1.2 | 2026-11-30 |
 | P1 | 洗手液/消毒液 | [hand-wash.md](Spec/05-daily-use/hand-wash.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 防晒霜 | [sunscreen.md](Spec/05-daily-use/sunscreen.md) | ✅ | v1.1 | 2026-11-30 |
@@ -152,7 +152,7 @@
 | [gas-stove.md](Spec/03-living/gas-stove.md) | ✅ | v1.0 | 2026-11-30 |
 | [gas-water-heater.md](Spec/03-living/gas-water-heater.md) | ✅ | v1.0 | 2026-11-30 |
 | [hand-warmer.md](Spec/03-living/hand-warmer.md) | ✅ | v1.0 | 2026-11-30 |
-| [heater.md](Spec/03-living/heater.md) | ✅ | v1.0 | 2026-11-30 |
+| [heater.md](Spec/03-living/heater.md) | ✅ | v1.1 | 2026-11-30 |
 | [heating-pad.md](Spec/03-living/heating-pad.md) | 🟡 | v0.7 | 2026-11-30 |
 | [helmet.md](Spec/03-living/helmet.md) | ✅ | v1.0 | 2026-11-30 |
 | [hengyuanxiang.md](Spec/03-living/hengyuanxiang.md) | ✅ | v1.0 | 2026-11-26 |
@@ -160,7 +160,7 @@
 | [home-renovation.md](Spec/03-living/home-renovation.md) | ✅ | v1.0 | 2026-11-13 |
 | [humidifier.md](Spec/03-living/humidifier.md) | 🟡 | v1.2 | 2026-11-30 |
 | [induction-cooker.md](Spec/03-living/induction-cooker.md) | ✅ | v1.0 | 2026-11-30 |
-| [kettle.md](Spec/03-living/kettle.md) | ✅ | v1.0 | 2026-11-30 |
+| [kettle.md](Spec/03-living/kettle.md) | ✅ | v1.1 | 2026-11-30 |
 | [lighting.md](Spec/03-living/lighting.md) | 🟡 | v0.8 | 2026-11-30 |
 | [luolai.md](Spec/03-living/luolai.md) | ✅ | v1.0 | 2026-11-26 |
 | [major-appliance.md](Spec/03-living/major-appliance.md) | ✅ | v1.0 | 2026-11-30 |
