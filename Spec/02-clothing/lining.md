@@ -36,7 +36,7 @@
 
 - [京报网《无锡："李宁"短羽绒服羽绒含绒量不合格》（中国消费者报）](https://xinwen.bjd.com.cn/content/s63e08e56e4b043bcce2c7bf4.html)
 - [齐鲁晚报/南都《李宁、探拓等服装抽检不合格！探拓回应》（河北省市监局 2024.05.22 通告，耐光色牢度）](https://www.qlwb.com.cn/detail/23956237.html)
-- [中国质量新闻网《24 批次户外服装、鞋类商品不合格，涉及贵人鸟、特步、LI-NING 等》（吉林省工商局抽查）](http://m.toutiao.com/group/6540090662698615299/)
+- 中国质量新闻网《24 批次户外服装、鞋类商品不合格，涉及贵人鸟、特步、LI-NING 等》（吉林省工商局抽查）（转载摘要，无官方原文链接，仅作线索）
 - [海南省市监局《2023 年海南省流通市场儿童服装产品质量监督抽查结果》（60 批次 10 批次不合格，含李宁体育童装有限公司）](https://amr.hainan.gov.cn/zjfwcs/zlcc/202311/P020231115629151637466.pdf)
 - [环球网《儿童泳衣抽检超八成不合格 李宁迪士尼等上榜》（李宁牌游泳衣 使用说明、拉伸强度不合格）](https://mil.huanqiu.com/article/9CaKrnKbjor)
 - [平南县市监局 平市监处罚〔2024〕484 号（假冒 LI-NING T 恤 20 件，罚 3500 元）](http://www.pnxzf.gov.cn/zfxxgk/fdzdgknr//zdlyxxgk/qtzdgk/dczl/t19281384.shtml)

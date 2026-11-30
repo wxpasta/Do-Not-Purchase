@@ -46,6 +46,6 @@
 - [文山市医保局《行政处罚结果公示》（文山鑫洁口腔 超执业范围种植牙，基金损失 71,318.7 元）](https://www.ynwss.gov.cn/wssrmzf/xzcfhxzqz/pc/content/content_2084899714814480384.html)
 - [漳州市政府《东山县卫生健康局行政处罚信息公示》（芽哩口腔 无种植备案、2980 元票据）](https://www.zhangzhou.gov.cn/cms/html/dsxwjj/2026-08-18/1543580557.html)
 - [醴陵市政府《行政处罚决定书（醴市监处罚〔2026〕167 号）》（兆博口腔 罚 71,005＋40,574 元）](http://www.liling.gov.cn/c1065/20260708/i2511667.html)
-- [南方都市报《“10 万豪礼”被指注水，东莞莞城美富口腔被罚 6 万元》](http://m.toutiao.com/group/7670151860031930886/)
+- 南方都市报《“10 万豪礼”被指注水，东莞莞城美富口腔被罚 6 万元》（转载摘要，无官方原文链接，仅作线索）
 - [北海市海城区医保局《行政处罚决定书（北城医保处字〔2026〕第 05 号）》（重复收费/分解项目）](http://www.bhhc.gov.cn/zfxxgk/fdzdgknr/jgsz/hcqrmzfzcbm/hcqylbzj/xxgkml_21/t27932063.shtml)
 - [央广网《老人治牙一次被拔 12 颗种 10 颗》（过度诊疗认定）](http://www.cnr.cn/mspd/msgc/fqsf/20260706/t20260706_527694325.shtml)

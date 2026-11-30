@@ -40,8 +40,8 @@
 
 ## 资料来源
 
-- [中国消费者报（吉林省市监厅通告：童儿乐 BBT-618 婴儿学步车 脚轮不合格）](https://m.weibo.cn/detail/5359053149832825)
-- [行业数据解读《2026 年儿童用品全国抽检情况公布》（3595 批/601 批不合格、学步带 2 批全不合格、GB 46523-2025）](https://www.iesdouyin.com/share/video/7706011657838808346)
+- 中国消费者报（吉林省市监厅通告：童儿乐 BBT-618 婴儿学步车 脚轮不合格）（转载摘要，无官方原文链接，仅作线索）
+- 行业数据解读《2026 年儿童用品全国抽检情况公布》（3595 批/601 批不合格、学步带 2 批全不合格、GB 46523-2025）（转载摘要，无官方原文链接，仅作线索）
 
 ## 五、2026 具名点名（v1.0 新增）
 
@@ -60,5 +60,5 @@
 3. **学步车帮不了学步**：跳过爬→扶站→独走的发力序列，多项追踪研究显示使用学步车的孩子独立行走反而更晚。
 
 - [河南省市监局《关于儿童及婴幼儿服装等产品质量监督抽查情况的通报》（童车 40 批次、6 批不合格，2026-08-17）](https://scjg.henan.gov.cn/2026/08-17/3399833.html)
-- [中国消费者报《“美诺车业”等生产的 6 批次童车不合格》（美诺车业学步车、美乐童学步车、浩硕推车）](https://m.weibo.cn/detail/5333685244792878)
+- 中国消费者报《“美诺车业”等生产的 6 批次童车不合格》（美诺车业学步车、美乐童学步车、浩硕推车）（转载摘要，无官方原文链接，仅作线索）
 - [美国 CPSC《Wnttmt Baby Walkers Recalled…Violate Mandatory Standard for Infant Walkers》（1,310 台，2026-08-06）](https://www.cpsc.gov/Recalls/2026/Wnttmt-Baby-Walkers-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-Infant-Walkers-Sold-on-Amazon-by-WURUI-BABY)

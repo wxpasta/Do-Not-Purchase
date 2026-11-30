@@ -44,7 +44,7 @@
 
 ## 资料来源
 
-- [河南省缺陷产品召回中心 洛蒂娅 LDY-YT-07 召回（中国质量新闻网转载，2026-10-16）](http://m.toutiao.com/group/7697188408132747791/)
+- 河南省缺陷产品召回中心 洛蒂娅 LDY-YT-07 召回（中国质量新闻网转载，2026-10-16）（转载摘要，无官方原文链接，仅作线索）
 - [瑞士 ESTI / 联邦消费者事务局 飞利浦压力蒸汽熨斗召回通报（2026-01-14）](https://www.konsum.admin.ch/it/newnsb/9VT04RLcJLBFJfRK7HKkj)
 - [惠东县市监局 拼豆玩具/迷你电熨斗专项排查（3C 证书暂停/撤销，立案，2026-04-20）](https://www.huidong.gov.cn/hdxwz/zwgk/zwdt/bmdt/content/post_5753104.html)
 - [慈溪市政府 行政复议决定书（挂烫机 DY-1818 无中文标识，责令改正）](http://www.cixi.gov.cn/col/col1229036710/art/2026/art_966f0fdf2cdd4f92896f90b1699a5e1c.html)
@@ -65,7 +65,7 @@
 2. **“小零件脱落”是婴幼儿风险，不是维修问题**：SOKANY 6047 的蒸汽按键能被幼儿放入口中，属**窒息级缺陷**，家里有 3 岁以下孩子的直接不买。
 3. **爆款白牌挂烫机别碰**：6047、8016、LM-2401 都是无品牌或杂牌、平台低价走量款；**CCC（电熨斗）/正规厂名＋插头规格**是唯一可核验的门槛。
 
-- [中国质量新闻网《郑州洛蒂娅环保科技有限公司召回部分洛蒂娅牌吸附式熨烫机》（LDY-YT-07，47 台，2026-10-16）](http://m.toutiao.com/group/7697188408132747791/)
+- 中国质量新闻网《郑州洛蒂娅环保科技有限公司召回部分洛蒂娅牌吸附式熨烫机》（LDY-YT-07，47 台，2026-10-16）（转载摘要，无官方原文链接，仅作线索）
 - [爱尔兰 CCPC《SHEIN recalls Travel Steam Iron sold on SHEIN marketplace》（SOKANY 6047，2026-04-14）](https://www.ccpc.ie/consumers/product_recalls/shein-recalls-travel-steam-iron-sold-on-shein-marketplace/)
 - [英国 OPSS《Product Safety Report: 2200W Vertical Steam Iron sold via eBay (2610-0199)》（8016，2026-11-04）](https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-2200w-vertical-steam-iron-sold-via-ebay-2610-0199)
 - [英国 OPSS《Product Safety Report: Handheld Clothes Steamer LM-2401 (2601-0061)》（边境销毁，2026-01-30）](https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-handheld-clothes-steamer-lm-2401-2601-0061)

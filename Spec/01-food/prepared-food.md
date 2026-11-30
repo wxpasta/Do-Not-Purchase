@@ -68,8 +68,8 @@
 - [新华网《315 曝光的 3 家槽头肉涉事公司被罚 1287 万元并吊销营业执照》](https://www.news.cn/legal/20240513/ccb5571426f34b5c928a1287aed31b2f/c.html)
 - [央视网《"3·15"晚会曝光"梅菜扣肉"涉事企业已被查封》](https://news.cctv.com/2024/03/16/ARTImAYOzmwGkrGNlMIhPE0m240316.shtml)
 - [阜阳市市监局行政处罚信息公开表（2024.05.10，经中国网报道）](http://henan.china.com.cn/m/2024-05/14/content_42788549.html)
-- [界面新闻 / 深圳报业（西贝儿童餐西兰花产地与广告不符）](https://www.iesdouyin.com/share/video/7551043678433791251)
-- [南都（西贝 9.15 致歉信调整清单，未提西兰花）](https://www.iesdouyin.com/share/video/7550229563142393115)
+- 界面新闻 / 深圳报业（西贝儿童餐西兰花产地与广告不符）（转载摘要，无官方原文链接，仅作线索）
+- 南都（西贝 9.15 致歉信调整清单，未提西兰花）（转载摘要，无官方原文链接，仅作线索）
 - [汉川市市监局《关于不合格食品核查处置情况的通告》（湖北铭锋食品 牛肉味卷 过氧化值不合格）](http://www.hanchuan.gov.cn/c/hcsscjdglj/spjg/433605.jhtml)
 - [临夏州市监局《甘肃高原姑娘食品科技有限公司生产销售超限量添加食品添加剂的火锅底料案》](https://scjg.linxia.gov.cn/scjg/zfxxgk/fdzdgknr/XZZF/art/2026/art_fae7501deaa44dfdbb52e91cf4bf2b5a.html)
 - [江津区市监局《关于 1 批次不合格食品核查处置情况的通告（2026 年第 38 号）》（厨大娘火锅底料）](https://scjgj.cq.gov.cn/zz/jjq/zwgk/fdzdgknr_146781/jdjc_146793/spyp/jcjg/202607/t20260723_15845268.html)
@@ -78,4 +78,4 @@
 - [市场监管总局办公厅《关于 45 批次食品抽检不合格情况的通报》（飞采红烧王复合调味汁）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_b8f3aa920adf475b80391c0dbce186f5.html)
 - [市场监管总局办公厅《关于 32 批次食品抽检不合格情况的通报》（太夫太家黄豆头道酱油）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_903993c56d254e89b01c5a4dc341162d.html)
 - [四川省食品检验研究院《复合调味料标准使用解读》（GB 31644—2018 适用范围与引用基础标准）](https://www.sfisc.org.cn/html/knowledge/item/knowledge_32.html)
-- [上观新闻《春节选预制菜 认准"无防腐剂"》（预制菜与酱料等普通加工食品的防腐剂口径差异）](http://m.toutiao.com/group/7603747021182353930/)
+- 上观新闻《春节选预制菜 认准"无防腐剂"》（预制菜与酱料等普通加工食品的防腐剂口径差异）（转载摘要，无官方原文链接，仅作线索）

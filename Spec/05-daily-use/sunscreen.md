@@ -42,7 +42,7 @@
 ## 资料来源
 
 - [国家药监局《关于 45 批次不符合规定化妆品的通告（2026 年第 36 号）》（佰草世家、贝茵希、韵动丽、WHITELI、Anchuyt 等）](https://www.nmpa.gov.cn/directory/web/nmpa/xxgk/ggtg/hzhpggtg/hzhpchjgg/hzhpcjgjj/20261015173546115.html)
-- [钱江晚报/潮新闻《国家药监局通报 45 批次不合格化妆品 防晒类成成分造假重灾区》（Anchuyt 超标 38%）](http://m.toutiao.com/group/7698241002150871586/)
+- 钱江晚报/潮新闻《国家药监局通报 45 批次不合格化妆品 防晒类成成分造假重灾区》（Anchuyt 超标 38%）（转载摘要，无官方原文链接，仅作线索）
 - [光明网《山东抽检：9 批次化妆品不合格》（润可盈、安热沙/VSZE/润初妍/高柏诗 假冒）](https://m.gmw.cn/2026-11/06/content_39087528.htm)
 - [福建省药监局《化妆品警戒快讯 2026 年第 9 期》（德国通报 Innovation Anthelios、OUHOE、Maycheer 实测 SPF 0–2）](https://yjj.scjgj.fujian.gov.cn/ztzl/blfyjc/yphzpzyxx/202610/t20261009_7222506.htm)
 - [国家药监局药品评价中心《化妆品警戒快讯 2026 年第 10 期》（Maycheer SPF90+ 实测 SPF4）](https://www.cdr-adr.org.cn/hzp_1/Cosmetics_aqjs/Cosmetics_aqjs_jjkx/202610/t20261030_51809.html)

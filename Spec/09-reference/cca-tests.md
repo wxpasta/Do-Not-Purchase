@@ -133,6 +133,6 @@
 - [消费者网/中国消费者《10 款"纯钛保温杯"测评：2 款样品表现优秀》（2026-10-19，含 10 款评价表与钛含量）](https://web.315cc.com.cn/315cc/html/detail.thtml?id=90106)
 - [中国经济网《中国消费者协会测评 20 款防晒衣 个别样品防晒性能不理想》（2026-09-02）](http://fashion.ce.cn/yw/202609/t20260902_3186440.shtml)
 - [央广网《浙江消保委测评婴儿纸巾："抑菌"效果成宣传噱头 仅 3 款实测达标》（2026-06-22）](http://www.cnr.cn/mspd/msyx/20260622/t20260622_527671393.shtml)
-- [中国消费者杂志社《SILLY 笨笨熊等 8 款儿童早教书样品丙烯酰胺含量超过标准限值》（2026-10-26，新疆消保委 22 款）](http://m.toutiao.com/group/7700800457396896296/)
+- 中国消费者杂志社《SILLY 笨笨熊等 8 款儿童早教书样品丙烯酰胺含量超过标准限值》（2026-10-26，新疆消保委 22 款）（转载摘要，无官方原文链接，仅作线索）
 - [中国消费网《植物染发剂不等于纯天然 广西消委会发布植物染发剂比较试验结果》（2026-11-20）](https://www.ccn.com.cn/Content/2026/11-20/1712233078.html)
 - 相关专表：[kids-down-jacket.md](../06-kids/kids-down-jacket.md)、[primary-school.md](../06-kids/primary-school.md)、[kids-thermos.md](../06-kids/kids-thermos.md)、[wipes.md](../06-kids/wipes.md)、[toxic-textbooks.md](../06-kids/toxic-textbooks.md)、[women.md](../05-daily-use/women.md)、[fashion-quality.md](../02-clothing/fashion-quality.md)

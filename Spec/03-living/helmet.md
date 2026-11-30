@@ -45,5 +45,5 @@
 - [市场监管总局《打击劣质低价典型案例》（胡某 9.9 元头盔 冒用 CCC、查扣 10340 个）](https://www.samr.gov.cn/xw/zj/art/2026/art_1babe91b5a0a4f459601bd256cb55478.html)
 - [新疆市监局《工业产品质量监督抽查通告 2026 年第 39 号》（凯昌 KC-M03 等不合格）](https://scjgj.xinjiang.gov.cn/xjaic/cpzlzdly/202607/eb03033064d64f138d198367c70defc8.shtml)
 - [江苏省缺陷产品管理技术中心《宿迁宏驰召回佑盾 YOUDUN 头盔 82 件》](https://www.jssi.org.cn/c/zhaohui/zhggzs/135056.jhtml)
-- [中国消费者报《16 批次电动自行车用头盔不合格》（跃派、萌宝、野望等）](http://m.toutiao.com/group/7626636485583716890/)
+- 中国消费者报《16 批次电动自行车用头盔不合格》（跃派、萌宝、野望等）（转载摘要，无官方原文链接，仅作线索）
 - [海口市市监局行政处罚（海市监龙处罚〔2026〕138 号，L013 头盔不符 GB 811-2022）](https://amr.haikou.gov.cn/xxgk/spgsxx/xzcfangsxx/202608/t1540327.shtml)

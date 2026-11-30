@@ -47,6 +47,6 @@
 ## 资料来源
 
 - [市场监管总局《2025 年儿童及婴幼儿服装等 41 种产品质量国家监督抽查情况通报》（电磁灶 95 批 33 批不合格、5 批 CCC 撤销、17 批能效、15 批端子骚扰）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_71f38343435e4a3e96d0910ccc16c085.html)
-- [广东省 2024 年电磁灶抽查解读（转载，北导、新功、新帝、尚朋堂、双喜 33 批不合格）](https://www.iesdouyin.com/share/video/7543175213232917820)
+- 广东省 2024 年电磁灶抽查解读（转载摘要，无官方原文链接，仅作线索）
 - [信用中国（广东中山）行政处罚公示（成强电器 35W-10 电磁炉：结构/非正常工作/接地/热效率/端子与辐射骚扰全部不合格）](https://credit.zs.gov.cn/XYGSXZCFDETAIL/79f3a59620cb4e289937000b4fded078.html)
 - [能效标识产品目录（2026 年版，厨房电器含电磁灶/电饭锅/微波炉，GB 21456-2024）](https://www.hunan.gov.cn/zqt/zcsd/202605/33969638/files/9b3c80ca2b1f4daaa846cb21cc4c91d0.pdf)

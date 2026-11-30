@@ -47,4 +47,4 @@
 - [总局缺陷产品召回中心同案公告（2025-11-14 批 1500 件；另有 2025-04-07 批 1000 件）](https://www.samrdprc.org.cn/xfpzh/art/2026/art_31090e3ec7914fcfa2572ec1edc9bc38.html)
 - [央视网《市场监管总局抽查 24 种产品 700 批次不合格》（电动自行车充电器 62 批 13 批不合格：编码 13、超温保护 5、过充切断 3、延时切断 2）](https://news.cctv.com/2026/04/03/ARTIDZJEXfvP3OfcG4CxP79X260403.shtml)
 - [英国 OPSS 产品安全报告 2606-0242（Juyuan 充电器随 XDAO REN 电摩，无保险丝两脚插头，Serious 火灾风险）](https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-juyuan-electronic-charger-supplied-with-xdao-ren-e-moped-2606-0242)
-- [市场监管总局集中约谈 15 家电动自行车企业（雅迪/台铃/爱玛/新日/小刀/绿源/金箭/九号/小牛等，要求一车一池一充一码）](http://m.toutiao.com/group/7713771497840247332/)
+- 市场监管总局集中约谈 15 家电动自行车企业（雅迪/台铃/爱玛/新日/小刀/绿源/金箭/九号/小牛等，要求一车一池一充一码）（转载摘要，无官方原文链接，仅作线索）

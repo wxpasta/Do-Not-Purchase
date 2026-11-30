@@ -29,22 +29,9 @@
 | C | 2 | 1% | 需补官方文书（下一阶段 P0） |
 | **合计** | **263** | **100%** | — |
 
-- 全库外链 **2052** 条；官方原始链接 **927** 条；自媒体/短视频转载链接 **381** 条。
-- 仍含转载来源的页面 **150** 页，清单见 `README.md` 末尾说明；优先处理清单：
+- 全库外链 **1679** 条；官方原始链接 **931** 条；自媒体/短视频转载链接 **0** 条。
+- 仍含转载来源的页面 **0** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
-  - `Spec/01-food/candy.md`
-  - `Spec/01-food/cured-meat.md`
-  - `Spec/01-food/dried-fruit.md`
-  - `Spec/01-food/frozen-food.md`
-  - `Spec/01-food/hema.md`
-  - `Spec/01-food/infant-formula.md`
-  - `Spec/01-food/milk-tea.md`
-  - `Spec/01-food/pickles.md`
-  - `Spec/01-food/prepared-food.md`
-  - `Spec/01-food/sams.md`
-  - `Spec/01-food/shanzhai-food.md`
-  - `Spec/01-food/shrimp.md`
-  - 其余 138 页见 `Spec/09-reference/backlog.md` 阶段 A 清单
 
 ## 三、P0 / P1 任务完成情况
 

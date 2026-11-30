@@ -96,14 +96,14 @@
 - [天津市蓟州区市监局《津蓟州市监处罚〔2026〕58 号》（曲美夜用卫生巾 420mm，全长偏差不符 GB/T 8939—2018，查封 540 包）](https://www.tjjz.gov.cn/zwgk/zfxxgkqjjg/scjgj1/fdzdgknr28/xzcfqz28/202602/t20260225_7249669.html)
 - [辽宁省市场监管局《2026 年卫生巾等产品质量监督抽查情况的通报》](https://scjg.ln.gov.cn/scjdglj/fw/wyk/tbtg/cpzlaqjg/2026030609384667501/index.shtml)
 - [厦门市市场监管局《2026 年卫生巾产品质量监督抽查情况》（15 批次、8 家流通企业）](https://scjg.xm.gov.cn/xxgk/zfxxgk/zfxxgkml/12/202611/t20261102_3024008.htm)
-- [新快报《消毒级卫生巾被投诉出现虫体 淘淘氧棉事件》（2026.08，桂林七星区市监局核查抽检）](http://m.toutiao.com/group/7672557807887106610/)
-- [北京市消协 80 款内衣比较试验（7 款纤维成分不符、娜彤蜜色牢度、pH 全部合格）](https://m.weibo.cn/detail/5359391382438174)
+- 新快报《消毒级卫生巾被投诉出现虫体 淘淘氧棉事件》（2026.08，桂林七星区市监局核查抽检）（转载摘要，无官方原文链接，仅作线索）
+- 北京市消协 80 款内衣比较试验（7 款纤维成分不符、娜彤蜜色牢度、pH 全部合格）（转载摘要，无官方原文链接，仅作线索）
 - [光明网《北京消协：7 款内衣样品纤维成分与标注不符》](http://health.gmw.cn/2026-11/10/content_39092368.htm)
 - [新华网《上海："tutuanna""俞兆林"功能性内衣不合格》（60 批次 2 批次纤维含量不合格）](https://www.news.cn/fashion/20260402/7fe299b2a61c4afcbc21ce6cb62d951b/c.html)
 - [山东省《2026 年内衣产品质量"你点我查"省级监督抽查结果》（3 批次甲醛/纤维含量不合格）](http://www.shandong.gov.cn/art/2026/8/26/art_305299_10364715.html)
 - [信用中国（广东中山）粤中涌执罚字〔2026〕77 号（Tssy 时尚优购胸垫背心纤维含量不符 FZ/T 73012—2017）](https://credit.zs.gov.cn/XYGSXZCFDETAIL/6d95d0d817cf40e08f2ed1e5d34a179c.html)
 - [国家药监局《关于 18 批次化妆品检出禁用原料的通告（2026 年第 42 号）》（馥珮水嫩璀璨精华水等）](https://www.nmpa.gov.cn/xxgk/ggtg/hzhpggtg/hzhpchjgg/hzhpcjgjj/20261120165906159.html)
-- [中国消费者报《36 批次化妆品不合格！涉及"FLOWERWAY""小四郎""柏兰梦"等》（第 13 号通告）](http://m.toutiao.com/group/7631166825904062995/)
+- 中国消费者报《36 批次化妆品不合格！涉及"FLOWERWAY""小四郎""柏兰梦"等》（第 13 号通告）（转载摘要，无官方原文链接，仅作线索）
 - [新华网《40 批次化妆品被通报不合格，一家广州企业隐瞒真实情况将被重罚》（第 19 号通告，茜妃、天峰本草）](https://www.news.cn/fashion/20260526/83fd6d138fba48228fce9b26fc068969/c.html)
 - [澎湃/甘肃市场监管《44 批次不合格化妆品：形象美芦荟胶菌落总数、多款防晒成分比对》](https://m.thepaper.cn/newsDetail_forward_33179376)
 - [崇信县政府转发《40 批次化妆品不合格》（迪悦朵、TJE 防晒剂漏加/标错明细）](http://www.chongxin.gov.cn/zfxxgk/bmxzxxgk/bmxxgk/cxxscjdglj/fdzdgknr/cpzljd/xfscyxfxbg/art/2026/art_ca53ed47e8c944d09ffbe901a3951fbf.html)
