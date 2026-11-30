@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **239** 页：✅ 完成 **211**｜🟡 部分点名 **28**｜📄 骨架 **0**，完成率 **88%**。
+> 自动生成：`python3 scripts/status.py`。共 **240** 页：✅ 完成 **212**｜🟡 部分点名 **28**｜📄 骨架 **0**，完成率 **88%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -9,14 +9,14 @@
 | ---- | ---: | ---: | ---: | ---: | ---: |
 | 食品 / 入口（`01-food`） | 37 | 36 | 1 | 0 | 97% |
 | 服装（`02-clothing`） | 10 | 9 | 1 | 0 | 90% |
-| 居家 / 家电 / 出行硬件（`03-living`） | 76 | 65 | 11 | 0 | 86% |
+| 居家 / 家电 / 出行硬件（`03-living`） | 77 | 66 | 11 | 0 | 86% |
 | 出行（`04-travel`） | 1 | 1 | 0 | 0 | 100% |
 | 日化 / 日用（`05-daily-use`） | 44 | 38 | 6 | 0 | 86% |
 | 儿童（`06-kids`） | 33 | 26 | 7 | 0 | 79% |
 | 服务 / 预付（`07-services`） | 19 | 17 | 2 | 0 | 89% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 15 | 15 | 0 | 0 | 100% |
-| **合计** | **239** | **211** | **28** | **0** | **88%** |
+| **合计** | **240** | **212** | **28** | **0** | **88%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -132,6 +132,7 @@
 | [curtain-rug.md](Spec/03-living/curtain-rug.md) | 🟡 | v0.7 | 2026-11-30 |
 | [dehumidifier.md](Spec/03-living/dehumidifier.md) | 🟡 | v0.7 | 2026-11-30 |
 | [dishwasher.md](Spec/03-living/dishwasher.md) | ✅ | v1.0 | 2026-11-30 |
+| [drain.md](Spec/03-living/drain.md) | ✅ | v1.0 |  |
 | [drying-rack.md](Spec/03-living/drying-rack.md) | ✅ | v1.0 | 2026-11-30 |
 | [e-bike-charger.md](Spec/03-living/e-bike-charger.md) | ✅ | v1.0 | 2026-11-30 |
 | [e-bike.md](Spec/03-living/e-bike.md) | ✅ | v1.0 | 2026-11-27 |
@@ -140,7 +141,7 @@
 | [electric-water-heater.md](Spec/03-living/electric-water-heater.md) | ✅ | v1.0 | 2026-11-30 |
 | [electrical.md](Spec/03-living/electrical.md) | ✅ | v1.0 | 2026-11-30 |
 | [ev-bankrupt-brands.md](Spec/03-living/ev-bankrupt-brands.md) | ✅ | v1.0 | 2026-11-27 |
-| [faucet-shower.md](Spec/03-living/faucet-shower.md) | ✅ | v1.0 |  |
+| [faucet-shower.md](Spec/03-living/faucet-shower.md) | ✅ | v1.0 | 2026-11-30 |
 | [floor-scrubber.md](Spec/03-living/floor-scrubber.md) | ✅ | v1.0 | 2026-11-30 |
 | [fuanna.md](Spec/03-living/fuanna.md) | ✅ | v1.0 | 2026-11-26 |
 | [furniture.md](Spec/03-living/furniture.md) | 🟡 | v0.7 | 2026-11-30 |
