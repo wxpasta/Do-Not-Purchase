@@ -52,7 +52,7 @@
 | P1 | 板材/涂料 | [board-paint.md](Spec/03-living/board-paint.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 床垫 | [mattress.md](Spec/03-living/mattress.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 瓷砖/石材 | [tile.md](Spec/03-living/tile.md) | ✅ | v1.0 | 2026-11-30 |
-| P1 | 智能门锁 | [smart-lock.md](Spec/03-living/smart-lock.md) | ✅ | v1.0 | 2026-11-30 |
+| P1 | 智能门锁 | [smart-lock.md](Spec/03-living/smart-lock.md) | ✅ | v1.1 | 2026-11-30 |
 
 ## 三、全部页面明细
 
@@ -104,7 +104,7 @@
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
 | [bosideng.md](Spec/02-clothing/bosideng.md) | ✅ | v1.0 | 2026-11-26 |
-| [elderly-wear.md](Spec/02-clothing/elderly-wear.md) | ✅ | v1.0 |  |
+| [elderly-wear.md](Spec/02-clothing/elderly-wear.md) | ✅ | v1.0 | 2026-11-30 |
 | [fashion-quality.md](Spec/02-clothing/fashion-quality.md) | ✅ | v1.0 | 2026-11-28 |
 | [hm.md](Spec/02-clothing/hm.md) | ✅ | v1.0 | 2026-11-26 |
 | [lining.md](Spec/02-clothing/lining.md) | ✅ | v1.0 | 2026-11-26 |
@@ -188,12 +188,12 @@
 | [shanshui.md](Spec/03-living/shanshui.md) | ✅ | v1.0 | 2026-11-26 |
 | [shuixing.md](Spec/03-living/shuixing.md) | ✅ | v1.0 | 2026-11-26 |
 | [silk-quilt.md](Spec/03-living/silk-quilt.md) | ✅ | v1.0 | 2026-11-26 |
-| [smart-lock.md](Spec/03-living/smart-lock.md) | ✅ | v1.0 | 2026-11-30 |
+| [smart-lock.md](Spec/03-living/smart-lock.md) | ✅ | v1.1 | 2026-11-30 |
 | [sofa.md](Spec/03-living/sofa.md) | ✅ | v1.0 | 2026-11-30 |
 | [swim-ring.md](Spec/03-living/swim-ring.md) | ✅ | v1.0 | 2026-11-30 |
 | [taihuxue.md](Spec/03-living/taihuxue.md) | ✅ | v1.0 | 2026-11-26 |
 | [tile.md](Spec/03-living/tile.md) | ✅ | v1.0 | 2026-11-30 |
-| [toilet.md](Spec/03-living/toilet.md) | ✅ | v1.0 | 2026-11-30 |
+| [toilet.md](Spec/03-living/toilet.md) | ✅ | v1.1 | 2026-11-30 |
 | [ventilation-fan.md](Spec/03-living/ventilation-fan.md) | ✅ | v1.0 | 2026-11-30 |
 | [washing-machine.md](Spec/03-living/washing-machine.md) | ✅ | v1.0 | 2026-11-30 |
 | [water-dispenser.md](Spec/03-living/water-dispenser.md) | ✅ | v1.0 | 2026-11-30 |
