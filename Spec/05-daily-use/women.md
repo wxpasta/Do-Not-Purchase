@@ -104,7 +104,7 @@
 - [山东省《2026 年内衣产品质量"你点我查"省级监督抽查结果》（3 批次甲醛/纤维含量不合格）](http://www.shandong.gov.cn/art/2026/8/26/art_305299_10364715.html)
 - [信用中国（广东中山）粤中涌执罚字〔2026〕77 号（Tssy 时尚优购胸垫背心纤维含量不符 FZ/T 73012—2017）](https://credit.zs.gov.cn/XYGSXZCFDETAIL/6d95d0d817cf40e08f2ed1e5d34a179c.html)
 - [国家药监局《关于36批次不符合规定化妆品的通告（2026年第13号）》：2025 年国家化妆品抽检，36 批次不符合规定（8 批次经核查涉嫌假冒）；涉 FLOWERWAY 童颜胶原蛋白灌注面膜（菌落总数、铜绿假单胞菌）、ICE LOVE 轻透倍护防晒乳、BROLAMEN 柏兰梦美白隔离防晒乳、VOGYJM 隔离防晒霜（5 种防晒剂）、柔姿老姜润养足浴粉（菌落总数），2026-04-20](https://www.nmpa.gov.cn/directory/web/nmpa/xxgk/ggtg/hzhpggtg/hzhpchjgg/hzhpcjgjj/20260420170756186.html)
-- 中国消费者报《36 批次化妆品不合格！涉及"FLOWERWAY""小四郎""柏兰梦"等》（第 13 号通告）（转载摘要，无官方原文链接，仅作线索）
+- [国家药监局“化妆品抽检通告”栏目（第 13 号、14 号、16 号、19 号、36 号、42 号均可在此按编号检索原文）](https://www.nmpa.gov.cn/directory/web/nmpa/hzhp/index.html)
 - [新华网《40 批次化妆品被通报不合格，一家广州企业隐瞒真实情况将被重罚》（第 19 号通告，茜妃、天峰本草）](https://www.news.cn/fashion/20260526/83fd6d138fba48228fce9b26fc068969/c.html)
 - [澎湃/甘肃市场监管《44 批次不合格化妆品：形象美芦荟胶菌落总数、多款防晒成分比对》](https://m.thepaper.cn/newsDetail_forward_33179376)
 - [崇信县政府转发《40 批次化妆品不合格》（迪悦朵、TJE 防晒剂漏加/标错明细）](http://www.chongxin.gov.cn/zfxxgk/bmxzxxgk/bmxxgk/cxxscjdglj/fdzdgknr/cpzljd/xfscyxfxbg/art/2026/art_ca53ed47e8c944d09ffbe901a3951fbf.html)
