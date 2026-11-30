@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **244** 页：✅ 完成 **217**｜🟡 部分点名 **27**｜📄 骨架 **0**，完成率 **89%**。
+> 自动生成：`python3 scripts/status.py`。共 **245** 页：✅ 完成 **218**｜🟡 部分点名 **27**｜📄 骨架 **0**，完成率 **89%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -9,14 +9,14 @@
 | ---- | ---: | ---: | ---: | ---: | ---: |
 | 食品 / 入口（`01-food`） | 38 | 37 | 1 | 0 | 97% |
 | 服装（`02-clothing`） | 11 | 10 | 1 | 0 | 91% |
-| 居家 / 家电 / 出行硬件（`03-living`） | 79 | 69 | 10 | 0 | 87% |
+| 居家 / 家电 / 出行硬件（`03-living`） | 80 | 70 | 10 | 0 | 88% |
 | 出行（`04-travel`） | 1 | 1 | 0 | 0 | 100% |
 | 日化 / 日用（`05-daily-use`） | 44 | 38 | 6 | 0 | 86% |
 | 儿童（`06-kids`） | 33 | 26 | 7 | 0 | 79% |
 | 服务 / 预付（`07-services`） | 19 | 17 | 2 | 0 | 89% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 15 | 15 | 0 | 0 | 100% |
-| **合计** | **244** | **217** | **27** | **0** | **89%** |
+| **合计** | **245** | **218** | **27** | **0** | **89%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -124,6 +124,7 @@
 | [air-freshener.md](Spec/03-living/air-freshener.md) | ✅ | v1.0 | 2026-11-30 |
 | [air-fryer.md](Spec/03-living/air-fryer.md) | ✅ | v1.1 | 2026-11-30 |
 | [air-purifier.md](Spec/03-living/air-purifier.md) | 🟡 | v0.7 | 2026-11-30 |
+| [bathroom-cabinet.md](Spec/03-living/bathroom-cabinet.md) | ✅ | v1.0 |  |
 | [bedding.md](Spec/03-living/bedding.md) | ✅ | v1.1 | 2026-11-30 |
 | [bicycle.md](Spec/03-living/bicycle.md) | ✅ | v1.0 | 2026-11-27 |
 | [blender.md](Spec/03-living/blender.md) | ✅ | v1.0 | 2026-11-30 |
@@ -160,7 +161,7 @@
 | [home-renovation.md](Spec/03-living/home-renovation.md) | ✅ | v1.0 | 2026-11-13 |
 | [humidifier.md](Spec/03-living/humidifier.md) | 🟡 | v1.2 | 2026-11-30 |
 | [induction-cooker.md](Spec/03-living/induction-cooker.md) | ✅ | v1.0 | 2026-11-30 |
-| [iron.md](Spec/03-living/iron.md) | 🟡 | v1.0 |  |
+| [iron.md](Spec/03-living/iron.md) | 🟡 | v1.0 | 2026-11-30 |
 | [kettle.md](Spec/03-living/kettle.md) | ✅ | v1.2 | 2026-11-30 |
 | [lighting.md](Spec/03-living/lighting.md) | 🟡 | v0.8 | 2026-11-30 |
 | [luolai.md](Spec/03-living/luolai.md) | ✅ | v1.0 | 2026-11-26 |
