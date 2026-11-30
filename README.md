@@ -145,7 +145,7 @@
 | [induction-cooker.md](Spec/03-living/induction-cooker.md) | 不能买 / 少买 | 电磁灶：国抽95批33批不合格（34.7%）、5批CCC撤销、1批假冒；广东 北导/新功/新帝/尚朋堂/双喜；中山成强 35W-10 全项不合格 |
 | [oven.md](Spec/03-living/oven.md) | 不能买 / 少买 | 电烤箱：陕西 67批24批不合格（35.8%），非正常工作/电源线/接地/结构/防触电等9类；白牌小烤箱优先排除 |
 | [microwave.md](Spec/03-living/microwave.md) | 不能买 / 少买 | 微波炉整机干净（上海10批全合格、广东专项未发现不合格）；雷区在器具：Whatever Works K4001 烤架召回 8,709 台（3 起起火）、Kitchen HQ 保温碗 86,040 台（盖内金属弹簧起火）、GE 嵌入式门开关 92,000 台 |
-| [mite-cleaner.md](Spec/03-living/mite-cleaner.md) | 不能买 / 少买 | 除螨仪：江苏30批仅2批标志说明不合格；友望已下市机型无配件只能8折换新；紫外灯除螨属话术 |
+| [mite-cleaner.md](Spec/03-living/mite-cleaner.md) | 不能买 / 少买 | 除螨仪：荣事达 RSD-CZX09 实测除螨率 72.4%（低于 80%）；友望 388 元机型使用 30 分钟冒烟；“国货严选”宣称 UVC 实为紫色 LED；QB/T 5363-2026 单层≥80%/表面≥95%/除菌≥99% |
 | [security-camera.md](Spec/03-living/security-camera.md) | 不能买 / 少买 | 家用摄像头：山东21批全合格、公安部行抽100%；Wyze WYZESCPWH 召回32万台（螺丝刺穿电池，6起起火），Shein 售 IP Camera K102 铅51%/DEHP20% |
 | [heating-pad.md](Spec/03-living/heating-pad.md) | 不能买 / 少买 | 电热垫：江苏49批13批不合格（26.5%），标志说明11批、电气间隙7批、耐潮湿与电气强度各3批；无防护等级却标“可水洗”即漏电 |
 | [floor-scrubber.md](Spec/03-living/floor-scrubber.md) | 不能买 / 少买 | 洗地机：广东2025 1款不合格（泄漏电流/电气强度/结构/电源软线）；上海2023 15批4批不合格26.7%，联想无线吸拖一体机、苏州菠萝X4A 结构不合格存触电风险 |
