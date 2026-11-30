@@ -35,7 +35,7 @@
 | P0 | 宠物食品 | [pet-food.md](Spec/01-food/pet-food.md) | ✅ | v1.1 | 2026-11-30 |
 | P1 | 食用油 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 大米 | [rice.md](Spec/01-food/rice.md) | ✅ | v1.0 | 2026-11-30 |
-| P1 | 酱油 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.0 | 2026-11-30 |
+| P1 | 酱油 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.1 | 2026-11-30 |
 | P1 | 蜂蜜 | [honey.md](Spec/01-food/honey.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 月饼粽子包装 | [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 空气炸锅 | [air-fryer.md](Spec/03-living/air-fryer.md) | ✅ | v1.1 | 2026-11-30 |
@@ -65,7 +65,7 @@
 | [beef.md](Spec/01-food/beef.md) | ✅ | v1.0 | 2026-11-28 |
 | [candy.md](Spec/01-food/candy.md) | ✅ | v1.0 | 2026-11-30 |
 | [coffee.md](Spec/01-food/coffee.md) | 🟡 | v0.8 | 2026-11-30 |
-| [condiment.md](Spec/01-food/condiment.md) | ✅ | v1.0 | 2026-11-30 |
+| [condiment.md](Spec/01-food/condiment.md) | ✅ | v1.1 | 2026-11-30 |
 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.0 | 2026-11-30 |
 | [cured-meat.md](Spec/01-food/cured-meat.md) | ✅ | v1.0 | 2026-11-30 |
 | [dairy-guide.md](Spec/01-food/dairy-guide.md) | ✅ | v1.0 | 2026-11-13 |
@@ -80,7 +80,7 @@
 | [instant-noodles.md](Spec/01-food/instant-noodles.md) | ✅ | v1.0 | 2026-11-30 |
 | [jelly.md](Spec/01-food/jelly.md) | ✅ | v1.0 | 2026-11-30 |
 | [kids-snacks.md](Spec/01-food/kids-snacks.md) | ✅ | v1.0 | 2026-11-30 |
-| [liquor.md](Spec/01-food/liquor.md) | ✅ | v1.0 | 2026-11-30 |
+| [liquor.md](Spec/01-food/liquor.md) | ✅ | v1.1 | 2026-11-30 |
 | [milk-tea.md](Spec/01-food/milk-tea.md) | ✅ | v1.0 | 2026-11-28 |
 | [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | ✅ | v1.0 | 2026-11-30 |
 | [nuts.md](Spec/01-food/nuts.md) | ✅ | v1.0 | 2026-11-30 |
@@ -93,7 +93,7 @@
 | [sams.md](Spec/01-food/sams.md) | ✅ | v1.0 | 2026-11-26 |
 | [shanzhai-food.md](Spec/01-food/shanzhai-food.md) | ✅ | v1.0 | 2026-11-13 |
 | [shrimp.md](Spec/01-food/shrimp.md) | ✅ | v1.0 | 2026-11-30 |
-| [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.0 | 2026-11-30 |
+| [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.1 | 2026-11-30 |
 | [spicy-strips.md](Spec/01-food/spicy-strips.md) | ✅ | v1.0 | 2026-11-30 |
 | [supplements.md](Spec/01-food/supplements.md) | ✅ | v1.0 | 2026-11-30 |
 | [tea.md](Spec/01-food/tea.md) | ✅ | v1.0 | 2026-11-30 |
