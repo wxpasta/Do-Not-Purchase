@@ -36,7 +36,7 @@
 | P1 | 食用油 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 大米 | [rice.md](Spec/01-food/rice.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 酱油 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.1 | 2026-11-30 |
-| P1 | 蜂蜜 | [honey.md](Spec/01-food/honey.md) | ✅ | v1.0 | 2026-11-30 |
+| P1 | 蜂蜜 | [honey.md](Spec/01-food/honey.md) | ✅ | v1.1 | 2026-11-30 |
 | P1 | 月饼粽子包装 | [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 空气炸锅 | [air-fryer.md](Spec/03-living/air-fryer.md) | ✅ | v1.1 | 2026-11-30 |
 | P1 | 电饭煲/压力锅 | [rice-cooker.md](Spec/03-living/rice-cooker.md) | ✅ | v1.1 | 2026-11-30 |
@@ -73,7 +73,7 @@
 | [food-safety.md](Spec/01-food/food-safety.md) | ✅ | v1.0 | 2026-11-20 |
 | [frozen-food.md](Spec/01-food/frozen-food.md) | ✅ | v1.0 | 2026-11-30 |
 | [hema.md](Spec/01-food/hema.md) | ✅ | v1.0 | 2026-11-26 |
-| [honey.md](Spec/01-food/honey.md) | ✅ | v1.0 | 2026-11-30 |
+| [honey.md](Spec/01-food/honey.md) | ✅ | v1.1 | 2026-11-30 |
 | [ice-cream.md](Spec/01-food/ice-cream.md) | ✅ | v1.0 | 2026-11-30 |
 | [infant-food.md](Spec/01-food/infant-food.md) | ✅ | v1.0 | 2026-11-30 |
 | [infant-formula.md](Spec/01-food/infant-formula.md) | ✅ | v1.0 | 2026-11-28 |
@@ -83,7 +83,7 @@
 | [liquor.md](Spec/01-food/liquor.md) | ✅ | v1.1 | 2026-11-30 |
 | [milk-tea.md](Spec/01-food/milk-tea.md) | ✅ | v1.0 | 2026-11-28 |
 | [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | ✅ | v1.0 | 2026-11-30 |
-| [nuts.md](Spec/01-food/nuts.md) | ✅ | v1.0 | 2026-11-30 |
+| [nuts.md](Spec/01-food/nuts.md) | ✅ | v1.1 | 2026-11-30 |
 | [pet-food.md](Spec/01-food/pet-food.md) | ✅ | v1.1 | 2026-11-30 |
 | [pickles.md](Spec/01-food/pickles.md) | ✅ | v1.1 | 2026-11-30 |
 | [prepared-food.md](Spec/01-food/prepared-food.md) | ✅ | v1.0 | 2026-11-26 |
@@ -96,7 +96,7 @@
 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.1 | 2026-11-30 |
 | [spicy-strips.md](Spec/01-food/spicy-strips.md) | ✅ | v1.0 | 2026-11-30 |
 | [supplements.md](Spec/01-food/supplements.md) | ✅ | v1.0 | 2026-11-30 |
-| [tea.md](Spec/01-food/tea.md) | ✅ | v1.0 | 2026-11-30 |
+| [tea.md](Spec/01-food/tea.md) | ✅ | v1.1 | 2026-11-30 |
 | [water.md](Spec/01-food/water.md) | ✅ | v1.1 | 2026-11-30 |
 
 ### 服装（`02-clothing`）
@@ -189,7 +189,7 @@
 | [shanshui.md](Spec/03-living/shanshui.md) | ✅ | v1.0 | 2026-11-26 |
 | [shuixing.md](Spec/03-living/shuixing.md) | ✅ | v1.0 | 2026-11-26 |
 | [silk-quilt.md](Spec/03-living/silk-quilt.md) | ✅ | v1.0 | 2026-11-26 |
-| [small-heater.md](Spec/03-living/small-heater.md) | ✅ | v1.0 |  |
+| [small-heater.md](Spec/03-living/small-heater.md) | ✅ | v1.0 | 2026-11-30 |
 | [smart-lock.md](Spec/03-living/smart-lock.md) | ✅ | v1.1 | 2026-11-30 |
 | [sofa.md](Spec/03-living/sofa.md) | ✅ | v1.0 | 2026-11-30 |
 | [swim-ring.md](Spec/03-living/swim-ring.md) | ✅ | v1.0 | 2026-11-30 |
@@ -338,7 +338,7 @@
 | ---- | ---- | ---- | ---- |
 | [315-exposed.md](Spec/09-reference/315-exposed.md) | ✅ | v1.0 | 2026-11-13 |
 | [acquired-foreign-brands.md](Spec/09-reference/acquired-foreign-brands.md) | ✅ | v1.0 | 2026-11-13 |
-| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v2.3 | 2026-11-30 |
+| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v2.4 | 2026-11-30 |
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.0 | 2026-11-26 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-11-28 |
 | [e-platforms.md](Spec/09-reference/e-platforms.md) | ✅ | v1.0 | 2026-11-30 |
