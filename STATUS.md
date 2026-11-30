@@ -142,7 +142,7 @@
 | [e-bike-charger.md](Spec/03-living/e-bike-charger.md) | ✅ | v1.0 | 2026-11-30 |
 | [e-bike.md](Spec/03-living/e-bike.md) | ✅ | v1.0 | 2026-11-27 |
 | [electric-blanket.md](Spec/03-living/electric-blanket.md) | ✅ | v1.3 | 2026-11-30 |
-| [electric-fan.md](Spec/03-living/electric-fan.md) | ✅ | v1.0 | 2026-11-30 |
+| [electric-fan.md](Spec/03-living/electric-fan.md) | ✅ | v1.1 | 2026-11-30 |
 | [electric-water-heater.md](Spec/03-living/electric-water-heater.md) | ✅ | v1.0 | 2026-11-30 |
 | [electrical.md](Spec/03-living/electrical.md) | ✅ | v1.0 | 2026-11-30 |
 | [ev-bankrupt-brands.md](Spec/03-living/ev-bankrupt-brands.md) | ✅ | v1.0 | 2026-11-27 |
