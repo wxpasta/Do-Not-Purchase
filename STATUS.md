@@ -1,13 +1,13 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **235** 页：✅ 完成 **207**｜🟡 部分点名 **28**｜📄 骨架 **0**，完成率 **88%**。
+> 自动生成：`python3 scripts/status.py`。共 **237** 页：✅ 完成 **209**｜🟡 部分点名 **28**｜📄 骨架 **0**，完成率 **88%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
 
 | 分类 | 总页 | ✅ 完成 | 🟡 部分 | 📄 骨架 | 完成率 |
 | ---- | ---: | ---: | ---: | ---: | ---: |
-| 食品 / 入口（`01-food`） | 35 | 34 | 1 | 0 | 97% |
+| 食品 / 入口（`01-food`） | 37 | 36 | 1 | 0 | 97% |
 | 服装（`02-clothing`） | 10 | 9 | 1 | 0 | 90% |
 | 居家 / 家电 / 出行硬件（`03-living`） | 74 | 63 | 11 | 0 | 85% |
 | 出行（`04-travel`） | 1 | 1 | 0 | 0 | 100% |
@@ -16,7 +16,7 @@
 | 服务 / 预付（`07-services`） | 19 | 17 | 2 | 0 | 89% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 15 | 15 | 0 | 0 | 100% |
-| **合计** | **235** | **207** | **28** | **0** | **88%** |
+| **合计** | **237** | **209** | **28** | **0** | **88%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -63,6 +63,7 @@
 | [additive-gap.md](Spec/01-food/additive-gap.md) | ✅ | v1.0 | 2026-11-21 |
 | [bakery.md](Spec/01-food/bakery.md) | ✅ | v1.0 | 2026-11-30 |
 | [beef.md](Spec/01-food/beef.md) | ✅ | v1.0 | 2026-11-28 |
+| [candy.md](Spec/01-food/candy.md) | ✅ | v1.0 |  |
 | [coffee.md](Spec/01-food/coffee.md) | 🟡 | v0.8 | 2026-11-30 |
 | [condiment.md](Spec/01-food/condiment.md) | ✅ | v1.0 | 2026-11-30 |
 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.0 | 2026-11-30 |
@@ -84,6 +85,7 @@
 | [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | ✅ | v1.0 | 2026-11-30 |
 | [nuts.md](Spec/01-food/nuts.md) | ✅ | v1.0 | 2026-11-30 |
 | [pet-food.md](Spec/01-food/pet-food.md) | ✅ | v1.1 | 2026-11-30 |
+| [pickles.md](Spec/01-food/pickles.md) | ✅ | v1.0 |  |
 | [prepared-food.md](Spec/01-food/prepared-food.md) | ✅ | v1.0 | 2026-11-26 |
 | [qixian.md](Spec/01-food/qixian.md) | ✅ | v1.0 | 2026-11-26 |
 | [rice.md](Spec/01-food/rice.md) | ✅ | v1.0 | 2026-11-30 |
