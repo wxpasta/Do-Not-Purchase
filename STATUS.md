@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **122** 页：✅ 完成 **120**｜🟡 部分点名 **2**｜📄 骨架 **0**，完成率 **98%**。
+> 自动生成：`python3 scripts/status.py`。共 **127** 页：✅ 完成 **123**｜🟡 部分点名 **4**｜📄 骨架 **0**，完成率 **97%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -12,11 +12,11 @@
 | 居家 / 家电 / 出行硬件（`03-living`） | 37 | 36 | 1 | 0 | 97% |
 | 出行（`04-travel`） | 1 | 1 | 0 | 0 | 100% |
 | 日化 / 日用（`05-daily-use`） | 12 | 12 | 0 | 0 | 100% |
-| 儿童（`06-kids`） | 18 | 17 | 1 | 0 | 94% |
+| 儿童（`06-kids`） | 23 | 20 | 3 | 0 | 87% |
 | 服务 / 预付（`07-services`） | 9 | 9 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 13 | 13 | 0 | 0 | 100% |
-| **合计** | **122** | **120** | **2** | **0** | **98%** |
+| **合计** | **127** | **123** | **4** | **0** | **97%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -67,9 +67,9 @@
 | [food-safety.md](Spec/01-food/food-safety.md) | ✅ | v1.0 | 2026-11-20 |
 | [hema.md](Spec/01-food/hema.md) | ✅ | v1.0 | 2026-11-26 |
 | [honey.md](Spec/01-food/honey.md) | ✅ | v1.0 | 2026-11-30 |
-| [infant-food.md](Spec/01-food/infant-food.md) | ✅ | v1.0 |  |
+| [infant-food.md](Spec/01-food/infant-food.md) | ✅ | v1.0 | 2026-11-30 |
 | [infant-formula.md](Spec/01-food/infant-formula.md) | ✅ | v1.0 | 2026-11-28 |
-| [kids-snacks.md](Spec/01-food/kids-snacks.md) | ✅ | v1.0 |  |
+| [kids-snacks.md](Spec/01-food/kids-snacks.md) | ✅ | v1.0 | 2026-11-30 |
 | [milk-tea.md](Spec/01-food/milk-tea.md) | ✅ | v1.0 | 2026-11-28 |
 | [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | ✅ | v1.0 | 2026-11-30 |
 | [pet-food.md](Spec/01-food/pet-food.md) | ✅ | v1.0 | 2026-11-30 |
@@ -163,23 +163,28 @@
 
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
-| [baby-crib.md](Spec/06-kids/baby-crib.md) | ✅ | v1.0 |  |
-| [bottles.md](Spec/06-kids/bottles.md) | ✅ | v1.0 |  |
+| [baby-crib.md](Spec/06-kids/baby-crib.md) | ✅ | v1.0 | 2026-11-30 |
+| [bottles.md](Spec/06-kids/bottles.md) | ✅ | v1.0 | 2026-11-30 |
 | [diapers.md](Spec/06-kids/diapers.md) | 🟡 | v0.7 | 2026-11-30 |
-| [kids-bath.md](Spec/06-kids/kids-bath.md) | ✅ | v1.0 |  |
+| [kids-bath.md](Spec/06-kids/kids-bath.md) | ✅ | v1.0 | 2026-11-30 |
 | [kids-clothing.md](Spec/06-kids/kids-clothing.md) | ✅ | v1.0 | 2026-11-28 |
 | [kids-down-jacket.md](Spec/06-kids/kids-down-jacket.md) | ✅ | v1.0 | 2026-11-26 |
 | [kids-life.md](Spec/06-kids/kids-life.md) | ✅ | v1.0 | 2026-11-26 |
 | [kids-products.md](Spec/06-kids/kids-products.md) | ✅ | v1.0 | 2026-11-23 |
 | [kids-thermos.md](Spec/06-kids/kids-thermos.md) | ✅ | v1.0 | 2026-11-28 |
+| [play-mat.md](Spec/06-kids/play-mat.md) | ✅ | v1.0 |  |
 | [primary-school.md](Spec/06-kids/primary-school.md) | ✅ | v1.0 | 2026-11-26 |
+| [rain-gear.md](Spec/06-kids/rain-gear.md) | 🟡 | v0.5 |  |
 | [safety-seat.md](Spec/06-kids/safety-seat.md) | ✅ | v1.0 | 2026-11-30 |
 | [school-supplies.md](Spec/06-kids/school-supplies.md) | ✅ | v1.0 | 2026-11-30 |
+| [shoes.md](Spec/06-kids/shoes.md) | ✅ | v1.0 |  |
 | [stroller.md](Spec/06-kids/stroller.md) | ✅ | v1.0 | 2026-11-30 |
 | [study-desk.md](Spec/06-kids/study-desk.md) | ✅ | v1.0 | 2026-11-26 |
 | [study-lamp.md](Spec/06-kids/study-lamp.md) | ✅ | v1.0 | 2026-11-30 |
+| [tableware.md](Spec/06-kids/tableware.md) | ✅ | v1.0 |  |
 | [toxic-textbooks.md](Spec/06-kids/toxic-textbooks.md) | ✅ | v1.0 | 2026-11-28 |
 | [toys.md](Spec/06-kids/toys.md) | ✅ | v1.0 | 2026-11-30 |
+| [watch.md](Spec/06-kids/watch.md) | 🟡 | v0.7 |  |
 | [wipes.md](Spec/06-kids/wipes.md) | ✅ | v1.0 | 2026-11-28 |
 
 ### 服务 / 预付（`07-services`）
