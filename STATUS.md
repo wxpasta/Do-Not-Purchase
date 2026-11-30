@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **198** 页：✅ 完成 **178**｜🟡 部分点名 **20**｜📄 骨架 **0**，完成率 **90%**。
+> 自动生成：`python3 scripts/status.py`。共 **202** 页：✅ 完成 **180**｜🟡 部分点名 **22**｜📄 骨架 **0**，完成率 **89%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -12,18 +12,18 @@
 | 居家 / 家电 / 出行硬件（`03-living`） | 53 | 45 | 8 | 0 | 85% |
 | 出行（`04-travel`） | 1 | 1 | 0 | 0 | 100% |
 | 日化 / 日用（`05-daily-use`） | 34 | 31 | 3 | 0 | 91% |
-| 儿童（`06-kids`） | 27 | 22 | 5 | 0 | 81% |
+| 儿童（`06-kids`） | 31 | 24 | 7 | 0 | 77% |
 | 服务 / 预付（`07-services`） | 19 | 17 | 2 | 0 | 89% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 15 | 15 | 0 | 0 | 100% |
-| **合计** | **198** | **178** | **20** | **0** | **90%** |
+| **合计** | **202** | **180** | **22** | **0** | **89%** |
 
 ## 二、P0 / P1 任务完成情况
 
 | 优先级 | 专题 | 页面 | 状态 | 版本 | 更新 |
 | ---- | ---- | ---- | ---- | ---- | ---- |
 | P0 | 儿童安全座椅 | [safety-seat.md](Spec/06-kids/safety-seat.md) | ✅ | v1.0 | 2026-11-30 |
-| P0 | 婴儿推车 | [stroller.md](Spec/06-kids/stroller.md) | ✅ | v1.0 | 2026-11-30 |
+| P0 | 婴儿推车 | [stroller.md](Spec/06-kids/stroller.md) | ✅ | v1.1 | 2026-11-30 |
 | P0 | 儿童玩具 | [toys.md](Spec/06-kids/toys.md) | ✅ | v1.0 | 2026-11-30 |
 | P0 | 婴儿纸尿裤 | [diapers.md](Spec/06-kids/diapers.md) | 🟡 | v0.7 | 2026-11-30 |
 | P0 | 学生文具/书包/书皮 | [school-supplies.md](Spec/06-kids/school-supplies.md) | ✅ | v1.0 | 2026-11-30 |
@@ -108,7 +108,7 @@
 | [rainwear.md](Spec/02-clothing/rainwear.md) | 🟡 | v0.7 | 2026-11-30 |
 | [school-uniform.md](Spec/02-clothing/school-uniform.md) | ✅ | v1.0 | 2026-11-26 |
 | [sevenwolves.md](Spec/02-clothing/sevenwolves.md) | ✅ | v1.0 | 2026-11-27 |
-| [underwear.md](Spec/02-clothing/underwear.md) | ✅ | v1.0 |  |
+| [underwear.md](Spec/02-clothing/underwear.md) | ✅ | v1.0 | 2026-11-30 |
 | [uniqlo.md](Spec/02-clothing/uniqlo.md) | ✅ | v1.0 | 2026-11-26 |
 
 ### 居家 / 家电 / 出行硬件（`03-living`）
@@ -128,7 +128,7 @@
 | [ciyun.md](Spec/03-living/ciyun.md) | ✅ | v1.0 | 2026-11-26 |
 | [curtain-rug.md](Spec/03-living/curtain-rug.md) | 🟡 | v0.7 | 2026-11-30 |
 | [dehumidifier.md](Spec/03-living/dehumidifier.md) | 🟡 | v0.7 | 2026-11-30 |
-| [dishwasher.md](Spec/03-living/dishwasher.md) | ✅ | v1.0 |  |
+| [dishwasher.md](Spec/03-living/dishwasher.md) | ✅ | v1.0 | 2026-11-30 |
 | [e-bike.md](Spec/03-living/e-bike.md) | ✅ | v1.0 | 2026-11-27 |
 | [electric-blanket.md](Spec/03-living/electric-blanket.md) | ✅ | v1.0 | 2026-11-30 |
 | [electric-fan.md](Spec/03-living/electric-fan.md) | ✅ | v1.0 | 2026-11-30 |
@@ -153,7 +153,7 @@
 | [niu.md](Spec/03-living/niu.md) | ✅ | v1.0 | 2026-11-27 |
 | [qianhuang.md](Spec/03-living/qianhuang.md) | ✅ | v1.0 | 2026-11-26 |
 | [rice-cooker.md](Spec/03-living/rice-cooker.md) | ✅ | v1.1 | 2026-11-30 |
-| [robot-vacuum.md](Spec/03-living/robot-vacuum.md) | 🟡 | v0.8 |  |
+| [robot-vacuum.md](Spec/03-living/robot-vacuum.md) | 🟡 | v0.8 | 2026-11-30 |
 | [ruibai.md](Spec/03-living/ruibai.md) | ✅ | v1.0 | 2026-11-26 |
 | [ruide.md](Spec/03-living/ruide.md) | ✅ | v1.0 | 2026-11-26 |
 | [scooter.md](Spec/03-living/scooter.md) | ✅ | v1.0 | 2026-11-30 |
@@ -194,7 +194,7 @@
 | [food-wrap.md](Spec/05-daily-use/food-wrap.md) | 🟡 | v0.7 | 2026-11-30 |
 | [glasses.md](Spec/05-daily-use/glasses.md) | ✅ | v1.1 | 2026-11-30 |
 | [gold.md](Spec/05-daily-use/gold.md) | ✅ | v1.0 | 2026-11-29 |
-| [hairdryer.md](Spec/05-daily-use/hairdryer.md) | ✅ | v1.0 |  |
+| [hairdryer.md](Spec/05-daily-use/hairdryer.md) | ✅ | v1.0 | 2026-11-30 |
 | [hand-wash.md](Spec/05-daily-use/hand-wash.md) | ✅ | v1.0 | 2026-11-30 |
 | [kao.md](Spec/05-daily-use/kao.md) | ✅ | v1.0 | 2026-11-28 |
 | [kids-toothpaste.md](Spec/05-daily-use/kids-toothpaste.md) | ✅ | v1.0 | 2026-11-30 |
@@ -206,7 +206,7 @@
 | [oem-licensed.md](Spec/05-daily-use/oem-licensed.md) | ✅ | v1.0 | 2026-11-13 |
 | [phone-accessory.md](Spec/05-daily-use/phone-accessory.md) | ✅ | v1.0 | 2026-11-30 |
 | [power-bank.md](Spec/05-daily-use/power-bank.md) | ✅ | v1.0 | 2026-11-30 |
-| [shaver.md](Spec/05-daily-use/shaver.md) | ✅ | v1.0 |  |
+| [shaver.md](Spec/05-daily-use/shaver.md) | ✅ | v1.0 | 2026-11-30 |
 | [slippers.md](Spec/05-daily-use/slippers.md) | ✅ | v1.0 | 2026-11-30 |
 | [sunscreen.md](Spec/05-daily-use/sunscreen.md) | ✅ | v1.0 | 2026-11-30 |
 | [swim-gear.md](Spec/05-daily-use/swim-gear.md) | ✅ | v1.0 | 2026-11-30 |
@@ -220,10 +220,13 @@
 | ---- | ---- | ---- | ---- |
 | [baby-carrier.md](Spec/06-kids/baby-carrier.md) | ✅ | v1.0 | 2026-11-30 |
 | [baby-crib.md](Spec/06-kids/baby-crib.md) | ✅ | v1.0 | 2026-11-30 |
+| [baby-laundry.md](Spec/06-kids/baby-laundry.md) | ✅ | v1.0 |  |
 | [bottles.md](Spec/06-kids/bottles.md) | ✅ | v1.0 | 2026-11-30 |
 | [diapers.md](Spec/06-kids/diapers.md) | 🟡 | v0.7 | 2026-11-30 |
+| [high-chair.md](Spec/06-kids/high-chair.md) | 🟡 | v0.8 |  |
 | [kids-bath.md](Spec/06-kids/kids-bath.md) | ✅ | v1.0 | 2026-11-30 |
 | [kids-clothing.md](Spec/06-kids/kids-clothing.md) | ✅ | v1.0 | 2026-11-28 |
+| [kids-cup.md](Spec/06-kids/kids-cup.md) | 🟡 | v0.7 |  |
 | [kids-down-jacket.md](Spec/06-kids/kids-down-jacket.md) | ✅ | v1.0 | 2026-11-26 |
 | [kids-furniture.md](Spec/06-kids/kids-furniture.md) | ✅ | v1.0 | 2026-11-30 |
 | [kids-life.md](Spec/06-kids/kids-life.md) | ✅ | v1.0 | 2026-11-26 |
@@ -236,10 +239,11 @@
 | [safety-seat.md](Spec/06-kids/safety-seat.md) | ✅ | v1.0 | 2026-11-30 |
 | [school-supplies.md](Spec/06-kids/school-supplies.md) | ✅ | v1.0 | 2026-11-30 |
 | [shoes.md](Spec/06-kids/shoes.md) | ✅ | v1.0 | 2026-11-30 |
-| [stroller.md](Spec/06-kids/stroller.md) | ✅ | v1.0 | 2026-11-30 |
+| [stroller.md](Spec/06-kids/stroller.md) | ✅ | v1.1 | 2026-11-30 |
 | [study-desk.md](Spec/06-kids/study-desk.md) | ✅ | v1.0 | 2026-11-26 |
 | [study-lamp.md](Spec/06-kids/study-lamp.md) | ✅ | v1.0 | 2026-11-30 |
 | [tableware.md](Spec/06-kids/tableware.md) | ✅ | v1.0 | 2026-11-30 |
+| [toddler-shoes.md](Spec/06-kids/toddler-shoes.md) | ✅ | v1.0 |  |
 | [toxic-textbooks.md](Spec/06-kids/toxic-textbooks.md) | ✅ | v1.0 | 2026-11-28 |
 | [toys.md](Spec/06-kids/toys.md) | ✅ | v1.0 | 2026-11-30 |
 | [walker.md](Spec/06-kids/walker.md) | 🟡 | v0.7 | 2026-11-30 |
