@@ -332,7 +332,7 @@
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.0 | 2026-11-26 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-11-28 |
 | [e-platforms.md](Spec/09-reference/e-platforms.md) | ✅ | v1.0 | 2026-11-30 |
-| [guangdong-notices.md](Spec/09-reference/guangdong-notices.md) | ✅ | v1.0 | 2026-11-26 |
+| [guangdong-notices.md](Spec/09-reference/guangdong-notices.md) | ✅ | v1.1 | 2026-11-26 |
 | [hebei-notices.md](Spec/09-reference/hebei-notices.md) | ✅ | v1.0 | 2026-11-26 |
 | [jilin-notices.md](Spec/09-reference/jilin-notices.md) | ✅ | v1.0 | 2026-11-26 |
 | [jingzao.md](Spec/09-reference/jingzao.md) | ✅ | v1.0 | 2026-11-26 |
