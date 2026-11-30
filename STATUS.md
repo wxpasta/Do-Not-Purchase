@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **253** 页：✅ 完成 **243**｜🟡 部分点名 **10**｜📄 骨架 **0**，完成率 **96%**。
+> 自动生成：`python3 scripts/status.py`。共 **253** 页：✅ 完成 **244**｜🟡 部分点名 **9**｜📄 骨架 **0**，完成率 **96%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -12,11 +12,11 @@
 | 居家 / 家电 / 出行硬件（`03-living`） | 84 | 80 | 4 | 0 | 95% |
 | 出行（`04-travel`） | 3 | 3 | 0 | 0 | 100% |
 | 日化 / 日用（`05-daily-use`） | 45 | 42 | 3 | 0 | 93% |
-| 儿童（`06-kids`） | 33 | 30 | 3 | 0 | 91% |
+| 儿童（`06-kids`） | 33 | 31 | 2 | 0 | 94% |
 | 服务 / 预付（`07-services`） | 19 | 19 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 15 | 15 | 0 | 0 | 100% |
-| **合计** | **253** | **243** | **10** | **0** | **96%** |
+| **合计** | **253** | **244** | **9** | **0** | **96%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -277,7 +277,7 @@
 | [high-chair.md](Spec/06-kids/high-chair.md) | ✅ | v1.0 | 2026-11-30 |
 | [kids-bath.md](Spec/06-kids/kids-bath.md) | ✅ | v1.0 | 2026-11-30 |
 | [kids-clothing.md](Spec/06-kids/kids-clothing.md) | ✅ | v1.0 | 2026-11-28 |
-| [kids-cup.md](Spec/06-kids/kids-cup.md) | 🟡 | v0.7 | 2026-11-30 |
+| [kids-cup.md](Spec/06-kids/kids-cup.md) | ✅ | v0.8 | 2026-11-30 |
 | [kids-down-jacket.md](Spec/06-kids/kids-down-jacket.md) | ✅ | v1.0 | 2026-11-26 |
 | [kids-furniture.md](Spec/06-kids/kids-furniture.md) | ✅ | v1.0 | 2026-11-30 |
 | [kids-life.md](Spec/06-kids/kids-life.md) | ✅ | v1.0 | 2026-11-26 |
