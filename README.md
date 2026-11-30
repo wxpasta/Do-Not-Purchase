@@ -155,6 +155,7 @@
 | [faucet-shower.md](Spec/03-living/faucet-shower.md) | ✅ 完成 | 广东 44 款水嘴、21 款花洒不合格；域港堡水龙头水效复查仍不合格被公告；出奇卫浴 511-B3 四项不合格 |
 | [drain.md](Spec/03-living/drain.md) | ✅ 完成 | 广东 13 款地漏不合格（黄百万、泉州大汉、福建欧度两款、科顺、陶尔曼、联塑）；李光华 HI-10010B 密闭性能复查仍不合格 |
 | [furniture.md](Spec/03-living/furniture.md) | ✅ 完成 | 家具：台山鑫兴木器橡木床头柜二甲苯+TVOC复查仍不合格被公告；惠州锦龙家具三抽屉柜深圳抽检不合格；2026 起人造板成品强制 E0 |
+| [clothes-dryer.md](Spec/03-living/clothes-dryer.md) | ✅ 完成 | 干衣机：温州方厨（金正 GYJ-002 / GYJ-2501）连续两年不合格，2026 错四项含触及带电部件防护；温州鹏航 PHDZ-09 三项；广东电暖风干衣机 3 款 |
 
 ### 05 · 用（daily-use）
 
