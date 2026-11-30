@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **253** 页：✅ 完成 **238**｜🟡 部分点名 **15**｜📄 骨架 **0**，完成率 **94%**。
+> 自动生成：`python3 scripts/status.py`。共 **253** 页：✅ 完成 **239**｜🟡 部分点名 **14**｜📄 骨架 **0**，完成率 **94%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -9,14 +9,14 @@
 | ---- | ---: | ---: | ---: | ---: | ---: |
 | 食品 / 入口（`01-food`） | 38 | 38 | 0 | 0 | 100% |
 | 服装（`02-clothing`） | 12 | 12 | 0 | 0 | 100% |
-| 居家 / 家电 / 出行硬件（`03-living`） | 84 | 76 | 8 | 0 | 90% |
+| 居家 / 家电 / 出行硬件（`03-living`） | 84 | 77 | 7 | 0 | 92% |
 | 出行（`04-travel`） | 3 | 3 | 0 | 0 | 100% |
 | 日化 / 日用（`05-daily-use`） | 45 | 42 | 3 | 0 | 93% |
 | 儿童（`06-kids`） | 33 | 30 | 3 | 0 | 91% |
 | 服务 / 预付（`07-services`） | 19 | 18 | 1 | 0 | 95% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 15 | 15 | 0 | 0 | 100% |
-| **合计** | **253** | **238** | **15** | **0** | **94%** |
+| **合计** | **253** | **239** | **14** | **0** | **94%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -41,7 +41,7 @@
 | P1 | 空气炸锅 | [air-fryer.md](Spec/03-living/air-fryer.md) | ✅ | v1.1 | 2026-11-30 |
 | P1 | 电饭煲/压力锅 | [rice-cooker.md](Spec/03-living/rice-cooker.md) | ✅ | v1.1 | 2026-11-30 |
 | P1 | 取暖器 | [heater.md](Spec/03-living/heater.md) | ✅ | v1.1 | 2026-11-30 |
-| P1 | 加湿器 | [humidifier.md](Spec/03-living/humidifier.md) | 🟡 | v1.2 | 2026-11-30 |
+| P1 | 加湿器 | [humidifier.md](Spec/03-living/humidifier.md) | ✅ | v1.3 | 2026-11-30 |
 | P1 | 洗手液/消毒液 | [hand-wash.md](Spec/05-daily-use/hand-wash.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 防晒霜 | [sunscreen.md](Spec/05-daily-use/sunscreen.md) | ✅ | v1.1 | 2026-11-30 |
 | P1 | 面膜 | [mask.md](Spec/05-daily-use/mask.md) | ✅ | v1.0 | 2026-11-30 |
@@ -162,7 +162,7 @@
 | [hengyuanxiang.md](Spec/03-living/hengyuanxiang.md) | ✅ | v1.0 | 2026-11-26 |
 | [home-appliance.md](Spec/03-living/home-appliance.md) | ✅ | v1.0 | 2026-11-30 |
 | [home-renovation.md](Spec/03-living/home-renovation.md) | ✅ | v1.0 | 2026-11-13 |
-| [humidifier.md](Spec/03-living/humidifier.md) | 🟡 | v1.2 | 2026-11-30 |
+| [humidifier.md](Spec/03-living/humidifier.md) | ✅ | v1.3 | 2026-11-30 |
 | [induction-cooker.md](Spec/03-living/induction-cooker.md) | ✅ | v1.0 | 2026-11-30 |
 | [iron.md](Spec/03-living/iron.md) | ✅ | v1.1 | 2026-11-30 |
 | [kettle.md](Spec/03-living/kettle.md) | ✅ | v1.3 | 2026-11-30 |
