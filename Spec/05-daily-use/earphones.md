@@ -46,8 +46,6 @@
 
 ## 资料来源
 
-- [江苏省市场监管局 2025 年 69 种产品质量省级监督抽查通报（转载）《7 批次耳机不合格：Disney E81、WOPOW MAX07、ZGA SP07、刷新、雪漫天 F4439E、DUNU DTW300、汕头海业》](https://www.iesdouyin.com/share/video/7620753140384257723)
-- [中国消费者报《“wopow”“zga”“disney”“dunu”等 7 批次耳机不合格》（不合格项：标记和说明、声能量源的安全防护）](https://m.weibo.cn/detail/5280041270772086)
-- [总局风险监测（转载）《五成降噪耳机降噪量不足，定为中等风险》](https://www.iesdouyin.com/share/video/6983928604510178591)
-- [拆机实测（转载）《大量低价耳机使用三无软包电池、无保护板、电池直连主控》](https://www.iesdouyin.com/share/video/7519430990273449273)
-- [耳机爆炸案例（转载）《郑州大学生耳机在耳内爆炸，官方旗舰店购买》（2026-07）](https://www.iesdouyin.com/share/video/7662682108390346003)
+- [江苏省市场监管局《2025年除湿机、电风扇、空调扇、电热水壶等69种产品质量省级监督抽查不合格产品汇总表》（逐条：WOPOW MAX07、ZGA SP07、刷新 X50、雪漫天 F4439E、Disney、汕头海业、DUNU DTW300，标记和说明/声能量源防护）](https://scjgj.jiangsu.gov.cn/module/download/downfile.jsp?classid=0&filename=3a174dce4e40475184a00b573d199c58.pdf)
+
+> 口径补注：总局“五成降噪耳机降噪量不足”风险监测、低价耳机三无软包电池拆机、郑州耳机爆炸个案，均未检索到官方原文，仅作线索，不作点名。

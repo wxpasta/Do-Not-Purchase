@@ -53,7 +53,7 @@ CAT_NAMES = {
 }
 
 
-OFFICIAL_HOST = ("gov.cn", "samrdprc.org.cn", "cpsc.gov", "justice.gov", "europa.eu", "gov.cy", "opss")
+OFFICIAL_HOST = ("gov.cn", "samrdprc.org.cn", "cpsc.gov", "justice.gov", "europa.eu", "gov.cy", "opss", "admin.ch", "fsai.ie", "fda.gov", "canada.ca", "conso.gouv.fr")
 REPOST_HOST = ("iesdouyin.com", "douyin.com", "toutiao.com", "weibo.cn", "weibo.com", "baijiahao.baidu.com", "xiaohongshu.com")
 MEDIA_HOST = ("cctv.com", "cnr.cn", "gmw.cn", "news.cn", "xinhuanet.com", "people.com.cn", "thepaper.cn", "sina.com.cn", "caixin.com", "jiemian.com")
 

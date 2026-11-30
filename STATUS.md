@@ -24,16 +24,15 @@
 
 | 证据等级 | 页数 | 占比 | 含义 |
 | ---- | ---: | ---: | ---- |
-| A | 185 | 70% | 可直接引用原始文书 |
-| B | 57 | 22% | 权威媒体转述，可作依据 |
-| C | 21 | 8% | 需补官方文书（下一阶段 P0） |
+| A | 201 | 76% | 可直接引用原始文书 |
+| B | 60 | 23% | 权威媒体转述，可作依据 |
+| C | 2 | 1% | 需补官方文书（下一阶段 P0） |
 | **合计** | **263** | **100%** | — |
 
-- 全库外链 **2087** 条；官方原始链接 **878** 条；自媒体/短视频转载链接 **450** 条。
-- 仍含转载来源的页面 **167** 页，清单见 `README.md` 末尾说明；优先处理清单：
+- 全库外链 **2052** 条；官方原始链接 **927** 条；自媒体/短视频转载链接 **381** 条。
+- 仍含转载来源的页面 **150** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/candy.md`
-  - `Spec/01-food/coffee.md`
   - `Spec/01-food/cured-meat.md`
   - `Spec/01-food/dried-fruit.md`
   - `Spec/01-food/frozen-food.md`
@@ -44,7 +43,8 @@
   - `Spec/01-food/prepared-food.md`
   - `Spec/01-food/sams.md`
   - `Spec/01-food/shanzhai-food.md`
-  - 其余 155 页见 `Spec/09-reference/backlog.md` 阶段 A 清单
+  - `Spec/01-food/shrimp.md`
+  - 其余 138 页见 `Spec/09-reference/backlog.md` 阶段 A 清单
 
 ## 三、P0 / P1 任务完成情况
 
@@ -193,7 +193,7 @@
 | [heating-pad.md](Spec/03-living/heating-pad.md) | ✅ | v1.0 | 2026-11-30 |
 | [helmet.md](Spec/03-living/helmet.md) | ✅ | v1.0 | 2026-11-30 |
 | [hengyuanxiang.md](Spec/03-living/hengyuanxiang.md) | ✅ | v1.0 | 2026-11-30 |
-| [home-appliance.md](Spec/03-living/home-appliance.md) | ✅ | v1.0 | 2026-11-30 |
+| [home-appliance.md](Spec/03-living/home-appliance.md) | ✅ | v1.1 | 2026-11-30 |
 | [home-renovation.md](Spec/03-living/home-renovation.md) | ✅ | v1.0 | 2026-11-30 |
 | [humidifier.md](Spec/03-living/humidifier.md) | ✅ | v1.3 | 2026-11-30 |
 | [induction-cooker.md](Spec/03-living/induction-cooker.md) | ✅ | v1.0 | 2026-11-30 |

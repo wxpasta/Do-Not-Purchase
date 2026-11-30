@@ -42,11 +42,11 @@
 
 ## 资料来源
 
-- [爱尔兰食品安全局 FSAI《Update to recall of a batch of Bialetti Perfetto Moka coffee (Update 1)》（2026-11-23，BD160B 榛果味追加召回）](https://www.fsai.ie/news-and-alerts/food-alerts/update-to-recall-of-a-batch-of-bialetti-perfetto-m)
-- [FSAI 预警 2026.68 解读（转载）（Bialetti 焦糖味 250g，批次 LC5 BD149T，赭曲霉毒素 A 超限）](https://www.iesdouyin.com/share/video/7701679791623163178)
-- [北京西城警方 2025-03-15 通报（转载）《假冒某品牌咖啡，旱厕旁存豆、糖浆长毛》（天天 315）](https://www.iesdouyin.com/share/video/7481604494590053666)
-- [咖啡行业检测科普（转载）《赭曲霉毒素 A ≤5 μg/kg 是咖啡豆红线》（GB 2761、生豆仓储为污染源）](https://www.iesdouyin.com/share/video/7654520203958671269)
-- [自媒体 2025 年咖啡豆成分抽检（转载，仅作线索，不作点名）](https://www.iesdouyin.com/share/video/7585122903864560937)
+- [爱尔兰食品安全局（FSAI）《Update to recall of a batch of Bialetti Perfetto Moka coffee》（赭曲霉毒素 A 超限，追加批次 BD160B/BD161B，2026-11-23）](https://www.fsai.ie/news-and-alerts/food-alerts/update-to-recall-of-a-batch-of-bialetti-perfetto-m)
+- [法国 Rappel Conso《PERFETTO MOKA CARAMELLO BIALETTI》召回（赭曲霉毒素 A 超法定限值，2026-10-15，编号 2026-10-0126）](https://rappel.conso.gouv.fr/fiche-rappel/23797/interne)
+- [香港食物安全中心《Food Incident Post》（2026-11-24 收录 FSAI 对 Bialetti 咖啡的召回通告）](https://www.cfs.gov.hk/english/rc/subject/fi_list.html)
+
+> 口径补注：北京西城警方 2025-03 假冒咖啡案（旱厕旁存豆、糖浆长毛）原通报页未检索到，仅作线索；自媒体咖啡豆成分抽检不作点名；“赭曲霉毒素 A ≤5 μg/kg”为 GB 2761 限量，属标准常识。
 
 ## 五、2026 具名召回补全（v1.0 新增，全部为境外官方通报）
 
