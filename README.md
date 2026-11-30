@@ -133,6 +133,7 @@
 | [rice-cooker.md](Spec/03-living/rice-cooker.md) | 不能买 / 少买 | 电饭锅：国抽55批24批不合格（43.6%）；网易严选 铝迁移+能效 复检仍不合格、夏普 铝钴镍三项超标；18批合金迁移、6批塑料迁移；铝合金上盖慎买 |
 | [electric-fan.md](Spec/03-living/electric-fan.md) | 不能买 / 少买 | 电风扇：山东2026 辰丰/泽羽/琪之梦 3批不合格（能效虚标、端子骚扰、电源线、防触电）；2025 31批1批 输出风量+能效不合格 |
 | [dehumidifier.md](Spec/03-living/dehumidifier.md) | 不能买 / 少买 | 除湿机起火史：格力 CPSC 2013 召回 225 万台＋2023 再召 160 万台、瞒报被罚 9100 万美元；美的 2016 召回 400 万台；广东 2025 抽 3 款不合格（电源连接和外部软线） |
+| [air-purifier.md](Spec/03-living/air-purifier.md) | 不能买 / 少买 | 空气净化器起火：Aroeve MK04（广东斗和代工）召回 191,390 台（37 起过热含 1 起起火）、韩国 2026-04-08 阻断销售；复旦申花 FDO-01GP 8 件（结构）、飞利浦 UVCA 系列 3,727 件（潮湿电弧）；国抽超 30% CADR 实测低于标称 20% |
 | [coffee-juicer.md](Spec/03-living/coffee-juicer.md) | 不能买 | 咖啡机/法压壶：Kidisle KC101B 召回 17,600 台（27 人烫伤）、SOKANY CM-102 插头不合规被禁售、Bodum 法压壶 590 万台召回（48 起烫伤）、TONE Touch 04/03 电路板缺陷停售；口径：看召回不看国抽 |
 | [blender.md](Spec/03-living/blender.md) | 不能买 / 少买 | 破壁机：中山聚宸 YH-S08 料理机 稳定性与机械危险不合格（英氏天猫售）；迷你破壁豆浆机 输入功率和电流不符；盖未锁死能启动=机械危险 |
 | [robot-vacuum.md](Spec/03-living/robot-vacuum.md) | 不能买 / 少买 | 扫地机/吸尘器：央视2026曝直播测评造假（换机/拖慢竞品/破坏探头）；上海30批吸尘器全合格；追觅MOVA 无配件、首日划地板等投诉 |
