@@ -97,7 +97,7 @@
 | [spicy-strips.md](Spec/01-food/spicy-strips.md) | ✅ | v1.0 | 2026-11-30 |
 | [supplements.md](Spec/01-food/supplements.md) | ✅ | v1.0 | 2026-11-30 |
 | [tea.md](Spec/01-food/tea.md) | ✅ | v1.1 | 2026-11-30 |
-| [water.md](Spec/01-food/water.md) | ✅ | v1.1 | 2026-11-30 |
+| [water.md](Spec/01-food/water.md) | ✅ | v1.2 | 2026-11-30 |
 
 ### 服装（`02-clothing`）
 
@@ -129,7 +129,7 @@
 | [air-fryer.md](Spec/03-living/air-fryer.md) | ✅ | v1.1 | 2026-11-30 |
 | [air-purifier.md](Spec/03-living/air-purifier.md) | ✅ | v0.8 | 2026-11-30 |
 | [bathroom-cabinet.md](Spec/03-living/bathroom-cabinet.md) | ✅ | v1.0 | 2026-11-30 |
-| [bed-sheet.md](Spec/03-living/bed-sheet.md) | ✅ | v1.0 |  |
+| [bed-sheet.md](Spec/03-living/bed-sheet.md) | ✅ | v1.0 | 2026-11-30 |
 | [bedding.md](Spec/03-living/bedding.md) | ✅ | v1.1 | 2026-11-30 |
 | [bicycle.md](Spec/03-living/bicycle.md) | ✅ | v1.0 | 2026-11-30 |
 | [blanket.md](Spec/03-living/blanket.md) | ✅ | v1.0 | 2026-11-30 |
