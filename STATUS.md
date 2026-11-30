@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **257** 页：✅ 完成 **257**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
+> 自动生成：`python3 scripts/status.py`。共 **258** 页：✅ 完成 **258**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -8,7 +8,7 @@
 | 分类 | 总页 | ✅ 完成 | 🟡 部分 | 📄 骨架 | 完成率 |
 | ---- | ---: | ---: | ---: | ---: | ---: |
 | 食品 / 入口（`01-food`） | 38 | 38 | 0 | 0 | 100% |
-| 服装（`02-clothing`） | 13 | 13 | 0 | 0 | 100% |
+| 服装（`02-clothing`） | 14 | 14 | 0 | 0 | 100% |
 | 居家 / 家电 / 出行硬件（`03-living`） | 86 | 86 | 0 | 0 | 100% |
 | 出行（`04-travel`） | 3 | 3 | 0 | 0 | 100% |
 | 日化 / 日用（`05-daily-use`） | 45 | 45 | 0 | 0 | 100% |
@@ -16,7 +16,7 @@
 | 服务 / 预付（`07-services`） | 19 | 19 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 15 | 15 | 0 | 0 | 100% |
-| **合计** | **257** | **257** | **0** | **0** | **100%** |
+| **合计** | **258** | **258** | **0** | **0** | **100%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -106,6 +106,7 @@
 | [bosideng.md](Spec/02-clothing/bosideng.md) | ✅ | v1.0 | 2026-11-30 |
 | [elderly-wear.md](Spec/02-clothing/elderly-wear.md) | ✅ | v1.0 | 2026-11-30 |
 | [fashion-quality.md](Spec/02-clothing/fashion-quality.md) | ✅ | v1.0 | 2026-11-30 |
+| [fleece-top.md](Spec/02-clothing/fleece-top.md) | ✅ | v1.0 |  |
 | [hm.md](Spec/02-clothing/hm.md) | ✅ | v1.0 | 2026-11-30 |
 | [lining.md](Spec/02-clothing/lining.md) | ✅ | v1.0 | 2026-11-30 |
 | [nike.md](Spec/02-clothing/nike.md) | ✅ | v1.0 | 2026-11-30 |
@@ -129,7 +130,7 @@
 | [bathroom-cabinet.md](Spec/03-living/bathroom-cabinet.md) | ✅ | v1.0 | 2026-11-30 |
 | [bedding.md](Spec/03-living/bedding.md) | ✅ | v1.1 | 2026-11-30 |
 | [bicycle.md](Spec/03-living/bicycle.md) | ✅ | v1.0 | 2026-11-30 |
-| [blanket.md](Spec/03-living/blanket.md) | ✅ | v1.0 |  |
+| [blanket.md](Spec/03-living/blanket.md) | ✅ | v1.0 | 2026-11-30 |
 | [blender.md](Spec/03-living/blender.md) | ✅ | v1.0 | 2026-11-30 |
 | [board-paint.md](Spec/03-living/board-paint.md) | ✅ | v1.0 | 2026-11-30 |
 | [boyang.md](Spec/03-living/boyang.md) | ✅ | v1.0 | 2026-11-30 |
@@ -179,7 +180,7 @@
 | [niu.md](Spec/03-living/niu.md) | ✅ | v1.0 | 2026-11-30 |
 | [office-chair.md](Spec/03-living/office-chair.md) | ✅ | v1.1 | 2026-11-30 |
 | [oven.md](Spec/03-living/oven.md) | ✅ | v1.0 | 2026-11-30 |
-| [pillow.md](Spec/03-living/pillow.md) | ✅ | v1.0 |  |
+| [pillow.md](Spec/03-living/pillow.md) | ✅ | v1.0 | 2026-11-30 |
 | [pressure-cooker.md](Spec/03-living/pressure-cooker.md) | ✅ | v1.0 | 2026-11-30 |
 | [qianhuang.md](Spec/03-living/qianhuang.md) | ✅ | v1.0 | 2026-11-30 |
 | [range-hood.md](Spec/03-living/range-hood.md) | ✅ | v1.0 | 2026-11-30 |
@@ -279,7 +280,7 @@
 | [hair-clipper.md](Spec/06-kids/hair-clipper.md) | ✅ | v1.0 | 2026-11-30 |
 | [high-chair.md](Spec/06-kids/high-chair.md) | ✅ | v1.0 | 2026-11-30 |
 | [kids-bath.md](Spec/06-kids/kids-bath.md) | ✅ | v1.0 | 2026-11-30 |
-| [kids-bedding.md](Spec/06-kids/kids-bedding.md) | ✅ | v1.0 |  |
+| [kids-bedding.md](Spec/06-kids/kids-bedding.md) | ✅ | v1.0 | 2026-11-30 |
 | [kids-clothing.md](Spec/06-kids/kids-clothing.md) | ✅ | v1.0 | 2026-11-30 |
 | [kids-cup.md](Spec/06-kids/kids-cup.md) | ✅ | v0.8 | 2026-11-30 |
 | [kids-down-jacket.md](Spec/06-kids/kids-down-jacket.md) | ✅ | v1.0 | 2026-11-30 |
