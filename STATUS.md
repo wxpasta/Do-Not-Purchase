@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **248** 页：✅ 完成 **220**｜🟡 部分点名 **28**｜📄 骨架 **0**，完成率 **89%**。
+> 自动生成：`python3 scripts/status.py`。共 **250** 页：✅ 完成 **220**｜🟡 部分点名 **30**｜📄 骨架 **0**，完成率 **88%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -9,14 +9,14 @@
 | ---- | ---: | ---: | ---: | ---: | ---: |
 | 食品 / 入口（`01-food`） | 38 | 37 | 1 | 0 | 97% |
 | 服装（`02-clothing`） | 12 | 11 | 1 | 0 | 92% |
-| 居家 / 家电 / 出行硬件（`03-living`） | 81 | 70 | 11 | 0 | 86% |
+| 居家 / 家电 / 出行硬件（`03-living`） | 82 | 70 | 12 | 0 | 85% |
 | 出行（`04-travel`） | 2 | 2 | 0 | 0 | 100% |
-| 日化 / 日用（`05-daily-use`） | 44 | 38 | 6 | 0 | 86% |
+| 日化 / 日用（`05-daily-use`） | 45 | 38 | 7 | 0 | 84% |
 | 儿童（`06-kids`） | 33 | 26 | 7 | 0 | 79% |
 | 服务 / 预付（`07-services`） | 19 | 17 | 2 | 0 | 89% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 15 | 15 | 0 | 0 | 100% |
-| **合计** | **248** | **220** | **28** | **0** | **89%** |
+| **合计** | **250** | **220** | **30** | **0** | **88%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -174,6 +174,7 @@
 | [new-energy-car.md](Spec/03-living/new-energy-car.md) | ✅ | v1.0 | 2026-11-27 |
 | [ninebot.md](Spec/03-living/ninebot.md) | ✅ | v1.0 | 2026-11-27 |
 | [niu.md](Spec/03-living/niu.md) | ✅ | v1.0 | 2026-11-27 |
+| [office-chair.md](Spec/03-living/office-chair.md) | 🟡 | v1.0 |  |
 | [oven.md](Spec/03-living/oven.md) | ✅ | v1.0 | 2026-11-30 |
 | [pressure-cooker.md](Spec/03-living/pressure-cooker.md) | ✅ | v1.0 | 2026-11-30 |
 | [qianhuang.md](Spec/03-living/qianhuang.md) | ✅ | v1.0 | 2026-11-26 |
@@ -247,6 +248,7 @@
 | [phone-accessory.md](Spec/05-daily-use/phone-accessory.md) | ✅ | v1.0 | 2026-11-30 |
 | [power-bank.md](Spec/05-daily-use/power-bank.md) | ✅ | v1.0 | 2026-11-30 |
 | [power-strip.md](Spec/05-daily-use/power-strip.md) | ✅ | v1.0 | 2026-11-30 |
+| [protective-gear.md](Spec/05-daily-use/protective-gear.md) | 🟡 | v1.0 |  |
 | [shampoo.md](Spec/05-daily-use/shampoo.md) | ✅ | v1.0 | 2026-11-30 |
 | [shaver.md](Spec/05-daily-use/shaver.md) | ✅ | v1.0 | 2026-11-30 |
 | [slippers.md](Spec/05-daily-use/slippers.md) | ✅ | v1.0 | 2026-11-30 |
@@ -335,7 +337,7 @@
 | ---- | ---- | ---- | ---- |
 | [315-exposed.md](Spec/09-reference/315-exposed.md) | ✅ | v1.0 | 2026-11-13 |
 | [acquired-foreign-brands.md](Spec/09-reference/acquired-foreign-brands.md) | ✅ | v1.0 | 2026-11-13 |
-| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v2.1 | 2026-11-30 |
+| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v2.2 | 2026-11-30 |
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.0 | 2026-11-26 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-11-28 |
 | [e-platforms.md](Spec/09-reference/e-platforms.md) | ✅ | v1.0 | 2026-11-30 |
