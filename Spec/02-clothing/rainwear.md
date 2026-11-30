@@ -63,4 +63,5 @@
 
 - [黑龙江省政务服务平台《全国消费品召回信息通报（2026.6.29-7.5）》（淮南清雅制衣 儿童雨衣 65×115cm 120 件：面料断裂强力、塑料接缝粘合力不足）](https://www.zwfw.hlj.gov.cn/jmopenpub/jmopen_files/webapp/html5/dxal_yzszq/special_service/service_detail.html?id=06aea0e9-31d1-4a02-832a-4755bd71c32e)
 - [上海市市监局《儿童和学生用品质量违法典型案例》（集芸汇 Tegic EVA 雨衣 罚 10,304 元）](https://scjgj.sh.gov.cn/1073/20250620/4c80ebef3cc9402cbe1acd558dc84ce0.html)
-- 中国质量新闻网《连云港豪雨乐雨具有限公司召回彩云雨牌雨衣》（5,800 件，绳带，2025-09-09）（转载摘要，无官方原文链接，仅作线索）
+- [湖南省市场监管局缺陷产品召回服务中心《安徽铜陵市郊区大通镇阳光雨衣加工厂召回部分雨衣》（EVA RAINCOAT 2,200 个，防水效果与标识不符，2022-12-21）](http://amr.hunan.gov.cn/ztx/qxcpzh/zhxx/gnzh/202212/t20221226_29168349.html)
+- [江苏省市场监管局《2024年除湿机、电冰箱等60种产品质量省级监督抽查不合格产品汇总表》（一次性雨衣（儿童款）Cat Box 图形，兰溪市华亿服饰，项目面料断裂强力，序号 115）](https://scjgj.jiangsu.gov.cn/attach/0/c3b30f001e1748f3a9da6f78403632b4.pdf)
