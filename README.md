@@ -143,6 +143,8 @@
 | [pressure-cooker.md](Spec/03-living/pressure-cooker.md) | 不能买 / 少买 | 电压力锅/电炖锅：上海20批2批接地不合格（泉尔思QSN250/35、方圆FYD235/25）；山东多用途锅104批12批；锅口卡槽工业漆掉漆 |
 | [washing-machine.md](Spec/03-living/washing-machine.md) | 不能买 / 少买 | 洗衣机：总局16批不合格、15家企业（糖鑫2批/帅舟/派克/洁净/奇帅/金海鸥/宝尔马/穆迪/皓志睿/大黄鸭/海飞/荣事达/长美/大京中/川崎），防触电为最高频项；迷你机 索腾XQB05-WM05W、信速洁FC1 |
 | [refrigerator.md](Spec/03-living/refrigerator.md) | 不能买 / 少买 | 冰箱/冷柜：总局121批42批不合格（34.7%），耗电量与能效各36批、总容积28批；荣事达BD/BC-228D 实测135.6L、经销商罚7万；青岛4家冷柜接地/容积/能效/温度不合格 |
+| [gas-stove.md](Spec/03-living/gas-stove.md) | 不能买 / 少买 | 燃气灶：老板子公司 名气（燃气导管）1张CCC撤销、金帝（干烟气CO）6张撤销共7张；广东24款不合格（联上/中山新新/佐萨帝/旺神州/亲的/菱雪）熄火保护与气密性；判废8年 |
+| [ventilation-fan.md](Spec/03-living/ventilation-fan.md) | 不能买 / 少买 | 换气扇：广东15款不合格（天猫9京东3拼多多1），电源软线/电气间隙/防触电/结构；新金铃BPT-30-A与BPT-20-A 严重不合格（防触电接地能效） |
 
 ### 05 · 用（daily-use）
 
