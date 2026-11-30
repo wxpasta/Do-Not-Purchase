@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **253** 页：✅ 完成 **246**｜🟡 部分点名 **7**｜📄 骨架 **0**，完成率 **97%**。
+> 自动生成：`python3 scripts/status.py`。共 **253** 页：✅ 完成 **247**｜🟡 部分点名 **6**｜📄 骨架 **0**，完成率 **98%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -11,12 +11,12 @@
 | 服装（`02-clothing`） | 12 | 12 | 0 | 0 | 100% |
 | 居家 / 家电 / 出行硬件（`03-living`） | 84 | 81 | 3 | 0 | 96% |
 | 出行（`04-travel`） | 3 | 3 | 0 | 0 | 100% |
-| 日化 / 日用（`05-daily-use`） | 45 | 43 | 2 | 0 | 96% |
+| 日化 / 日用（`05-daily-use`） | 45 | 44 | 1 | 0 | 98% |
 | 儿童（`06-kids`） | 33 | 31 | 2 | 0 | 94% |
 | 服务 / 预付（`07-services`） | 19 | 19 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 15 | 15 | 0 | 0 | 100% |
-| **合计** | **253** | **246** | **7** | **0** | **97%** |
+| **合计** | **253** | **247** | **6** | **0** | **98%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -255,7 +255,7 @@
 | [shampoo.md](Spec/05-daily-use/shampoo.md) | ✅ | v1.0 | 2026-11-30 |
 | [shaver.md](Spec/05-daily-use/shaver.md) | ✅ | v1.0 | 2026-11-30 |
 | [slippers.md](Spec/05-daily-use/slippers.md) | ✅ | v1.0 | 2026-11-30 |
-| [smartphone.md](Spec/05-daily-use/smartphone.md) | 🟡 | v0.7 | 2026-11-30 |
+| [smartphone.md](Spec/05-daily-use/smartphone.md) | ✅ | v0.8 | 2026-11-30 |
 | [sunscreen.md](Spec/05-daily-use/sunscreen.md) | ✅ | v1.1 | 2026-11-30 |
 | [swim-gear.md](Spec/05-daily-use/swim-gear.md) | ✅ | v1.0 | 2026-11-30 |
 | [tissue.md](Spec/05-daily-use/tissue.md) | ✅ | v1.1 | 2026-11-30 |
