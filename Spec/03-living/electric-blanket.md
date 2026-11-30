@@ -46,7 +46,7 @@
 - [总局缺陷产品召回技术中心《深圳市街猫科技有限公司召回 Ocoopa 牌 UT3Lite 暖手宝、UT4Young 暖手宝》（853 个，UT3053/UT3056，短路过热熔化冒烟）](https://www.samrdprc.org.cn/xfpzh/art/2026/art_984b92e8aebe4b9595b8ec45ea8e44c6.html)
 - CPSC 召回解读《150 万台暖手宝致 1 死 350 烧伤、15 起火灾》（转载摘要，无官方原文链接，仅作线索）
 - [CPSC《JKMAX Recalls Heated Blankets and Heating Pads Due to Fire and Burn Hazards》（195,000 件，型号 JKMAX-002/7284B/6284B/10090B/8490B，577 起冒烟/熔化/燃烧、53 起烧伤，2026-09-17）](https://www.cpsc.gov/Recalls/2026/JKMAX-Recalls-Heated-Blankets-and-Heating-Pads-Due-to-Fire-and-Burn-Hazards)
-- 央视财经调查《非标劣质电热毯公然打上 3C 认证，9.4 元一条》（转载摘要，无官方原文链接，仅作线索）
+- [央视新闻《财经调查·非标劣质电热毯竟能定制？记者调查“虚假3C认证”》（河北新乐冬季家电压 9.4 元爆款、8 元多也能做；星王电器夹片/开关/发热线偷工减料，非标品却打 3C 标志，2024-10-20）](https://content-static.cctvnews.cctv.com/snow-book/index.html?item_id=2405871338469832094&toc_style_id=feeds_default&share_to=copy_url&track_id=5dfdb422-cd89-41d3-828f-7f69f76f1663)
 - [市场监管总局《2025 年室内加热器等 24 种产品质量国家监督抽查情况通报》（室内加热器列入违法违规 52 批次）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_88f0175f97ad4503914cea3b653ca934.html)
 
 
@@ -69,7 +69,7 @@
 
 - 全国电热毯抽检 562 批 194 批不合格（合格率 65.5%，彩阳/俞兆林/红豆上榜，媒体转述）（转载摘要，无官方原文链接，仅作线索）
 - [新乐市人民政府行政处罚决定书（石家庄佳暖“君子兰”TT150X180/TT180X200 非正常工作不合格，已召回）](http://www.xinle.gov.cn/columns/d7051742-114b-4344-9923-c2b31f9354e4/202609/03/88ddfe2f-ff77-45f6-8dcf-efce74c3ed73.html)
-- 央视财经调查（河北新乐非标电热毯 9.4 元出厂、照打 CCC、夹片与线材缩水）（转载摘要，无官方原文链接，仅作线索）
+- [央广网《3C认证是假的！质检报告也是假的！央视《财经调查》曝光》（河南信阳申泰商贸城批发市场无合格证、假冒 3C；便宜款无接线保护易漏电着火；2024-10-20）](https://news.cnr.cn/native/gd/20241020/t20241020_526946984.shtml)
 - 西灞市监处罚〔2026〕48 号（调温型电热毯输入功率/电源软线不合格）（转载摘要，无官方原文链接，仅作线索）
 
 
