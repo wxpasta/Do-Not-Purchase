@@ -130,6 +130,8 @@
 | [air-conditioner.md](Spec/03-living/air-conditioner.md) | 不能买 / 少买 | 空调：CHIGO 志格 KFR-35GW/ABP271 上海抽检不合格；菱机重工 KFRd-35GW/13、中杨智能 KFRd-35GW/DP-ZYA01（接地）山东不合格；虚标制冷量与APF |
 | [electric-water-heater.md](Spec/03-living/electric-water-heater.md) | 不能买 / 少买 | 电热水器：山东 鑫亿/摩鲸/康斯拓普 3批不合格（防触电、耐潮湿）；总局115批32批不合格、29批能效虚标、25批容量不足、2批CCC撤销；安全年限8年 |
 | [drying-rack.md](Spec/03-living/drying-rack.md) | 不能买 / 少买 | 电动晾衣架：总局网售不合格率46.2%（18批电源线不合格）；上海 盼盼/宝优妮/TUTTI/PHILIPS/卡贝 5批不合格；江苏25款17款不达标（苏泊尔/好太太/箭牌） |
+| [induction-cooker.md](Spec/03-living/induction-cooker.md) | 不能买 / 少买 | 电磁灶：国抽95批33批不合格（34.7%）、5批CCC撤销、1批假冒；广东 北导/新功/新帝/尚朋堂/双喜；中山成强 35W-10 全项不合格 |
+| [oven.md](Spec/03-living/oven.md) | 不能买 / 少买 | 电烤箱：陕西 67批24批不合格（35.8%），非正常工作/电源线/接地/结构/防触电等9类；白牌小烤箱优先排除 |
 
 ### 05 · 用（daily-use）
 
@@ -161,6 +163,8 @@
 | [hairdryer.md](Spec/05-daily-use/hairdryer.md) | 不能买 / 少买 | 吹风机/直发器：飞美丝 直发梳 S3s 标志和说明不合格、高霏百货 卷发器 CA-002 冒用厂名厂址；CPSC 召回缺浸水保护吹风机；可水洗≠IPX7 |
 | [shaver.md](Spec/05-daily-use/shaver.md) | 不能买 / 少买 | 剃须刀：麦克赛尔泉 IZF-V571C 标志说明、酷博 CB-S1 标志说明、屈臣氏 SERIES 4 结构不合格；宣称全身水洗拆机见水迹，IPX7 才真防水 |
 | [smartphone.md](Spec/05-daily-use/smartphone.md) | 不能买 / 少买 | 手机：深圳80批移动终端4批不合格；非原装无CCC电池=热失控；充电宝2024-08起无CCC禁售；卡贴机/扩容机一票否决 |
+| [laptop.md](Spec/05-daily-use/laptop.md) | 不能买 / 少买 | 笔记本/平板：上海25批平板全合格；爱尔轩“小轩Pro”用2016年乐视旧电芯、鼓包顶壳；续航18h实测5h属虚标 |
+| [foot-bath.md](Spec/05-daily-use/foot-bath.md) | 不能买 / 少买 | 足浴盆/按摩仪：江苏20批2批不合格（骚扰功率/端子骚扰）；苏宁宜品、尚格SG-ZDA、顺亿LC-663、南芯PX-P02、志高、创悦 防触电或结构不合格 |
 | [bottles.md](Spec/06-kids/bottles.md) | 不能买 / 少买 | 奶瓶奶嘴：小狮王乔治硅胶奶嘴 挥发性物质不合、澳比亚安抚奶嘴召回（奶嘴头脱落）、假冒贝亲奶嘴；奶嘴风险高于奶瓶 |
 | [baby-crib.md](Spec/06-kids/baby-crib.md) | 不能买 / 少买 | 婴儿床：北京消协点名 金多喜（铅超 10 倍）、禧漫屋/惠千贝（R2 锐角＋脚轮不锁）、HXG/1号起点（护栏不足）、哈妙（绳带） |
 | [kids-bath.md](Spec/06-kids/kids-bath.md) | 不能买 / 少买 | 儿童洗护：兔头妈妈洗发水菌落超 48 倍（批号 EC039B）、万宁 CMIT/MIT 比例不符、17 款检出香料致敏物；认小金盾 |
