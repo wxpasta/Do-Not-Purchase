@@ -65,6 +65,8 @@
 | 月子中心 | `Spec/07-services/postpartum-center.md` | ✅ v1.0（禧宝汇、爱家母婴） |
 | 医美 | `Spec/07-services/medical-aesthetic.md` | ✅ v1.0（婕熹卡、七和、臻丽荟、定边） |
 | 口腔/种植牙 | `Spec/07-services/dental.md` | ✅ v1.0（鑫洁、芽哩、兆博、美富） |
-| 私教/健身预付 | 待建 | ⬜ |
-| 研学营地 | 待建 | ⬜ |
-| 宠物医院 | 待建 | ⬜ |
+| 私教/健身预付 | `Spec/07-services/gym.md` | ✅ v1.0（女王普拉提、健时光、沁扬、也有一颗球、迈欧） |
+| 研学营地 | `Spec/07-services/study-tour.md` | ✅ v1.0（文旅部 14 起案例） |
+| 宠物医院 | `Spec/07-services/pet-hospital.md` | ✅ v1.0（康淇、大唐、乌托邦、齐聚、立德） |
+| 装修/全屋定制 | `Spec/07-services/renovation.md` | ✅ v1.0（极邦、积木家、欧派经销商、国美易装） |
+| 搬家/货运上门 | `Spec/07-services/moving.md` | ✅ v1.0（苏州强迫交易案、南京系列警情） |

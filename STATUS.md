@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **132** 页：✅ 完成 **126**｜🟡 部分点名 **6**｜📄 骨架 **0**，完成率 **95%**。
+> 自动生成：`python3 scripts/status.py`。共 **137** 页：✅ 完成 **131**｜🟡 部分点名 **6**｜📄 骨架 **0**，完成率 **96%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -13,10 +13,10 @@
 | 出行（`04-travel`） | 1 | 1 | 0 | 0 | 100% |
 | 日化 / 日用（`05-daily-use`） | 12 | 12 | 0 | 0 | 100% |
 | 儿童（`06-kids`） | 23 | 20 | 3 | 0 | 87% |
-| 服务 / 预付（`07-services`） | 14 | 12 | 2 | 0 | 86% |
+| 服务 / 预付（`07-services`） | 19 | 17 | 2 | 0 | 89% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 13 | 13 | 0 | 0 | 100% |
-| **合计** | **132** | **126** | **6** | **0** | **95%** |
+| **合计** | **137** | **131** | **6** | **0** | **96%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -194,15 +194,20 @@
 | [blue-planet.md](Spec/07-services/blue-planet.md) | ✅ | v1.0 | 2026-11-29 |
 | [capitaland.md](Spec/07-services/capitaland.md) | ✅ | v1.0 | 2026-11-27 |
 | [courses.md](Spec/07-services/courses.md) | ✅ | v1.0 | 2026-11-27 |
-| [dental.md](Spec/07-services/dental.md) | ✅ | v1.0 |  |
-| [home-repair.md](Spec/07-services/home-repair.md) | 🟡 | v0.7 |  |
+| [dental.md](Spec/07-services/dental.md) | ✅ | v1.0 | 2026-11-30 |
+| [gym.md](Spec/07-services/gym.md) | ✅ | v1.0 |  |
+| [home-repair.md](Spec/07-services/home-repair.md) | 🟡 | v0.7 | 2026-11-30 |
 | [mall-prepaid.md](Spec/07-services/mall-prepaid.md) | ✅ | v1.0 | 2026-11-27 |
-| [marriage-agency.md](Spec/07-services/marriage-agency.md) | 🟡 | v0.7 |  |
-| [medical-aesthetic.md](Spec/07-services/medical-aesthetic.md) | ✅ | v1.0 |  |
+| [marriage-agency.md](Spec/07-services/marriage-agency.md) | 🟡 | v0.7 | 2026-11-30 |
+| [medical-aesthetic.md](Spec/07-services/medical-aesthetic.md) | ✅ | v1.0 | 2026-11-30 |
 | [membership.md](Spec/07-services/membership.md) | ✅ | v1.0 | 2026-11-28 |
-| [postpartum-center.md](Spec/07-services/postpartum-center.md) | ✅ | v1.0 |  |
+| [moving.md](Spec/07-services/moving.md) | ✅ | v1.0 |  |
+| [pet-hospital.md](Spec/07-services/pet-hospital.md) | ✅ | v1.0 |  |
+| [postpartum-center.md](Spec/07-services/postpartum-center.md) | ✅ | v1.0 | 2026-11-30 |
 | [prepaid-scams.md](Spec/07-services/prepaid-scams.md) | ✅ | v1.0 | 2026-11-13 |
+| [renovation.md](Spec/07-services/renovation.md) | ✅ | v1.0 |  |
 | [runaway-brands.md](Spec/07-services/runaway-brands.md) | ✅ | v1.0 | 2026-11-27 |
+| [study-tour.md](Spec/07-services/study-tour.md) | ✅ | v1.0 |  |
 | [wanda.md](Spec/07-services/wanda.md) | ✅ | v1.0 | 2026-11-27 |
 | [wanxianghui.md](Spec/07-services/wanxianghui.md) | ✅ | v1.0 | 2026-11-27 |
 
