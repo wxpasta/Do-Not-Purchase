@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **246** 页：✅ 完成 **218**｜🟡 部分点名 **28**｜📄 骨架 **0**，完成率 **89%**。
+> 自动生成：`python3 scripts/status.py`。共 **247** 页：✅ 完成 **219**｜🟡 部分点名 **28**｜📄 骨架 **0**，完成率 **89%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -8,7 +8,7 @@
 | 分类 | 总页 | ✅ 完成 | 🟡 部分 | 📄 骨架 | 完成率 |
 | ---- | ---: | ---: | ---: | ---: | ---: |
 | 食品 / 入口（`01-food`） | 38 | 37 | 1 | 0 | 97% |
-| 服装（`02-clothing`） | 11 | 10 | 1 | 0 | 91% |
+| 服装（`02-clothing`） | 12 | 11 | 1 | 0 | 92% |
 | 居家 / 家电 / 出行硬件（`03-living`） | 81 | 70 | 11 | 0 | 86% |
 | 出行（`04-travel`） | 1 | 1 | 0 | 0 | 100% |
 | 日化 / 日用（`05-daily-use`） | 44 | 38 | 6 | 0 | 86% |
@@ -16,7 +16,7 @@
 | 服务 / 预付（`07-services`） | 19 | 17 | 2 | 0 | 89% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 15 | 15 | 0 | 0 | 100% |
-| **合计** | **246** | **218** | **28** | **0** | **89%** |
+| **合计** | **247** | **219** | **28** | **0** | **89%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -104,6 +104,7 @@
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
 | [bosideng.md](Spec/02-clothing/bosideng.md) | ✅ | v1.0 | 2026-11-26 |
+| [elderly-wear.md](Spec/02-clothing/elderly-wear.md) | ✅ | v1.0 |  |
 | [fashion-quality.md](Spec/02-clothing/fashion-quality.md) | ✅ | v1.0 | 2026-11-28 |
 | [hm.md](Spec/02-clothing/hm.md) | ✅ | v1.0 | 2026-11-26 |
 | [lining.md](Spec/02-clothing/lining.md) | ✅ | v1.0 | 2026-11-26 |
@@ -152,7 +153,7 @@
 | [gas-appliance.md](Spec/03-living/gas-appliance.md) | ✅ | v1.0 | 2026-11-30 |
 | [gas-stove.md](Spec/03-living/gas-stove.md) | ✅ | v1.0 | 2026-11-30 |
 | [gas-water-heater.md](Spec/03-living/gas-water-heater.md) | ✅ | v1.0 | 2026-11-30 |
-| [hand-dryer.md](Spec/03-living/hand-dryer.md) | 🟡 | v1.0 |  |
+| [hand-dryer.md](Spec/03-living/hand-dryer.md) | 🟡 | v1.0 | 2026-11-30 |
 | [hand-warmer.md](Spec/03-living/hand-warmer.md) | ✅ | v1.0 | 2026-11-30 |
 | [heater.md](Spec/03-living/heater.md) | ✅ | v1.1 | 2026-11-30 |
 | [heating-pad.md](Spec/03-living/heating-pad.md) | 🟡 | v0.7 | 2026-11-30 |
