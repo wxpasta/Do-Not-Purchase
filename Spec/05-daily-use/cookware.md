@@ -48,6 +48,6 @@
 
 - 新浪财经/新京报《以为买的是“陶瓷锅”，半年不到就掉皮？20 款陶瓷不粘锅全为金属基底＋涂层》（三禾、炊达人、乐扣乐扣）：https://finance.sina.com.cn/wm/2026-06-22/doc-iniefzfx7190095.shtml
 - 新浪财经/新京报《你买的“钛锅”究竟有多少钛？多款“真钛、有钛”锅具材质成谜》（苏泊尔 钛铁合金、中科德马克 含钛不锈钢、素味 铝合金、卡罗特 PTFE＋钛）：https://finance.sina.com.cn/jjxw/2026-06-22/doc-iniefzfw0392805.shtml
-- 澳门消委会《穗澳两地消委会不黏锅比较试验报告》（36 款，MAXCOOK 大面积生锈起泡；GB 4806.10 重金属 ≤1 mg/kg）：https://consumer.dsedt.gov.mo/News/Data/PDF/CH/2020/2/02202057142424_%E7%A9%97%E7%BE%B3%E5%85%A5%E5%9C%B6%E5%AD%96%E6%9C%83%E4%B8%80%E5%8D%97%E5%9C%8B%E7%AC%AC%E5%8D%81%E5%9B%9E%E6%AF%94%E8%BC%9B%E8%A9%A6%E9%A9%97%E5%A0%B1%E5%91%83.pdf
+- 澳门消费者委员会官网《穗澳两地消委会不黏锅（易洁镬）比较试验报告》（36 款，MAXCOOK 大面积生锈起泡；GB 4806.10 重金属 ≤1 mg/kg）：https://consumer.dsedt.gov.mo/
 - 食品伙伴网《欧盟 RASFF 通报中国输欧食品接触材料情况汇总（2026 年 7 月）》（铸铁锅钴迁移、炒锅内涂层脱落）：http://news.foodmate.net/2026/08/wap_750730.html
 - 央视新闻 2026-11-28 实验（转载）《304 检测液测不出铅镉，打磨会把合格锅滴红》（201 冒充 304、钝化层破坏）：https://www.iesdouyin.com/share/video/7713581740275554746
