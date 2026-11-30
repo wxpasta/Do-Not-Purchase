@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **238** 页：✅ 完成 **210**｜🟡 部分点名 **28**｜📄 骨架 **0**，完成率 **88%**。
+> 自动生成：`python3 scripts/status.py`。共 **239** 页：✅ 完成 **211**｜🟡 部分点名 **28**｜📄 骨架 **0**，完成率 **88%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -9,14 +9,14 @@
 | ---- | ---: | ---: | ---: | ---: | ---: |
 | 食品 / 入口（`01-food`） | 37 | 36 | 1 | 0 | 97% |
 | 服装（`02-clothing`） | 10 | 9 | 1 | 0 | 90% |
-| 居家 / 家电 / 出行硬件（`03-living`） | 75 | 64 | 11 | 0 | 85% |
+| 居家 / 家电 / 出行硬件（`03-living`） | 76 | 65 | 11 | 0 | 86% |
 | 出行（`04-travel`） | 1 | 1 | 0 | 0 | 100% |
 | 日化 / 日用（`05-daily-use`） | 44 | 38 | 6 | 0 | 86% |
 | 儿童（`06-kids`） | 33 | 26 | 7 | 0 | 79% |
 | 服务 / 预付（`07-services`） | 19 | 17 | 2 | 0 | 89% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 15 | 15 | 0 | 0 | 100% |
-| **合计** | **238** | **210** | **28** | **0** | **88%** |
+| **合计** | **239** | **211** | **28** | **0** | **88%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -140,6 +140,7 @@
 | [electric-water-heater.md](Spec/03-living/electric-water-heater.md) | ✅ | v1.0 | 2026-11-30 |
 | [electrical.md](Spec/03-living/electrical.md) | ✅ | v1.0 | 2026-11-30 |
 | [ev-bankrupt-brands.md](Spec/03-living/ev-bankrupt-brands.md) | ✅ | v1.0 | 2026-11-27 |
+| [faucet-shower.md](Spec/03-living/faucet-shower.md) | ✅ | v1.0 |  |
 | [floor-scrubber.md](Spec/03-living/floor-scrubber.md) | ✅ | v1.0 | 2026-11-30 |
 | [fuanna.md](Spec/03-living/fuanna.md) | ✅ | v1.0 | 2026-11-26 |
 | [furniture.md](Spec/03-living/furniture.md) | 🟡 | v0.7 | 2026-11-30 |
@@ -184,7 +185,7 @@
 | [swim-ring.md](Spec/03-living/swim-ring.md) | ✅ | v1.0 | 2026-11-30 |
 | [taihuxue.md](Spec/03-living/taihuxue.md) | ✅ | v1.0 | 2026-11-26 |
 | [tile.md](Spec/03-living/tile.md) | ✅ | v1.0 | 2026-11-30 |
-| [toilet.md](Spec/03-living/toilet.md) | ✅ | v1.0 |  |
+| [toilet.md](Spec/03-living/toilet.md) | ✅ | v1.0 | 2026-11-30 |
 | [ventilation-fan.md](Spec/03-living/ventilation-fan.md) | ✅ | v1.0 | 2026-11-30 |
 | [washing-machine.md](Spec/03-living/washing-machine.md) | ✅ | v1.0 | 2026-11-30 |
 | [water-dispenser.md](Spec/03-living/water-dispenser.md) | ✅ | v1.0 | 2026-11-30 |

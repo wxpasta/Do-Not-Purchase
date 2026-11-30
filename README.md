@@ -151,6 +151,7 @@
 | [hand-warmer.md](Spec/03-living/hand-warmer.md) | 不能买 / 少买 | 电热暖手器：上海30批6批不合格（20%），SH-07/CW-011 冒用厂名＋结构、南思暖YX-008 结构、季想JF308 标志；电极式国标禁售 |
 | [e-bike-charger.md](Spec/03-living/e-bike-charger.md) | 不能买 / 少买 | 电动车充电器：总局62批13批不合格（21%，编码13/超温5/过充3/延时2）；九号DZL483004 超温保护不合格召回2500件；15家企业被约谈 |
 | [toilet.md](Spec/03-living/toilet.md) | ✅ 完成 | 卫生陶瓷 19 款点名（东姿/欧贝森/开平东鹏/罗马/嘉利洁）；智能坐便器 11 款安全项不合格；潮州无 CCC 立案 6 宗、85 家网店下架 |
+| [faucet-shower.md](Spec/03-living/faucet-shower.md) | ✅ 完成 | 广东 44 款水嘴、21 款花洒不合格；域港堡水龙头水效复查仍不合格被公告；出奇卫浴 511-B3 四项不合格 |
 
 ### 05 · 用（daily-use）
 
