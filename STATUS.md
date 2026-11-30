@@ -249,7 +249,7 @@
 | [huawei.md](Spec/05-daily-use/huawei.md) | ✅ | v1.0 | 2026-11-30 |
 | [kao.md](Spec/05-daily-use/kao.md) | ✅ | v1.0 | 2026-11-30 |
 | [kids-toothpaste.md](Spec/05-daily-use/kids-toothpaste.md) | ✅ | v1.0 | 2026-11-30 |
-| [laptop.md](Spec/05-daily-use/laptop.md) | ✅ | v0.8 | 2026-11-30 |
+| [laptop.md](Spec/05-daily-use/laptop.md) | ✅ | v0.9 | 2026-11-30 |
 | [laundry-powder.md](Spec/05-daily-use/laundry-powder.md) | ✅ | v1.1 | 2026-11-30 |
 | [lion.md](Spec/05-daily-use/lion.md) | ✅ | v1.0 | 2026-11-30 |
 | [luggage.md](Spec/05-daily-use/luggage.md) | ✅ | v1.1 | 2026-11-30 |
