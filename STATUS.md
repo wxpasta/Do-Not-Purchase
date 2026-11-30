@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **253** 页：✅ 完成 **224**｜🟡 部分点名 **29**｜📄 骨架 **0**，完成率 **89%**。
+> 自动生成：`python3 scripts/status.py`。共 **253** 页：✅ 完成 **225**｜🟡 部分点名 **28**｜📄 骨架 **0**，完成率 **89%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -12,11 +12,11 @@
 | 居家 / 家电 / 出行硬件（`03-living`） | 84 | 72 | 12 | 0 | 86% |
 | 出行（`04-travel`） | 3 | 3 | 0 | 0 | 100% |
 | 日化 / 日用（`05-daily-use`） | 45 | 38 | 7 | 0 | 84% |
-| 儿童（`06-kids`） | 33 | 26 | 7 | 0 | 79% |
+| 儿童（`06-kids`） | 33 | 27 | 6 | 0 | 82% |
 | 服务 / 预付（`07-services`） | 19 | 18 | 1 | 0 | 95% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 15 | 15 | 0 | 0 | 100% |
-| **合计** | **253** | **224** | **29** | **0** | **89%** |
+| **合计** | **253** | **225** | **28** | **0** | **89%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -134,7 +134,7 @@
 | [canhuaniangniang.md](Spec/03-living/canhuaniangniang.md) | ✅ | v1.0 | 2026-11-26 |
 | [ciyun.md](Spec/03-living/ciyun.md) | ✅ | v1.0 | 2026-11-26 |
 | [clothes-dryer.md](Spec/03-living/clothes-dryer.md) | ✅ | v1.0 | 2026-11-30 |
-| [coffee-juicer.md](Spec/03-living/coffee-juicer.md) | ✅ | v1.0 |  |
+| [coffee-juicer.md](Spec/03-living/coffee-juicer.md) | ✅ | v1.0 | 2026-11-30 |
 | [curtain-rug.md](Spec/03-living/curtain-rug.md) | 🟡 | v0.7 | 2026-11-30 |
 | [dehumidifier.md](Spec/03-living/dehumidifier.md) | 🟡 | v0.7 | 2026-11-30 |
 | [dishwasher.md](Spec/03-living/dishwasher.md) | ✅ | v1.1 | 2026-11-30 |
@@ -297,7 +297,7 @@
 | [toddler-shoes.md](Spec/06-kids/toddler-shoes.md) | ✅ | v1.0 | 2026-11-30 |
 | [toxic-textbooks.md](Spec/06-kids/toxic-textbooks.md) | ✅ | v1.0 | 2026-11-28 |
 | [toys.md](Spec/06-kids/toys.md) | ✅ | v1.0 | 2026-11-30 |
-| [walker.md](Spec/06-kids/walker.md) | 🟡 | v0.7 | 2026-11-30 |
+| [walker.md](Spec/06-kids/walker.md) | ✅ | v1.0 | 2026-11-30 |
 | [watch.md](Spec/06-kids/watch.md) | 🟡 | v0.7 | 2026-11-30 |
 | [wipes.md](Spec/06-kids/wipes.md) | ✅ | v1.0 | 2026-11-28 |
 
