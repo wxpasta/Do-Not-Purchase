@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **168** 页：✅ 完成 **155**｜🟡 部分点名 **13**｜📄 骨架 **0**，完成率 **92%**。
+> 自动生成：`python3 scripts/status.py`。共 **173** 页：✅ 完成 **158**｜🟡 部分点名 **15**｜📄 骨架 **0**，完成率 **91%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -9,14 +9,14 @@
 | ---- | ---: | ---: | ---: | ---: | ---: |
 | 食品 / 入口（`01-food`） | 31 | 30 | 1 | 0 | 97% |
 | 服装（`02-clothing`） | 8 | 8 | 0 | 0 | 100% |
-| 居家 / 家电 / 出行硬件（`03-living`） | 43 | 40 | 3 | 0 | 93% |
+| 居家 / 家电 / 出行硬件（`03-living`） | 44 | 40 | 4 | 0 | 91% |
 | 出行（`04-travel`） | 1 | 1 | 0 | 0 | 100% |
-| 日化 / 日用（`05-daily-use`） | 21 | 19 | 2 | 0 | 90% |
-| 儿童（`06-kids`） | 26 | 21 | 5 | 0 | 81% |
+| 日化 / 日用（`05-daily-use`） | 24 | 21 | 3 | 0 | 88% |
+| 儿童（`06-kids`） | 27 | 22 | 5 | 0 | 81% |
 | 服务 / 预付（`07-services`） | 19 | 17 | 2 | 0 | 89% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 15 | 15 | 0 | 0 | 100% |
-| **合计** | **168** | **155** | **13** | **0** | **92%** |
+| **合计** | **173** | **158** | **15** | **0** | **91%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -63,7 +63,7 @@
 | [additive-gap.md](Spec/01-food/additive-gap.md) | ✅ | v1.0 | 2026-11-21 |
 | [bakery.md](Spec/01-food/bakery.md) | ✅ | v1.0 | 2026-11-30 |
 | [beef.md](Spec/01-food/beef.md) | ✅ | v1.0 | 2026-11-28 |
-| [coffee.md](Spec/01-food/coffee.md) | 🟡 | v0.8 |  |
+| [coffee.md](Spec/01-food/coffee.md) | 🟡 | v0.8 | 2026-11-30 |
 | [condiment.md](Spec/01-food/condiment.md) | ✅ | v1.0 | 2026-11-30 |
 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.0 | 2026-11-30 |
 | [cured-meat.md](Spec/01-food/cured-meat.md) | ✅ | v1.0 | 2026-11-30 |
@@ -111,6 +111,7 @@
 | ---- | ---- | ---- | ---- |
 | [aima.md](Spec/03-living/aima.md) | ✅ | v1.0 | 2026-11-27 |
 | [air-fryer.md](Spec/03-living/air-fryer.md) | ✅ | v1.0 | 2026-11-30 |
+| [air-purifier.md](Spec/03-living/air-purifier.md) | 🟡 | v0.7 |  |
 | [bedding.md](Spec/03-living/bedding.md) | ✅ | v1.0 | 2026-11-30 |
 | [bicycle.md](Spec/03-living/bicycle.md) | ✅ | v1.0 | 2026-11-27 |
 | [board-paint.md](Spec/03-living/board-paint.md) | ✅ | v1.0 | 2026-11-30 |
@@ -129,7 +130,7 @@
 | [home-appliance.md](Spec/03-living/home-appliance.md) | ✅ | v1.0 | 2026-11-30 |
 | [home-renovation.md](Spec/03-living/home-renovation.md) | ✅ | v1.0 | 2026-11-13 |
 | [humidifier.md](Spec/03-living/humidifier.md) | 🟡 | v1.2 | 2026-11-30 |
-| [lighting.md](Spec/03-living/lighting.md) | 🟡 | v0.8 |  |
+| [lighting.md](Spec/03-living/lighting.md) | 🟡 | v0.8 | 2026-11-30 |
 | [luolai.md](Spec/03-living/luolai.md) | ✅ | v1.0 | 2026-11-26 |
 | [major-appliance.md](Spec/03-living/major-appliance.md) | ✅ | v1.0 | 2026-11-30 |
 | [mattress.md](Spec/03-living/mattress.md) | ✅ | v1.0 | 2026-11-30 |
@@ -163,25 +164,28 @@
 
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
-| [ceramics.md](Spec/05-daily-use/ceramics.md) | 🟡 | v0.7 |  |
+| [ceramics.md](Spec/05-daily-use/ceramics.md) | 🟡 | v0.7 | 2026-11-30 |
 | [contact-lens.md](Spec/05-daily-use/contact-lens.md) | ✅ | v1.0 | 2026-11-30 |
-| [cookware.md](Spec/05-daily-use/cookware.md) | ✅ | v1.0 |  |
+| [cookware.md](Spec/05-daily-use/cookware.md) | ✅ | v1.0 | 2026-11-30 |
 | [cosmetics.md](Spec/05-daily-use/cosmetics.md) | ✅ | v1.0 | 2026-11-30 |
+| [cutting-board.md](Spec/05-daily-use/cutting-board.md) | ✅ | v1.0 |  |
 | [daily-chemical.md](Spec/05-daily-use/daily-chemical.md) | ✅ | v1.0 | 2026-11-28 |
 | [daily-items.md](Spec/05-daily-use/daily-items.md) | ✅ | v1.0 | 2026-11-13 |
 | [disposable-tableware.md](Spec/05-daily-use/disposable-tableware.md) | 🟡 | v0.8 | 2026-11-30 |
+| [food-wrap.md](Spec/05-daily-use/food-wrap.md) | 🟡 | v0.7 |  |
 | [glasses.md](Spec/05-daily-use/glasses.md) | ✅ | v1.0 | 2026-11-30 |
 | [gold.md](Spec/05-daily-use/gold.md) | ✅ | v1.0 | 2026-11-29 |
 | [hand-wash.md](Spec/05-daily-use/hand-wash.md) | ✅ | v1.0 | 2026-11-30 |
 | [kao.md](Spec/05-daily-use/kao.md) | ✅ | v1.0 | 2026-11-28 |
 | [kids-toothpaste.md](Spec/05-daily-use/kids-toothpaste.md) | ✅ | v1.0 | 2026-11-30 |
 | [lion.md](Spec/05-daily-use/lion.md) | ✅ | v1.0 | 2026-11-28 |
-| [luggage.md](Spec/05-daily-use/luggage.md) | ✅ | v1.0 |  |
+| [luggage.md](Spec/05-daily-use/luggage.md) | ✅ | v1.0 | 2026-11-30 |
 | [mask.md](Spec/05-daily-use/mask.md) | ✅ | v1.0 | 2026-11-30 |
 | [oem-licensed.md](Spec/05-daily-use/oem-licensed.md) | ✅ | v1.0 | 2026-11-13 |
 | [phone-accessory.md](Spec/05-daily-use/phone-accessory.md) | ✅ | v1.0 | 2026-11-30 |
 | [power-bank.md](Spec/05-daily-use/power-bank.md) | ✅ | v1.0 | 2026-11-30 |
 | [sunscreen.md](Spec/05-daily-use/sunscreen.md) | ✅ | v1.0 | 2026-11-30 |
+| [swim-gear.md](Spec/05-daily-use/swim-gear.md) | ✅ | v1.0 |  |
 | [toothbrush.md](Spec/05-daily-use/toothbrush.md) | ✅ | v1.0 | 2026-11-30 |
 | [women.md](Spec/05-daily-use/women.md) | ✅ | v1.0 | 2026-11-28 |
 
@@ -196,6 +200,7 @@
 | [kids-bath.md](Spec/06-kids/kids-bath.md) | ✅ | v1.0 | 2026-11-30 |
 | [kids-clothing.md](Spec/06-kids/kids-clothing.md) | ✅ | v1.0 | 2026-11-28 |
 | [kids-down-jacket.md](Spec/06-kids/kids-down-jacket.md) | ✅ | v1.0 | 2026-11-26 |
+| [kids-furniture.md](Spec/06-kids/kids-furniture.md) | ✅ | v1.0 |  |
 | [kids-life.md](Spec/06-kids/kids-life.md) | ✅ | v1.0 | 2026-11-26 |
 | [kids-products.md](Spec/06-kids/kids-products.md) | ✅ | v1.0 | 2026-11-23 |
 | [kids-thermos.md](Spec/06-kids/kids-thermos.md) | ✅ | v1.0 | 2026-11-28 |
