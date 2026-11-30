@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **221** 页：✅ 完成 **193**｜🟡 部分点名 **28**｜📄 骨架 **0**，完成率 **87%**。
+> 自动生成：`python3 scripts/status.py`。共 **223** 页：✅ 完成 **195**｜🟡 部分点名 **28**｜📄 骨架 **0**，完成率 **87%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -9,14 +9,14 @@
 | ---- | ---: | ---: | ---: | ---: | ---: |
 | 食品 / 入口（`01-food`） | 35 | 34 | 1 | 0 | 97% |
 | 服装（`02-clothing`） | 10 | 9 | 1 | 0 | 90% |
-| 居家 / 家电 / 出行硬件（`03-living`） | 62 | 51 | 11 | 0 | 82% |
+| 居家 / 家电 / 出行硬件（`03-living`） | 64 | 53 | 11 | 0 | 83% |
 | 出行（`04-travel`） | 1 | 1 | 0 | 0 | 100% |
 | 日化 / 日用（`05-daily-use`） | 42 | 36 | 6 | 0 | 86% |
 | 儿童（`06-kids`） | 33 | 26 | 7 | 0 | 79% |
 | 服务 / 预付（`07-services`） | 19 | 17 | 2 | 0 | 89% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 15 | 15 | 0 | 0 | 100% |
-| **合计** | **221** | **193** | **28** | **0** | **87%** |
+| **合计** | **223** | **195** | **28** | **0** | **87%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -137,6 +137,7 @@
 | [electric-water-heater.md](Spec/03-living/electric-water-heater.md) | ✅ | v1.0 | 2026-11-30 |
 | [electrical.md](Spec/03-living/electrical.md) | ✅ | v1.0 | 2026-11-30 |
 | [ev-bankrupt-brands.md](Spec/03-living/ev-bankrupt-brands.md) | ✅ | v1.0 | 2026-11-27 |
+| [floor-scrubber.md](Spec/03-living/floor-scrubber.md) | ✅ | v1.0 |  |
 | [fuanna.md](Spec/03-living/fuanna.md) | ✅ | v1.0 | 2026-11-26 |
 | [furniture.md](Spec/03-living/furniture.md) | 🟡 | v0.7 | 2026-11-30 |
 | [gas-appliance.md](Spec/03-living/gas-appliance.md) | ✅ | v1.0 | 2026-11-30 |
@@ -170,6 +171,7 @@
 | [shuixing.md](Spec/03-living/shuixing.md) | ✅ | v1.0 | 2026-11-26 |
 | [silk-quilt.md](Spec/03-living/silk-quilt.md) | ✅ | v1.0 | 2026-11-26 |
 | [smart-lock.md](Spec/03-living/smart-lock.md) | ✅ | v1.0 | 2026-11-30 |
+| [sofa.md](Spec/03-living/sofa.md) | ✅ | v1.0 |  |
 | [swim-ring.md](Spec/03-living/swim-ring.md) | ✅ | v1.0 | 2026-11-30 |
 | [taihuxue.md](Spec/03-living/taihuxue.md) | ✅ | v1.0 | 2026-11-26 |
 | [tile.md](Spec/03-living/tile.md) | ✅ | v1.0 | 2026-11-30 |
@@ -188,7 +190,7 @@
 
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
-| [body-wash.md](Spec/05-daily-use/body-wash.md) | ✅ | v1.0 |  |
+| [body-wash.md](Spec/05-daily-use/body-wash.md) | ✅ | v1.0 | 2026-11-30 |
 | [ceramics.md](Spec/05-daily-use/ceramics.md) | 🟡 | v0.7 | 2026-11-30 |
 | [contact-lens.md](Spec/05-daily-use/contact-lens.md) | ✅ | v1.0 | 2026-11-30 |
 | [cookware.md](Spec/05-daily-use/cookware.md) | ✅ | v1.0 | 2026-11-30 |
@@ -200,7 +202,7 @@
 | [disposable-tableware.md](Spec/05-daily-use/disposable-tableware.md) | 🟡 | v0.8 | 2026-11-30 |
 | [disposable-underwear.md](Spec/05-daily-use/disposable-underwear.md) | ✅ | v1.0 | 2026-11-30 |
 | [earphones.md](Spec/05-daily-use/earphones.md) | ✅ | v1.0 | 2026-11-30 |
-| [face-cream.md](Spec/05-daily-use/face-cream.md) | ✅ | v1.0 |  |
+| [face-cream.md](Spec/05-daily-use/face-cream.md) | ✅ | v1.0 | 2026-11-30 |
 | [food-container.md](Spec/05-daily-use/food-container.md) | ✅ | v1.0 | 2026-11-30 |
 | [food-wrap.md](Spec/05-daily-use/food-wrap.md) | 🟡 | v0.7 | 2026-11-30 |
 | [foot-bath.md](Spec/05-daily-use/foot-bath.md) | ✅ | v1.0 | 2026-11-30 |
@@ -214,13 +216,13 @@
 | [laptop.md](Spec/05-daily-use/laptop.md) | 🟡 | v0.7 | 2026-11-30 |
 | [laundry-powder.md](Spec/05-daily-use/laundry-powder.md) | ✅ | v1.0 | 2026-11-30 |
 | [lion.md](Spec/05-daily-use/lion.md) | ✅ | v1.0 | 2026-11-28 |
-| [luggage.md](Spec/05-daily-use/luggage.md) | ✅ | v1.0 | 2026-11-30 |
+| [luggage.md](Spec/05-daily-use/luggage.md) | ✅ | v1.1 | 2026-11-30 |
 | [mask.md](Spec/05-daily-use/mask.md) | ✅ | v1.0 | 2026-11-30 |
 | [mosquito.md](Spec/05-daily-use/mosquito.md) | ✅ | v1.0 | 2026-11-30 |
 | [oem-licensed.md](Spec/05-daily-use/oem-licensed.md) | ✅ | v1.0 | 2026-11-13 |
 | [phone-accessory.md](Spec/05-daily-use/phone-accessory.md) | ✅ | v1.0 | 2026-11-30 |
 | [power-bank.md](Spec/05-daily-use/power-bank.md) | ✅ | v1.0 | 2026-11-30 |
-| [shampoo.md](Spec/05-daily-use/shampoo.md) | ✅ | v1.0 |  |
+| [shampoo.md](Spec/05-daily-use/shampoo.md) | ✅ | v1.0 | 2026-11-30 |
 | [shaver.md](Spec/05-daily-use/shaver.md) | ✅ | v1.0 | 2026-11-30 |
 | [slippers.md](Spec/05-daily-use/slippers.md) | ✅ | v1.0 | 2026-11-30 |
 | [smartphone.md](Spec/05-daily-use/smartphone.md) | 🟡 | v0.7 | 2026-11-30 |

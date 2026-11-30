@@ -136,6 +136,8 @@
 | [mite-cleaner.md](Spec/03-living/mite-cleaner.md) | 不能买 / 少买 | 除螨仪：江苏30批仅2批标志说明不合格；友望已下市机型无配件只能8折换新；紫外灯除螨属话术 |
 | [security-camera.md](Spec/03-living/security-camera.md) | 不能买 / 少买 | 家用摄像头：山东21批全合格、公安部行抽100%；Wyze WYZESCPWH 召回32万台（螺丝刺穿电池，6起起火），Shein 售 IP Camera K102 铅51%/DEHP20% |
 | [heating-pad.md](Spec/03-living/heating-pad.md) | 不能买 / 少买 | 电热垫：江苏49批13批不合格（26.5%），标志说明11批、电气间隙7批、耐潮湿与电气强度各3批；无防护等级却标“可水洗”即漏电 |
+| [floor-scrubber.md](Spec/03-living/floor-scrubber.md) | 不能买 / 少买 | 洗地机：广东2025 1款不合格（泄漏电流/电气强度/结构/电源软线）；上海2023 15批4批不合格26.7%，联想无线吸拖一体机、苏州菠萝X4A 结构不合格存触电风险 |
+| [sofa.md](Spec/03-living/sofa.md) | 不能买 / 少买 | 沙发：贵阳3批软体家具甲醛释放量不合格（贵州美家家居、修文孝全）；左右沙发逐光T6688-D 持续异味且报告不对批次 |
 
 ### 05 · 用（daily-use）
 
