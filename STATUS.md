@@ -1,13 +1,13 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **240** 页：✅ 完成 **212**｜🟡 部分点名 **28**｜📄 骨架 **0**，完成率 **88%**。
+> 自动生成：`python3 scripts/status.py`。共 **241** 页：✅ 完成 **213**｜🟡 部分点名 **28**｜📄 骨架 **0**，完成率 **88%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
 
 | 分类 | 总页 | ✅ 完成 | 🟡 部分 | 📄 骨架 | 完成率 |
 | ---- | ---: | ---: | ---: | ---: | ---: |
-| 食品 / 入口（`01-food`） | 37 | 36 | 1 | 0 | 97% |
+| 食品 / 入口（`01-food`） | 38 | 37 | 1 | 0 | 97% |
 | 服装（`02-clothing`） | 10 | 9 | 1 | 0 | 90% |
 | 居家 / 家电 / 出行硬件（`03-living`） | 77 | 66 | 11 | 0 | 86% |
 | 出行（`04-travel`） | 1 | 1 | 0 | 0 | 100% |
@@ -16,7 +16,7 @@
 | 服务 / 预付（`07-services`） | 19 | 17 | 2 | 0 | 89% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 15 | 15 | 0 | 0 | 100% |
-| **合计** | **240** | **212** | **28** | **0** | **88%** |
+| **合计** | **241** | **213** | **28** | **0** | **88%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -85,6 +85,7 @@
 | [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | ✅ | v1.0 | 2026-11-30 |
 | [nuts.md](Spec/01-food/nuts.md) | ✅ | v1.0 | 2026-11-30 |
 | [pet-food.md](Spec/01-food/pet-food.md) | ✅ | v1.1 | 2026-11-30 |
+| [pickled-veg.md](Spec/01-food/pickled-veg.md) | ✅ | v1.0 |  |
 | [pickles.md](Spec/01-food/pickles.md) | ✅ | v1.0 | 2026-11-30 |
 | [prepared-food.md](Spec/01-food/prepared-food.md) | ✅ | v1.0 | 2026-11-26 |
 | [qixian.md](Spec/01-food/qixian.md) | ✅ | v1.0 | 2026-11-26 |
@@ -132,7 +133,7 @@
 | [curtain-rug.md](Spec/03-living/curtain-rug.md) | 🟡 | v0.7 | 2026-11-30 |
 | [dehumidifier.md](Spec/03-living/dehumidifier.md) | 🟡 | v0.7 | 2026-11-30 |
 | [dishwasher.md](Spec/03-living/dishwasher.md) | ✅ | v1.0 | 2026-11-30 |
-| [drain.md](Spec/03-living/drain.md) | ✅ | v1.0 |  |
+| [drain.md](Spec/03-living/drain.md) | ✅ | v1.0 | 2026-11-30 |
 | [drying-rack.md](Spec/03-living/drying-rack.md) | ✅ | v1.0 | 2026-11-30 |
 | [e-bike-charger.md](Spec/03-living/e-bike-charger.md) | ✅ | v1.0 | 2026-11-30 |
 | [e-bike.md](Spec/03-living/e-bike.md) | ✅ | v1.0 | 2026-11-27 |
