@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **226** 页：✅ 完成 **198**｜🟡 部分点名 **28**｜📄 骨架 **0**，完成率 **88%**。
+> 自动生成：`python3 scripts/status.py`。共 **228** 页：✅ 完成 **200**｜🟡 部分点名 **28**｜📄 骨架 **0**，完成率 **88%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -9,14 +9,14 @@
 | ---- | ---: | ---: | ---: | ---: | ---: |
 | 食品 / 入口（`01-food`） | 35 | 34 | 1 | 0 | 97% |
 | 服装（`02-clothing`） | 10 | 9 | 1 | 0 | 90% |
-| 居家 / 家电 / 出行硬件（`03-living`） | 67 | 56 | 11 | 0 | 84% |
+| 居家 / 家电 / 出行硬件（`03-living`） | 69 | 58 | 11 | 0 | 84% |
 | 出行（`04-travel`） | 1 | 1 | 0 | 0 | 100% |
 | 日化 / 日用（`05-daily-use`） | 42 | 36 | 6 | 0 | 86% |
 | 儿童（`06-kids`） | 33 | 26 | 7 | 0 | 79% |
 | 服务 / 预付（`07-services`） | 19 | 17 | 2 | 0 | 89% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 15 | 15 | 0 | 0 | 100% |
-| **合计** | **226** | **198** | **28** | **0** | **88%** |
+| **合计** | **228** | **200** | **28** | **0** | **88%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -150,7 +150,7 @@
 | [home-renovation.md](Spec/03-living/home-renovation.md) | ✅ | v1.0 | 2026-11-13 |
 | [humidifier.md](Spec/03-living/humidifier.md) | 🟡 | v1.2 | 2026-11-30 |
 | [induction-cooker.md](Spec/03-living/induction-cooker.md) | ✅ | v1.0 | 2026-11-30 |
-| [kettle.md](Spec/03-living/kettle.md) | ✅ | v1.0 |  |
+| [kettle.md](Spec/03-living/kettle.md) | ✅ | v1.0 | 2026-11-30 |
 | [lighting.md](Spec/03-living/lighting.md) | 🟡 | v0.8 | 2026-11-30 |
 | [luolai.md](Spec/03-living/luolai.md) | ✅ | v1.0 | 2026-11-26 |
 | [major-appliance.md](Spec/03-living/major-appliance.md) | ✅ | v1.0 | 2026-11-30 |
@@ -161,9 +161,10 @@
 | [ninebot.md](Spec/03-living/ninebot.md) | ✅ | v1.0 | 2026-11-27 |
 | [niu.md](Spec/03-living/niu.md) | ✅ | v1.0 | 2026-11-27 |
 | [oven.md](Spec/03-living/oven.md) | ✅ | v1.0 | 2026-11-30 |
-| [pressure-cooker.md](Spec/03-living/pressure-cooker.md) | ✅ | v1.0 |  |
+| [pressure-cooker.md](Spec/03-living/pressure-cooker.md) | ✅ | v1.0 | 2026-11-30 |
 | [qianhuang.md](Spec/03-living/qianhuang.md) | ✅ | v1.0 | 2026-11-26 |
-| [range-hood.md](Spec/03-living/range-hood.md) | ✅ | v1.0 |  |
+| [range-hood.md](Spec/03-living/range-hood.md) | ✅ | v1.0 | 2026-11-30 |
+| [refrigerator.md](Spec/03-living/refrigerator.md) | ✅ | v1.0 |  |
 | [rice-cooker.md](Spec/03-living/rice-cooker.md) | ✅ | v1.1 | 2026-11-30 |
 | [robot-vacuum.md](Spec/03-living/robot-vacuum.md) | 🟡 | v0.8 | 2026-11-30 |
 | [ruibai.md](Spec/03-living/ruibai.md) | ✅ | v1.0 | 2026-11-26 |
@@ -178,6 +179,7 @@
 | [swim-ring.md](Spec/03-living/swim-ring.md) | ✅ | v1.0 | 2026-11-30 |
 | [taihuxue.md](Spec/03-living/taihuxue.md) | ✅ | v1.0 | 2026-11-26 |
 | [tile.md](Spec/03-living/tile.md) | ✅ | v1.0 | 2026-11-30 |
+| [washing-machine.md](Spec/03-living/washing-machine.md) | ✅ | v1.0 |  |
 | [water-purifier.md](Spec/03-living/water-purifier.md) | ✅ | v1.1 | 2026-11-30 |
 | [xinyuan.md](Spec/03-living/xinyuan.md) | ✅ | v1.0 | 2026-11-26 |
 | [yadea.md](Spec/03-living/yadea.md) | ✅ | v1.0 | 2026-11-27 |
