@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **253** 页：✅ 完成 **233**｜🟡 部分点名 **20**｜📄 骨架 **0**，完成率 **92%**。
+> 自动生成：`python3 scripts/status.py`。共 **253** 页：✅ 完成 **234**｜🟡 部分点名 **19**｜📄 骨架 **0**，完成率 **92%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -12,11 +12,11 @@
 | 居家 / 家电 / 出行硬件（`03-living`） | 84 | 75 | 9 | 0 | 89% |
 | 出行（`04-travel`） | 3 | 3 | 0 | 0 | 100% |
 | 日化 / 日用（`05-daily-use`） | 45 | 40 | 5 | 0 | 89% |
-| 儿童（`06-kids`） | 33 | 29 | 4 | 0 | 88% |
+| 儿童（`06-kids`） | 33 | 30 | 3 | 0 | 91% |
 | 服务 / 预付（`07-services`） | 19 | 18 | 1 | 0 | 95% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 15 | 15 | 0 | 0 | 100% |
-| **合计** | **253** | **233** | **20** | **0** | **92%** |
+| **合计** | **253** | **234** | **19** | **0** | **92%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -285,7 +285,7 @@
 | [kids-thermos.md](Spec/06-kids/kids-thermos.md) | ✅ | v1.0 | 2026-11-28 |
 | [play-mat.md](Spec/06-kids/play-mat.md) | ✅ | v1.0 | 2026-11-30 |
 | [primary-school.md](Spec/06-kids/primary-school.md) | ✅ | v1.0 | 2026-11-26 |
-| [rain-gear.md](Spec/06-kids/rain-gear.md) | 🟡 | v0.5 | 2026-11-30 |
+| [rain-gear.md](Spec/06-kids/rain-gear.md) | ✅ | v1.0 | 2026-11-30 |
 | [safety-gate.md](Spec/06-kids/safety-gate.md) | ✅ | v1.0 | 2026-11-30 |
 | [safety-seat.md](Spec/06-kids/safety-seat.md) | ✅ | v1.0 | 2026-11-30 |
 | [school-supplies.md](Spec/06-kids/school-supplies.md) | ✅ | v1.1 | 2026-11-30 |
