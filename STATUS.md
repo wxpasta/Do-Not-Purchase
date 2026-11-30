@@ -111,7 +111,7 @@
 | [rainwear.md](Spec/02-clothing/rainwear.md) | 🟡 | v0.7 | 2026-11-30 |
 | [school-uniform.md](Spec/02-clothing/school-uniform.md) | ✅ | v1.0 | 2026-11-26 |
 | [sevenwolves.md](Spec/02-clothing/sevenwolves.md) | ✅ | v1.0 | 2026-11-27 |
-| [socks.md](Spec/02-clothing/socks.md) | ✅ | v1.0 |  |
+| [socks.md](Spec/02-clothing/socks.md) | ✅ | v1.0 | 2026-11-30 |
 | [underwear.md](Spec/02-clothing/underwear.md) | ✅ | v1.0 | 2026-11-30 |
 | [uniqlo.md](Spec/02-clothing/uniqlo.md) | ✅ | v1.0 | 2026-11-26 |
 
@@ -124,7 +124,7 @@
 | [air-freshener.md](Spec/03-living/air-freshener.md) | ✅ | v1.0 | 2026-11-30 |
 | [air-fryer.md](Spec/03-living/air-fryer.md) | ✅ | v1.1 | 2026-11-30 |
 | [air-purifier.md](Spec/03-living/air-purifier.md) | 🟡 | v0.7 | 2026-11-30 |
-| [bedding.md](Spec/03-living/bedding.md) | ✅ | v1.0 | 2026-11-30 |
+| [bedding.md](Spec/03-living/bedding.md) | ✅ | v1.1 | 2026-11-30 |
 | [bicycle.md](Spec/03-living/bicycle.md) | ✅ | v1.0 | 2026-11-27 |
 | [blender.md](Spec/03-living/blender.md) | 🟡 | v0.8 | 2026-11-30 |
 | [board-paint.md](Spec/03-living/board-paint.md) | ✅ | v1.0 | 2026-11-30 |
