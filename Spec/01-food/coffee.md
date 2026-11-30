@@ -1,6 +1,6 @@
 # 咖啡 / 咖啡豆 / 挂耳：哪些不能买
 
-> 版本：v0.8｜状态：🟡 部分点名｜更新：2026-11-30
+> 版本：v1.0｜状态：✅ 完成｜更新：2026-11-30
 
 > 结论：**咖啡的红线是赭曲霉毒素 A（国标 ≤5 μg/kg），其次是假冒和“发霉豆翻新”。** 2026-10-23 爱尔兰召回 **Bialetti Perfetto Moka 焦糖味研磨咖啡**（250g，批次 LC5 BD149T）赭曲霉毒素 A 超标，11-23 又追加批次 BD160B。
 
@@ -47,3 +47,25 @@
 - 北京西城警方 2025-03-15 通报（转载）《假冒某品牌咖啡，旱厕旁存豆、糖浆长毛》（天天 315）：https://www.iesdouyin.com/share/video/7481604494590053666
 - 咖啡行业检测科普（转载）《赭曲霉毒素 A ≤5 μg/kg 是咖啡豆红线》（GB 2761、生豆仓储为污染源）：https://www.iesdouyin.com/share/video/7654520203958671269
 - 自媒体 2025 年咖啡豆成分抽检（转载，仅作线索，不作点名）：https://www.iesdouyin.com/share/video/7585122903864560937
+
+## 五、2026 具名召回补全（v1.0 新增，全部为境外官方通报）
+
+| 品牌 / 主体 | 产品 / 批次 | 事实（通报、数值、日期） | 结论 |
+| ---- | ---- | ---- | ---- |
+| **Bialetti**（意大利） | **Perfetto Moka 焦糖味研磨咖啡 250g**，批次 **LC5 BD149T**（EAN 8006363076203，保质期 2027-05-29） | 英国 TK Maxx / Homesense 召回（2026-10-29 报道）：赭曲霉毒素 A 超限；该批于 2025-07～11 在门店销售 | 不能买（该批） |
+| **Bialetti** | **Perfetto Moka 榛果味 250g**、**Universal Grind 榛果味 250g**，批次 **BD160B**（保质期 2027-05-29） | 爱尔兰 FSAI 警报 **2026.68（Update 1）**，2026-11-23：追加批次召回，赭曲霉毒素 A 高于法定上限 | 不能买（该批） |
+| **Bialetti** | **Perfetto Moka Caramello 焦糖味 250g** | 法国 Rappel Conso **2026-10-15**：赭曲霉毒素 A 超法规限值；欧盟 RASFF **2026.8868** 通报检出 **6.5 µg/kg**（欧盟烘焙咖啡上限 **3.0 µg/kg**），**销至中国等 29 国** | 不能买（该批） |
+| **Carrefour Sensation**（家乐福自有品牌） | **埃塞俄比亚咖啡豆 1 kg** | 法国 Rappel Conso **2026-07-28**：赭曲霉毒素 A 超法规阈值，撤市并召回 | 不能买（该批） |
+| **Monoprix Gourmet**（法国 Monoprix） | **埃塞俄比亚研磨咖啡 250g** | 法国 Rappel Conso **2026-04-30**（档案 2026-04-0324）：检出赭曲霉毒素 A，要求停饮、退回门店、销毁 | 不能买（该批） |
+
+**四条口径（v1.0 补）**：
+
+1. **中国标准比欧盟宽**：GB 2761 对烘焙咖啡的赭曲霉毒素 A 限量是 **5 µg/kg**，欧盟是 **3 µg/kg**——所以“按国标合格”的豆子，在欧盟仍可能被召回；海淘同批风险最高。
+2. **“同一品牌多个风味同时出事”说明是原料/仓储问题**：Bialetti 焦糖、榛果、Caramello 三线全召，指向**生豆仓储或拼配批次**，不是单一口味配方问题。
+3. **自有品牌同样不豁免**：家乐福、Monoprix 的自有品牌咖啡都被召回——商超自有品牌靠代工，检测链条更长。
+4. **“销至中国”是硬信息**：RASFF 2026.8868 明确列了中国，跨境平台与代购渠道可能仍有同批库存；**按 EAN/批次号核对，不按“闻起来正常”判断**。
+
+- 爱尔兰 FSAI《Update to recall of a batch of Bialetti Perfetto Moka coffee》（2026.68 Update 1，2026-11-23）：https://www.fsai.ie/news-and-alerts/food-alerts/update-to-recall-of-a-batch-of-bialetti-perfetto-m
+- 法国 Rappel Conso 咖啡类召回清单（Bialetti Caramello 2026-10-15、Carrefour Sensation 2026-07-28、Monoprix Gourmet 2026-04-30）：https://rappel.conso.gouv.fr/categorie/40
+- 食品伙伴网《风险警示：进口焦糖风味咖啡粉检出霉菌毒素超标》（RASFF 2026.8868，6.5 µg/kg vs 3.0 µg/kg，销至中国，2026-11-17）：http://news.foodmate.net/2026/11/wap_757321.html
+- NationalWorld《TK Maxx recalls Bialetti coffee over mould toxin》（批次 LC5 BD149T，2026-10-29）：https://www.nationalworld.com/business/consumer/tk-maxx-coffee-recall-bialetti-ochratoxin-a-9318013
