@@ -240,7 +240,7 @@
 | [kao.md](Spec/05-daily-use/kao.md) | ✅ | v1.0 | 2026-11-28 |
 | [kids-toothpaste.md](Spec/05-daily-use/kids-toothpaste.md) | ✅ | v1.0 | 2026-11-30 |
 | [laptop.md](Spec/05-daily-use/laptop.md) | 🟡 | v0.7 | 2026-11-30 |
-| [laundry-powder.md](Spec/05-daily-use/laundry-powder.md) | ✅ | v1.0 | 2026-11-30 |
+| [laundry-powder.md](Spec/05-daily-use/laundry-powder.md) | ✅ | v1.1 | 2026-11-30 |
 | [lion.md](Spec/05-daily-use/lion.md) | ✅ | v1.0 | 2026-11-28 |
 | [luggage.md](Spec/05-daily-use/luggage.md) | ✅ | v1.1 | 2026-11-30 |
 | [mask.md](Spec/05-daily-use/mask.md) | ✅ | v1.0 | 2026-11-30 |
@@ -338,7 +338,7 @@
 | ---- | ---- | ---- | ---- |
 | [315-exposed.md](Spec/09-reference/315-exposed.md) | ✅ | v1.0 | 2026-11-13 |
 | [acquired-foreign-brands.md](Spec/09-reference/acquired-foreign-brands.md) | ✅ | v1.0 | 2026-11-13 |
-| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v2.6 | 2026-11-30 |
+| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v2.7 | 2026-11-30 |
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.0 | 2026-11-26 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-11-28 |
 | [e-platforms.md](Spec/09-reference/e-platforms.md) | ✅ | v1.0 | 2026-11-30 |
