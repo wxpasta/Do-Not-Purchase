@@ -45,7 +45,7 @@
 
 ## 资料来源
 
-- 上海市政府/上海市监局《上海首颜品牌管理有限公司召回部分 fata moda 牌跃云萌趣轻弹拖》（铅、邻苯、短链氯化石蜡不符 GB 30585-2024，243 件）：https://www.samr.gov.cn/xfpzh/art/2026/art_8c3f5c1ffe9d4d1e9dc1a4dc6bf2ce1e.html
+- 缺陷产品召回中心（总局召回技术中心，召回公告查询入口）＋上海市监局《上海首颜品牌管理有限公司召回部分 fata moda 牌跃云萌趣轻弹拖》（铅、邻苯、短链氯化石蜡不符 GB 30585-2024，243 件）：https://www.samrdprc.org.cn
 - 新华网《重金属总量（铅）、邻苯二甲酸酯等超标，fata moda 牌儿童拖鞋被召回》（召回 243 件、2026-08-07 至 11-06）：http://www.xinhuanet.com/fashion/20260811/8d6f440e13b943ea8e58138e7ee884cc/c.html
 - 深圳市消委会拖鞋比较试验（转载）《回力、快鹿、集美拖鞋邻苯 313,015 mg/kg，超标百倍》：https://www.iesdouyin.com/share/video/6841559588190293263
 - 浙江省监局童鞋抽查（转载）《26 批次不合格：阿福贝贝 邻苯、卡特兔 童装拖鞋 物理机械安全、牧童 勾心》：https://www.iesdouyin.com/share/video/7354340538461523209
