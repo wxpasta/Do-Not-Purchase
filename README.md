@@ -125,6 +125,8 @@
 | [electric-fan.md](Spec/03-living/electric-fan.md) | 不能买 / 少买 | 电风扇：山东2026 辰丰/泽羽/琪之梦 3批不合格（能效虚标、端子骚扰、电源线、防触电）；2025 31批1批 输出风量+能效不合格 |
 | [dehumidifier.md](Spec/03-living/dehumidifier.md) | 不能买 / 少买 | 除湿机：GB/T19411-2024 按27℃/RH60% 名义除湿量；标60L实测10L；认CCC+能效+压缩机质保 |
 | [blender.md](Spec/03-living/blender.md) | 不能买 / 少买 | 破壁机：中山聚宸 YH-S08 料理机 稳定性与机械危险不合格（英氏天猫售）；迷你破壁豆浆机 输入功率和电流不符；盖未锁死能启动=机械危险 |
+| [robot-vacuum.md](Spec/03-living/robot-vacuum.md) | 不能买 / 少买 | 扫地机/吸尘器：央视2026曝直播测评造假（换机/拖慢竞品/破坏探头）；上海30批吸尘器全合格；追觅MOVA 无配件、首日划地板等投诉 |
+| [dishwasher.md](Spec/03-living/dishwasher.md) | 不能买 / 少买 | 消毒柜/洗碗机：山东康晟/鑫皓智/众益 3批不合格（结构/内部布线/接地）；总局2022 网售9批（科荣/方帅/帅人等）；无星级标识=不合格；洗碗机“七星”为自创 |
 
 ### 05 · 用（daily-use）
 
@@ -153,11 +155,14 @@
 | [cookware.md](Spec/05-daily-use/cookware.md) | 不能买 / 少买 | 锅具：20款“陶瓷不粘锅”全为金属基底+涂层（三禾/炊达人/乐扣乐扣）、苏泊尔“有钛”实为钛铁合金、中科德马克/素味/卡罗特材质不符、MAXCOOK 生锈起泡、201冒充304（检测液测不出铅镉） |
 | [earphones.md](Spec/05-daily-use/earphones.md) | 不能买 / 少买 | 耳机：江苏 7 批不合格（WOPOW MAX07、ZGA SP07、刷新、雪漫天 F4439E、Disney E81、DUNU DTW300、汕头海业）；五成降噪耳机降噪不足（中等风险）；低价机三无软包电池可爆炸 |
 | [laundry-powder.md](Spec/05-daily-use/laundry-powder.md) | 不能买 / 少买 | 洗衣粉/皂：柏维 栀子花香氛、务庄柔丽 丽诚除油去渍、苏适达 玫瑰精油香氛（去污力/活性物/游离碱）、美益嘉 洗衣皂粉 总活性物；广东皂类5款干钠皂/水分不合格 |
+| [hairdryer.md](Spec/05-daily-use/hairdryer.md) | 不能买 / 少买 | 吹风机/直发器：飞美丝 直发梳 S3s 标志和说明不合格、高霏百货 卷发器 CA-002 冒用厂名厂址；CPSC 召回缺浸水保护吹风机；可水洗≠IPX7 |
+| [shaver.md](Spec/05-daily-use/shaver.md) | 不能买 / 少买 | 剃须刀：麦克赛尔泉 IZF-V571C 标志说明、酷博 CB-S1 标志说明、屈臣氏 SERIES 4 结构不合格；宣称全身水洗拆机见水迹，IPX7 才真防水 |
 | [bottles.md](Spec/06-kids/bottles.md) | 不能买 / 少买 | 奶瓶奶嘴：小狮王乔治硅胶奶嘴 挥发性物质不合、澳比亚安抚奶嘴召回（奶嘴头脱落）、假冒贝亲奶嘴；奶嘴风险高于奶瓶 |
 | [baby-crib.md](Spec/06-kids/baby-crib.md) | 不能买 / 少买 | 婴儿床：北京消协点名 金多喜（铅超 10 倍）、禧漫屋/惠千贝（R2 锐角＋脚轮不锁）、HXG/1号起点（护栏不足）、哈妙（绳带） |
 | [kids-bath.md](Spec/06-kids/kids-bath.md) | 不能买 / 少买 | 儿童洗护：兔头妈妈洗发水菌落超 48 倍（批号 EC039B）、万宁 CMIT/MIT 比例不符、17 款检出香料致敏物；认小金盾 |
 | [shoes.md](Spec/06-kids/shoes.md) | 不能买 / 少买 | 童鞋：总局 2025 国抽 205 批 25 批不合格（14 批邻苯、6 批重金属）；点名 优多/意尔康/双星名人/爬爬/温岭双有/台州中硕/温州贵圣/古比奥/源泰/慈溪易淘；安徽 步源、邦威 |
 | [rainwear.md](Spec/02-clothing/rainwear.md) | 不能买 / 少买 | 雨具：99元“冲锋衣”实为FZ/T 81007单夹克；儿童雨衣 邻苯超400倍、接缝防水/粘合力不达标、6号尾部超7.5cm；GB/T 28477-2026 儿童伞 2027-06-01 实施 |
+| [underwear.md](Spec/02-clothing/underwear.md) | 不能买 / 少买 | 内衣：北京消协80款7款纤维不符（雪茜曼/HORMOVE/米蕾兰/黛尔佳人/UVUR/千奈美/芬腾）、上海 tutuanna+俞兆林 纤维含量不合格、山东3家销售者 甲醛+纤维含量；贴身pH 4.0–8.5 |
 | [watch.md](Spec/06-kids/watch.md) | 不能买 / 少买 | 儿童手表：总局 20 批 3 批不合格（2 批无 CCC、1 批假冒、1 批辐射杂散）；GB 46859-2025 过渡期；Tynggko 铅 0.072% |
 | [play-mat.md](Spec/06-kids/play-mat.md) | 不能买 / 少买 | 儿童地垫：EVA 拼接款甲酰胺不合格率 26.7%（宝裕/惠州佳宏/三斯达/墨斗鱼/天利/曼龙/澳乐）；贝瓦/童奇贝/迪士尼 小零件；优先 XPE 整片式 |
 | [tableware.md](Spec/06-kids/tableware.md) | 不能买 / 少买 | 儿童餐具：佳和 P1002-6 盘召回 3000 个（三聚氰胺迁移）、淮南恒美 8045-B 300 个、抚州恒泰 W2047-3.5 耐污染；密胺不能微波、不能盛热油 |
