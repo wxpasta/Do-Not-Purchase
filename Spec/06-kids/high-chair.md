@@ -71,5 +71,5 @@
 2. **餐盘与椅面之间的缝隙是致命缝**：3,332 张 Costway 栽在这条缝；缝隙宽度能塞进幼儿身体＝不合格。
 3. **带电餐椅按家电管**：beeshum 568 一次踩了五项电气安全（含泄漏电流与电气强度、耐热耐燃），**必须看 CCC**，无证一律不买。
 
-- 上海市市监局儿童高椅抽查（21 品牌 25 批次、8 批不合格，GEN/ChaoBao/帕利高/babyhood/babysing）（转载摘要，无官方原文链接，仅作线索）
+- [上海市市场监管局《儿童高椅监督抽查情况》（2023-06-02：宜家、天猫、京东、拼多多 4 平台＋静安/青浦/闵行/徐汇/普陀/松江 24 家企业，21 品牌 25 批次，**8 批次不合格、检出率 32.0%**；结构要求 6 批、稳定性试验 2 批、标志 4 批；名单含 ChaoBao B-110、dearmom、Peg Perego、babyhood、babysing、安吉宝贝等）](https://scjgj.sh.gov.cn/018/20230602/2c984a728875326301887acf4569236d.html)
 - [美国 CPSC《Costway Recalls Convertible High Chairs…Violate Mandatory Standard for High Chairs》（3,332 张，2026-10-22）](https://www.cpsc.gov/Recalls/2027/Costway-Recalls-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-and-Fall-Hazards-Violate-Mandatory-Standard-for-High-Chairs)
