@@ -340,7 +340,7 @@
 | ---- | ---- | ---- | ---- |
 | [315-exposed.md](Spec/09-reference/315-exposed.md) | ✅ | v1.0 | 2026-11-13 |
 | [acquired-foreign-brands.md](Spec/09-reference/acquired-foreign-brands.md) | ✅ | v1.0 | 2026-11-13 |
-| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v3.2 | 2026-11-30 |
+| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v3.3 | 2026-11-30 |
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.0 | 2026-11-26 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-11-28 |
 | [e-platforms.md](Spec/09-reference/e-platforms.md) | ✅ | v1.0 | 2026-11-30 |
