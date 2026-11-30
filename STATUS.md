@@ -61,7 +61,7 @@
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
 | [additive-gap.md](Spec/01-food/additive-gap.md) | ✅ | v1.0 | 2026-11-21 |
-| [bakery.md](Spec/01-food/bakery.md) | ✅ | v1.0 | 2026-11-30 |
+| [bakery.md](Spec/01-food/bakery.md) | ✅ | v1.1 | 2026-11-30 |
 | [beef.md](Spec/01-food/beef.md) | ✅ | v1.0 | 2026-11-28 |
 | [candy.md](Spec/01-food/candy.md) | ✅ | v1.0 | 2026-11-30 |
 | [coffee.md](Spec/01-food/coffee.md) | 🟡 | v0.8 | 2026-11-30 |
@@ -69,7 +69,7 @@
 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.0 | 2026-11-30 |
 | [cured-meat.md](Spec/01-food/cured-meat.md) | ✅ | v1.0 | 2026-11-30 |
 | [dairy-guide.md](Spec/01-food/dairy-guide.md) | ✅ | v1.0 | 2026-11-13 |
-| [dried-fruit.md](Spec/01-food/dried-fruit.md) | ✅ | v1.0 | 2026-11-30 |
+| [dried-fruit.md](Spec/01-food/dried-fruit.md) | ✅ | v1.1 | 2026-11-30 |
 | [food-safety.md](Spec/01-food/food-safety.md) | ✅ | v1.0 | 2026-11-20 |
 | [frozen-food.md](Spec/01-food/frozen-food.md) | ✅ | v1.0 | 2026-11-30 |
 | [hema.md](Spec/01-food/hema.md) | ✅ | v1.0 | 2026-11-26 |
@@ -88,7 +88,7 @@
 | [pickles.md](Spec/01-food/pickles.md) | ✅ | v1.1 | 2026-11-30 |
 | [prepared-food.md](Spec/01-food/prepared-food.md) | ✅ | v1.0 | 2026-11-26 |
 | [qixian.md](Spec/01-food/qixian.md) | ✅ | v1.0 | 2026-11-26 |
-| [restaurant-food.md](Spec/01-food/restaurant-food.md) | ✅ | v1.0 |  |
+| [restaurant-food.md](Spec/01-food/restaurant-food.md) | ✅ | v1.0 | 2026-11-30 |
 | [rice.md](Spec/01-food/rice.md) | ✅ | v1.0 | 2026-11-30 |
 | [sams.md](Spec/01-food/sams.md) | ✅ | v1.0 | 2026-11-26 |
 | [shanzhai-food.md](Spec/01-food/shanzhai-food.md) | ✅ | v1.0 | 2026-11-13 |
