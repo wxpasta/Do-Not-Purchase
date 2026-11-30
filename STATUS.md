@@ -38,8 +38,8 @@
 | P1 | 酱油 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 蜂蜜 | [honey.md](Spec/01-food/honey.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 月饼粽子包装 | [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | ✅ | v1.0 | 2026-11-30 |
-| P1 | 空气炸锅 | [air-fryer.md](Spec/03-living/air-fryer.md) | ✅ | v1.0 | 2026-11-30 |
-| P1 | 电饭煲/压力锅 | [rice-cooker.md](Spec/03-living/rice-cooker.md) | ✅ | v1.0 | 2026-11-30 |
+| P1 | 空气炸锅 | [air-fryer.md](Spec/03-living/air-fryer.md) | ✅ | v1.1 | 2026-11-30 |
+| P1 | 电饭煲/压力锅 | [rice-cooker.md](Spec/03-living/rice-cooker.md) | ✅ | v1.1 | 2026-11-30 |
 | P1 | 取暖器 | [heater.md](Spec/03-living/heater.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 加湿器 | [humidifier.md](Spec/03-living/humidifier.md) | 🟡 | v1.2 | 2026-11-30 |
 | P1 | 洗手液/消毒液 | [hand-wash.md](Spec/05-daily-use/hand-wash.md) | ✅ | v1.0 | 2026-11-30 |
@@ -116,20 +116,20 @@
 | ---- | ---- | ---- | ---- |
 | [aima.md](Spec/03-living/aima.md) | ✅ | v1.0 | 2026-11-27 |
 | [air-freshener.md](Spec/03-living/air-freshener.md) | ✅ | v1.0 | 2026-11-30 |
-| [air-fryer.md](Spec/03-living/air-fryer.md) | ✅ | v1.0 | 2026-11-30 |
+| [air-fryer.md](Spec/03-living/air-fryer.md) | ✅ | v1.1 | 2026-11-30 |
 | [air-purifier.md](Spec/03-living/air-purifier.md) | 🟡 | v0.7 | 2026-11-30 |
 | [bedding.md](Spec/03-living/bedding.md) | ✅ | v1.0 | 2026-11-30 |
 | [bicycle.md](Spec/03-living/bicycle.md) | ✅ | v1.0 | 2026-11-27 |
-| [blender.md](Spec/03-living/blender.md) | 🟡 | v0.8 |  |
+| [blender.md](Spec/03-living/blender.md) | 🟡 | v0.8 | 2026-11-30 |
 | [board-paint.md](Spec/03-living/board-paint.md) | ✅ | v1.0 | 2026-11-30 |
 | [boyang.md](Spec/03-living/boyang.md) | ✅ | v1.0 | 2026-11-26 |
 | [canhuaniangniang.md](Spec/03-living/canhuaniangniang.md) | ✅ | v1.0 | 2026-11-26 |
 | [ciyun.md](Spec/03-living/ciyun.md) | ✅ | v1.0 | 2026-11-26 |
 | [curtain-rug.md](Spec/03-living/curtain-rug.md) | 🟡 | v0.7 | 2026-11-30 |
-| [dehumidifier.md](Spec/03-living/dehumidifier.md) | 🟡 | v0.7 |  |
+| [dehumidifier.md](Spec/03-living/dehumidifier.md) | 🟡 | v0.7 | 2026-11-30 |
 | [e-bike.md](Spec/03-living/e-bike.md) | ✅ | v1.0 | 2026-11-27 |
 | [electric-blanket.md](Spec/03-living/electric-blanket.md) | ✅ | v1.0 | 2026-11-30 |
-| [electric-fan.md](Spec/03-living/electric-fan.md) | ✅ | v1.0 |  |
+| [electric-fan.md](Spec/03-living/electric-fan.md) | ✅ | v1.0 | 2026-11-30 |
 | [electrical.md](Spec/03-living/electrical.md) | ✅ | v1.0 | 2026-11-30 |
 | [ev-bankrupt-brands.md](Spec/03-living/ev-bankrupt-brands.md) | ✅ | v1.0 | 2026-11-27 |
 | [fuanna.md](Spec/03-living/fuanna.md) | ✅ | v1.0 | 2026-11-26 |
@@ -150,7 +150,7 @@
 | [ninebot.md](Spec/03-living/ninebot.md) | ✅ | v1.0 | 2026-11-27 |
 | [niu.md](Spec/03-living/niu.md) | ✅ | v1.0 | 2026-11-27 |
 | [qianhuang.md](Spec/03-living/qianhuang.md) | ✅ | v1.0 | 2026-11-26 |
-| [rice-cooker.md](Spec/03-living/rice-cooker.md) | ✅ | v1.0 | 2026-11-30 |
+| [rice-cooker.md](Spec/03-living/rice-cooker.md) | ✅ | v1.1 | 2026-11-30 |
 | [ruibai.md](Spec/03-living/ruibai.md) | ✅ | v1.0 | 2026-11-26 |
 | [ruide.md](Spec/03-living/ruide.md) | ✅ | v1.0 | 2026-11-26 |
 | [scooter.md](Spec/03-living/scooter.md) | ✅ | v1.0 | 2026-11-30 |
