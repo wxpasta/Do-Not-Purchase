@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **137** 页：✅ 完成 **131**｜🟡 部分点名 **6**｜📄 骨架 **0**，完成率 **96%**。
+> 自动生成：`python3 scripts/status.py`。共 **142** 页：✅ 完成 **134**｜🟡 部分点名 **8**｜📄 骨架 **0**，完成率 **94%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -11,12 +11,12 @@
 | 服装（`02-clothing`） | 8 | 8 | 0 | 0 | 100% |
 | 居家 / 家电 / 出行硬件（`03-living`） | 37 | 36 | 1 | 0 | 97% |
 | 出行（`04-travel`） | 1 | 1 | 0 | 0 | 100% |
-| 日化 / 日用（`05-daily-use`） | 12 | 12 | 0 | 0 | 100% |
-| 儿童（`06-kids`） | 23 | 20 | 3 | 0 | 87% |
+| 日化 / 日用（`05-daily-use`） | 13 | 13 | 0 | 0 | 100% |
+| 儿童（`06-kids`） | 26 | 21 | 5 | 0 | 81% |
 | 服务 / 预付（`07-services`） | 19 | 17 | 2 | 0 | 89% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
-| 方法与索引（`09-reference`） | 13 | 13 | 0 | 0 | 100% |
-| **合计** | **137** | **131** | **6** | **0** | **96%** |
+| 方法与索引（`09-reference`） | 14 | 14 | 0 | 0 | 100% |
+| **合计** | **142** | **134** | **8** | **0** | **94%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -148,6 +148,7 @@
 | ---- | ---- | ---- | ---- |
 | [daily-chemical.md](Spec/05-daily-use/daily-chemical.md) | ✅ | v1.0 | 2026-11-28 |
 | [daily-items.md](Spec/05-daily-use/daily-items.md) | ✅ | v1.0 | 2026-11-13 |
+| [glasses.md](Spec/05-daily-use/glasses.md) | ✅ | v1.0 |  |
 | [gold.md](Spec/05-daily-use/gold.md) | ✅ | v1.0 | 2026-11-29 |
 | [hand-wash.md](Spec/05-daily-use/hand-wash.md) | ✅ | v1.0 | 2026-11-30 |
 | [kao.md](Spec/05-daily-use/kao.md) | ✅ | v1.0 | 2026-11-28 |
@@ -163,6 +164,7 @@
 
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
+| [baby-carrier.md](Spec/06-kids/baby-carrier.md) | ✅ | v1.0 |  |
 | [baby-crib.md](Spec/06-kids/baby-crib.md) | ✅ | v1.0 | 2026-11-30 |
 | [bottles.md](Spec/06-kids/bottles.md) | ✅ | v1.0 | 2026-11-30 |
 | [diapers.md](Spec/06-kids/diapers.md) | 🟡 | v0.7 | 2026-11-30 |
@@ -175,6 +177,7 @@
 | [play-mat.md](Spec/06-kids/play-mat.md) | ✅ | v1.0 | 2026-11-30 |
 | [primary-school.md](Spec/06-kids/primary-school.md) | ✅ | v1.0 | 2026-11-26 |
 | [rain-gear.md](Spec/06-kids/rain-gear.md) | 🟡 | v0.5 | 2026-11-30 |
+| [safety-gate.md](Spec/06-kids/safety-gate.md) | 🟡 | v0.7 |  |
 | [safety-seat.md](Spec/06-kids/safety-seat.md) | ✅ | v1.0 | 2026-11-30 |
 | [school-supplies.md](Spec/06-kids/school-supplies.md) | ✅ | v1.0 | 2026-11-30 |
 | [shoes.md](Spec/06-kids/shoes.md) | ✅ | v1.0 | 2026-11-30 |
@@ -184,6 +187,7 @@
 | [tableware.md](Spec/06-kids/tableware.md) | ✅ | v1.0 | 2026-11-30 |
 | [toxic-textbooks.md](Spec/06-kids/toxic-textbooks.md) | ✅ | v1.0 | 2026-11-28 |
 | [toys.md](Spec/06-kids/toys.md) | ✅ | v1.0 | 2026-11-30 |
+| [walker.md](Spec/06-kids/walker.md) | 🟡 | v0.7 |  |
 | [watch.md](Spec/06-kids/watch.md) | 🟡 | v0.7 | 2026-11-30 |
 | [wipes.md](Spec/06-kids/wipes.md) | ✅ | v1.0 | 2026-11-28 |
 
@@ -195,19 +199,19 @@
 | [capitaland.md](Spec/07-services/capitaland.md) | ✅ | v1.0 | 2026-11-27 |
 | [courses.md](Spec/07-services/courses.md) | ✅ | v1.0 | 2026-11-27 |
 | [dental.md](Spec/07-services/dental.md) | ✅ | v1.0 | 2026-11-30 |
-| [gym.md](Spec/07-services/gym.md) | ✅ | v1.0 |  |
+| [gym.md](Spec/07-services/gym.md) | ✅ | v1.0 | 2026-11-30 |
 | [home-repair.md](Spec/07-services/home-repair.md) | 🟡 | v0.7 | 2026-11-30 |
 | [mall-prepaid.md](Spec/07-services/mall-prepaid.md) | ✅ | v1.0 | 2026-11-27 |
 | [marriage-agency.md](Spec/07-services/marriage-agency.md) | 🟡 | v0.7 | 2026-11-30 |
 | [medical-aesthetic.md](Spec/07-services/medical-aesthetic.md) | ✅ | v1.0 | 2026-11-30 |
 | [membership.md](Spec/07-services/membership.md) | ✅ | v1.0 | 2026-11-28 |
-| [moving.md](Spec/07-services/moving.md) | ✅ | v1.0 |  |
-| [pet-hospital.md](Spec/07-services/pet-hospital.md) | ✅ | v1.0 |  |
+| [moving.md](Spec/07-services/moving.md) | ✅ | v1.0 | 2026-11-30 |
+| [pet-hospital.md](Spec/07-services/pet-hospital.md) | ✅ | v1.0 | 2026-11-30 |
 | [postpartum-center.md](Spec/07-services/postpartum-center.md) | ✅ | v1.0 | 2026-11-30 |
 | [prepaid-scams.md](Spec/07-services/prepaid-scams.md) | ✅ | v1.0 | 2026-11-13 |
-| [renovation.md](Spec/07-services/renovation.md) | ✅ | v1.0 |  |
+| [renovation.md](Spec/07-services/renovation.md) | ✅ | v1.0 | 2026-11-30 |
 | [runaway-brands.md](Spec/07-services/runaway-brands.md) | ✅ | v1.0 | 2026-11-27 |
-| [study-tour.md](Spec/07-services/study-tour.md) | ✅ | v1.0 |  |
+| [study-tour.md](Spec/07-services/study-tour.md) | ✅ | v1.0 | 2026-11-30 |
 | [wanda.md](Spec/07-services/wanda.md) | ✅ | v1.0 | 2026-11-27 |
 | [wanxianghui.md](Spec/07-services/wanxianghui.md) | ✅ | v1.0 | 2026-11-27 |
 
@@ -233,6 +237,7 @@
 | [hebei-notices.md](Spec/09-reference/hebei-notices.md) | ✅ | v1.0 | 2026-11-26 |
 | [jilin-notices.md](Spec/09-reference/jilin-notices.md) | ✅ | v1.0 | 2026-11-26 |
 | [jingzao.md](Spec/09-reference/jingzao.md) | ✅ | v1.0 | 2026-11-26 |
+| [live-commerce.md](Spec/09-reference/live-commerce.md) | ✅ | v1.0 |  |
 | [mass-brands.md](Spec/09-reference/mass-brands.md) | ✅ | v1.0 | 2026-11-26 |
 | [muji.md](Spec/09-reference/muji.md) | ✅ | v1.0 | 2026-11-26 |
 | [official-sources.md](Spec/09-reference/official-sources.md) | ✅ | v1.0 | 2026-11-30 |
