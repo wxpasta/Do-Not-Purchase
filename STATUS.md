@@ -29,7 +29,7 @@
 | C | 2 | 1% | 需补官方文书（下一阶段 P0） |
 | **合计** | **263** | **100%** | — |
 
-- 全库外链 **1916** 条；官方原始链接 **1130** 条；自媒体/短视频转载链接 **2** 条。
+- 全库外链 **1918** 条；官方原始链接 **1132** 条；自媒体/短视频转载链接 **2** 条。
 - 仍含转载来源的页面 **2** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/06-kids/rain-gear.md`
@@ -107,7 +107,7 @@
 | [qixian.md](Spec/01-food/qixian.md) | ✅ | v1.0 | 2026-11-30 |
 | [restaurant-food.md](Spec/01-food/restaurant-food.md) | ✅ | v1.0 | 2026-11-30 |
 | [rice.md](Spec/01-food/rice.md) | ✅ | v1.0 | 2026-11-30 |
-| [sams.md](Spec/01-food/sams.md) | ✅ | v1.1 | 2026-11-30 |
+| [sams.md](Spec/01-food/sams.md) | ✅ | v1.1 | 2026-12-01 |
 | [shanzhai-food.md](Spec/01-food/shanzhai-food.md) | ✅ | v1.0 | 2026-11-30 |
 | [shrimp.md](Spec/01-food/shrimp.md) | ✅ | v1.0 | 2026-11-30 |
 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.1 | 2026-11-30 |
