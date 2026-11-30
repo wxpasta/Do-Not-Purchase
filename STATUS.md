@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **117** 页：✅ 完成 **97**｜🟡 部分点名 **5**｜📄 骨架 **15**，完成率 **83%**。
+> 自动生成：`python3 scripts/status.py`。共 **118** 页：✅ 完成 **101**｜🟡 部分点名 **6**｜📄 骨架 **11**，完成率 **86%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -9,14 +9,14 @@
 | ---- | ---: | ---: | ---: | ---: | ---: |
 | 食品 / 入口（`01-food`） | 18 | 15 | 3 | 0 | 83% |
 | 服装（`02-clothing`） | 8 | 8 | 0 | 0 | 100% |
-| 居家 / 家电 / 出行硬件（`03-living`） | 37 | 26 | 0 | 11 | 70% |
+| 居家 / 家电 / 出行硬件（`03-living`） | 37 | 29 | 1 | 7 | 78% |
 | 出行（`04-travel`） | 1 | 1 | 0 | 0 | 100% |
 | 日化 / 日用（`05-daily-use`） | 12 | 8 | 0 | 4 | 67% |
-| 儿童（`06-kids`） | 15 | 13 | 2 | 0 | 87% |
+| 儿童（`06-kids`） | 16 | 14 | 2 | 0 | 88% |
 | 服务 / 预付（`07-services`） | 9 | 9 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 13 | 13 | 0 | 0 | 100% |
-| **合计** | **117** | **97** | **5** | **15** | **83%** |
+| **合计** | **118** | **101** | **6** | **11** | **86%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -38,10 +38,10 @@
 | P1 | 酱油 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 蜂蜜 | [honey.md](Spec/01-food/honey.md) | 🟡 | v0.5 | 2026-11-30 |
 | P1 | 月饼粽子包装 | [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | ✅ | v1.0 | 2026-11-30 |
-| P1 | 空气炸锅 | [air-fryer.md](Spec/03-living/air-fryer.md) | 📄 | v0.1 | 2026-11-30 |
-| P1 | 电饭煲/压力锅 | [rice-cooker.md](Spec/03-living/rice-cooker.md) | 📄 | v0.1 | 2026-11-30 |
-| P1 | 取暖器 | [heater.md](Spec/03-living/heater.md) | 📄 | v0.1 | 2026-11-30 |
-| P1 | 加湿器 | [humidifier.md](Spec/03-living/humidifier.md) | 📄 | v0.1 | 2026-11-30 |
+| P1 | 空气炸锅 | [air-fryer.md](Spec/03-living/air-fryer.md) | ✅ | v1.0 | 2026-11-30 |
+| P1 | 电饭煲/压力锅 | [rice-cooker.md](Spec/03-living/rice-cooker.md) | ✅ | v1.0 | 2026-11-30 |
+| P1 | 取暖器 | [heater.md](Spec/03-living/heater.md) | ✅ | v1.0 | 2026-11-30 |
+| P1 | 加湿器 | [humidifier.md](Spec/03-living/humidifier.md) | 🟡 | v1.1 | 2026-11-30 |
 | P1 | 洗手液/消毒液 | [hand-wash.md](Spec/05-daily-use/hand-wash.md) | 📄 | v0.1 | 2026-11-30 |
 | P1 | 防晒霜 | [sunscreen.md](Spec/05-daily-use/sunscreen.md) | 📄 | v0.1 | 2026-11-30 |
 | P1 | 面膜 | [mask.md](Spec/05-daily-use/mask.md) | 📄 | v0.1 | 2026-11-30 |
@@ -97,7 +97,7 @@
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
 | [aima.md](Spec/03-living/aima.md) | ✅ | v1.0 | 2026-11-27 |
-| [air-fryer.md](Spec/03-living/air-fryer.md) | 📄 | v0.1 | 2026-11-30 |
+| [air-fryer.md](Spec/03-living/air-fryer.md) | ✅ | v1.0 | 2026-11-30 |
 | [bicycle.md](Spec/03-living/bicycle.md) | ✅ | v1.0 | 2026-11-27 |
 | [board-paint.md](Spec/03-living/board-paint.md) | 📄 | v0.1 | 2026-11-30 |
 | [boyang.md](Spec/03-living/boyang.md) | ✅ | v1.0 | 2026-11-26 |
@@ -107,18 +107,18 @@
 | [ev-bankrupt-brands.md](Spec/03-living/ev-bankrupt-brands.md) | ✅ | v1.0 | 2026-11-27 |
 | [fuanna.md](Spec/03-living/fuanna.md) | ✅ | v1.0 | 2026-11-26 |
 | [gas-appliance.md](Spec/03-living/gas-appliance.md) | ✅ | v1.0 | 2026-11-30 |
-| [heater.md](Spec/03-living/heater.md) | 📄 | v0.1 | 2026-11-30 |
+| [heater.md](Spec/03-living/heater.md) | ✅ | v1.0 | 2026-11-30 |
 | [helmet.md](Spec/03-living/helmet.md) | 📄 | v0.1 | 2026-11-30 |
 | [hengyuanxiang.md](Spec/03-living/hengyuanxiang.md) | ✅ | v1.0 | 2026-11-26 |
 | [home-renovation.md](Spec/03-living/home-renovation.md) | ✅ | v1.0 | 2026-11-13 |
-| [humidifier.md](Spec/03-living/humidifier.md) | 📄 | v0.1 | 2026-11-30 |
+| [humidifier.md](Spec/03-living/humidifier.md) | 🟡 | v1.1 | 2026-11-30 |
 | [luolai.md](Spec/03-living/luolai.md) | ✅ | v1.0 | 2026-11-26 |
 | [mattress.md](Spec/03-living/mattress.md) | 📄 | v0.1 | 2026-11-30 |
 | [new-energy-car.md](Spec/03-living/new-energy-car.md) | ✅ | v1.0 | 2026-11-27 |
 | [ninebot.md](Spec/03-living/ninebot.md) | ✅ | v1.0 | 2026-11-27 |
 | [niu.md](Spec/03-living/niu.md) | ✅ | v1.0 | 2026-11-27 |
 | [qianhuang.md](Spec/03-living/qianhuang.md) | ✅ | v1.0 | 2026-11-26 |
-| [rice-cooker.md](Spec/03-living/rice-cooker.md) | 📄 | v0.1 | 2026-11-30 |
+| [rice-cooker.md](Spec/03-living/rice-cooker.md) | ✅ | v1.0 | 2026-11-30 |
 | [ruibai.md](Spec/03-living/ruibai.md) | ✅ | v1.0 | 2026-11-26 |
 | [ruide.md](Spec/03-living/ruide.md) | ✅ | v1.0 | 2026-11-26 |
 | [scooter.md](Spec/03-living/scooter.md) | 📄 | v0.1 | 2026-11-30 |
@@ -162,6 +162,7 @@
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
 | [diapers.md](Spec/06-kids/diapers.md) | 🟡 | v0.5 | 2026-11-30 |
+| [helmet.md](Spec/06-kids/helmet.md) | ✅ | v1.0 |  |
 | [kids-clothing.md](Spec/06-kids/kids-clothing.md) | ✅ | v1.0 | 2026-11-28 |
 | [kids-down-jacket.md](Spec/06-kids/kids-down-jacket.md) | ✅ | v1.0 | 2026-11-26 |
 | [kids-life.md](Spec/06-kids/kids-life.md) | ✅ | v1.0 | 2026-11-26 |
