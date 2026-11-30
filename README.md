@@ -15,7 +15,7 @@
 | 零食 | 三只松鼠 | 瓜子霉菌超标，年内两次食安问题 | [food-safety.md](Spec/01-food/food-safety.md) |
 | 零食 | 麻六记 | 酸辣粉两次发霉 | [food-safety.md](Spec/01-food/food-safety.md) |
 | 卫生巾纸尿裤 | 棉密码 | 检出致癌物硫脲，超标约 16 倍 | [daily-items.md](Spec/05-daily-use/daily-items.md) |
-| 卫生巾纸尿裤 | 好奇 / 碧芭宝贝 / Babycare | 纸尿裤检出甲酰胺 | [daily-items.md](Spec/05-daily-use/daily-items.md) |
+| 卫生巾纸尿裤 | 津慧雅（成人） | 细菌菌落总数超标（34 款唯一卫生不合格）；“好奇/碧芭/Babycare 检出甲酰胺”已被四部门否定 | [diapers.md](Spec/06-kids/diapers.md) |
 | 贴牌吊牌 | 南极人 / 恒源祥 / 仁和 / 修正 | 品牌方不建厂、不做品控，只租 logo | [oem-licensed.md](Spec/05-daily-use/oem-licensed.md) |
 | 儿童用品 | 多乐智 / 巧乐 / 上影元等 | 玩具小零件、增塑剂、锐利尖端不合格 | [kids-products.md](Spec/06-kids/kids-products.md) |
 | 用工歧视 | 味多美 / 哈啰 / 喜茶 / 星宇股份 | 户籍、年龄、校招批量劝退 | [boycott-discrimination.md](Spec/08-boycott/boycott-discrimination.md) |
@@ -221,6 +221,7 @@
 | [safety-gate.md](Spec/06-kids/safety-gate.md) | 不能买 / 少买 | 儿童床护栏：爱贝迪拉 F 咬合式「梦游仙境」上横杆拐角挂衣可致勒伤窒息、品牌商无法召回（江苏消费提示）；出口围栏 CPSC 抽查 开口/标签/锁扣不合格 |
 | [baby-carrier.md](Spec/06-kids/baby-carrier.md) | 不能买 / 少买 | 背带腰凳：十月结晶 SH3125 pH 不合格（已下架）、小茵曼、爱嘟嘟；Oneye. 云感腰凳、迪士尼抱婴腰凳（苏州）；背带自由端 >22cm、面朝外伤髋 |
 | [walker.md](Spec/06-kids/walker.md) | 不能买 / 少买 | 学步车：童儿乐 BBT-618 脚轮不合格（吉林 2026-10-27）；2026 抽检学步带 2 批全不合格；GB 46523-2025 于 2026-11-01 实施 |
+| [diapers.md](Spec/06-kids/diapers.md) | 不能买 / 少买 | 婴儿纸尿裤：甲酰胺**误报**（四部门 368 批零检出、自媒体方法不成立），官方无点名婴儿品牌；成人款 34 款比较试验具名——津慧雅细菌菌落超标、周大人/益百年/久伴/倍乐 吸收量渗透不达标、包大人/乐互宜/安护士性能垫底 |
 | [wipes.md](Spec/06-kids/wipes.md) | 不能买 / 少买 | 婴幼儿手口湿巾：卡儿（MIT 46.6 mg/kg）、棉柔世家（13.3 mg/kg）违规添加；消促会 21 款监测甲醛最高 71.8（超 10 倍）、甲醇 626.42（超 30 倍）、3 款内装量短缺；小可伶/熙溪十月菌落超 1.25 万倍（合肥罚 2000 元）；"锑超标"系谣言；另附浙江消保委 23 批次婴儿纸巾——10 款宣称抑菌仅 3 款双项达标，十月结晶/蜜团/U&U/天才小太阳/褚府家纸全不达标；全棉时代/柔丫/爽然全合格 |
 | [toxic-textbooks.md](Spec/06-kids/toxic-textbooks.md) | 少买 | 问题儿童读物 / 教材：人教社数学插图、丁汝昌投降图、靖国神社封面、脏话读物；儿童早教书 8 款丙烯酰胺超标（新疆消保委 22 款，SILLY笨笨熊 7.89 mg/kg 超 78 倍、乐乐趣/尤斯伯恩/爱心树在列，学而思二甲苯超 4 倍） |
 | [toddler-shoes.md](Spec/06-kids/toddler-shoes.md) | 不能买 / 少买 | 学步鞋：杭州消保委20款2款不符GB30585-2024（甲醛/重金属+邻苯+短链氯化石蜡）、1款防滑不达标；安徽 武美龍 邻苯、泉州邦威 耐磨；单只≤150g |
