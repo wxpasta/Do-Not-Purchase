@@ -147,6 +147,7 @@
 | [ventilation-fan.md](Spec/03-living/ventilation-fan.md) | 不能买 / 少买 | 换气扇：广东15款不合格（天猫9京东3拼多多1），电源软线/电气间隙/防触电/结构；新金铃BPT-30-A与BPT-20-A 严重不合格（防触电接地能效） |
 | [water-dispenser.md](Spec/03-living/water-dispenser.md) | 不能买 / 少买 | 饮水机：广东3款不合格（接地/螺钉/电源软线/输入功率/稳定性/机械强度）；美宁达MN0-88 输入功率＋稳定性；桶装水16家铜绿假单胞菌、3家溴酸盐 |
 | [hand-warmer.md](Spec/03-living/hand-warmer.md) | 不能买 / 少买 | 电热暖手器：上海30批6批不合格（20%），SH-07/CW-011 冒用厂名＋结构、南思暖YX-008 结构、季想JF308 标志；电极式国标禁售 |
+| [e-bike-charger.md](Spec/03-living/e-bike-charger.md) | 不能买 / 少买 | 电动车充电器：总局62批13批不合格（21%，编码13/超温5/过充3/延时2）；九号DZL483004 超温保护不合格召回2500件；15家企业被约谈 |
 
 ### 05 · 用（daily-use）
 
@@ -186,6 +187,7 @@
 | [body-wash.md](Spec/05-daily-use/body-wash.md) | 不能买 / 少买 | 沐浴露：佐伊洁/叶蓓/雅丽植 MIT-CMIT；丝絮、妍芳之花、静颜花漾 菌落总数；宣称杀菌须消字号 |
 | [face-cream.md](Spec/05-daily-use/face-cream.md) | 不能买 / 少买 | 儿童面霜：仙艾止痒霜 氯倍他索丙酸酯254ppm＋咪康唑14442ppm；麻哈婴乐霜 恩康唑；企业注销仍售；消字号禁加激素 |
 | [beauty-device.md](Spec/05-daily-use/beauty-device.md) | 不能买 / 少买 | 美容仪：2026-04-01 起射频仪必须三类械证（家用含雅萌共约20张）；药监抽检 诺铂强脉冲光、泰克斯/智美汇科聚焦超声、河北胜健激光不合格 |
+| [power-strip.md](Spec/05-daily-use/power-strip.md) | 不能买 / 少买 | 插线板：央视风险监测85%不符合国标（假接地/不阻燃）；余姚鑫豹HB-6111 结构软缆不合格；万能孔2010年起禁产；2025-08-01新国标四孔以上须过载保护 |
 | [bottles.md](Spec/06-kids/bottles.md) | 不能买 / 少买 | 奶瓶奶嘴：小狮王乔治硅胶奶嘴 挥发性物质不合、澳比亚安抚奶嘴召回（奶嘴头脱落）、假冒贝亲奶嘴；奶嘴风险高于奶瓶 |
 | [baby-crib.md](Spec/06-kids/baby-crib.md) | 不能买 / 少买 | 婴儿床：北京消协点名 金多喜（铅超 10 倍）、禧漫屋/惠千贝（R2 锐角＋脚轮不锁）、HXG/1号起点（护栏不足）、哈妙（绳带） |
 | [kids-bath.md](Spec/06-kids/kids-bath.md) | 不能买 / 少买 | 儿童洗护：兔头妈妈洗发水菌落超 48 倍（批号 EC039B）、万宁 CMIT/MIT 比例不符、17 款检出香料致敏物；认小金盾 |
