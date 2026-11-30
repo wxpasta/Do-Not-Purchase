@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **252** 页：✅ 完成 **223**｜🟡 部分点名 **29**｜📄 骨架 **0**，完成率 **88%**。
+> 自动生成：`python3 scripts/status.py`。共 **253** 页：✅ 完成 **224**｜🟡 部分点名 **29**｜📄 骨架 **0**，完成率 **89%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -9,14 +9,14 @@
 | ---- | ---: | ---: | ---: | ---: | ---: |
 | 食品 / 入口（`01-food`） | 38 | 37 | 1 | 0 | 97% |
 | 服装（`02-clothing`） | 12 | 11 | 1 | 0 | 92% |
-| 居家 / 家电 / 出行硬件（`03-living`） | 83 | 71 | 12 | 0 | 86% |
+| 居家 / 家电 / 出行硬件（`03-living`） | 84 | 72 | 12 | 0 | 86% |
 | 出行（`04-travel`） | 3 | 3 | 0 | 0 | 100% |
 | 日化 / 日用（`05-daily-use`） | 45 | 38 | 7 | 0 | 84% |
 | 儿童（`06-kids`） | 33 | 26 | 7 | 0 | 79% |
 | 服务 / 预付（`07-services`） | 19 | 18 | 1 | 0 | 95% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 15 | 15 | 0 | 0 | 100% |
-| **合计** | **252** | **223** | **29** | **0** | **88%** |
+| **合计** | **253** | **224** | **29** | **0** | **89%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -134,6 +134,7 @@
 | [canhuaniangniang.md](Spec/03-living/canhuaniangniang.md) | ✅ | v1.0 | 2026-11-26 |
 | [ciyun.md](Spec/03-living/ciyun.md) | ✅ | v1.0 | 2026-11-26 |
 | [clothes-dryer.md](Spec/03-living/clothes-dryer.md) | ✅ | v1.0 | 2026-11-30 |
+| [coffee-juicer.md](Spec/03-living/coffee-juicer.md) | ✅ | v1.0 |  |
 | [curtain-rug.md](Spec/03-living/curtain-rug.md) | 🟡 | v0.7 | 2026-11-30 |
 | [dehumidifier.md](Spec/03-living/dehumidifier.md) | 🟡 | v0.7 | 2026-11-30 |
 | [dishwasher.md](Spec/03-living/dishwasher.md) | ✅ | v1.1 | 2026-11-30 |
@@ -339,7 +340,7 @@
 | ---- | ---- | ---- | ---- |
 | [315-exposed.md](Spec/09-reference/315-exposed.md) | ✅ | v1.0 | 2026-11-13 |
 | [acquired-foreign-brands.md](Spec/09-reference/acquired-foreign-brands.md) | ✅ | v1.0 | 2026-11-13 |
-| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v3.1 | 2026-11-30 |
+| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v3.2 | 2026-11-30 |
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.0 | 2026-11-26 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-11-28 |
 | [e-platforms.md](Spec/09-reference/e-platforms.md) | ✅ | v1.0 | 2026-11-30 |

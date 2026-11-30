@@ -133,6 +133,7 @@
 | [rice-cooker.md](Spec/03-living/rice-cooker.md) | 不能买 / 少买 | 电饭锅：国抽55批24批不合格（43.6%）；网易严选 铝迁移+能效 复检仍不合格、夏普 铝钴镍三项超标；18批合金迁移、6批塑料迁移；铝合金上盖慎买 |
 | [electric-fan.md](Spec/03-living/electric-fan.md) | 不能买 / 少买 | 电风扇：山东2026 辰丰/泽羽/琪之梦 3批不合格（能效虚标、端子骚扰、电源线、防触电）；2025 31批1批 输出风量+能效不合格 |
 | [dehumidifier.md](Spec/03-living/dehumidifier.md) | 不能买 / 少买 | 除湿机：GB/T19411-2024 按27℃/RH60% 名义除湿量；标60L实测10L；认CCC+能效+压缩机质保 |
+| [coffee-juicer.md](Spec/03-living/coffee-juicer.md) | 不能买 | 咖啡机/法压壶：Kidisle KC101B 召回 17,600 台（27 人烫伤）、SOKANY CM-102 插头不合规被禁售、Bodum 法压壶 590 万台召回（48 起烫伤）、TONE Touch 04/03 电路板缺陷停售；口径：看召回不看国抽 |
 | [blender.md](Spec/03-living/blender.md) | 不能买 / 少买 | 破壁机：中山聚宸 YH-S08 料理机 稳定性与机械危险不合格（英氏天猫售）；迷你破壁豆浆机 输入功率和电流不符；盖未锁死能启动=机械危险 |
 | [robot-vacuum.md](Spec/03-living/robot-vacuum.md) | 不能买 / 少买 | 扫地机/吸尘器：央视2026曝直播测评造假（换机/拖慢竞品/破坏探头）；上海30批吸尘器全合格；追觅MOVA 无配件、首日划地板等投诉 |
 | [dishwasher.md](Spec/03-living/dishwasher.md) | 不能买 / 少买 | 消毒柜/洗碗机：山东康晟/鑫皓智/众益 3批不合格（结构/内部布线/接地）；总局2022 网售9批（科荣/方帅/帅人等）；无星级标识=不合格；洗碗机“七星”为自创 |
