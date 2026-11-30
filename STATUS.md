@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **258** 页：✅ 完成 **258**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
+> 自动生成：`python3 scripts/status.py`。共 **259** 页：✅ 完成 **259**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -8,7 +8,7 @@
 | 分类 | 总页 | ✅ 完成 | 🟡 部分 | 📄 骨架 | 完成率 |
 | ---- | ---: | ---: | ---: | ---: | ---: |
 | 食品 / 入口（`01-food`） | 38 | 38 | 0 | 0 | 100% |
-| 服装（`02-clothing`） | 14 | 14 | 0 | 0 | 100% |
+| 服装（`02-clothing`） | 15 | 15 | 0 | 0 | 100% |
 | 居家 / 家电 / 出行硬件（`03-living`） | 86 | 86 | 0 | 0 | 100% |
 | 出行（`04-travel`） | 3 | 3 | 0 | 0 | 100% |
 | 日化 / 日用（`05-daily-use`） | 45 | 45 | 0 | 0 | 100% |
@@ -16,7 +16,7 @@
 | 服务 / 预付（`07-services`） | 19 | 19 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 15 | 15 | 0 | 0 | 100% |
-| **合计** | **258** | **258** | **0** | **0** | **100%** |
+| **合计** | **259** | **259** | **0** | **0** | **100%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -106,7 +106,7 @@
 | [bosideng.md](Spec/02-clothing/bosideng.md) | ✅ | v1.0 | 2026-11-30 |
 | [elderly-wear.md](Spec/02-clothing/elderly-wear.md) | ✅ | v1.0 | 2026-11-30 |
 | [fashion-quality.md](Spec/02-clothing/fashion-quality.md) | ✅ | v1.0 | 2026-11-30 |
-| [fleece-top.md](Spec/02-clothing/fleece-top.md) | ✅ | v1.0 |  |
+| [fleece-top.md](Spec/02-clothing/fleece-top.md) | ✅ | v1.0 | 2026-11-30 |
 | [hm.md](Spec/02-clothing/hm.md) | ✅ | v1.0 | 2026-11-30 |
 | [lining.md](Spec/02-clothing/lining.md) | ✅ | v1.0 | 2026-11-30 |
 | [nike.md](Spec/02-clothing/nike.md) | ✅ | v1.0 | 2026-11-30 |
@@ -115,6 +115,7 @@
 | [sevenwolves.md](Spec/02-clothing/sevenwolves.md) | ✅ | v1.0 | 2026-11-30 |
 | [socks.md](Spec/02-clothing/socks.md) | ✅ | v1.0 | 2026-11-30 |
 | [synthetic-fabric.md](Spec/02-clothing/synthetic-fabric.md) | ✅ | v1.0 | 2026-11-30 |
+| [underwear-pants.md](Spec/02-clothing/underwear-pants.md) | ✅ | v1.0 |  |
 | [underwear.md](Spec/02-clothing/underwear.md) | ✅ | v1.0 | 2026-11-30 |
 | [uniqlo.md](Spec/02-clothing/uniqlo.md) | ✅ | v1.0 | 2026-11-30 |
 
