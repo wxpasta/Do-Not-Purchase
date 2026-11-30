@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **210** 页：✅ 完成 **186**｜🟡 部分点名 **24**｜📄 骨架 **0**，完成率 **89%**。
+> 自动生成：`python3 scripts/status.py`。共 **214** 页：✅ 完成 **188**｜🟡 部分点名 **26**｜📄 骨架 **0**，完成率 **88%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -9,14 +9,14 @@
 | ---- | ---: | ---: | ---: | ---: | ---: |
 | 食品 / 入口（`01-food`） | 35 | 34 | 1 | 0 | 97% |
 | 服装（`02-clothing`） | 10 | 9 | 1 | 0 | 90% |
-| 居家 / 家电 / 出行硬件（`03-living`） | 58 | 50 | 8 | 0 | 86% |
+| 居家 / 家电 / 出行硬件（`03-living`） | 60 | 50 | 10 | 0 | 83% |
 | 出行（`04-travel`） | 1 | 1 | 0 | 0 | 100% |
-| 日化 / 日用（`05-daily-use`） | 37 | 32 | 5 | 0 | 86% |
-| 儿童（`06-kids`） | 31 | 24 | 7 | 0 | 77% |
+| 日化 / 日用（`05-daily-use`） | 38 | 33 | 5 | 0 | 87% |
+| 儿童（`06-kids`） | 32 | 25 | 7 | 0 | 78% |
 | 服务 / 预付（`07-services`） | 19 | 17 | 2 | 0 | 89% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 15 | 15 | 0 | 0 | 100% |
-| **合计** | **210** | **186** | **24** | **0** | **89%** |
+| **合计** | **214** | **188** | **26** | **0** | **88%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -132,7 +132,7 @@
 | [dishwasher.md](Spec/03-living/dishwasher.md) | ✅ | v1.0 | 2026-11-30 |
 | [drying-rack.md](Spec/03-living/drying-rack.md) | ✅ | v1.0 | 2026-11-30 |
 | [e-bike.md](Spec/03-living/e-bike.md) | ✅ | v1.0 | 2026-11-27 |
-| [electric-blanket.md](Spec/03-living/electric-blanket.md) | ✅ | v1.0 | 2026-11-30 |
+| [electric-blanket.md](Spec/03-living/electric-blanket.md) | ✅ | v1.1 | 2026-11-30 |
 | [electric-fan.md](Spec/03-living/electric-fan.md) | ✅ | v1.0 | 2026-11-30 |
 | [electric-water-heater.md](Spec/03-living/electric-water-heater.md) | ✅ | v1.0 | 2026-11-30 |
 | [electrical.md](Spec/03-living/electrical.md) | ✅ | v1.0 | 2026-11-30 |
@@ -147,15 +147,17 @@
 | [home-appliance.md](Spec/03-living/home-appliance.md) | ✅ | v1.0 | 2026-11-30 |
 | [home-renovation.md](Spec/03-living/home-renovation.md) | ✅ | v1.0 | 2026-11-13 |
 | [humidifier.md](Spec/03-living/humidifier.md) | 🟡 | v1.2 | 2026-11-30 |
-| [induction-cooker.md](Spec/03-living/induction-cooker.md) | ✅ | v1.0 |  |
+| [induction-cooker.md](Spec/03-living/induction-cooker.md) | ✅ | v1.0 | 2026-11-30 |
 | [lighting.md](Spec/03-living/lighting.md) | 🟡 | v0.8 | 2026-11-30 |
 | [luolai.md](Spec/03-living/luolai.md) | ✅ | v1.0 | 2026-11-26 |
 | [major-appliance.md](Spec/03-living/major-appliance.md) | ✅ | v1.0 | 2026-11-30 |
 | [mattress.md](Spec/03-living/mattress.md) | ✅ | v1.0 | 2026-11-30 |
+| [microwave.md](Spec/03-living/microwave.md) | 🟡 | v0.7 |  |
+| [mite-cleaner.md](Spec/03-living/mite-cleaner.md) | 🟡 | v0.7 |  |
 | [new-energy-car.md](Spec/03-living/new-energy-car.md) | ✅ | v1.0 | 2026-11-27 |
 | [ninebot.md](Spec/03-living/ninebot.md) | ✅ | v1.0 | 2026-11-27 |
 | [niu.md](Spec/03-living/niu.md) | ✅ | v1.0 | 2026-11-27 |
-| [oven.md](Spec/03-living/oven.md) | ✅ | v1.0 |  |
+| [oven.md](Spec/03-living/oven.md) | ✅ | v1.0 | 2026-11-30 |
 | [qianhuang.md](Spec/03-living/qianhuang.md) | ✅ | v1.0 | 2026-11-26 |
 | [rice-cooker.md](Spec/03-living/rice-cooker.md) | ✅ | v1.1 | 2026-11-30 |
 | [robot-vacuum.md](Spec/03-living/robot-vacuum.md) | 🟡 | v0.8 | 2026-11-30 |
@@ -197,14 +199,15 @@
 | [earphones.md](Spec/05-daily-use/earphones.md) | ✅ | v1.0 | 2026-11-30 |
 | [food-container.md](Spec/05-daily-use/food-container.md) | ✅ | v1.0 | 2026-11-30 |
 | [food-wrap.md](Spec/05-daily-use/food-wrap.md) | 🟡 | v0.7 | 2026-11-30 |
-| [foot-bath.md](Spec/05-daily-use/foot-bath.md) | ✅ | v1.0 |  |
+| [foot-bath.md](Spec/05-daily-use/foot-bath.md) | ✅ | v1.0 | 2026-11-30 |
+| [garment-steamer.md](Spec/05-daily-use/garment-steamer.md) | ✅ | v1.0 |  |
 | [glasses.md](Spec/05-daily-use/glasses.md) | ✅ | v1.1 | 2026-11-30 |
 | [gold.md](Spec/05-daily-use/gold.md) | ✅ | v1.0 | 2026-11-29 |
 | [hairdryer.md](Spec/05-daily-use/hairdryer.md) | ✅ | v1.0 | 2026-11-30 |
 | [hand-wash.md](Spec/05-daily-use/hand-wash.md) | ✅ | v1.0 | 2026-11-30 |
 | [kao.md](Spec/05-daily-use/kao.md) | ✅ | v1.0 | 2026-11-28 |
 | [kids-toothpaste.md](Spec/05-daily-use/kids-toothpaste.md) | ✅ | v1.0 | 2026-11-30 |
-| [laptop.md](Spec/05-daily-use/laptop.md) | 🟡 | v0.7 |  |
+| [laptop.md](Spec/05-daily-use/laptop.md) | 🟡 | v0.7 | 2026-11-30 |
 | [laundry-powder.md](Spec/05-daily-use/laundry-powder.md) | ✅ | v1.0 | 2026-11-30 |
 | [lion.md](Spec/05-daily-use/lion.md) | ✅ | v1.0 | 2026-11-28 |
 | [luggage.md](Spec/05-daily-use/luggage.md) | ✅ | v1.0 | 2026-11-30 |
@@ -228,6 +231,7 @@
 | ---- | ---- | ---- | ---- |
 | [baby-carrier.md](Spec/06-kids/baby-carrier.md) | ✅ | v1.0 | 2026-11-30 |
 | [baby-crib.md](Spec/06-kids/baby-crib.md) | ✅ | v1.0 | 2026-11-30 |
+| [baby-food-maker.md](Spec/06-kids/baby-food-maker.md) | ✅ | v1.0 |  |
 | [baby-laundry.md](Spec/06-kids/baby-laundry.md) | ✅ | v1.0 | 2026-11-30 |
 | [bottles.md](Spec/06-kids/bottles.md) | ✅ | v1.0 | 2026-11-30 |
 | [diapers.md](Spec/06-kids/diapers.md) | 🟡 | v0.7 | 2026-11-30 |

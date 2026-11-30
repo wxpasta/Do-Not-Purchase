@@ -132,6 +132,8 @@
 | [drying-rack.md](Spec/03-living/drying-rack.md) | 不能买 / 少买 | 电动晾衣架：总局网售不合格率46.2%（18批电源线不合格）；上海 盼盼/宝优妮/TUTTI/PHILIPS/卡贝 5批不合格；江苏25款17款不达标（苏泊尔/好太太/箭牌） |
 | [induction-cooker.md](Spec/03-living/induction-cooker.md) | 不能买 / 少买 | 电磁灶：国抽95批33批不合格（34.7%）、5批CCC撤销、1批假冒；广东 北导/新功/新帝/尚朋堂/双喜；中山成强 35W-10 全项不合格 |
 | [oven.md](Spec/03-living/oven.md) | 不能买 / 少买 | 电烤箱：陕西 67批24批不合格（35.8%），非正常工作/电源线/接地/结构/防触电等9类；白牌小烤箱优先排除 |
+| [microwave.md](Spec/03-living/microwave.md) | 不能买 / 少买 | 微波炉：上海10批全合格、广东105款不合格中无微波炉；风险在门封/门联锁、金属器皿、带壳蛋与白牌三合一 |
+| [mite-cleaner.md](Spec/03-living/mite-cleaner.md) | 不能买 / 少买 | 除螨仪：江苏30批仅2批标志说明不合格；友望已下市机型无配件只能8折换新；紫外灯除螨属话术 |
 
 ### 05 · 用（daily-use）
 
@@ -165,6 +167,7 @@
 | [smartphone.md](Spec/05-daily-use/smartphone.md) | 不能买 / 少买 | 手机：深圳80批移动终端4批不合格；非原装无CCC电池=热失控；充电宝2024-08起无CCC禁售；卡贴机/扩容机一票否决 |
 | [laptop.md](Spec/05-daily-use/laptop.md) | 不能买 / 少买 | 笔记本/平板：上海25批平板全合格；爱尔轩“小轩Pro”用2016年乐视旧电芯、鼓包顶壳；续航18h实测5h属虚标 |
 | [foot-bath.md](Spec/05-daily-use/foot-bath.md) | 不能买 / 少买 | 足浴盆/按摩仪：江苏20批2批不合格（骚扰功率/端子骚扰）；苏宁宜品、尚格SG-ZDA、顺亿LC-663、南芯PX-P02、志高、创悦 防触电或结构不合格 |
+| [garment-steamer.md](Spec/05-daily-use/garment-steamer.md) | 不能买 / 少买 | 挂烫机：国抽63批10批不合格（15.9%）；普迩/琨驭/捷力/华心城/博焕 稳定性翻倒，宝客/艾贝丽/石崎秀儿 结构（排气孔1.39mm）；衣模缘罚没10.1万 |
 | [bottles.md](Spec/06-kids/bottles.md) | 不能买 / 少买 | 奶瓶奶嘴：小狮王乔治硅胶奶嘴 挥发性物质不合、澳比亚安抚奶嘴召回（奶嘴头脱落）、假冒贝亲奶嘴；奶嘴风险高于奶瓶 |
 | [baby-crib.md](Spec/06-kids/baby-crib.md) | 不能买 / 少买 | 婴儿床：北京消协点名 金多喜（铅超 10 倍）、禧漫屋/惠千贝（R2 锐角＋脚轮不锁）、HXG/1号起点（护栏不足）、哈妙（绳带） |
 | [kids-bath.md](Spec/06-kids/kids-bath.md) | 不能买 / 少买 | 儿童洗护：兔头妈妈洗发水菌落超 48 倍（批号 EC039B）、万宁 CMIT/MIT 比例不符、17 款检出香料致敏物；认小金盾 |
@@ -184,6 +187,7 @@
 | [kids-cup.md](Spec/06-kids/kids-cup.md) | 不能买 / 少买 | 儿童水杯：Migros 召回 Travel&Co 水壶套装（邻苯）；新安黛妮/蒂某 标316实测304；PC 7号装热水=双酚A |
 | [baby-laundry.md](Spec/06-kids/baby-laundry.md) | 不能买 / 少买 | 婴童洗衣液：相锦日化 JinBeiNuo/宝贝回家 活性物+去污力不合格（正面印汰渍集团）；广州 倍膳健 不合格、兔头妈妈 菌落、霸王 MIT/CMIT |
 | [high-chair.md](Spec/06-kids/high-chair.md) | 不能买 / 少买 | 儿童餐椅：beeshum 568 召回23台（泄漏电流/结构/耐热耐燃不符GB4706.1）；挂桌式勿用于玻璃桌/折叠桌 |
+| [baby-food-maker.md](Spec/06-kids/baby-food-maker.md) | 不能买 / 少买 | 辅食机：中山晨美CM-802 五项全不合格、中山聚宸YH-S08（英氏天猫店）稳定性罚7440、Grownsy BFP-5800E 假保险丝被英国拒收 |
 
 ### 07 · 服务（services）
 
