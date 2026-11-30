@@ -52,6 +52,31 @@ CAT_NAMES = {
     "09-reference": "方法与索引",
 }
 
+
+OFFICIAL_HOST = ("gov.cn", "samrdprc.org.cn", "cpsc.gov", "justice.gov", "europa.eu", "gov.cy", "opss")
+REPOST_HOST = ("iesdouyin.com", "douyin.com", "toutiao.com", "weibo.cn", "weibo.com", "baijiahao.baidu.com", "xiaohongshu.com")
+MEDIA_HOST = ("cctv.com", "cnr.cn", "gmw.cn", "news.cn", "xinhuanet.com", "people.com.cn", "thepaper.cn", "sina.com.cn", "caixin.com", "jiemian.com")
+
+def evidence(s):
+    """返回 (外链数, 官方数, 转载数, 等级)。A=官方≥2；B=官方1或权威媒体≥1；C=仅转载/无外链。"""
+    urls = re.findall(r"\]\((https?://[^)]+)\)", s)
+    off = rep = med = 0
+    for u in urls:
+        h = re.sub(r"^https?://", "", u).split("/")[0].lower()
+        if any(h.endswith(x) or x in h for x in OFFICIAL_HOST):
+            off += 1
+        elif any(x in h for x in REPOST_HOST):
+            rep += 1
+        elif any(x in h for x in MEDIA_HOST):
+            med += 1
+    if off >= 2:
+        lv = "A"
+    elif off >= 1 or med >= 1:
+        lv = "B"
+    else:
+        lv = "C"
+    return len(urls), off, rep, lv
+
 def last_commit_date(path):
     try:
         return subprocess.check_output(
@@ -88,6 +113,15 @@ def main():
         cat[d][icon] += 1
         detail.setdefault(d, []).append((p, icon, ver, last_commit_date(p)))
 
+    ev = []
+    ev_tot = defaultdict(int)
+    rep_pages = []
+    for p in pages:
+        e = evidence(open(os.path.join(ROOT, p), encoding="utf-8").read())
+        ev.append(e)
+        ev_tot[e[3]] += 1
+        if e[2] > 0:
+            rep_pages.append(p)
     total = len(pages)
     done = sum(v["✅"] for v in cat.values())
     part = sum(v["🟡"] for v in cat.values())
@@ -108,7 +142,26 @@ def main():
         L.append(f"| {CAT_NAMES.get(d, d)}（`{d}`） | {v['total']} | {v['✅']} | {v['🟡']} | {v['📄']} | {v['✅']*100/v['total']:.0f}% |")
     L.append(f"| **合计** | **{total}** | **{done}** | **{part}** | **{skel}** | **{done*100/total:.0f}%** |")
     L.append("")
-    L.append("## 二、P0 / P1 任务完成情况")
+    L.append("## 二、证据质量看板")
+    L.append("")
+    L.append("> 定义：**A** = 本页含 ≥2 条官方原始文书链接（gov.cn / 总局 / 召回中心 / 海外监管）；**B** = 1 条官方或权威媒体（央视、央广、新华社、人民网、光明网）；**C** = 仅有自媒体/短视频转载或无外链。")
+    L.append("")
+    L.append("| 证据等级 | 页数 | 占比 | 含义 |")
+    L.append("| ---- | ---: | ---: | ---- |")
+    for lv, note in (("A", "可直接引用原始文书"), ("B", "权威媒体转述，可作依据"), ("C", "需补官方文书（下一阶段 P0）")):
+        n = ev_tot.get(lv, 0)
+        L.append(f"| {lv} | {n} | {n*100/total:.0f}% | {note} |")
+    L.append(f"| **合计** | **{total}** | **100%** | — |")
+    L.append("")
+    L.append(f"- 全库外链 **{sum(e[0] for e in ev)}** 条；官方原始链接 **{sum(e[1] for e in ev)}** 条；自媒体/短视频转载链接 **{sum(e[2] for e in ev)}** 条。")
+    L.append(f"- 仍含转载来源的页面 **{len(rep_pages)}** 页，清单见 `README.md` 末尾说明；优先处理清单：")
+    L.append("")
+    for p in rep_pages[:12]:
+        L.append(f"  - `{p}`")
+    if len(rep_pages) > 12:
+        L.append(f"  - 其余 {len(rep_pages)-12} 页见 `Spec/09-reference/backlog.md` 阶段 A 清单")
+    L.append("")
+    L.append("## 三、P0 / P1 任务完成情况")
     L.append("")
     L.append("| 优先级 | 专题 | 页面 | 状态 | 版本 | 更新 |")
     L.append("| ---- | ---- | ---- | ---- | ---- | ---- |")
@@ -120,7 +173,7 @@ def main():
         icon, ver = parse(full)
         L.append(f"| {pri} | {name} | [{os.path.basename(p)}]({p}) | {icon} | {ver} | {last_commit_date(p)} |")
     L.append("")
-    L.append("## 三、全部页面明细")
+    L.append("## 四、全部页面明细")
     L.append("")
     for d in sorted(detail):
         L.append(f"### {CAT_NAMES.get(d, d)}（`{d}`）")

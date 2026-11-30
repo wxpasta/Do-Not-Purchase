@@ -3,7 +3,7 @@
 > 一份可追溯到处罚文书 / 央视报道 / 主流媒体调查的消费避坑清单：把有实锤风险的品牌、企业、代工厂按消费品类整理，每条附事实与来源，不写主观情绪。
 > 想看全部品牌名：直接翻 [BRANDS.md](BRANDS.md) 速查总清单。
 
-> 全局进度/版本看板见 [STATUS.md](STATUS.md)（`python3 scripts/status.py` 自动生成）；固定跑法见 [WORKFLOW.md](WORKFLOW.md)：点名一个就建/扩一张表，不问、不等。
+> 全局进度/版本看板（含证据质量分级）见 [STATUS.md](STATUS.md)；下一阶段设计见 [ROADMAP.md](ROADMAP.md)（`python3 scripts/status.py` 自动生成）；固定跑法见 [WORKFLOW.md](WORKFLOW.md)：点名一个就建/扩一张表，不问、不等。
 
 ## 头部高频风险速览
 

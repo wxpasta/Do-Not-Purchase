@@ -18,7 +18,35 @@
 | 方法与索引（`09-reference`） | 15 | 15 | 0 | 0 | 100% |
 | **合计** | **263** | **263** | **0** | **0** | **100%** |
 
-## 二、P0 / P1 任务完成情况
+## 二、证据质量看板
+
+> 定义：**A** = 本页含 ≥2 条官方原始文书链接（gov.cn / 总局 / 召回中心 / 海外监管）；**B** = 1 条官方或权威媒体（央视、央广、新华社、人民网、光明网）；**C** = 仅有自媒体/短视频转载或无外链。
+
+| 证据等级 | 页数 | 占比 | 含义 |
+| ---- | ---: | ---: | ---- |
+| A | 185 | 70% | 可直接引用原始文书 |
+| B | 57 | 22% | 权威媒体转述，可作依据 |
+| C | 21 | 8% | 需补官方文书（下一阶段 P0） |
+| **合计** | **263** | **100%** | — |
+
+- 全库外链 **2087** 条；官方原始链接 **878** 条；自媒体/短视频转载链接 **450** 条。
+- 仍含转载来源的页面 **167** 页，清单见 `README.md` 末尾说明；优先处理清单：
+
+  - `Spec/01-food/candy.md`
+  - `Spec/01-food/coffee.md`
+  - `Spec/01-food/cured-meat.md`
+  - `Spec/01-food/dried-fruit.md`
+  - `Spec/01-food/frozen-food.md`
+  - `Spec/01-food/hema.md`
+  - `Spec/01-food/infant-formula.md`
+  - `Spec/01-food/milk-tea.md`
+  - `Spec/01-food/pickles.md`
+  - `Spec/01-food/prepared-food.md`
+  - `Spec/01-food/sams.md`
+  - `Spec/01-food/shanzhai-food.md`
+  - 其余 155 页见 `Spec/09-reference/backlog.md` 阶段 A 清单
+
+## 三、P0 / P1 任务完成情况
 
 | 优先级 | 专题 | 页面 | 状态 | 版本 | 更新 |
 | ---- | ---- | ---- | ---- | ---- | ---- |
@@ -54,7 +82,7 @@
 | P1 | 瓷砖/石材 | [tile.md](Spec/03-living/tile.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 智能门锁 | [smart-lock.md](Spec/03-living/smart-lock.md) | ✅ | v1.1 | 2026-11-30 |
 
-## 三、全部页面明细
+## 四、全部页面明细
 
 ### 食品 / 入口（`01-food`）
 
@@ -256,7 +284,7 @@
 | [mask.md](Spec/05-daily-use/mask.md) | ✅ | v1.0 | 2026-11-30 |
 | [mosquito.md](Spec/05-daily-use/mosquito.md) | ✅ | v1.0 | 2026-11-30 |
 | [oem-licensed.md](Spec/05-daily-use/oem-licensed.md) | ✅ | v1.0 | 2026-11-30 |
-| [pc-parts.md](Spec/05-daily-use/pc-parts.md) | ✅ | v1.0 |  |
+| [pc-parts.md](Spec/05-daily-use/pc-parts.md) | ✅ | v1.0 | 2026-11-30 |
 | [phone-accessory.md](Spec/05-daily-use/phone-accessory.md) | ✅ | v1.0 | 2026-11-30 |
 | [power-bank.md](Spec/05-daily-use/power-bank.md) | ✅ | v1.0 | 2026-11-30 |
 | [power-strip.md](Spec/05-daily-use/power-strip.md) | ✅ | v1.0 | 2026-11-30 |
@@ -350,7 +378,7 @@
 | ---- | ---- | ---- | ---- |
 | [315-exposed.md](Spec/09-reference/315-exposed.md) | ✅ | v1.0 | 2026-11-30 |
 | [acquired-foreign-brands.md](Spec/09-reference/acquired-foreign-brands.md) | ✅ | v1.0 | 2026-11-30 |
-| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v3.3 | 2026-11-30 |
+| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v4.0 | 2026-11-30 |
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.0 | 2026-11-30 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-11-30 |
 | [e-platforms.md](Spec/09-reference/e-platforms.md) | ✅ | v1.0 | 2026-11-30 |
