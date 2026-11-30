@@ -44,8 +44,8 @@
 
 ## 资料来源
 
-- 北海市政府《桂北铁市监处罚〔2026〕65 号》（U-WINN 全兼容闪充套装 无 CCC，30 元/个）：http://www.beihai.gov.cn/xxgkbm/bhsscjdglj/xzcfxx/cqscjgfjxzcfxx/t27933110.shtml
-- 北票市政府《北市监处罚〔2026〕255 号》（铭轩手机配件 假冒 vivo 原装数据线/适配器）：http://www.bp.gov.cn/html/BPSZF/202609/0178969855980127.html
-- 市场监管总局《2025 年 24 种产品质量国家监督抽查情况通报》（电动自行车充电器 62 批 13 批不合格；延长线插座 6 批无 CCC）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_88f0175f97ad4503914cea3b653ca934.html
-- 中国经济网《市场监管总局抽查 24 种产品 700 批次不合格》（充电器不合格细项）：http://www.ce.cn/xwzx/gnsz/gdxw/202604/t20260403_2880342.shtml
-- 光明网《全是假的，已流向全国！》（无 CCC 充电宝 35 元甩卖、“套证”生产、民航新规）：https://m.gmw.cn/2025-12/02/content_1304247534.htm
+- [北海市政府《桂北铁市监处罚〔2026〕65 号》（U-WINN 全兼容闪充套装 无 CCC，30 元/个）](http://www.beihai.gov.cn/xxgkbm/bhsscjdglj/xzcfxx/cqscjgfjxzcfxx/t27933110.shtml)
+- [北票市政府《北市监处罚〔2026〕255 号》（铭轩手机配件 假冒 vivo 原装数据线/适配器）](http://www.bp.gov.cn/html/BPSZF/202609/0178969855980127.html)
+- [市场监管总局《2025 年 24 种产品质量国家监督抽查情况通报》（电动自行车充电器 62 批 13 批不合格；延长线插座 6 批无 CCC）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_88f0175f97ad4503914cea3b653ca934.html)
+- [中国经济网《市场监管总局抽查 24 种产品 700 批次不合格》（充电器不合格细项）](http://www.ce.cn/xwzx/gnsz/gdxw/202604/t20260403_2880342.shtml)
+- [光明网《全是假的，已流向全国！》（无 CCC 充电宝 35 元甩卖、“套证”生产、民航新规）](https://m.gmw.cn/2025-12/02/content_1304247534.htm)

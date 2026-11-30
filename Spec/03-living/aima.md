@@ -87,16 +87,16 @@ GB 17761—2024 第 6.1.5.1 条要求**鞍座长度 ≤350mm**——这条是拦
 
 ## 资料来源
 
-- 北海市人民政府《桂北铁市监处罚〔2026〕133 号》（2026-09-24，TDR8226Z 实测 640mm、TDR4001-1Z 与 TDR4002Z 实测 620mm，超 GB 17761—2024 6.1.5.1 鞍座 ≤350mm）：http://www.beihai.gov.cn/xxgkbm/bhsscjdglj/xzcfxx/cqscjgfjxzcfxx/t28185208.shtml
-- 陇川县人民政府《陇市监处罚〔2025〕54 号》（26 辆爱玛空车销售、尺寸限值不合格，拆除并监督销毁）：https://www.dhlc.gov.cn/scjgj/Attach/2511/071M9EX9BE25112116483820B82EBB.pdf
-- 海口市市场监管局美兰分局《海市监美处罚〔2026〕8 号》（2026-01-21，TDR6084Z 没收 2 辆、罚款 4798 元）：https://amr.haikou.gov.cn/xxgk/spgsxx/xzcfangsxx/202601/t1501347.shtml
-- 桂林市市场监管局《（桂林市）市监处罚〔2026〕129 号》（2026-07-10，爱玛不合格车 1 辆，罚款 600 元并没收）：https://scjdglj.guilin.gov.cn/zfxxgk/xzcfxzqz/t27878897.shtml
-- 新浪财经《浙江爱玛车业科技有限公司召回部分爱玛牌电动自行车》（2024-08-31，TDT3187Z 575 辆、TDR3203Z 480 辆、TDT3200Z 1450 辆、TDR3183Z 630 辆、TDR3183-1Z）：https://finance.sina.cn/2024-08-31/detail-incnewqs4815290.d.html
-- 天津市市场监管委《唐泽制动器（天津）有限公司召回部分爱玛牌锂离子电池专用充电器》（2025-01-20，DZLM4820-01，100 只，电气间隙/爬电距离偏小可致触电）：https://scjg.tj.gov.cn/tjsscjdglwyh_52651/xwdt/cpzh/xfpzh/202501/t20250120_6838697.html
-- 天津市市场监管委《唐泽制动器召回部分斯波兹曼、爱玛、哈啰等品牌铅酸蓄电池专用充电器》（2025-01-20，共 4200 只，含骚扰电压/辐射骚扰不符合 GB 4343.1—2018）：https://scjg.tj.gov.cn/tjsscjdglwyh_52651/xwdt/cpzh/xfpzh/202501/t20250120_6838689.html
-- 市场监管总局约谈 15 家电动自行车企业（2026-11-27，含爱玛）：https://m.weibo.cn/detail/5369984429064956
-- 爱玛官网《服务政策》（锂电池 0–24 月换新/25–36 月维护、电器件 12 个月、非三包情形）：https://www.aimatech.com/view_fuwuzhichi/fuwuzhengce.html
-- 爱玛官网《维修备件价格查询·三包说明》（非三包范围：亏电存放 20–30 天未充电、非指定网点维修、不匹配充电器、私自改装）：https://aimachefu.aimatech.com/parts-pricing/index.html
-- 红星新闻《爱玛科技上半年：新国标阵痛期，归母净利润同比降 45.15%》（2026-08-25，营收 114.40 亿 -12.21%、归母 6.65 亿、扣非 -49.45%、毛利率 17.43%、经营现金流 -6.01 亿）：http://m.toutiao.com/group/7677943120579641865/
-- 东方财富研报《爱玛科技：国标切换短期阵痛仍在》（2026-08-24，Q2 营收 63.57 亿 -6.5%、归母 4.69 亿 -22.9%）：https://pdf.dfcfw.com/pdf/H3_AP202608251828387122_1.pdf
-- 证券之星/开源证券《2026Q3 业绩阶段承压》（2026-10-27，Q3 营收 69.5 亿 -13.8%、归母 4.4 亿 -37%）：https://resource.stockstar.com/DataCenter/PrivateData/GetInvestRank_c603529_t3.html
+- [北海市人民政府《桂北铁市监处罚〔2026〕133 号》（2026-09-24，TDR8226Z 实测 640mm、TDR4001-1Z 与 TDR4002Z 实测 620mm，超 GB 17761—2024 6.1.5.1 鞍座 ≤350mm）](http://www.beihai.gov.cn/xxgkbm/bhsscjdglj/xzcfxx/cqscjgfjxzcfxx/t28185208.shtml)
+- [陇川县人民政府《陇市监处罚〔2025〕54 号》（26 辆爱玛空车销售、尺寸限值不合格，拆除并监督销毁）](https://www.dhlc.gov.cn/scjgj/Attach/2511/071M9EX9BE25112116483820B82EBB.pdf)
+- [海口市市场监管局美兰分局《海市监美处罚〔2026〕8 号》（2026-01-21，TDR6084Z 没收 2 辆、罚款 4798 元）](https://amr.haikou.gov.cn/xxgk/spgsxx/xzcfangsxx/202601/t1501347.shtml)
+- [桂林市市场监管局《（桂林市）市监处罚〔2026〕129 号》（2026-07-10，爱玛不合格车 1 辆，罚款 600 元并没收）](https://scjdglj.guilin.gov.cn/zfxxgk/xzcfxzqz/t27878897.shtml)
+- [新浪财经《浙江爱玛车业科技有限公司召回部分爱玛牌电动自行车》（2024-08-31，TDT3187Z 575 辆、TDR3203Z 480 辆、TDT3200Z 1450 辆、TDR3183Z 630 辆、TDR3183-1Z）](https://finance.sina.cn/2024-08-31/detail-incnewqs4815290.d.html)
+- [天津市市场监管委《唐泽制动器（天津）有限公司召回部分爱玛牌锂离子电池专用充电器》（2025-01-20，DZLM4820-01，100 只，电气间隙/爬电距离偏小可致触电）](https://scjg.tj.gov.cn/tjsscjdglwyh_52651/xwdt/cpzh/xfpzh/202501/t20250120_6838697.html)
+- [天津市市场监管委《唐泽制动器召回部分斯波兹曼、爱玛、哈啰等品牌铅酸蓄电池专用充电器》（2025-01-20，共 4200 只，含骚扰电压/辐射骚扰不符合 GB 4343.1—2018）](https://scjg.tj.gov.cn/tjsscjdglwyh_52651/xwdt/cpzh/xfpzh/202501/t20250120_6838689.html)
+- [市场监管总局约谈 15 家电动自行车企业（2026-11-27，含爱玛）](https://m.weibo.cn/detail/5369984429064956)
+- [爱玛官网《服务政策》（锂电池 0–24 月换新/25–36 月维护、电器件 12 个月、非三包情形）](https://www.aimatech.com/view_fuwuzhichi/fuwuzhengce.html)
+- [爱玛官网《维修备件价格查询·三包说明》（非三包范围：亏电存放 20–30 天未充电、非指定网点维修、不匹配充电器、私自改装）](https://aimachefu.aimatech.com/parts-pricing/index.html)
+- [红星新闻《爱玛科技上半年：新国标阵痛期，归母净利润同比降 45.15%》（2026-08-25，营收 114.40 亿 -12.21%、归母 6.65 亿、扣非 -49.45%、毛利率 17.43%、经营现金流 -6.01 亿）](http://m.toutiao.com/group/7677943120579641865/)
+- [东方财富研报《爱玛科技：国标切换短期阵痛仍在》（2026-08-24，Q2 营收 63.57 亿 -6.5%、归母 4.69 亿 -22.9%）](https://pdf.dfcfw.com/pdf/H3_AP202608251828387122_1.pdf)
+- [证券之星/开源证券《2026Q3 业绩阶段承压》（2026-10-27，Q3 营收 69.5 亿 -13.8%、归母 4.4 亿 -37%）](https://resource.stockstar.com/DataCenter/PrivateData/GetInvestRank_c603529_t3.html)

@@ -42,11 +42,11 @@
 
 ## 资料来源
 
-- 上海市市监局《“解压神器”水晶泥、起泡胶风险监测结果》（40 批 13 批不符合）：https://scjgj.sh.gov.cn/1512/20260924/2c984a72a0c9d5ff01a0d2a75b501fdb.html
-- 中国消费者报（方寸间彩泥警示说明不合格）：https://m.weibo.cn/detail/5362315902845008
-- 河北消保委 35 批比较试验（点名 4 款＋增塑剂 0.15%）：https://m.weibo.cn/detail/5340917147370643
-- 光明网《北京消协：测试 38 款减压玩具 4 款存安全隐患》（邻苯 22.8%）：https://m.gmw.cn/2026-10/26/content_39062658.htm
-- 央广网《甲醛超标、TVOC 超标……警惕网红玩具背后的“隐形伤害”》：http://www.cnr.cn/newscenter/native/gd/20260301/t20260301_527539951.shtml
+- [上海市市监局《“解压神器”水晶泥、起泡胶风险监测结果》（40 批 13 批不符合）](https://scjgj.sh.gov.cn/1512/20260924/2c984a72a0c9d5ff01a0d2a75b501fdb.html)
+- [中国消费者报（方寸间彩泥警示说明不合格）](https://m.weibo.cn/detail/5362315902845008)
+- [河北消保委 35 批比较试验（点名 4 款＋增塑剂 0.15%）](https://m.weibo.cn/detail/5340917147370643)
+- [光明网《北京消协：测试 38 款减压玩具 4 款存安全隐患》（邻苯 22.8%）](https://m.gmw.cn/2026-10/26/content_39062658.htm)
+- [央广网《甲醛超标、TVOC 超标……警惕网红玩具背后的“隐形伤害”》](http://www.cnr.cn/newscenter/native/gd/20260301/t20260301_527539951.shtml)
 
 ## 五、按玩具大类的坑（覆盖日常常买的八类）
 
@@ -152,10 +152,10 @@
 4. **查电池仓**：必须螺丝固定；纽扣电池型号要与说明书一致。
 5. **查厂名与执行标准**：GB 6675 系列标准号＋厂名厂址，缺一项不买（三无玩具占不合格样本的多数）。
 
-- 上海市市监局《2026 年上海市泥类玩具产品质量监督抽查结果》（30 批次、1 批不合格，2026-11-06）：https://scjgj.sh.gov.cn/923/20261106/2c984a72a0c9d5ff01a1af523dfd0ded.html
-- 北京市人民政府《北京消协发布 38 款减压玩具比较试验结果》（4 款脱落、1 款邻苯 22.8%，2026-10-13）：https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202610/t20261013_4899526.html
-- 内蒙古消协《35 批次儿童解压玩具比较试验》（芒果糯米团、TPR 增塑剂 0.15%，2026-09-10）：https://www.nmg315.com.cn/qgdt/4933.html
-- 市场监管总局《“强化纤维制品质量安全监管”新闻发布会实录》（GB 18383—2025 于 2026-07-01 施行，2026-01-13）：https://www.samr.gov.cn/xw/xwfbt/art/2026/art_57ba9bb934434f9a9b933d8e401c90fe.html
+- [上海市市监局《2026 年上海市泥类玩具产品质量监督抽查结果》（30 批次、1 批不合格，2026-11-06）](https://scjgj.sh.gov.cn/923/20261106/2c984a72a0c9d5ff01a1af523dfd0ded.html)
+- [北京市人民政府《北京消协发布 38 款减压玩具比较试验结果》（4 款脱落、1 款邻苯 22.8%，2026-10-13）](https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202610/t20261013_4899526.html)
+- [内蒙古消协《35 批次儿童解压玩具比较试验》（芒果糯米团、TPR 增塑剂 0.15%，2026-09-10）](https://www.nmg315.com.cn/qgdt/4933.html)
+- [市场监管总局《“强化纤维制品质量安全监管”新闻发布会实录》（GB 18383—2025 于 2026-07-01 施行，2026-01-13）](https://www.samr.gov.cn/xw/xwfbt/art/2026/art_57ba9bb934434f9a9b933d8e401c90fe.html)
 
 ## 八、2026 年具名召回（汕头产区集中爆发，v1.3 新增）
 
@@ -178,12 +178,12 @@
 4. **汕头澄海是玩具主产区，召回密度高但都是批次级**：本页点名针对型号与批次，不等于整个产区或整品牌都不合格。
 5. **飞行器不是玩具**：折叠航拍飞行器、四轴飞行器按无人机管理（实名登记＋禁飞区），给儿童当玩具属错配。
 
-- 汕头市市监局《汕头市灵鼠宝玩具有限公司召回部分贝杰斯牌趣味玩具》（72 盒，磁通量指数，2026-11-20）：https://www.shantou.gov.cn/scjgj/zdlyxx/cpzlxx/content/post_2586611.html
-- 汕头市市监局《汕头市雅宝玩具有限公司召回部分玩宠乐学屋》（320 盒，2026-11-03）：https://search.gd.gov.cn/search/mall/754001?page=24&jump=false&sort=smart
-- 汕头市市监局《汕头市澄海区乐博星贸易有限公司召回部分趣味玩具》（180 个，小零件＋6～12 mm 孔，2026-11-03）：https://www.shantou.gov.cn/stssjgj/gkmlpt/content/2/2582/mpost_2582051.html
-- 汕头市市监局《汕头市玩客潮品科教文化有限公司召回部分塑胶玩具》（200 盒，圆孔夹手，2026-11-03）：https://www.shantou.gov.cn/scjgj/zdlyxx/cpzlxx/content/post_2582058.html
-- 汕头市市监局《汕头市乐凡网络科技有限公司召回部分磁吸拼单词玩具》（100 套，包装袋，2026-11-20）：https://www.shantou.gov.cn/stssjgj/gkmlpt/content/2/2586/post_2586613.html
-- 汕头市市监局政府信息公开平台（飞行器类连续召回，2026-11-11～16）：https://www.shantou.gov.cn/stssjgj/gkmlpt/mindex/
+- [汕头市市监局《汕头市灵鼠宝玩具有限公司召回部分贝杰斯牌趣味玩具》（72 盒，磁通量指数，2026-11-20）](https://www.shantou.gov.cn/scjgj/zdlyxx/cpzlxx/content/post_2586611.html)
+- [汕头市市监局《汕头市雅宝玩具有限公司召回部分玩宠乐学屋》（320 盒，2026-11-03）](https://search.gd.gov.cn/search/mall/754001?page=24&jump=false&sort=smart)
+- [汕头市市监局《汕头市澄海区乐博星贸易有限公司召回部分趣味玩具》（180 个，小零件＋6～12 mm 孔，2026-11-03）](https://www.shantou.gov.cn/stssjgj/gkmlpt/content/2/2582/mpost_2582051.html)
+- [汕头市市监局《汕头市玩客潮品科教文化有限公司召回部分塑胶玩具》（200 盒，圆孔夹手，2026-11-03）](https://www.shantou.gov.cn/scjgj/zdlyxx/cpzlxx/content/post_2582058.html)
+- [汕头市市监局《汕头市乐凡网络科技有限公司召回部分磁吸拼单词玩具》（100 套，包装袋，2026-11-20）](https://www.shantou.gov.cn/stssjgj/gkmlpt/content/2/2586/post_2586613.html)
+- [汕头市市监局政府信息公开平台（飞行器类连续召回，2026-11-11～16）](https://www.shantou.gov.cn/stssjgj/gkmlpt/mindex/)
 
 ## 九、2026 化学项与执法具名（v1.4 新增）
 
@@ -223,13 +223,13 @@
 3. **增塑剂超标在“软质＋鲜艳＋低价”三件套上最集中**：容兴医具、元宝捏捏乐、Sinsay 跳跳鹿、水气球全属软 PVC/软胶。
 4. **海外召回看“部位”不看品牌**：同款玩具本体可能合格，**配件（线材、收纳袋、包装膜）才是超标点**。
 
-- 汕头市市监局《汕头市容兴玩具实业有限公司召回部分容兴牌医具系列玩具》（230 套，增塑剂，2026-08-10）：https://www.shantou.gov.cn/cnst/zdly/cpzljgzfxxgk/content/post_2559152.html
-- 缺陷产品召回技术中心《盐城华尊工艺品制造有限公司召回“象皮兔”牌毛绒玩具》（20 件，包装袋，2026-10-20）：https://www.samrdprc.org.cn/fzlm/zhgg/xfpzhgg/art/2026/art_6d54506700864b32b629a69c5732a346.html
-- 央视网《市场监管总局公布一批“守护消费”铁拳行动儿童和学生用品质量执法典型案例》（双子星 6.06 万、酷品汇 9.97 万，2026-09-20）：https://news.cctv.com/2026/09/20/ARTINpcK9pYPzoaqAKVF7xvJ260920.shtml
-- 福建省市监局《玩具产品质量省级监督抽查质量公告》（巴比特 小短腿 2403 小零件，2026-05-21）：https://scjgj.fujian.gov.cn/zw/zfjd/ccjc/202606/t20260612_7162562.htm
-- 英国 OPSS 报告 2611-0161（Qiao Jing Ling 2660C USB 线邻苯，2026-11-27，第三方合规解读）：https://www.cleolabs.co/en/blog/uk-toy-phthalate-cable-rejection-2026
-- 欧盟 Safety Gate 警报 10118828（Sinsay 跳跳鹿 DIBP 7.4%，2026-08-05）：https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10118828?lang=en
-- 美国 CPSC《TheKiddoSpace Recalls Reusable Water Balloons…》（4,300 件，2026-02-26）：https://www.cpsc.gov/Recalls/2026/TheKiddoSpace-Recalls-Reusable-Water-Balloons-Due-to-Risk-of-Injury-from-Phthalate-Exposure-Violate-Federal-Phthalates-Ban
+- [汕头市市监局《汕头市容兴玩具实业有限公司召回部分容兴牌医具系列玩具》（230 套，增塑剂，2026-08-10）](https://www.shantou.gov.cn/cnst/zdly/cpzljgzfxxgk/content/post_2559152.html)
+- [缺陷产品召回技术中心《盐城华尊工艺品制造有限公司召回“象皮兔”牌毛绒玩具》（20 件，包装袋，2026-10-20）](https://www.samrdprc.org.cn/fzlm/zhgg/xfpzhgg/art/2026/art_6d54506700864b32b629a69c5732a346.html)
+- [央视网《市场监管总局公布一批“守护消费”铁拳行动儿童和学生用品质量执法典型案例》（双子星 6.06 万、酷品汇 9.97 万，2026-09-20）](https://news.cctv.com/2026/09/20/ARTINpcK9pYPzoaqAKVF7xvJ260920.shtml)
+- [福建省市监局《玩具产品质量省级监督抽查质量公告》（巴比特 小短腿 2403 小零件，2026-05-21）](https://scjgj.fujian.gov.cn/zw/zfjd/ccjc/202606/t20260612_7162562.htm)
+- [英国 OPSS 报告 2611-0161（Qiao Jing Ling 2660C USB 线邻苯，2026-11-27，第三方合规解读）](https://www.cleolabs.co/en/blog/uk-toy-phthalate-cable-rejection-2026)
+- [欧盟 Safety Gate 警报 10118828（Sinsay 跳跳鹿 DIBP 7.4%，2026-08-05）](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10118828?lang=en)
+- [美国 CPSC《TheKiddoSpace Recalls Reusable Water Balloons…》（4,300 件，2026-02-26）](https://www.cpsc.gov/Recalls/2026/TheKiddoSpace-Recalls-Reusable-Water-Balloons-Due-to-Risk-of-Injury-from-Phthalate-Exposure-Violate-Federal-Phthalates-Ban)
 
 ## 十、婴儿入口类与童车具名召回（v1.5 新增，补齐 5.8 / 5.6 的实名）
 
@@ -264,12 +264,12 @@
 | **汕头市澄海区酷米玩具有限公司** | 酷米玩具 **KM3082**（2023-10-10～12-24 产，**360 个**） | 存在**可触及的危险锐利尖端**，可划伤（2026-10-14） | 不能买 |
 | **汕头市澄海区汇豆玩具厂** | 塑胶玩具 **HD-25**（2025-10-01～10 产，**20 套**） | **有小零件但缺小零件警示说明**，监护不到位即误食窒息（2026-09-10） | 不能买 |
 
-- 广州市市监局《广州市澳比亚婴童用品有限公司召回部分婴儿安抚奶嘴》（250 个，2026-09-22）：https://scjgj.gz.gov.cn/zwgk/zdlyxxgk/xfpzh/content/post_11015671.html
-- 佛山市市监局《佛山市安配婴儿用品有限公司召回部分安配牌全硅胶安抚奶嘴》（280 个，2026-08-06）：https://fsamr.foshan.gov.cn/gkmlpt/content/7/7207/mpost_7207217.html
-- 汕头市市监局《汕头市融凯玩具实业有限公司召回部分婴儿玩具》（150 盒，牙胶可入咽喉，2026-08-10）：https://www.shantou.gov.cn/stssjgj/gkmlpt/content/2/2559/mpost_2559156.html
-- 中国质量新闻网《广州创贝婴童用品有限公司召回部分贝因爱牌卡通硅胶牙胶》（80 个，包装袋，2026-06-12）：http://m.toutiao.com/group/7650418045189456411/
-- 美国 CPSC《SHEIN Distribution Corporation Recalls Baby Rattle and Teether Toy Sets…》（2,657 件，2026-11-12）：https://www.cpsc.gov/Recalls/2027/SHEIN-Distribution-Corporation-Recalls-Baby-Rattle-and-Teether-Toy-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Violate-Mandatory-Small-Parts-Ban
-- 美国 CPSC《GOPO Toys Recalls Pull String Teething Toys…》（70,410 件，2026-06-18）：https://www.cpsc.gov/Recalls/2026/GOPO-Toys-Recalls-Pull-String-Teething-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Violate-Mandatory-Standard-for-Toys
-- 中国质量新闻网《邢台萌仔儿童玩具有限公司召回嘟米图牌儿童滑板车》（DMT-001，50 辆，折叠空隙）：http://m.toutiao.com/group/7345014414158414371/
-- 缺陷产品召回技术中心《【广东】汕头市澄海区酷米玩具有限公司召回部分酷米玩具牌趣味玩具》（KM3082，360 个，锐利尖端，2026-10-14）：https://www.samrdprc.org.cn/xfpzh/art/2026/art_69e90d82c04a4f77b7cb7470de04cf69.html
-- 缺陷产品召回技术中心《【广东】汕头市澄海区汇豆玩具厂召回部分塑胶玩具》（HD-25，20 套，小零件无警示，2026-09-10）：https://www.samrdprc.org.cn/xfpzh/art/2026/art_a9cf2db2bd59469d99076a1279998cc6.html
+- [广州市市监局《广州市澳比亚婴童用品有限公司召回部分婴儿安抚奶嘴》（250 个，2026-09-22）](https://scjgj.gz.gov.cn/zwgk/zdlyxxgk/xfpzh/content/post_11015671.html)
+- [佛山市市监局《佛山市安配婴儿用品有限公司召回部分安配牌全硅胶安抚奶嘴》（280 个，2026-08-06）](https://fsamr.foshan.gov.cn/gkmlpt/content/7/7207/mpost_7207217.html)
+- [汕头市市监局《汕头市融凯玩具实业有限公司召回部分婴儿玩具》（150 盒，牙胶可入咽喉，2026-08-10）](https://www.shantou.gov.cn/stssjgj/gkmlpt/content/2/2559/mpost_2559156.html)
+- [中国质量新闻网《广州创贝婴童用品有限公司召回部分贝因爱牌卡通硅胶牙胶》（80 个，包装袋，2026-06-12）](http://m.toutiao.com/group/7650418045189456411/)
+- [美国 CPSC《SHEIN Distribution Corporation Recalls Baby Rattle and Teether Toy Sets…》（2,657 件，2026-11-12）](https://www.cpsc.gov/Recalls/2027/SHEIN-Distribution-Corporation-Recalls-Baby-Rattle-and-Teether-Toy-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Violate-Mandatory-Small-Parts-Ban)
+- [美国 CPSC《GOPO Toys Recalls Pull String Teething Toys…》（70,410 件，2026-06-18）](https://www.cpsc.gov/Recalls/2026/GOPO-Toys-Recalls-Pull-String-Teething-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Violate-Mandatory-Standard-for-Toys)
+- [中国质量新闻网《邢台萌仔儿童玩具有限公司召回嘟米图牌儿童滑板车》（DMT-001，50 辆，折叠空隙）](http://m.toutiao.com/group/7345014414158414371/)
+- [缺陷产品召回技术中心《【广东】汕头市澄海区酷米玩具有限公司召回部分酷米玩具牌趣味玩具》（KM3082，360 个，锐利尖端，2026-10-14）](https://www.samrdprc.org.cn/xfpzh/art/2026/art_69e90d82c04a4f77b7cb7470de04cf69.html)
+- [缺陷产品召回技术中心《【广东】汕头市澄海区汇豆玩具厂召回部分塑胶玩具》（HD-25，20 套，小零件无警示，2026-09-10）](https://www.samrdprc.org.cn/xfpzh/art/2026/art_a9cf2db2bd59469d99076a1279998cc6.html)

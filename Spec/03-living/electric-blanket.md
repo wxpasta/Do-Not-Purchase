@@ -43,11 +43,11 @@
 
 ## 资料来源
 
-- 总局缺陷产品召回技术中心《深圳市街猫科技有限公司召回 Ocoopa 牌 UT3Lite 暖手宝、UT4Young 暖手宝》（853 个，UT3053/UT3056，短路过热熔化冒烟）：https://www.samrdprc.org.cn/xfpzh/art/2026/art_984b92e8aebe4b9595b8ec45ea8e44c6.html
-- CPSC 召回解读（转载）《150 万台暖手宝致 1 死 350 烧伤、15 起火灾》：https://www.iesdouyin.com/share/video/7704875646563912994
-- CPSC 召回解读（转载）《JKMAX 电热毯 19.5 万条召回，577 起冒烟、53 起烧伤》：https://www.iesdouyin.com/share/video/7693038098866818354
-- 央视财经调查（转载）《非标劣质电热毯公然打上 3C 认证，9.4 元一条》：https://www.iesdouyin.com/share/video/7427834188050484516
-- 市场监管总局《2025 年室内加热器等 24 种产品质量国家监督抽查情况通报》（室内加热器列入违法违规 52 批次）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_88f0175f97ad4503914cea3b653ca934.html
+- [总局缺陷产品召回技术中心《深圳市街猫科技有限公司召回 Ocoopa 牌 UT3Lite 暖手宝、UT4Young 暖手宝》（853 个，UT3053/UT3056，短路过热熔化冒烟）](https://www.samrdprc.org.cn/xfpzh/art/2026/art_984b92e8aebe4b9595b8ec45ea8e44c6.html)
+- [CPSC 召回解读（转载）《150 万台暖手宝致 1 死 350 烧伤、15 起火灾》](https://www.iesdouyin.com/share/video/7704875646563912994)
+- [CPSC 召回解读（转载）《JKMAX 电热毯 19.5 万条召回，577 起冒烟、53 起烧伤》](https://www.iesdouyin.com/share/video/7693038098866818354)
+- [央视财经调查（转载）《非标劣质电热毯公然打上 3C 认证，9.4 元一条》](https://www.iesdouyin.com/share/video/7427834188050484516)
+- [市场监管总局《2025 年室内加热器等 24 种产品质量国家监督抽查情况通报》（室内加热器列入违法违规 52 批次）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_88f0175f97ad4503914cea3b653ca934.html)
 
 
 ## 五、2026 年新增：电热毯国抽与处罚（续）
@@ -67,10 +67,10 @@
 
 **补充来源**
 
-- 全国电热毯抽检 562 批 194 批不合格（合格率 65.5%，彩阳/俞兆林/红豆上榜，媒体转述）：https://www.iesdouyin.com/share/video/7438542310918475047
-- 新乐市人民政府行政处罚决定书（石家庄佳暖“君子兰”TT150X180/TT180X200 非正常工作不合格，已召回）：http://www.xinle.gov.cn/columns/d7051742-114b-4344-9923-c2b31f9354e4/202609/03/88ddfe2f-ff77-45f6-8dcf-efce74c3ed73.html
-- 央视财经调查（河北新乐非标电热毯 9.4 元出厂、照打 CCC、夹片与线材缩水）：https://www.iesdouyin.com/share/video/7427834188050484516
-- 西灞市监处罚〔2026〕48 号（调温型电热毯输入功率/电源软线不合格）：https://www.iesdouyin.com/share/video/7677496760603839786
+- [全国电热毯抽检 562 批 194 批不合格（合格率 65.5%，彩阳/俞兆林/红豆上榜，媒体转述）](https://www.iesdouyin.com/share/video/7438542310918475047)
+- [新乐市人民政府行政处罚决定书（石家庄佳暖“君子兰”TT150X180/TT180X200 非正常工作不合格，已召回）](http://www.xinle.gov.cn/columns/d7051742-114b-4344-9923-c2b31f9354e4/202609/03/88ddfe2f-ff77-45f6-8dcf-efce74c3ed73.html)
+- [央视财经调查（河北新乐非标电热毯 9.4 元出厂、照打 CCC、夹片与线材缩水）](https://www.iesdouyin.com/share/video/7427834188050484516)
+- [西灞市监处罚〔2026〕48 号（调温型电热毯输入功率/电源软线不合格）](https://www.iesdouyin.com/share/video/7677496760603839786)
 
 
 ## 七、2026 年电热毯点名：河北石家庄系三家电热毯企业（处罚决定书实锤）
@@ -101,10 +101,10 @@
 
 **资料来源（新增）**
 
-- 平南县市监局 平市监处罚〔2026〕104 号（雅丫鹿两款×电源连接和外部软线）：http://www.pnxzf.gov.cn/zfxxgk/fdzdgknr/zdlyxxgk/qtzdgk/dczl/t27347677.shtml
-- 元氏县市监局 元市监处罚〔2026〕7 号（令草 水暖电热毯，复检仍不合格）：http://www.yuanshi.gov.cn/columns/c41e2c76-bf12-49db-9a26-c650d852e577/202604/08/f49e2bc1-dad5-4e94-8a2f-2eee74ad77b9.html
-- 新乐市市监局 新市监处罚〔2026〕141 号（雪中情 三项不合格＋召回）：http://www.xinle.gov.cn/columns/d7051742-114b-4344-9923-c2b31f9354e4/202607/20/5544e05f-7113-48bd-9e1b-85dec36dfe8a.html
-- 总局《2025 年室内加热器等 24 种产品质量国家监督抽查情况通报》（2026 年第 24 期）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_88f0175f97ad4503914cea3b653ca934.html
+- [平南县市监局 平市监处罚〔2026〕104 号（雅丫鹿两款×电源连接和外部软线）](http://www.pnxzf.gov.cn/zfxxgk/fdzdgknr/zdlyxxgk/qtzdgk/dczl/t27347677.shtml)
+- [元氏县市监局 元市监处罚〔2026〕7 号（令草 水暖电热毯，复检仍不合格）](http://www.yuanshi.gov.cn/columns/c41e2c76-bf12-49db-9a26-c650d852e577/202604/08/f49e2bc1-dad5-4e94-8a2f-2eee74ad77b9.html)
+- [新乐市市监局 新市监处罚〔2026〕141 号（雪中情 三项不合格＋召回）](http://www.xinle.gov.cn/columns/d7051742-114b-4344-9923-c2b31f9354e4/202607/20/5544e05f-7113-48bd-9e1b-85dec36dfe8a.html)
+- [总局《2025 年室内加热器等 24 种产品质量国家监督抽查情况通报》（2026 年第 24 期）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_88f0175f97ad4503914cea3b653ca934.html)
 
 ## 九、召回级新增：红双喜（石家庄彩星电器）电热毯（2026-11 召回）
 

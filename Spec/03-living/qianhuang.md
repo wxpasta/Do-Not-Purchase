@@ -47,10 +47,10 @@
 
 ## 资料来源
 
-- 人民网/新京报《北京消协：多批次蚕丝被、羽绒被不合格》（50 款中 40 款全项合格；钱皇 压缩回弹性、尺寸偏差率不达标）：http://m.toutiao.com/group/6665442688315163149/
-- 黑猫投诉（暖妈直播间"黄金丝蚕丝子母被"：拉链口长丝、内部以次充好，拒退）：https://tousu.sina.cn/complaint/view/17380661718
-- 黑猫投诉（拼多多 Kingsilk 钱皇裕沁源专卖店，内袋褪色生锈发霉）：https://tousu.sina.cn/complaint/view/17387488607/
-- 黑猫投诉（VTN 平台"春日时光"收到"花时 QHZB-HS2"，货不对板）：https://tousu.sina.cn/complaint/view/17392909712/
-- 黑猫投诉 钱皇丝绸企业页（退货被以污渍拒收扣钱等记录）：https://tousu.sina.com.cn/company/view/?couid=2504682877
-- 桐乡市市监局《关于 2025 年度桐乡市蚕丝被产品质量监督抽查情况的公示》（生产、流通双领域抽查结果附件）：https://www.tx.gov.cn/art/2025/6/17/art_1229414161_5531658.html
-- 桐乡市市监局《2026 年度桐乡市第一批产品质量监督抽查实施细则》（含蚕丝被细则）：https://www.tx.gov.cn/col/col1617800/art/2026/art_6af4892619074ba695bceb8bb466278f.html
+- [人民网/新京报《北京消协：多批次蚕丝被、羽绒被不合格》（50 款中 40 款全项合格；钱皇 压缩回弹性、尺寸偏差率不达标）](http://m.toutiao.com/group/6665442688315163149/)
+- [黑猫投诉（暖妈直播间"黄金丝蚕丝子母被"：拉链口长丝、内部以次充好，拒退）](https://tousu.sina.cn/complaint/view/17380661718)
+- [黑猫投诉（拼多多 Kingsilk 钱皇裕沁源专卖店，内袋褪色生锈发霉）](https://tousu.sina.cn/complaint/view/17387488607/)
+- [黑猫投诉（VTN 平台"春日时光"收到"花时 QHZB-HS2"，货不对板）](https://tousu.sina.cn/complaint/view/17392909712/)
+- [黑猫投诉 钱皇丝绸企业页（退货被以污渍拒收扣钱等记录）](https://tousu.sina.com.cn/company/view/?couid=2504682877)
+- [桐乡市市监局《关于 2025 年度桐乡市蚕丝被产品质量监督抽查情况的公示》（生产、流通双领域抽查结果附件）](https://www.tx.gov.cn/art/2025/6/17/art_1229414161_5531658.html)
+- [桐乡市市监局《2026 年度桐乡市第一批产品质量监督抽查实施细则》（含蚕丝被细则）](https://www.tx.gov.cn/col/col1617800/art/2026/art_6af4892619074ba695bceb8bb466278f.html)

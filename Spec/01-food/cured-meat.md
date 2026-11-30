@@ -44,9 +44,9 @@
 
 ## 资料来源
 
-- 南方都市报《广东市监局通报 19 批次食品不合格，其中 3 批次涉及中山》（喜昌王 五花腊肉 37.3 mg/kg、限量 30）：http://m.toutiao.com/group/7676458705667244563/
-- 攸县政府《不合格产品核查处置公示第 2026-4 号》（顺恒 腊大肠 亚硝酸盐，罚 1 万）：http://www.hnyx.gov.cn/c24533/20260817/i2520383.html
-- 桃源县政府《不合格食品核查处置通告》（腊猪嘴 亚硝酸盐，220 袋）：https://www.taoyuan.gov.cn/zwgk/public/6616339/3893037201.html
-- 重庆市大足区市监局《1 批次不合格食品风险控制通告》（吉美 腌腊猪头肉 亚硝酸盐 复检不合格）：https://scjgj.cq.gov.cn/zz/dzq/zwgk/gsgg_146794/202603/t20260331_15581041.html
-- 市场监管总局《关于 45 批次食品抽检不合格情况的通报》（雀食 腊肠小串 诱惑红）：https://www.samr.gov.cn:1935/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_b8f3aa920adf475b80391c0dbce186f5.html
-- 武汉市青山区市监局《不合格食品核查处置通告（2026 年第 6 期）》（楚莱菜 腊肉 过氧化值）：https://www.qingshan.gov.cn/sy/gsgg/202609/t20260907_2844358_app.shtml
+- [南方都市报《广东市监局通报 19 批次食品不合格，其中 3 批次涉及中山》（喜昌王 五花腊肉 37.3 mg/kg、限量 30）](http://m.toutiao.com/group/7676458705667244563/)
+- [攸县政府《不合格产品核查处置公示第 2026-4 号》（顺恒 腊大肠 亚硝酸盐，罚 1 万）](http://www.hnyx.gov.cn/c24533/20260817/i2520383.html)
+- [桃源县政府《不合格食品核查处置通告》（腊猪嘴 亚硝酸盐，220 袋）](https://www.taoyuan.gov.cn/zwgk/public/6616339/3893037201.html)
+- [重庆市大足区市监局《1 批次不合格食品风险控制通告》（吉美 腌腊猪头肉 亚硝酸盐 复检不合格）](https://scjgj.cq.gov.cn/zz/dzq/zwgk/gsgg_146794/202603/t20260331_15581041.html)
+- [市场监管总局《关于 45 批次食品抽检不合格情况的通报》（雀食 腊肠小串 诱惑红）](https://www.samr.gov.cn:1935/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_b8f3aa920adf475b80391c0dbce186f5.html)
+- [武汉市青山区市监局《不合格食品核查处置通告（2026 年第 6 期）》（楚莱菜 腊肉 过氧化值）](https://www.qingshan.gov.cn/sy/gsgg/202609/t20260907_2844358_app.shtml)

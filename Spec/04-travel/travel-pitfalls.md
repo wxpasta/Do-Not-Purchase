@@ -25,11 +25,11 @@
 
 ## 资料来源
 
-- 人民网：《以法治划定算法应用边界》（2026-10-31）http://society.people.com.cn/n1/2026/1031/c1008-40825089.html
-- 证券时报：《携程、高德接连被"点名"，释放了什么信号》（2026-02-11）https://www.stcn.com/article/detail/3638359.html
-- 环球网：《违规收 11 元高速费，郑州一 T3 网约车被罚 200 元》（2026）https://m.huanqiu.com/article/4NgAZXfTZQv
-- 环球网：《游客景区遭遇"单车刺客"！骑 16 分钟花 50 元》（2026-06）https://m.huanqiu.com/article/4N9qWz94nP8
-- 上海市交通委员会：《上海交通执法开出首批网约车平台集中处罚决定书》（2026-08-04）https://jtw.sh.gov.cn/xwfb2/20260804/22df409bfd5242e5a08cd6b203d0438c.html
-- 中央网信办：《生活服务类平台算法负面清单（试行）实施取得初步成效》（2026-05-08）https://www.cac.gov.cn/2026-05/08/c_1779979790806325.htm
-- 人民网：《飞机锁座收费合理吗？》（2026-01-20）http://society.people.com.cn/n1/2026/0120/c1008-40648553.html
-- 中国经济网：《优质座位大量被锁 10家航司被调查》（2025-12-02）http://www.ce.cn/xwzx/gnsz/gdxw/202512/t20251202_2613539.shtml
+- [人民网：《以法治划定算法应用边界》（2026-10-31）](http://society.people.com.cn/n1/2026/1031/c1008-40825089.html)
+- [证券时报：《携程、高德接连被"点名"，释放了什么信号》（2026-02-11）](https://www.stcn.com/article/detail/3638359.html)
+- [环球网：《违规收 11 元高速费，郑州一 T3 网约车被罚 200 元》（2026）](https://m.huanqiu.com/article/4NgAZXfTZQv)
+- [环球网：《游客景区遭遇"单车刺客"！骑 16 分钟花 50 元》（2026-06）](https://m.huanqiu.com/article/4N9qWz94nP8)
+- [上海市交通委员会：《上海交通执法开出首批网约车平台集中处罚决定书》（2026-08-04）](https://jtw.sh.gov.cn/xwfb2/20260804/22df409bfd5242e5a08cd6b203d0438c.html)
+- [中央网信办：《生活服务类平台算法负面清单（试行）实施取得初步成效》（2026-05-08）](https://www.cac.gov.cn/2026-05/08/c_1779979790806325.htm)
+- [人民网：《飞机锁座收费合理吗？》（2026-01-20）](http://society.people.com.cn/n1/2026/0120/c1008-40648553.html)
+- [中国经济网：《优质座位大量被锁 10家航司被调查》（2025-12-02）](http://www.ce.cn/xwzx/gnsz/gdxw/202512/t20251202_2613539.shtml)

@@ -37,13 +37,13 @@
 
 ## 四、出事找谁
 
-- 12315 / 属地市场监管局；不合格批次可查 https://spcjsac.gsxt.gov.cn/。
+- [12315 / 属地市场监管局；不合格批次可查](https://spcjsac.gsxt.gov.cn/。)
 
 ## 资料来源
 
-- 市场监管总局《42 批次食品抽检不合格情况通报》（山龙王红蜂业 罗布麻花蜜 诺氟沙星）：https://www.samr.gov.cn:8021/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_aa1e96b1b2c04dc2877ca8417b3e7dab.html
-- 市场监管总局《37 批次食品抽检不合格情况通报》（乡愁沈丹 黑蜂椴树雪蜜 甲硝唑）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_3ab008b361ed4d60a82b11da00047627.html
-- 市场监管总局《46 批次食品抽检不合格情况通报》（附蜂产品不合格信息表）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_cb4d6fdb684f450c986d3811d2c637bc.html
+- [市场监管总局《42 批次食品抽检不合格情况通报》（山龙王红蜂业 罗布麻花蜜 诺氟沙星）](https://www.samr.gov.cn:8021/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_aa1e96b1b2c04dc2877ca8417b3e7dab.html)
+- [市场监管总局《37 批次食品抽检不合格情况通报》（乡愁沈丹 黑蜂椴树雪蜜 甲硝唑）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_3ab008b361ed4d60a82b11da00047627.html)
+- [市场监管总局《46 批次食品抽检不合格情况通报》（附蜂产品不合格信息表）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_cb4d6fdb684f450c986d3811d2c637bc.html)
 
 ## 五、2026 年官方点名（v1.1 新增）
 
@@ -62,7 +62,7 @@
 1. **只看一个指标就够筛掉大半假货——果糖和葡萄糖**：真蜂蜜这项必须达标；不达标就是掺了糖浆或兑了水，跟“土蜂蜜/深山/古法”话术无关。
 2. **“土蜂蜜”是最容易被冒用的词**：本页 2026 年被点名的两款都叫“土蜂蜜”，且都栽在同一指标上；看到只讲“深山、野生、老蜂农”不给执行标准与检测报告的，按散装勾兑对待。
 3. **胀瓶、起泡、有酒味＝嗜渗酵母已失控**：这类不是“活性好”，是发酵；开瓶闻到酒味/酸味的直接退。
-- 东宝区市监局《不合格食品核查处置情况公告（2026 年第 5 号）》（沂蒙山养蜂合作社 深山土蜂蜜 果糖葡萄糖，2026-05-11）：https://www.jmdbq.gov.cn/art/2026/5/11/art_2541_1219710.html
-- 安徽省市监局《关于不合格食品核查处置情况的通告（202612）》（昊昊蜂业 嘉山土蜂蜜／丰康 椴树蜂蜜，2026-09-09）：https://amr.ah.gov.cn/xwdt/ztzl/spaqfxyjjl/gzdt/150671561.html
-- 长安区市监局《关于抽样单 NO:XASP202602574 不合格食品核查处置情况的公告》（枣花蜜 菌落总数，2026-08-27）：http://www.changanqu.gov.cn/zwgk/xxgkml/glgk/hzzfgk/xzzf/zfgs2/2092803096242585602.html
-- 韶山市市监局《行政处罚决定书 韶市监处罚〔2026〕28 号》（勾兑假蜂蜜原料查获，2026-07-22）：http://www.shaoshan.gov.cn/11696/23120/content_1447889.html
+- [东宝区市监局《不合格食品核查处置情况公告（2026 年第 5 号）》（沂蒙山养蜂合作社 深山土蜂蜜 果糖葡萄糖，2026-05-11）](https://www.jmdbq.gov.cn/art/2026/5/11/art_2541_1219710.html)
+- [安徽省市监局《关于不合格食品核查处置情况的通告（202612）》（昊昊蜂业 嘉山土蜂蜜／丰康 椴树蜂蜜，2026-09-09）](https://amr.ah.gov.cn/xwdt/ztzl/spaqfxyjjl/gzdt/150671561.html)
+- [长安区市监局《关于抽样单 NO:XASP202602574 不合格食品核查处置情况的公告》（枣花蜜 菌落总数，2026-08-27）](http://www.changanqu.gov.cn/zwgk/xxgkml/glgk/hzzfgk/xzzf/zfgs2/2092803096242585602.html)
+- [韶山市市监局《行政处罚决定书 韶市监处罚〔2026〕28 号》（勾兑假蜂蜜原料查获，2026-07-22）](http://www.shaoshan.gov.cn/11696/23120/content_1447889.html)

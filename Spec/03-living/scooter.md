@@ -46,8 +46,8 @@
 
 ## 资料来源
 
-- 邢台市市监局《行政处罚决定书 邢市监处罚（2026）7 号》（河北方亿 儿童滑板车 2018/312）：https://scjg.xingtai.gov.cn/data/news/file/20260204/20260204173228_60693.pdf
-- 上海市场监管抽查 25 批次 7 批不合格（贝特倍护、MESUCA、曼龙、永久等，2020 年央视报道）：https://www.iesdouyin.com/share/video/6908550096296709389
-- 央视《儿童滑板车近三成不合格》（上海 25 批次 7 批、电商不合格率 38.4%）：https://www.iesdouyin.com/share/video/6976083406585105701
-- 媒体实测 20 款儿童滑板车 8 款不合格（优贝、FILA 等）：https://www.iesdouyin.com/share/video/7432137218505952551
-- 山姆销售不合格 FILA 滑板车被处罚（2025-10 报道）：https://www.iesdouyin.com/share/video/7562118748511440170
+- [邢台市市监局《行政处罚决定书 邢市监处罚（2026）7 号》（河北方亿 儿童滑板车 2018/312）](https://scjg.xingtai.gov.cn/data/news/file/20260204/20260204173228_60693.pdf)
+- [上海市场监管抽查 25 批次 7 批不合格（贝特倍护、MESUCA、曼龙、永久等，2020 年央视报道）](https://www.iesdouyin.com/share/video/6908550096296709389)
+- [央视《儿童滑板车近三成不合格》（上海 25 批次 7 批、电商不合格率 38.4%）](https://www.iesdouyin.com/share/video/6976083406585105701)
+- [媒体实测 20 款儿童滑板车 8 款不合格（优贝、FILA 等）](https://www.iesdouyin.com/share/video/7432137218505952551)
+- [山姆销售不合格 FILA 滑板车被处罚（2025-10 报道）](https://www.iesdouyin.com/share/video/7562118748511440170)

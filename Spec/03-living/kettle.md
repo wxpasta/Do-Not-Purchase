@@ -43,9 +43,9 @@
 
 ## 资料来源
 
-- 广东省市场监管局电热水壶质量监督抽查（47 款不合格：万利达、半球各 4 批；三角牌、少核星、百年王牌、红美、苏兰、正牛）：https://www.iesdouyin.com/share/video/7276029351299157304
-- 信用中国（广东中山）粤中东凤罚〔2026〕16291 号（羽晖 YH-DL01 电热水壶 4 项安全不合格，罚 1919 元）：https://credit.zs.gov.cn/XYGSXZCFDETAIL/e5b2b46e2088401f830e86e75206cbf8.html
-- 贵州省 2026 年电子电器 9 批不合格（半球电热水壶、先科空气循环扇、骆驼落地扇、志高暖风机）：https://www.iesdouyin.com/share/video/7602538231443693489
+- [广东省市场监管局电热水壶质量监督抽查（47 款不合格：万利达、半球各 4 批；三角牌、少核星、百年王牌、红美、苏兰、正牛）](https://www.iesdouyin.com/share/video/7276029351299157304)
+- [信用中国（广东中山）粤中东凤罚〔2026〕16291 号（羽晖 YH-DL01 电热水壶 4 项安全不合格，罚 1919 元）](https://credit.zs.gov.cn/XYGSXZCFDETAIL/e5b2b46e2088401f830e86e75206cbf8.html)
+- [贵州省 2026 年电子电器 9 批不合格（半球电热水壶、先科空气循环扇、骆驼落地扇、志高暖风机）](https://www.iesdouyin.com/share/video/7602538231443693489)
 
 ## 五、2026 年新增点名：索爱 CLB258（机械强度不合格，已处罚）
 
@@ -57,7 +57,7 @@
 
 **新增来源**
 
-- 利辛县市监局 普通程序处罚公示（2026-05-13，含索爱 CLB258 机械强度不合格）：https://www.lixin.gov.cn/XxgkContent/show/2973412.html
+- [利辛县市监局 普通程序处罚公示（2026-05-13，含索爱 CLB258 机械强度不合格）](https://www.lixin.gov.cn/XxgkContent/show/2973412.html)
 
 ## 六、召回级新增：博恩美 BEM101 快速电热水壶（2026-11 召回）
 
@@ -78,5 +78,5 @@
 
 口径补一条：**电热水壶（GB 4706.19）与电煮锅同属液体加热器**，最容易一起翻车的是“泄漏电流和电气强度”“电源连接和外部软线”，与标称功率、容量无关。
 
-- 信用中国（广东中山）：中山市羽晖电器 粤中东凤罚〔2026〕1629 号（YH-DL01 电热水壶不合格）：https://credit.zs.gov.cn/XYGSXZCFDETAIL/e5b2b46e2088401f830e86e75206cbf8.html
-- 广东省市监局 2026 年第 119 号（电热水壶 9 款不合格，2026-09-21）：https://amr.gd.gov.cn/zwgk/tzgg/content/post_4958429.html
+- [信用中国（广东中山）：中山市羽晖电器 粤中东凤罚〔2026〕1629 号（YH-DL01 电热水壶不合格）](https://credit.zs.gov.cn/XYGSXZCFDETAIL/e5b2b46e2088401f830e86e75206cbf8.html)
+- [广东省市监局 2026 年第 119 号（电热水壶 9 款不合格，2026-09-21）](https://amr.gd.gov.cn/zwgk/tzgg/content/post_4958429.html)

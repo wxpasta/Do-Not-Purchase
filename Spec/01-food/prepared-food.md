@@ -56,24 +56,24 @@
 
 ## 资料来源
 
-- 中国政府网《关于加强预制菜食品安全监管 促进产业高质量发展的通知》（六部门，2024.03）：https://www.gov.cn/zhengce/zhengceku/202403/content_6940808.htm
-- 国务院新闻办《六部门发文加强预制菜食品安全监管》（范围界定）：http://www.scio.gov.cn/live/2024/34450/xgbd/202408/t20240809_858173_m.html
-- 央视网《到底什么才是预制菜？6 部门曾发文明确》（不添加防腐剂的原因）：https://news.cctv.com/2025/09/14/ARTI8vDjikqnSQjTXXy16myT250914.shtml
-- 新华网《新华视点丨关于预制菜，必须厘清的几个问题》：http://www.news.cn/20250915/0b84ffedc9e54bd58e833471d4bc5f91/c.html
-- 市场监管总局《预制菜国家标准等征求意见稿六问六答》：https://www.samr.gov.cn/xw/mtjj/art/2026/art_4d42101809834b6f9e0ce9f06f1bcc90.html
-- 新华网《正大食品小酥肉检出禁用防腐剂，被市场监管总局通报》：http://www.news.cn/food/20260611/4ca681b7c8b549208476c66b11408911/c.html
-- 证券时报《监管点名通报！正大小酥肉检出禁用防腐剂，涉事供应商已终止合作》：https://www.stcn.com/article/detail/3960095.html
-- 新华网《315 曝光的 3 家槽头肉涉事公司被罚 1287 万元并吊销营业执照》：https://www.news.cn/legal/20240513/ccb5571426f34b5c928a1287aed31b2f/c.html
-- 央视网《"3·15"晚会曝光"梅菜扣肉"涉事企业已被查封》：https://news.cctv.com/2024/03/16/ARTImAYOzmwGkrGNlMIhPE0m240316.shtml
-- 阜阳市市监局行政处罚信息公开表（2024.05.10，经中国网报道）：http://henan.china.com.cn/m/2024-05/14/content_42788549.html
-- 界面新闻 / 深圳报业（西贝儿童餐西兰花产地与广告不符）：https://www.iesdouyin.com/share/video/7551043678433791251
-- 南都（西贝 9.15 致歉信调整清单，未提西兰花）：https://www.iesdouyin.com/share/video/7550229563142393115
-- 汉川市市监局《关于不合格食品核查处置情况的通告》（湖北铭锋食品 牛肉味卷 过氧化值不合格）：http://www.hanchuan.gov.cn/c/hcsscjdglj/spjg/433605.jhtml
-- 临夏州市监局《甘肃高原姑娘食品科技有限公司生产销售超限量添加食品添加剂的火锅底料案》：https://scjg.linxia.gov.cn/scjg/zfxxgk/fdzdgknr/XZZF/art/2026/art_fae7501deaa44dfdbb52e91cf4bf2b5a.html
-- 江津区市监局《关于 1 批次不合格食品核查处置情况的通告（2026 年第 38 号）》（厨大娘火锅底料）：https://scjgj.cq.gov.cn/zz/jjq/zwgk/fdzdgknr_146781/jdjc_146793/spyp/jcjg/202607/t20260723_15845268.html
-- 沙坪坝区市监局《关于不合格食品核查处置情况的通告（2026 年第 26 号）》（香辣嫂火锅底料）：https://scjgj.cq.gov.cn/zz/spbq/zwgk/fdzdgknr_146781/jdjc_146793/spyp/jcjg/202607/t20260731_15876218.html
-- 沙坪坝区市监局《关于不合格食品风险控制情况的通告（2026 年第 30 号）》（象火锅底料）：https://scjgj.cq.gov.cn/zz/spbq/zwgk/fdzdgknr_146781/jdjc_146793/spyp/jcjg/202608/t20260826_15981263.html
-- 市场监管总局办公厅《关于 45 批次食品抽检不合格情况的通报》（飞采红烧王复合调味汁）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_b8f3aa920adf475b80391c0dbce186f5.html
-- 市场监管总局办公厅《关于 32 批次食品抽检不合格情况的通报》（太夫太家黄豆头道酱油）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_903993c56d254e89b01c5a4dc341162d.html
-- 四川省食品检验研究院《复合调味料标准使用解读》（GB 31644—2018 适用范围与引用基础标准）：https://www.sfisc.org.cn/html/knowledge/item/knowledge_32.html
-- 上观新闻《春节选预制菜 认准"无防腐剂"》（预制菜与酱料等普通加工食品的防腐剂口径差异）：http://m.toutiao.com/group/7603747021182353930/
+- [中国政府网《关于加强预制菜食品安全监管 促进产业高质量发展的通知》（六部门，2024.03）](https://www.gov.cn/zhengce/zhengceku/202403/content_6940808.htm)
+- [国务院新闻办《六部门发文加强预制菜食品安全监管》（范围界定）](http://www.scio.gov.cn/live/2024/34450/xgbd/202408/t20240809_858173_m.html)
+- [央视网《到底什么才是预制菜？6 部门曾发文明确》（不添加防腐剂的原因）](https://news.cctv.com/2025/09/14/ARTI8vDjikqnSQjTXXy16myT250914.shtml)
+- [新华网《新华视点丨关于预制菜，必须厘清的几个问题》](http://www.news.cn/20250915/0b84ffedc9e54bd58e833471d4bc5f91/c.html)
+- [市场监管总局《预制菜国家标准等征求意见稿六问六答》](https://www.samr.gov.cn/xw/mtjj/art/2026/art_4d42101809834b6f9e0ce9f06f1bcc90.html)
+- [新华网《正大食品小酥肉检出禁用防腐剂，被市场监管总局通报》](http://www.news.cn/food/20260611/4ca681b7c8b549208476c66b11408911/c.html)
+- [证券时报《监管点名通报！正大小酥肉检出禁用防腐剂，涉事供应商已终止合作》](https://www.stcn.com/article/detail/3960095.html)
+- [新华网《315 曝光的 3 家槽头肉涉事公司被罚 1287 万元并吊销营业执照》](https://www.news.cn/legal/20240513/ccb5571426f34b5c928a1287aed31b2f/c.html)
+- [央视网《"3·15"晚会曝光"梅菜扣肉"涉事企业已被查封》](https://news.cctv.com/2024/03/16/ARTImAYOzmwGkrGNlMIhPE0m240316.shtml)
+- [阜阳市市监局行政处罚信息公开表（2024.05.10，经中国网报道）](http://henan.china.com.cn/m/2024-05/14/content_42788549.html)
+- [界面新闻 / 深圳报业（西贝儿童餐西兰花产地与广告不符）](https://www.iesdouyin.com/share/video/7551043678433791251)
+- [南都（西贝 9.15 致歉信调整清单，未提西兰花）](https://www.iesdouyin.com/share/video/7550229563142393115)
+- [汉川市市监局《关于不合格食品核查处置情况的通告》（湖北铭锋食品 牛肉味卷 过氧化值不合格）](http://www.hanchuan.gov.cn/c/hcsscjdglj/spjg/433605.jhtml)
+- [临夏州市监局《甘肃高原姑娘食品科技有限公司生产销售超限量添加食品添加剂的火锅底料案》](https://scjg.linxia.gov.cn/scjg/zfxxgk/fdzdgknr/XZZF/art/2026/art_fae7501deaa44dfdbb52e91cf4bf2b5a.html)
+- [江津区市监局《关于 1 批次不合格食品核查处置情况的通告（2026 年第 38 号）》（厨大娘火锅底料）](https://scjgj.cq.gov.cn/zz/jjq/zwgk/fdzdgknr_146781/jdjc_146793/spyp/jcjg/202607/t20260723_15845268.html)
+- [沙坪坝区市监局《关于不合格食品核查处置情况的通告（2026 年第 26 号）》（香辣嫂火锅底料）](https://scjgj.cq.gov.cn/zz/spbq/zwgk/fdzdgknr_146781/jdjc_146793/spyp/jcjg/202607/t20260731_15876218.html)
+- [沙坪坝区市监局《关于不合格食品风险控制情况的通告（2026 年第 30 号）》（象火锅底料）](https://scjgj.cq.gov.cn/zz/spbq/zwgk/fdzdgknr_146781/jdjc_146793/spyp/jcjg/202608/t20260826_15981263.html)
+- [市场监管总局办公厅《关于 45 批次食品抽检不合格情况的通报》（飞采红烧王复合调味汁）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_b8f3aa920adf475b80391c0dbce186f5.html)
+- [市场监管总局办公厅《关于 32 批次食品抽检不合格情况的通报》（太夫太家黄豆头道酱油）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_903993c56d254e89b01c5a4dc341162d.html)
+- [四川省食品检验研究院《复合调味料标准使用解读》（GB 31644—2018 适用范围与引用基础标准）](https://www.sfisc.org.cn/html/knowledge/item/knowledge_32.html)
+- [上观新闻《春节选预制菜 认准"无防腐剂"》（预制菜与酱料等普通加工食品的防腐剂口径差异）](http://m.toutiao.com/group/7603747021182353930/)

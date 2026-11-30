@@ -43,11 +43,11 @@
 
 ## 资料来源
 
-- 缺陷产品召回中心《邵东市舒尔背箱包有限公司召回部分舒尔背牌学生书包》（95 个）：https://www.samrdprc.org.cn/fzlm/zhgg/xfpzhgg/art/2026/art_fc1cecfa95a341228a48c4e768791804.html
-- 湖南省市监局《邵东县米优其箱包有限公司召回部分 MYQI 牌学生书包》（180 个）：http://amr.hunan.gov.cn/amr/ztx/zlqsx/gzxx/202609/t20260917_34066772.html
-- 山东省政府《2026 年书包产品质量省级监督抽查结果》（40 批 5 批不合格）：http://www.shandong.gov.cn/art/2026/11/2/art_305299_10369114.html
-- 中国消费网《中消协测试 25 款儿童书包：“自然鱼”“Uniker 优丽克”等不符合标准》：https://www.ccn.com.cn/Content/2026/11-27/1757000146.html
-- 人民网/腾讯《中国消费者协会发布 25 款儿童书包比较试验结果》：https://view.inews.qq.com/k/20261126A0EGKC00
+- [缺陷产品召回中心《邵东市舒尔背箱包有限公司召回部分舒尔背牌学生书包》（95 个）](https://www.samrdprc.org.cn/fzlm/zhgg/xfpzhgg/art/2026/art_fc1cecfa95a341228a48c4e768791804.html)
+- [湖南省市监局《邵东县米优其箱包有限公司召回部分 MYQI 牌学生书包》（180 个）](http://amr.hunan.gov.cn/amr/ztx/zlqsx/gzxx/202609/t20260917_34066772.html)
+- [山东省政府《2026 年书包产品质量省级监督抽查结果》（40 批 5 批不合格）](http://www.shandong.gov.cn/art/2026/11/2/art_305299_10369114.html)
+- [中国消费网《中消协测试 25 款儿童书包：“自然鱼”“Uniker 优丽克”等不符合标准》](https://www.ccn.com.cn/Content/2026/11-27/1757000146.html)
+- [人民网/腾讯《中国消费者协会发布 25 款儿童书包比较试验结果》](https://view.inews.qq.com/k/20261126A0EGKC00)
 
 
 ## 五、2026 年新增：笔帽召回、作业本召回与江苏 25 批（续）
@@ -71,7 +71,7 @@
 
 **补充来源**
 
-- 上海市监局《上海百代文化体育用品有限公司召回部分 IWAKO 橡皮笔帽》（CA-TON001，70 件，笔帽通气不符 GB 21027-2020）：https://scjgj.sh.gov.cn/1435/20261026/2c984a72a0c9d5ff01a176b9cd077883.html
-- 湖南 11 万余本“教抖系列”作业本因 D65 亮度/荧光亮度不合格被召回：https://www.iesdouyin.com/share/video/7561338548109004086
-- 江苏省 2025 年学生用品抽查 25 批不合格（得力书包、红蜻蜓书包、爱好直液式走珠笔、Wengu 补习袋、联众书包；pH/甲醛/邻苯/笔套/缝合强度）：https://www.iesdouyin.com/share/video/7504241903823719715
-- 消费者报道 2020–2023 年 791 批次文具抽检汇总（达标率 91.8%，作业本类不达标率 15.2%，晨光/真彩/得力/百乐上榜，仅作线索）：https://www.iesdouyin.com/share/video/7211426998072118586
+- [上海市监局《上海百代文化体育用品有限公司召回部分 IWAKO 橡皮笔帽》（CA-TON001，70 件，笔帽通气不符 GB 21027-2020）](https://scjgj.sh.gov.cn/1435/20261026/2c984a72a0c9d5ff01a176b9cd077883.html)
+- [湖南 11 万余本“教抖系列”作业本因 D65 亮度/荧光亮度不合格被召回](https://www.iesdouyin.com/share/video/7561338548109004086)
+- [江苏省 2025 年学生用品抽查 25 批不合格（得力书包、红蜻蜓书包、爱好直液式走珠笔、Wengu 补习袋、联众书包；pH/甲醛/邻苯/笔套/缝合强度）](https://www.iesdouyin.com/share/video/7504241903823719715)
+- [消费者报道 2020–2023 年 791 批次文具抽检汇总（达标率 91.8%，作业本类不达标率 15.2%，晨光/真彩/得力/百乐上榜，仅作线索）](https://www.iesdouyin.com/share/video/7211426998072118586)

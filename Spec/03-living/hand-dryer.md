@@ -37,13 +37,13 @@
 ## 四、出事找谁
 
 - 质量投诉：12315；工程/公共场所可同时向物业与市场监管部门报
-- 缺陷召回查询：市场监管总局召回中心 https://www.samrdprc.org.cn
-- 海外合规通报（跨境购参考）：英国 OPSS 产品安全报告库 https://www.gov.uk/product-safety-alerts-reports-recalls
+- [缺陷召回查询：市场监管总局召回中心](https://www.samrdprc.org.cn)
+- [海外合规通报（跨境购参考）：英国 OPSS 产品安全报告库](https://www.gov.uk/product-safety-alerts-reports-recalls)
 
 ## 资料来源
 
-- 广东省市监局《关于 2025 年电冰箱等 57 种产品质量监督抽查情况的通告》（2026 年第 119 号，干手器 3 款不合格）：https://amr.gd.gov.cn/zwgk/tzgg/content/post_4958429.html
-- 英国 OPSS《Product Safety Report: Modundry Automatic Hand Dryer sold via Amazon》（2026-04-16，编号 2603-0274）：https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-modundry-automatic-hand-dryer-sold-via-amazon-2603-0274
+- [广东省市监局《关于 2025 年电冰箱等 57 种产品质量监督抽查情况的通告》（2026 年第 119 号，干手器 3 款不合格）](https://amr.gd.gov.cn/zwgk/tzgg/content/post_4958429.html)
+- [英国 OPSS《Product Safety Report: Modundry Automatic Hand Dryer sold via Amazon》（2026-04-16，编号 2603-0274）](https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-modundry-automatic-hand-dryer-sold-via-amazon-2603-0274)
 
 ## 五、2026 具名点名（境内＋召回，v1.1 新增）
 
@@ -61,7 +61,7 @@
 3. **风温 35–45℃ 是实用区间**：低于此温吹不干、高于会烫手；**带“过热保护/漏电保护”双项的再看**（格兰仕 GH14GA-W 这类整机标注了双保护与 CCC 编号，可作对照口径）。
 4. **湿区安装的三条硬要求**：① 插座带**防溅盒与漏电保护（RCD）**，别用拖线板；② 机体**离水源≥60 cm、离地 1.2 m 左右**，底座不得有可插入的工艺孔；③ **每年清一次进风口滤网**，积尘＋潮湿是绝缘劣化主因。
 
-- 广东省市监局《关于 2025 年家用电器等 34 类产品质量跟踪监督抽查情况的通告》（19 款不合格，含广东创点智能干手器，2026-10-29）：https://amr.gd.gov.cn/gkmlpt/content/4/4972/post_4972754.html
-- 广东省市监局《台山市捷达电器有限公司召回部分 XinDa 牌干手器》（GSX-1900A 342 台＋GSX-1900 6 台，2022-08-03）：https://amr.gd.gov.cn/gkmlpt/content/3/3987/mpost_3987894.html
-- 广东省市监局《关于 2025 年电冰箱等 57 种产品质量监督抽查情况的通告》（干手器 3 款：输入功率和电流、耐潮湿，2026-09-21）：https://amr.gd.gov.cn/zwgk/tzgg/content/post_4958429.html
-- 上海市市监局《2026 年上海市皮肤及毛发护理器具产品质量监督抽查结果》（干手器属 CCC 目录、风温 35–45℃，2026-10-30）：https://scjgj.sh.gov.cn/923/20261030/2c984a72a0c9d5ff01a18b5b5c8d37bd.html
+- [广东省市监局《关于 2025 年家用电器等 34 类产品质量跟踪监督抽查情况的通告》（19 款不合格，含广东创点智能干手器，2026-10-29）](https://amr.gd.gov.cn/gkmlpt/content/4/4972/post_4972754.html)
+- [广东省市监局《台山市捷达电器有限公司召回部分 XinDa 牌干手器》（GSX-1900A 342 台＋GSX-1900 6 台，2022-08-03）](https://amr.gd.gov.cn/gkmlpt/content/3/3987/mpost_3987894.html)
+- [广东省市监局《关于 2025 年电冰箱等 57 种产品质量监督抽查情况的通告》（干手器 3 款：输入功率和电流、耐潮湿，2026-09-21）](https://amr.gd.gov.cn/zwgk/tzgg/content/post_4958429.html)
+- [上海市市监局《2026 年上海市皮肤及毛发护理器具产品质量监督抽查结果》（干手器属 CCC 目录、风温 35–45℃，2026-10-30）](https://scjgj.sh.gov.cn/923/20261030/2c984a72a0c9d5ff01a18b5b5c8d37bd.html)

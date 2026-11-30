@@ -43,8 +43,8 @@
 
 ## 资料来源
 
-- 市场监管总局《2025 年童鞋等 21 种产品质量国家监督抽查情况通报》（吸油烟机 85 批 18 批不合格，9 批电源软线、8 批非正常工作、7 批结构、15 批能效、1 批无 CCC）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_e64085e0ac894b6a93da430b963f3206.html
-- 信用广东 粤中东凤罚〔2026〕16076 号（中山金樱 CXW-288-M8 能效等级不合格，罚 2834 元）：https://credit.gd.gov.cn/page/creditPublic/xzcfdet.html?id=8b04b08f-2947-11f1-a991-a416e797b9f0
-- 上海市监局《上海英雄旺达厨卫设备有限公司召回部分英雄牌吸油烟机》（CXW-230-C13，28 件，接地措施不合格）：https://scjgj.sh.gov.cn/1435/20260914/2c984ad6a0863d9d01a09da49f8a29bc.html
-- 上海市质检院《2026 年上海市吸油烟机产品质量监督抽查结果》（30 批次未发现不合格）：https://www.sqi.com.cn/SQI_Web_new/SQI_Introduction_Details.aspx?ColumnGuid=sqiweb_QualityDynamics&NGUID=e4909c34ddf848bbbf2c006b604008d8
-- 山东省市场监管局《2026 年吸油烟机产品质量省级监督抽查结果》（20 批次未发现不合格）：http://www.shandong.gov.cn/art/2026/11/2/art_305299_10369515.html
+- [市场监管总局《2025 年童鞋等 21 种产品质量国家监督抽查情况通报》（吸油烟机 85 批 18 批不合格，9 批电源软线、8 批非正常工作、7 批结构、15 批能效、1 批无 CCC）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_e64085e0ac894b6a93da430b963f3206.html)
+- [信用广东 粤中东凤罚〔2026〕16076 号（中山金樱 CXW-288-M8 能效等级不合格，罚 2834 元）](https://credit.gd.gov.cn/page/creditPublic/xzcfdet.html?id=8b04b08f-2947-11f1-a991-a416e797b9f0)
+- [上海市监局《上海英雄旺达厨卫设备有限公司召回部分英雄牌吸油烟机》（CXW-230-C13，28 件，接地措施不合格）](https://scjgj.sh.gov.cn/1435/20260914/2c984ad6a0863d9d01a09da49f8a29bc.html)
+- [上海市质检院《2026 年上海市吸油烟机产品质量监督抽查结果》（30 批次未发现不合格）](https://www.sqi.com.cn/SQI_Web_new/SQI_Introduction_Details.aspx?ColumnGuid=sqiweb_QualityDynamics&NGUID=e4909c34ddf848bbbf2c006b604008d8)
+- [山东省市场监管局《2026 年吸油烟机产品质量省级监督抽查结果》（20 批次未发现不合格）](http://www.shandong.gov.cn/art/2026/11/2/art_305299_10369515.html)

@@ -41,7 +41,7 @@
 
 ## 资料来源
 
-- 市场监管总局《2026 年度强制性产品认证（燃气燃烧器具及安全附件）有效性抽查结果通报》（撤销 95 张证书）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/rzjgs/art/2026/art_b4c144fb365a44dda71125d7a5915659.html
-- 中国消费者报（广东 24 款家用燃气灶不合格，点名 6 家生产单位）：https://m.weibo.cn/detail/5328613827418418
-- 普洱市市监局《2026 年燃气具类产品质量监督抽查情况通报》（灶宝、真活力、麒乐不合格）：https://www.puershi.gov.cn/info/137732/2047862.htm
-- 全国党媒信息公共平台《你家的燃气灶、热水器可能已“无证”！95 张 CCC 证书被撤销》：https://www.hubpd.com/hubpd/rss/toutiao/index.html?contentId=4611686018432686038
+- [市场监管总局《2026 年度强制性产品认证（燃气燃烧器具及安全附件）有效性抽查结果通报》（撤销 95 张证书）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/rzjgs/art/2026/art_b4c144fb365a44dda71125d7a5915659.html)
+- [中国消费者报（广东 24 款家用燃气灶不合格，点名 6 家生产单位）](https://m.weibo.cn/detail/5328613827418418)
+- [普洱市市监局《2026 年燃气具类产品质量监督抽查情况通报》（灶宝、真活力、麒乐不合格）](https://www.puershi.gov.cn/info/137732/2047862.htm)
+- [全国党媒信息公共平台《你家的燃气灶、热水器可能已“无证”！95 张 CCC 证书被撤销》](https://www.hubpd.com/hubpd/rss/toutiao/index.html?contentId=4611686018432686038)

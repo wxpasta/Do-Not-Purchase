@@ -44,8 +44,8 @@
 
 ## 资料来源
 
-- 央视网《市场监管总局抽查 24 种产品 700 批次不合格》（电冰箱含冷柜 121 批 42 批不合格：耗电量/能效各 36、总容积 28、储藏温度 19、冷冻能力 13、防触电 9）：https://news.cctv.com/2026/04/03/ARTIDZJEXfvP3OfcG4CxP79X260403.shtml
-- 澎湃新闻《荣事达 228L 冰柜被指“缩水”约 92L》（BD/BC-228D 实测 135.6L；宁波多方达因 BD/BC-86A136DW 不合格被罚 7 万、没收 1160 元）：https://m.thepaper.cn/newsDetail_forward_32936296
-- 山东省 2026 年冷柜抽查（15 批 3 批不合格：青岛优利泰科、山东宏华商用厨具、鱼台宸昂；浙江星星冷链复检维持不合格）：https://finance.sina.com.cn/jjxw/2026-11-18/doc-inizeacc6891477.shtml
-- 青岛市 2026 年第 4 批电冰箱和冷柜抽查（20 批 4 批不合格：稚冷 SD/SC-1200D、格利信 CQZ-1250L、英迪菲 YDF-LCF-260、凯星）：https://finance.sina.com.cn/wm/2026-11-18/doc-inizcexi1209978.shtml
-- 山东省 2026 年电冰箱抽查（19 批 1 批不合格：临沂沂河新区飞安商贸，储藏温度/总容积/耗电量/能效）：http://www.shandong.gov.cn/art/2026/11/2/art_305299_10369574.html
+- [央视网《市场监管总局抽查 24 种产品 700 批次不合格》（电冰箱含冷柜 121 批 42 批不合格：耗电量/能效各 36、总容积 28、储藏温度 19、冷冻能力 13、防触电 9）](https://news.cctv.com/2026/04/03/ARTIDZJEXfvP3OfcG4CxP79X260403.shtml)
+- [澎湃新闻《荣事达 228L 冰柜被指“缩水”约 92L》（BD/BC-228D 实测 135.6L；宁波多方达因 BD/BC-86A136DW 不合格被罚 7 万、没收 1160 元）](https://m.thepaper.cn/newsDetail_forward_32936296)
+- [山东省 2026 年冷柜抽查（15 批 3 批不合格：青岛优利泰科、山东宏华商用厨具、鱼台宸昂；浙江星星冷链复检维持不合格）](https://finance.sina.com.cn/jjxw/2026-11-18/doc-inizeacc6891477.shtml)
+- [青岛市 2026 年第 4 批电冰箱和冷柜抽查（20 批 4 批不合格：稚冷 SD/SC-1200D、格利信 CQZ-1250L、英迪菲 YDF-LCF-260、凯星）](https://finance.sina.com.cn/wm/2026-11-18/doc-inizcexi1209978.shtml)
+- [山东省 2026 年电冰箱抽查（19 批 1 批不合格：临沂沂河新区飞安商贸，储藏温度/总容积/耗电量/能效）](http://www.shandong.gov.cn/art/2026/11/2/art_305299_10369574.html)

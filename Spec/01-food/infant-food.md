@@ -36,12 +36,12 @@
 
 ## 四、出事找谁
 
-- 12315 / 属地市场监管局；食品类可查 https://spcjsac.gsxt.gov.cn/；批次缺陷 → samrdprc.org.cn。
+- [12315 / 属地市场监管局；食品类可查](https://spcjsac.gsxt.gov.cn/；批次缺陷 → samrdprc.org.cn。)
 
 ## 资料来源
 
-- 广州市白云区市监局《关于不合格食品风险控制情况的通告》（麦牧贝米粉 VC/DHA/ARA 不合格）：https://www.by.gov.cn/gzjg/qscjdglj/cjxx/content/post_11067488.html
-- 市场监管总局《47 批次食品抽检不合格情况通报》（2026-08-17，沃宝维生素C+双铁特膳饮）：https://www.samr.gov.cn:8063/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_4471df1845994192bfbb8d14035055a3.html
-- 市场监管总局《46 批次食品抽检不合格情况通报》（2026-07-03，国药特医高钙多维特膳粉）：https://www.samr.gov.cn:8002/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_cb4d6fdb684f450c986d3811d2c637bc.html
-- 市场监管总局《婴幼儿辅助食品生产许可审查细则（2026 版）》公告（2026-11-16）：https://www.samr.gov.cn:82/cms_files/filemanager/1647978232/attach/202611/c63fdccd29e640a4a220ca60bc54127e.pdf
-- 市场监管总局《婴幼儿辅助食品安全监管“守护成长”提升行动工作方案》（2026-05）：https://snamr.shaanxi.gov.cn/zfxxgk/zfxxgkzl/zc/qtwj/202606/P020260612566313062981.pdf
+- [广州市白云区市监局《关于不合格食品风险控制情况的通告》（麦牧贝米粉 VC/DHA/ARA 不合格）](https://www.by.gov.cn/gzjg/qscjdglj/cjxx/content/post_11067488.html)
+- [市场监管总局《47 批次食品抽检不合格情况通报》（2026-08-17，沃宝维生素C+双铁特膳饮）](https://www.samr.gov.cn:8063/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_4471df1845994192bfbb8d14035055a3.html)
+- [市场监管总局《46 批次食品抽检不合格情况通报》（2026-07-03，国药特医高钙多维特膳粉）](https://www.samr.gov.cn:8002/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_cb4d6fdb684f450c986d3811d2c637bc.html)
+- [市场监管总局《婴幼儿辅助食品生产许可审查细则（2026 版）》公告（2026-11-16）](https://www.samr.gov.cn:82/cms_files/filemanager/1647978232/attach/202611/c63fdccd29e640a4a220ca60bc54127e.pdf)
+- [市场监管总局《婴幼儿辅助食品安全监管“守护成长”提升行动工作方案》（2026-05）](https://snamr.shaanxi.gov.cn/zfxxgk/zfxxgkzl/zc/qtwj/202606/P020260612566313062981.pdf)

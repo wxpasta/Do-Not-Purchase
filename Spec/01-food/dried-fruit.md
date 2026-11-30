@@ -43,11 +43,11 @@
 
 ## 资料来源
 
-- 广东省监局 2026 年第 14 期通告（转载）《沃尔玛广州白云新城店 九制橄榄 二氧化硫 0.694 g/kg，同一厂家南宁再检出》：https://www.iesdouyin.com/share/video/7622972741112630554
-- 市场监管总局《关于 45 批次食品抽检不合格情况的通报》（杭州乐伴 芒果干 二氧化硫）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_90d83f2e61be4530903dabe5452cb036.html
-- 市场监管总局《关于 32 批次食品抽检不合格情况的通报》（庆阳赛鲜 黄甘桃干 二氧化硫）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_903993c56d254e89b01c5a4dc341162d.html
-- 浙江省监局 2026 年第 35 期食品抽检（转载）（舟山/平湖 龙眼 二氧化硫；平湖批次假冒重庆智佳合）：https://www.iesdouyin.com/share/video/7706841345943538954
-- 自媒体实测（转载）《杏干颜色越漂亮越危险》（标“配料仅杏子”实测二氧化硫超标，仅作线索）：https://www.iesdouyin.com/share/video/7639706104851334470
+- [广东省监局 2026 年第 14 期通告（转载）《沃尔玛广州白云新城店 九制橄榄 二氧化硫 0.694 g/kg，同一厂家南宁再检出》](https://www.iesdouyin.com/share/video/7622972741112630554)
+- [市场监管总局《关于 45 批次食品抽检不合格情况的通报》（杭州乐伴 芒果干 二氧化硫）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_90d83f2e61be4530903dabe5452cb036.html)
+- [市场监管总局《关于 32 批次食品抽检不合格情况的通报》（庆阳赛鲜 黄甘桃干 二氧化硫）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_903993c56d254e89b01c5a4dc341162d.html)
+- [浙江省监局 2026 年第 35 期食品抽检（转载）（舟山/平湖 龙眼 二氧化硫；平湖批次假冒重庆智佳合）](https://www.iesdouyin.com/share/video/7706841345943538954)
+- [自媒体实测（转载）《杏干颜色越漂亮越危险》（标“配料仅杏子”实测二氧化硫超标，仅作线索）](https://www.iesdouyin.com/share/video/7639706104851334470)
 
 
 ## 五、2026 年广东抽检新增（v1.1）：果干蜜饯的微生物与防腐剂
@@ -68,6 +68,6 @@
 
 **补充来源**
 
-- 广东省市监局《16 批次食品不合格情况的通告（2026 年第 49 期）》：https://amr.gd.gov.cn/gkmlpt/content/4/4984/post_4984667.html
-- 广东省市监局《16 批次食品不合格情况的通告（2026 年第 50 期）》：https://m.itouchtv.cn/article/77cbd4fc6c422f183df4f4f8e5c6cb52
-- 江门蓬江区转载《16 批次食品不合格情况的通告（2026 年第 131 号）》（优亨山楂片、康拜恩香薰乌梅）：https://www.pjq.gov.cn/ztzl/zdlyxxgkzl/spaqxxgk/xyxx/spcy/content/post_3589860.html
+- [广东省市监局《16 批次食品不合格情况的通告（2026 年第 49 期）》](https://amr.gd.gov.cn/gkmlpt/content/4/4984/post_4984667.html)
+- [广东省市监局《16 批次食品不合格情况的通告（2026 年第 50 期）》](https://m.itouchtv.cn/article/77cbd4fc6c422f183df4f4f8e5c6cb52)
+- [江门蓬江区转载《16 批次食品不合格情况的通告（2026 年第 131 号）》（优亨山楂片、康拜恩香薰乌梅）](https://www.pjq.gov.cn/ztzl/zdlyxxgkzl/spaqxxgk/xyxx/spcy/content/post_3589860.html)

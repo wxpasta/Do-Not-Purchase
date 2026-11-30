@@ -48,7 +48,7 @@
 
 ## 资料来源
 
-- 央视网《成都一酒店未按规定对顾客用品用具进行清洗、消毒、保洁 官方通报》（汉庭 龙都南路店，2026-06-03）：https://news.cctv.com/2026/06/03/ARTIBmnnqiioSvyJpdMirRkr260603.shtml
-- 光明网《维也纳酒店、全季酒店被曝光，立即整改》（成都高新区两店，2026-05-27）：https://m.gmw.cn/2026-05/27/content_1304472581.htm
-- 五指山市卫健委《行政处罚决定书 五卫公罚〔2026〕1 号》（瓦哎噜主题酒店 布草间，2026-08-10）：http://wzs.hainan.gov.cn/wzsswshjhsywyh/gsgg/202608/1e5f153d2b99411ca30f7713fac1685b.shtml
-- 南通市海门区《2026 年公共场所“双随机”抽检结果公示（一）》（安缦宾馆 毛巾细菌总数不合格，2026-09-30）：http://www.haimen.gov.cn/hmsrmzf/ggws/content/8710842c-ffa2-499b-acd5-64dadd084b44.html
+- [央视网《成都一酒店未按规定对顾客用品用具进行清洗、消毒、保洁 官方通报》（汉庭 龙都南路店，2026-06-03）](https://news.cctv.com/2026/06/03/ARTIBmnnqiioSvyJpdMirRkr260603.shtml)
+- [光明网《维也纳酒店、全季酒店被曝光，立即整改》（成都高新区两店，2026-05-27）](https://m.gmw.cn/2026-05/27/content_1304472581.htm)
+- [五指山市卫健委《行政处罚决定书 五卫公罚〔2026〕1 号》（瓦哎噜主题酒店 布草间，2026-08-10）](http://wzs.hainan.gov.cn/wzsswshjhsywyh/gsgg/202608/1e5f153d2b99411ca30f7713fac1685b.shtml)
+- [南通市海门区《2026 年公共场所“双随机”抽检结果公示（一）》（安缦宾馆 毛巾细菌总数不合格，2026-09-30）](http://www.haimen.gov.cn/hmsrmzf/ggws/content/8710842c-ffa2-499b-acd5-64dadd084b44.html)

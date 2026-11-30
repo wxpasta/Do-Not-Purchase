@@ -45,9 +45,9 @@
 
 ## 资料来源
 
-- 娄底市监局《2026 年食品安全抽检不合格食品核查处置公告（第 3 号）》（刘祥娥牌方便米粉 菌落总数，湖南凯平食品）：https://amr.hnloudi.gov.cn/ldscj/spyp/202611/72952211cbc642a59f20d7e023eeb080.shtml
-- 焦作市监局《国抽不合格食品核查处置通告 2026 年第 12 期》（八零食品 酸辣粉 菌落总数＋大肠菌群，复检合格）：https://scjg.jiaozuo.gov.cn/2026/09-11/613597.html
-- 焦作市监局《国抽不合格食品核查处置通告 2026 年第 14 期》（河南嘉味 酸辣粉 菌落总数，车间未消毒）：https://scjg.jiaozuo.gov.cn/2026/09-11/613599.html
-- 柳江区市监局《不合格食品核查处置通告（第 26110501 期）》（柳州富龙 螺蛳粉 霉菌）：http://www.liujiang.gov.cn/xxgk/fdzdgknr/spypaq/spzlcjxx/202611/t20261105_3812241.shtml
-- 柳江区市监局《不合格食品核查处置通告（第 26091601 期）》（柳州美申园 螺蛳粉 霉菌）：http://www.liujiang.gov.cn/dwxxgkpt/gbmxxgk/qscjgj/spypaq/spzlcjxx/202609/t20260916_3795542.shtml
-- 市场监管总局《关于 37 批次食品抽检不合格情况的通报》（焦作优品优客 酸辣粉 圆粉 菌落总数，快手店）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_3ab008b361ed4d60a82b11da00047627.html
+- [娄底市监局《2026 年食品安全抽检不合格食品核查处置公告（第 3 号）》（刘祥娥牌方便米粉 菌落总数，湖南凯平食品）](https://amr.hnloudi.gov.cn/ldscj/spyp/202611/72952211cbc642a59f20d7e023eeb080.shtml)
+- [焦作市监局《国抽不合格食品核查处置通告 2026 年第 12 期》（八零食品 酸辣粉 菌落总数＋大肠菌群，复检合格）](https://scjg.jiaozuo.gov.cn/2026/09-11/613597.html)
+- [焦作市监局《国抽不合格食品核查处置通告 2026 年第 14 期》（河南嘉味 酸辣粉 菌落总数，车间未消毒）](https://scjg.jiaozuo.gov.cn/2026/09-11/613599.html)
+- [柳江区市监局《不合格食品核查处置通告（第 26110501 期）》（柳州富龙 螺蛳粉 霉菌）](http://www.liujiang.gov.cn/xxgk/fdzdgknr/spypaq/spzlcjxx/202611/t20261105_3812241.shtml)
+- [柳江区市监局《不合格食品核查处置通告（第 26091601 期）》（柳州美申园 螺蛳粉 霉菌）](http://www.liujiang.gov.cn/dwxxgkpt/gbmxxgk/qscjgj/spypaq/spzlcjxx/202609/t20260916_3795542.shtml)
+- [市场监管总局《关于 37 批次食品抽检不合格情况的通报》（焦作优品优客 酸辣粉 圆粉 菌落总数，快手店）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_3ab008b361ed4d60a82b11da00047627.html)

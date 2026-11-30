@@ -43,9 +43,9 @@
 
 ## 资料来源
 
-- 新浪财经/新民帮侬忙《网红全屋定制店玩失踪，经营不善还是精准设计》（极邦 11.8 万、签约收款主体分离）：https://finance.sina.com.cn/jjxw/2026-11-04/doc-inixpvvc8141113.shtml
-- 西安晚报《刚开工没多久装修公司就“跑路” 业主 10 万余元预付款“没了着落”》（积木家 停工＋36 期退款）：https://xafbapp.xiancn.com/newxawb/pad/html/202608/08/content_361926.html
-- 澎湃新闻《多名消费者称全屋定制遭遇装修烂尾，欧派家居：正核实情况》（武汉赖某 20 户 100 余万元）：https://m.thepaper.cn/newsDetail_forward_32983078
-- 新浪财经《又一家知名装企闭店！欠款 170 万、债权人集体维权》（云南国美易装 列入经营异常名录）：http://m.toutiao.com/group/7688321990377095703/
-- 抖音（业主自述）《18 万装修款打水漂》（内蒙古鑫鋆装饰 221,800 元合同、付 18 万）：https://www.iesdouyin.com/share/video/7676427211164221041
-- 苏州市住建局《关于装修合同收款后拒不履约的投诉》（答复口径：合同纠纷走 12315/司法）：https://zfcjj.suzhou.gov.cn/szszjj/jzxx/Director_detail.shtml?gid=08CB1BA069AD9E9F
+- [新浪财经/新民帮侬忙《网红全屋定制店玩失踪，经营不善还是精准设计》（极邦 11.8 万、签约收款主体分离）](https://finance.sina.com.cn/jjxw/2026-11-04/doc-inixpvvc8141113.shtml)
+- [西安晚报《刚开工没多久装修公司就“跑路” 业主 10 万余元预付款“没了着落”》（积木家 停工＋36 期退款）](https://xafbapp.xiancn.com/newxawb/pad/html/202608/08/content_361926.html)
+- [澎湃新闻《多名消费者称全屋定制遭遇装修烂尾，欧派家居：正核实情况》（武汉赖某 20 户 100 余万元）](https://m.thepaper.cn/newsDetail_forward_32983078)
+- [新浪财经《又一家知名装企闭店！欠款 170 万、债权人集体维权》（云南国美易装 列入经营异常名录）](http://m.toutiao.com/group/7688321990377095703/)
+- [抖音（业主自述）《18 万装修款打水漂》（内蒙古鑫鋆装饰 221,800 元合同、付 18 万）](https://www.iesdouyin.com/share/video/7676427211164221041)
+- [苏州市住建局《关于装修合同收款后拒不履约的投诉》（答复口径：合同纠纷走 12315/司法）](https://zfcjj.suzhou.gov.cn/szszjj/jzxx/Director_detail.shtml?gid=08CB1BA069AD9E9F)

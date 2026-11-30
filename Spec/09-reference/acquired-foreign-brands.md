@@ -56,17 +56,17 @@
 
 ## 资料来源
 
-- 人民网汽车：《记吉利控股集团董事长李书福》（2018-12-17）http://auto.people.com.cn/n1/2018/1217/c1005-30469918.html
-- 环球网科技：《买遍全球！中国企业竟然收购了这么多国际品牌》https://tech.huanqiu.com/article/9CaKrnK5Vw1
-- 36 氪：《联想并购扩张的 20 年：从 IBM PC、摩托罗拉到 x86 服务器》（2025-10-11）https://36kr.com/p/3501817668852098
-- 美的官网：《关于美的——里程碑》https://www.midea.com.cn/zh/about-midea
-- 经济参考网：《东芝家电要换东家》（2016-04-01）http://jjckb.xinhuanet.com/2016-04/01/c_135243566.htm
-- 新民周刊：《那些姓"中"的洋品牌》（2018-06-15）https://www.xinminweekly.com.cn/caifu/2018/06/15/10416.html
-- 麦当劳官网：《麦当劳全球增持金拱门股份》（2023-11-20）https://www.mcdonalds.com.cn/news/20231120/
-- 证券时报：《凯雷为何要退出麦当劳中国业务？》（2023-11-21）https://www.stcn.com/article/detail/1041887.html
-- 人民日报海外版：《中信收购麦当劳中国股权》（2017-01-10）http://paper.people.com.cn/rmrbhwb/html/2017-01/10/content_1742225.htm
-- 星巴克中国官网：《星巴克与博裕成立合资企业》（2025-11-04）https://www.starbucks.com.cn/about/news/establish-a-joint-venture-company/
-- Starbucks 官方新闻：《Starbucks and Boyu Capital Finalize Joint Venture》（2026-04-02）https://about.starbucks.com/press/2026/starbucks-and-boyu-capital-finalize-joint-venture-to-accelerate-long-term-growth-in-china/
-- 财新：《"洋餐饮"纷纷换了本土东家》https://deepview.caixin.com/event/EVENT.000000598.html
-- 百胜中国官网：《Yum China Completes Separation From Yum! Brands》（2016-11-01）https://ir.yumchina.com/news-releases/news-release-details/yum-china-completes-separation-yum-brands-lists-new-york-stock
-- 证券时报：《资本为何疯抢星巴克？全网首次揭秘百胜"单飞"真相》（2025-07-21）https://www.stcn.com/article/detail/2681331.html
+- [人民网汽车：《记吉利控股集团董事长李书福》（2018-12-17）](http://auto.people.com.cn/n1/2018/1217/c1005-30469918.html)
+- [环球网科技：《买遍全球！中国企业竟然收购了这么多国际品牌》](https://tech.huanqiu.com/article/9CaKrnK5Vw1)
+- [36 氪：《联想并购扩张的 20 年：从 IBM PC、摩托罗拉到 x86 服务器》（2025-10-11）](https://36kr.com/p/3501817668852098)
+- [美的官网：《关于美的——里程碑》](https://www.midea.com.cn/zh/about-midea)
+- [经济参考网：《东芝家电要换东家》（2016-04-01）](http://jjckb.xinhuanet.com/2016-04/01/c_135243566.htm)
+- [新民周刊：《那些姓"中"的洋品牌》（2018-06-15）](https://www.xinminweekly.com.cn/caifu/2018/06/15/10416.html)
+- [麦当劳官网：《麦当劳全球增持金拱门股份》（2023-11-20）](https://www.mcdonalds.com.cn/news/20231120/)
+- [证券时报：《凯雷为何要退出麦当劳中国业务？》（2023-11-21）](https://www.stcn.com/article/detail/1041887.html)
+- [人民日报海外版：《中信收购麦当劳中国股权》（2017-01-10）](http://paper.people.com.cn/rmrbhwb/html/2017-01/10/content_1742225.htm)
+- [星巴克中国官网：《星巴克与博裕成立合资企业》（2025-11-04）](https://www.starbucks.com.cn/about/news/establish-a-joint-venture-company/)
+- [Starbucks 官方新闻：《Starbucks and Boyu Capital Finalize Joint Venture》（2026-04-02）](https://about.starbucks.com/press/2026/starbucks-and-boyu-capital-finalize-joint-venture-to-accelerate-long-term-growth-in-china/)
+- [财新：《"洋餐饮"纷纷换了本土东家》](https://deepview.caixin.com/event/EVENT.000000598.html)
+- [百胜中国官网：《Yum China Completes Separation From Yum! Brands》（2016-11-01）](https://ir.yumchina.com/news-releases/news-release-details/yum-china-completes-separation-yum-brands-lists-new-york-stock)
+- [证券时报：《资本为何疯抢星巴克？全网首次揭秘百胜"单飞"真相》（2025-07-21）](https://www.stcn.com/article/detail/2681331.html)

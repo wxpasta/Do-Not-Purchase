@@ -43,10 +43,10 @@
 
 ## 资料来源
 
-- 上海市市场监督管理局《2026 年上海市平板电脑产品质量监督抽查结果》（25 批次未发现不合格，含 Apple A3459）：https://scjgj.sh.gov.cn/923/20261103/2c984a72a0c9d5ff01a1a0ad80b7621c.html
-- 拆机实证（转载，爱尔轩“小轩 Pro”内置 2016 年乐视电芯 LTF23A、标 GB 31241-2014）：https://www.iesdouyin.com/share/video/7435478615866805561
-- 维修案例（转载，两千元杂牌本软包电池鼓包顶起触控板与键盘，2026-06）：https://www.iesdouyin.com/share/video/7653679586345109105
-- 续航虚标解析（转载，厂商 18h／实测 10h／实际 5h 的差异来源）：https://www.iesdouyin.com/share/video/7634004205954469171
+- [上海市市场监督管理局《2026 年上海市平板电脑产品质量监督抽查结果》（25 批次未发现不合格，含 Apple A3459）](https://scjgj.sh.gov.cn/923/20261103/2c984a72a0c9d5ff01a1a0ad80b7621c.html)
+- [拆机实证（转载，爱尔轩“小轩 Pro”内置 2016 年乐视电芯 LTF23A、标 GB 31241-2014）](https://www.iesdouyin.com/share/video/7435478615866805561)
+- [维修案例（转载，两千元杂牌本软包电池鼓包顶起触控板与键盘，2026-06）](https://www.iesdouyin.com/share/video/7653679586345109105)
+- [续航虚标解析（转载，厂商 18h／实测 10h／实际 5h 的差异来源）](https://www.iesdouyin.com/share/video/7634004205954469171)
 
 ## 五、三家一线厂的电池/电源召回（v0.8 新增）
 
@@ -65,7 +65,7 @@
 3. **鼓包是第一预警，不是“还能用”**：软包电池鼓包会顶触控板/后壳、挤压电芯，**发现鼓包立即断电停用**，别继续插电“观察”。
 4. **GB 31241-2022 已替代 2014 版**：商品页或电池标签仍写 2014 版的，多为**库存旧电芯或翻新件**。
 
-- HP 支持《HP Notebook Computer Battery Safety Recall and Replacement Program》（2026-05-28 更新）：https://support.hp.com/cn-zh/product/security-alerts/hp-pavilion-g6-2000-notebook-pc-series/model/5254228
-- CPSC《Lenovo Recalls USB-C Laptop Power Banks Due to Fire Hazard》（PBLG2W，2,850 台，2023-11-22）：https://www.cpsc.gov/Recalls/2024/Lenovo-Recalls-USB-C-Laptop-Power-Banks-Due-to-Fire-Hazard
-- Dell 合规页《Safety Recall Notices：Dell Recalls Hybrid Power Adapters Sold with Power Banks Due to Shock Hazard》：https://www.dell.com/tr-tr/legal/lp/regulatory-compliance
-- 上海市监局《2026 年上海市平板电脑产品质量监督抽查结果》（25 批次未发现不合格，2026-11-03）：http://scjgj.sh.gov.cn/923/
+- [HP 支持《HP Notebook Computer Battery Safety Recall and Replacement Program》（2026-05-28 更新）](https://support.hp.com/cn-zh/product/security-alerts/hp-pavilion-g6-2000-notebook-pc-series/model/5254228)
+- [CPSC《Lenovo Recalls USB-C Laptop Power Banks Due to Fire Hazard》（PBLG2W，2,850 台，2023-11-22）](https://www.cpsc.gov/Recalls/2024/Lenovo-Recalls-USB-C-Laptop-Power-Banks-Due-to-Fire-Hazard)
+- [Dell 合规页《Safety Recall Notices：Dell Recalls Hybrid Power Adapters Sold with Power Banks Due to Shock Hazard》](https://www.dell.com/tr-tr/legal/lp/regulatory-compliance)
+- [上海市监局《2026 年上海市平板电脑产品质量监督抽查结果》（25 批次未发现不合格，2026-11-03）](http://scjgj.sh.gov.cn/923/)

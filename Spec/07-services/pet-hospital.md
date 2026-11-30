@@ -43,9 +43,9 @@
 
 ## 资料来源
 
-- 鹤壁市农业农村局《鹤农（诊疗）罚〔2026〕1 号》（康淇宠物医院 罚 4.31 万元，人药用于动物）：https://nyncj.hebi.gov.cn/zfxxgk/fdzdgknr/cfqz/jggs/art/2026/art_8a76af593ba342998212b4d775055e42.html
-- 大象新闻《天津一宠物医院给狗注射人用胰岛素被罚 1.3 万》（大唐宠物医院）：http://m.toutiao.com/group/7605492470587130418/
-- 福州市农业农村局《农业行政处罚案件信息公开表（榕农（动防）罚〔2026〕1 号）》（乌托邦宠物店 无诊疗许可证）：https://nyj.fuzhou.gov.cn/xxgk/tzgg/202607/t20260720_5348553.htm
-- 宾阳县人民政府《宾阳齐聚宠物诊疗中心 宾农（防疫）罚〔2026〕3 号》（超范围诊疗 罚 7000 元）：http://www.binyang.gov.cn/gk/xxgkml/jcxxgk/xytxjs/shuanggongshi/t6749897.html
-- 腾讯新闻《猫之死引发的调查：广州立德宠物医院被查实多项违规，两起案件已立案》（先缴费后出账单、病危通知书格式条款）：https://news.qq.com/rain/a/20260623A08MDR00
-- 乐业县人民政府《乐农（动监）罚〔2026〕1 号》（未备案兽医、病历不规范 罚 2250 元）：http://www.leye.gov.cn/xxgk/xzzf/t28029163.shtml
+- [鹤壁市农业农村局《鹤农（诊疗）罚〔2026〕1 号》（康淇宠物医院 罚 4.31 万元，人药用于动物）](https://nyncj.hebi.gov.cn/zfxxgk/fdzdgknr/cfqz/jggs/art/2026/art_8a76af593ba342998212b4d775055e42.html)
+- [大象新闻《天津一宠物医院给狗注射人用胰岛素被罚 1.3 万》（大唐宠物医院）](http://m.toutiao.com/group/7605492470587130418/)
+- [福州市农业农村局《农业行政处罚案件信息公开表（榕农（动防）罚〔2026〕1 号）》（乌托邦宠物店 无诊疗许可证）](https://nyj.fuzhou.gov.cn/xxgk/tzgg/202607/t20260720_5348553.htm)
+- [宾阳县人民政府《宾阳齐聚宠物诊疗中心 宾农（防疫）罚〔2026〕3 号》（超范围诊疗 罚 7000 元）](http://www.binyang.gov.cn/gk/xxgkml/jcxxgk/xytxjs/shuanggongshi/t6749897.html)
+- [腾讯新闻《猫之死引发的调查：广州立德宠物医院被查实多项违规，两起案件已立案》（先缴费后出账单、病危通知书格式条款）](https://news.qq.com/rain/a/20260623A08MDR00)
+- [乐业县人民政府《乐农（动监）罚〔2026〕1 号》（未备案兽医、病历不规范 罚 2250 元）](http://www.leye.gov.cn/xxgk/xzzf/t28029163.shtml)

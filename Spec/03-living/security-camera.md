@@ -42,7 +42,7 @@
 
 ## 资料来源
 
-- CPSC 召回（Wyze WYZESCPWH，约 321,360 台，螺丝刺穿锂电池，13 起过热/6 起起火/6 人轻伤）：https://www.cpsc.gov/Recalls/2026/Wyze-Labs-Recalls-Solar-Cam-Pan-Security-Cameras-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards
-- EU Safety Gate SR/01471/26（IP Camera K102，Shein 售，铅 51%、DEHP 20%，违反 RoHS 2）：https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10098519?origin=PDF
-- 山东省市场监管局《2026 年摄像头产品质量省级监督抽查结果》（21 批次未发现不合格）：http://www.shandong.gov.cn/art/2026/11/2/art_305299_10369455.html?xxgkhide=1
-- 公安部《关于 2025 年度公共安全产品质量行业监督抽查结果的通报》（摄像机与存储设备合格率 100%）：https://www.mps.gov.cn:9080/n6557558/c10568718/content.html
+- [CPSC 召回（Wyze WYZESCPWH，约 321,360 台，螺丝刺穿锂电池，13 起过热/6 起起火/6 人轻伤）](https://www.cpsc.gov/Recalls/2026/Wyze-Labs-Recalls-Solar-Cam-Pan-Security-Cameras-Due-to-Risk-of-Serious-Injury-from-Fire-and-Burn-Hazards)
+- [EU Safety Gate SR/01471/26（IP Camera K102，Shein 售，铅 51%、DEHP 20%，违反 RoHS 2）](https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10098519?origin=PDF)
+- [山东省市场监管局《2026 年摄像头产品质量省级监督抽查结果》（21 批次未发现不合格）](http://www.shandong.gov.cn/art/2026/11/2/art_305299_10369455.html?xxgkhide=1)
+- [公安部《关于 2025 年度公共安全产品质量行业监督抽查结果的通报》（摄像机与存储设备合格率 100%）](https://www.mps.gov.cn:9080/n6557558/c10568718/content.html)

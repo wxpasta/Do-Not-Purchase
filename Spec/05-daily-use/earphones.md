@@ -46,8 +46,8 @@
 
 ## 资料来源
 
-- 江苏省市场监管局 2025 年 69 种产品质量省级监督抽查通报（转载）《7 批次耳机不合格：Disney E81、WOPOW MAX07、ZGA SP07、刷新、雪漫天 F4439E、DUNU DTW300、汕头海业》：https://www.iesdouyin.com/share/video/7620753140384257723
-- 中国消费者报《“wopow”“zga”“disney”“dunu”等 7 批次耳机不合格》（不合格项：标记和说明、声能量源的安全防护）：https://m.weibo.cn/detail/5280041270772086
-- 总局风险监测（转载）《五成降噪耳机降噪量不足，定为中等风险》：https://www.iesdouyin.com/share/video/6983928604510178591
-- 拆机实测（转载）《大量低价耳机使用三无软包电池、无保护板、电池直连主控》：https://www.iesdouyin.com/share/video/7519430990273449273
-- 耳机爆炸案例（转载）《郑州大学生耳机在耳内爆炸，官方旗舰店购买》（2026-07）：https://www.iesdouyin.com/share/video/7662682108390346003
+- [江苏省市场监管局 2025 年 69 种产品质量省级监督抽查通报（转载）《7 批次耳机不合格：Disney E81、WOPOW MAX07、ZGA SP07、刷新、雪漫天 F4439E、DUNU DTW300、汕头海业》](https://www.iesdouyin.com/share/video/7620753140384257723)
+- [中国消费者报《“wopow”“zga”“disney”“dunu”等 7 批次耳机不合格》（不合格项：标记和说明、声能量源的安全防护）](https://m.weibo.cn/detail/5280041270772086)
+- [总局风险监测（转载）《五成降噪耳机降噪量不足，定为中等风险》](https://www.iesdouyin.com/share/video/6983928604510178591)
+- [拆机实测（转载）《大量低价耳机使用三无软包电池、无保护板、电池直连主控》](https://www.iesdouyin.com/share/video/7519430990273449273)
+- [耳机爆炸案例（转载）《郑州大学生耳机在耳内爆炸，官方旗舰店购买》（2026-07）](https://www.iesdouyin.com/share/video/7662682108390346003)

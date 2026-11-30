@@ -36,12 +36,12 @@
 
 ## 四、出事找谁
 
-- 12315 / 属地市场监管局；不合格批次可查 https://spcjsac.gsxt.gov.cn/。
+- [12315 / 属地市场监管局；不合格批次可查](https://spcjsac.gsxt.gov.cn/。)
 
 ## 资料来源
 
-- 监利市市监局《不合格食品核查处置和风险控制通告 2026 年第 34 期》（海平米业 镉 0.242）：http://zwgk.jianli.gov.cn/jlsscjdglj/21137/110220263/t123220263104/743962.shtml
-- 监利市市监局《行政处罚决定书 监利市监处罚〔2026〕235 号》：http://zwgk.jianli.gov.cn/jlsscjdglj/12349/111220263/t102220263114/746995.shtml
-- 邵东市市监局《1 批次不合格食品风险控制和核查处置公示》（旭泰营养米 碎米不合格）：http://www.shaodong.gov.cn/shaodong/spaq/202609/0c950ea990fd4cfa88e69e68a49acaad.shtml
-- 炎陵县市监局《抽检监测不合格食品核查处置公告 2026 年第 4 期》（碎米总量＋标签虚假）：http://www.hnyanling.gov.cn/c14920/20261118/i2544093.html
-- 香港食物安全中心《不要食用一批镉含量超出法例标准的预先包装米》（Acquerello 0.24 mg/kg）：https://www.cfs.gov.hk/tc_chi/whatsnew/whatsnew_fa/2026_612.html
+- [监利市市监局《不合格食品核查处置和风险控制通告 2026 年第 34 期》（海平米业 镉 0.242）](http://zwgk.jianli.gov.cn/jlsscjdglj/21137/110220263/t123220263104/743962.shtml)
+- [监利市市监局《行政处罚决定书 监利市监处罚〔2026〕235 号》](http://zwgk.jianli.gov.cn/jlsscjdglj/12349/111220263/t102220263114/746995.shtml)
+- [邵东市市监局《1 批次不合格食品风险控制和核查处置公示》（旭泰营养米 碎米不合格）](http://www.shaodong.gov.cn/shaodong/spaq/202609/0c950ea990fd4cfa88e69e68a49acaad.shtml)
+- [炎陵县市监局《抽检监测不合格食品核查处置公告 2026 年第 4 期》（碎米总量＋标签虚假）](http://www.hnyanling.gov.cn/c14920/20261118/i2544093.html)
+- [香港食物安全中心《不要食用一批镉含量超出法例标准的预先包装米》（Acquerello 0.24 mg/kg）](https://www.cfs.gov.hk/tc_chi/whatsnew/whatsnew_fa/2026_612.html)

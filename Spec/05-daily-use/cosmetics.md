@@ -46,9 +46,9 @@
 
 ## 资料来源
 
-- 国家药监局《关于 45 批次不符合规定化妆品的通告（2026 年第 36 号）》（梦颜添美海藻面膜等）：http://www.pinghe.gov.cn/cms/pages/20700207009250004/pdfattachments/%E5%9B%BD%E5%AE%B6%E8%8D%AF%E7%9B%91%E5%B1%80%E5%85%B3%E4%BA%8E45%E6%89%B9%E6%AC%A1%E4%B8%8D%E7%AC%A6%E5%90%88%E8%A7%84%E5%AE%9A%E5%8C%96%E5%A6%86%E5%93%81%E7%9A%84%E9%80%9A%E5%91%8A%EF%BC%882026%E5%B9%B4%E7%AC%AC36%E5%8F%B7%EF%BC%89.pdf
-- 国家药监局《关于 18 批次化妆品检出禁用原料的通告（2026 年第 42 号）》（馥珮精华水等）：https://www.nmpa.gov.cn/xxgk/ggtg/hzhpggtg/hzhpchjgg/hzhpcjgjj/20261120165906159.html
-- 国家药监局《关于 40 批次不符合规定化妆品的通告（2026 年第 19 号）》（茜妃隔离防晒乳，提供虚假信息从重）：https://www.nmpa.gov.cn/directory/web/nmpa/xxgk/ggtg/hzhpggtg/hzhpchjgg/hzhpcjgjj/20260522162510165.html
-- 新华网《40 批次化妆品被通报不合格，一家广州企业隐瞒真实情况将被重罚》：https://www.news.cn/fashion/20260526/83fd6d138fba48228fce9b26fc068969/c.html
-- 光明网（转载）《44 批次化妆品不合格！涉及天峰、发刻舒、珀蜜思等》（形象美芦荟胶、富鱼海藻面膜菌落、韩维妮防晒、钱喜染发膏）：http://m.toutiao.com/group/7639334724988699176/
-- 崇信县市监局《40 批次化妆品不合格》（自诗堂防晒、圣薇娜染发膏、卡莉莱防晒等成分比对）：http://www.chongxin.gov.cn/zfxxgk/bmxzxxgk/bmxxgk/cxxscjdglj/fdzdgknr/cpzljd/xfscyxfxbg/art/2026/art_ca53ed47e8c944d09ffbe901a3951fbf.html
+- [国家药监局《关于 45 批次不符合规定化妆品的通告（2026 年第 36 号）》（梦颜添美海藻面膜等）](http://www.pinghe.gov.cn/cms/pages/20700207009250004/pdfattachments/%E5%9B%BD%E5%AE%B6%E8%8D%AF%E7%9B%91%E5%B1%80%E5%85%B3%E4%BA%8E45%E6%89%B9%E6%AC%A1%E4%B8%8D%E7%AC%A6%E5%90%88%E8%A7%84%E5%AE%9A%E5%8C%96%E5%A6%86%E5%93%81%E7%9A%84%E9%80%9A%E5%91%8A%EF%BC%882026%E5%B9%B4%E7%AC%AC36%E5%8F%B7%EF%BC%89.pdf)
+- [国家药监局《关于 18 批次化妆品检出禁用原料的通告（2026 年第 42 号）》（馥珮精华水等）](https://www.nmpa.gov.cn/xxgk/ggtg/hzhpggtg/hzhpchjgg/hzhpcjgjj/20261120165906159.html)
+- [国家药监局《关于 40 批次不符合规定化妆品的通告（2026 年第 19 号）》（茜妃隔离防晒乳，提供虚假信息从重）](https://www.nmpa.gov.cn/directory/web/nmpa/xxgk/ggtg/hzhpggtg/hzhpchjgg/hzhpcjgjj/20260522162510165.html)
+- [新华网《40 批次化妆品被通报不合格，一家广州企业隐瞒真实情况将被重罚》](https://www.news.cn/fashion/20260526/83fd6d138fba48228fce9b26fc068969/c.html)
+- [光明网（转载）《44 批次化妆品不合格！涉及天峰、发刻舒、珀蜜思等》（形象美芦荟胶、富鱼海藻面膜菌落、韩维妮防晒、钱喜染发膏）](http://m.toutiao.com/group/7639334724988699176/)
+- [崇信县市监局《40 批次化妆品不合格》（自诗堂防晒、圣薇娜染发膏、卡莉莱防晒等成分比对）](http://www.chongxin.gov.cn/zfxxgk/bmxzxxgk/bmxxgk/cxxscjdglj/fdzdgknr/cpzljd/xfscyxfxbg/art/2026/art_ca53ed47e8c944d09ffbe901a3951fbf.html)

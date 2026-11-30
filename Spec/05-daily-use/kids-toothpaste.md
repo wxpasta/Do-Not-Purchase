@@ -40,7 +40,7 @@
 
 ## 资料来源
 
-- 新华网《科学选用儿童牙膏 呵护儿童牙齿健康——中消协 25 款儿童牙膏比较试验结果》：https://www.news.cn/sci-tech/20260525/6c3a111d84a04ab08354bf1865cc2f1c/c.html
-- 新京报《40 款“奥拉氟”儿童牙膏调查：超半数仅为微量添加》（小狮王、松达、参半等 22 款）：https://m.bjnews.com.cn/detail/1780971567168579.html
-- 央视网《儿童牙膏标着“不能食用”，电商却暗示“可吞咽”？儿童牙膏乱象调查》：https://finance.cctv.com/2026/05/26/ARTIouEiL61GptqRZ7Db2Mgb260526.shtml
-- 市场监管总局《牙膏监督管理办法》（2023 年第 71 号令，2023-12-01 施行）：https://sjfg.samr.gov.cn/law/file//pdf/3238901/1686824755953.pdf
+- [新华网《科学选用儿童牙膏 呵护儿童牙齿健康——中消协 25 款儿童牙膏比较试验结果》](https://www.news.cn/sci-tech/20260525/6c3a111d84a04ab08354bf1865cc2f1c/c.html)
+- [新京报《40 款“奥拉氟”儿童牙膏调查：超半数仅为微量添加》（小狮王、松达、参半等 22 款）](https://m.bjnews.com.cn/detail/1780971567168579.html)
+- [央视网《儿童牙膏标着“不能食用”，电商却暗示“可吞咽”？儿童牙膏乱象调查》](https://finance.cctv.com/2026/05/26/ARTIouEiL61GptqRZ7Db2Mgb260526.shtml)
+- [市场监管总局《牙膏监督管理办法》（2023 年第 71 号令，2023-12-01 施行）](https://sjfg.samr.gov.cn/law/file//pdf/3238901/1686824755953.pdf)

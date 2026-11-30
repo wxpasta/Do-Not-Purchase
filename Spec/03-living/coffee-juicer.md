@@ -41,12 +41,12 @@
 
 - 国内行货：平台售后→12315；涉及烫伤保留就医记录与产品照片
 - 海淘/代购：先在美国 CPSC、韩国消费者院、欧盟 Safety Gate 查型号是否在召回名单，再联系境外进口商退款
-- 国内召回查询：市场监管总局缺陷产品召回中心 https://www.samrdprc.org.cn
+- [国内召回查询：市场监管总局缺陷产品召回中心](https://www.samrdprc.org.cn)
 
 ## 资料来源
 
-- 美国 CPSC《Coffeemakers Recalled Due to Risk of Serious Injury from Burn Hazard; Imported by Kidisle》（KC101B，17,600 台，2026-06-11）：https://www.cpsc.gov/Recalls/2026/Coffeemakers-Recalled-Due-to-Risk-of-Serious-Injury-from-Burn-Hazard-Imported-by-Kidisle
-- 山东省商务厅《美国对中国产咖啡机实施召回》（KC101B 107 起报告、27 人受伤，2026-06-30）：http://commerce.shandong.gov.cn/art/2026/6/30/art_250176_10368779.html
-- 韩国消费者院《플러그 규격 미충족 및 화재 위험 있는 커피 메이커 판매차단 안내》（SOKANY CM-102，2026-06-04）：https://www.ciss.go.kr/www/selectBbsNttView.do?bbsNo=81&key=70&nttNo=55671
-- 美国 CPSC《Bodum USA Recalls 5.9 Million French Press Coffee Makers…》（召回号 27-055，48 起烫伤）：https://www.cpsc.gov/Recalls/2027/Bodum-USA-Recalls-5-9-Million-French-Press-Coffee-Makers-with-Replaceable-Glass-Carafes-Due-to-Risk-of-Serious-Burn-Injury
-- 瑞典 Elsäkerhetsverket《Thuner Kaffeemaschinenfabrik AG stoppar försäljningen samt återkallar kaffebryggare》（TONE Touch 04/03，2026-08-03）：https://elsakerhetsverket.se/lag-och-ratt/forsaljningsforbud-och-andra-atgarder/forsaljningsforbud/2026/2026-08-17-thuner-kaffeemaschinenfabrik-ag-stoppar-forsaljningen-samt-aterkallar-kaffebryggare
+- [美国 CPSC《Coffeemakers Recalled Due to Risk of Serious Injury from Burn Hazard; Imported by Kidisle》（KC101B，17,600 台，2026-06-11）](https://www.cpsc.gov/Recalls/2026/Coffeemakers-Recalled-Due-to-Risk-of-Serious-Injury-from-Burn-Hazard-Imported-by-Kidisle)
+- [山东省商务厅《美国对中国产咖啡机实施召回》（KC101B 107 起报告、27 人受伤，2026-06-30）](http://commerce.shandong.gov.cn/art/2026/6/30/art_250176_10368779.html)
+- [韩国消费者院《플러그 규격 미충족 및 화재 위험 있는 커피 메이커 판매차단 안내》（SOKANY CM-102，2026-06-04）](https://www.ciss.go.kr/www/selectBbsNttView.do?bbsNo=81&key=70&nttNo=55671)
+- [美国 CPSC《Bodum USA Recalls 5.9 Million French Press Coffee Makers…》（召回号 27-055，48 起烫伤）](https://www.cpsc.gov/Recalls/2027/Bodum-USA-Recalls-5-9-Million-French-Press-Coffee-Makers-with-Replaceable-Glass-Carafes-Due-to-Risk-of-Serious-Burn-Injury)
+- [瑞典 Elsäkerhetsverket《Thuner Kaffeemaschinenfabrik AG stoppar försäljningen samt återkallar kaffebryggare》（TONE Touch 04/03，2026-08-03）](https://elsakerhetsverket.se/lag-och-ratt/forsaljningsforbud-och-andra-atgarder/forsaljningsforbud/2026/2026-08-17-thuner-kaffeemaschinenfabrik-ag-stoppar-forsaljningen-samt-aterkallar-kaffebryggare)

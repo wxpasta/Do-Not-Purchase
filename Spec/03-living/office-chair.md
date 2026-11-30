@@ -41,14 +41,14 @@
 
 - 质量投诉：12315；电商订单同时走平台质量通道
 - 结构断裂致伤：保留断裂件与购买凭证，可主张产品质量责任（产品质量法第 43 条）
-- 缺陷召回查询：市场监管总局召回中心 https://www.samrdprc.org.cn
+- [缺陷召回查询：市场监管总局召回中心](https://www.samrdprc.org.cn)
 
 ## 资料来源
 
-- 安吉汇鑫家具 615 型办公椅行政处罚公示（四项力学不合格、罚没 2350 元，2026-01-13／企查查收录 2026-11-23）：https://www.qcc.com/cpartner/b51f86bb9521478e20adb0d9695fd9b6
-- 济南市天桥区市监局《关于济南市天桥区启贺家具店销售人体工学椅 W2026 不合格的公告》（2026-11-09）：http://www.tianqiao.gov.cn/col/col45518/art/2026/art_ec604a17c98b4b4badc75eaa4dd0ff37.html
-- 杭州市市监局《2026 年杭州市办公椅产品质量监督抽查实施细则（补充）》（检验项目与依据，2026-09-08）：https://scjg.hangzhou.gov.cn/col/col1693484/art/2026/art_ebe66427a90041f1ae0f389c4065bc9a.html
-- QB/T 2280-2016《办公家具 办公椅》力学性能表（座面冲击/扶手/底座/脚轮参数）：http://23408431.s21i.faiusr.com/61/ABUIABA9GAAg2-HExQYovOapyQY.pdf
+- [安吉汇鑫家具 615 型办公椅行政处罚公示（四项力学不合格、罚没 2350 元，2026-01-13／企查查收录 2026-11-23）](https://www.qcc.com/cpartner/b51f86bb9521478e20adb0d9695fd9b6)
+- [济南市天桥区市监局《关于济南市天桥区启贺家具店销售人体工学椅 W2026 不合格的公告》（2026-11-09）](http://www.tianqiao.gov.cn/col/col45518/art/2026/art_ec604a17c98b4b4badc75eaa4dd0ff37.html)
+- [杭州市市监局《2026 年杭州市办公椅产品质量监督抽查实施细则（补充）》（检验项目与依据，2026-09-08）](https://scjg.hangzhou.gov.cn/col/col1693484/art/2026/art_ebe66427a90041f1ae0f389c4065bc9a.html)
+- [QB/T 2280-2016《办公家具 办公椅》力学性能表（座面冲击/扶手/底座/脚轮参数）](http://23408431.s21i.faiusr.com/61/ABUIABA9GAAg2-HExQYovOapyQY.pdf)
 
 ## 五、2026 具名召回（v1.1 新增，椅子类四起＋一起涉甲醛铅）
 
@@ -67,9 +67,9 @@
 3. **椅子的“甲醛＋铅”也管**：成都金华轩 104 把餐椅按 **GB 18584-2024** 判不合格，T-9 同时超甲醛与铅——**儿童/餐椅同样要看有害物质报告**，不只是办公椅。
 4. **6～12 mm 刚性孔是通用红线**：亮辉书椅与玩具召回同一条（孔洞夹手指），家具类也照此判。
 
-- 山东省商务厅《美国对中国产电脑椅实施召回》（Tainoki Noah/Owen/Warren，2,200 件，2026-03-19）：http://commerce.shandong.gov.cn/art/2026/4/13/art_250176_10365790.html
-- 美国 CPSC《Branch Recalls Ergonomic Chairs Due to Fall Hazard》（16,000 把，2026-09-03）：https://www.cpsc.gov/Recalls/2026/Branch-Recalls-Ergonomic-Chairs-Due-to-Fall-Hazard
-- 美国 CPSC《Tainoki Fine Furniture Recalls Office Chairs…》（2,200 件，底座弯曲，2026-03-19）：https://www.cpsc.gov/Recalls/2026/Tainoki-Fine-Furniture-Recalls-Office-Chairs-Due-to-Risk-of-Serious-Injury-and-Fall-Hazard
-- 四川省市监局《关于成都金华轩家具有限公司召回（部分）餐椅的公告》（T-9/TB07，104 把，甲醛＋铅，2026-07-28）：https://scjgj.sc.gov.cn/scsjgj/c101376/2026/7/28/904ca1ba96d14a768123bff5cb73fe4c.shtml
-- 中国质量新闻网《徐州亮辉家具有限公司召回 ABC 牌书椅》（4 把，6～12 mm 孔，2026-11-06）：http://m.toutiao.com/group/7704973529279726134/
-- 日本 METI《リコール製品の概要》（KOKUYO ingLIFE C05 系列，12,375 台，2026-10-07）：https://www.meti.go.jp/product_safety/recall/file/261006-1.html
+- [山东省商务厅《美国对中国产电脑椅实施召回》（Tainoki Noah/Owen/Warren，2,200 件，2026-03-19）](http://commerce.shandong.gov.cn/art/2026/4/13/art_250176_10365790.html)
+- [美国 CPSC《Branch Recalls Ergonomic Chairs Due to Fall Hazard》（16,000 把，2026-09-03）](https://www.cpsc.gov/Recalls/2026/Branch-Recalls-Ergonomic-Chairs-Due-to-Fall-Hazard)
+- [美国 CPSC《Tainoki Fine Furniture Recalls Office Chairs…》（2,200 件，底座弯曲，2026-03-19）](https://www.cpsc.gov/Recalls/2026/Tainoki-Fine-Furniture-Recalls-Office-Chairs-Due-to-Risk-of-Serious-Injury-and-Fall-Hazard)
+- [四川省市监局《关于成都金华轩家具有限公司召回（部分）餐椅的公告》（T-9/TB07，104 把，甲醛＋铅，2026-07-28）](https://scjgj.sc.gov.cn/scsjgj/c101376/2026/7/28/904ca1ba96d14a768123bff5cb73fe4c.shtml)
+- [中国质量新闻网《徐州亮辉家具有限公司召回 ABC 牌书椅》（4 把，6～12 mm 孔，2026-11-06）](http://m.toutiao.com/group/7704973529279726134/)
+- [日本 METI《リコール製品の概要》（KOKUYO ingLIFE C05 系列，12,375 台，2026-10-07）](https://www.meti.go.jp/product_safety/recall/file/261006-1.html)

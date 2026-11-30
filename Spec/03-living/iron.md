@@ -39,17 +39,17 @@
 ## 四、出事找谁
 
 - 质量投诉：12315（全国平台/当地市监局）
-- 缺陷召回查询：市场监管总局缺陷产品召回技术中心 https://www.samrdprc.org.cn ；中国产品安全与召回信息网 https://www.recall.org.cn ；河南召回 https://www.recall.ha.cn
+- [缺陷召回查询：市场监管总局缺陷产品召回技术中心 https://www.samrdprc.org.cn ；中国产品安全与召回信息网 https://www.recall.org.cn ；河南召回](https://www.recall.ha.cn)
 - CCC 证书状态核验：全国认证认可信息公共服务平台（查“暂停/撤销/注销”）
 
 ## 资料来源
 
-- 河南省缺陷产品召回中心 洛蒂娅 LDY-YT-07 召回（中国质量新闻网转载，2026-10-16）：http://m.toutiao.com/group/7697188408132747791/
-- 瑞士 ESTI / 联邦消费者事务局 飞利浦压力蒸汽熨斗召回通报（2026-01-14）：https://www.konsum.admin.ch/it/newnsb/9VT04RLcJLBFJfRK7HKkj
-- 惠东县市监局 拼豆玩具/迷你电熨斗专项排查（3C 证书暂停/撤销，立案，2026-04-20）：https://www.huidong.gov.cn/hdxwz/zwgk/zwdt/bmdt/content/post_5753104.html
-- 慈溪市政府 行政复议决定书（挂烫机 DY-1818 无中文标识，责令改正）：http://www.cixi.gov.cn/col/col1229036710/art/2026/art_966f0fdf2cdd4f92896f90b1699a5e1c.html
-- 慈溪市政府 行政复议决定书（便携蒸汽挂烫机 FK-618S 不属 CCC 目录，不予立案）：http://www.cixi.gov.cn/col/col1229036710/art/2026/art_173508fb89374a69aad654a5757cbd75.html
-- 湖北省市监局《关于烟花爆竹等 20 种产品质量监督抽查情况的通报》（电熨斗 4 批不合格，2026-03-27）：https://scjg.hubei.gov.cn/zfxxgk/zcwj/qtwj/202603/t20260331_5902734.shtml
+- [河南省缺陷产品召回中心 洛蒂娅 LDY-YT-07 召回（中国质量新闻网转载，2026-10-16）](http://m.toutiao.com/group/7697188408132747791/)
+- [瑞士 ESTI / 联邦消费者事务局 飞利浦压力蒸汽熨斗召回通报（2026-01-14）](https://www.konsum.admin.ch/it/newnsb/9VT04RLcJLBFJfRK7HKkj)
+- [惠东县市监局 拼豆玩具/迷你电熨斗专项排查（3C 证书暂停/撤销，立案，2026-04-20）](https://www.huidong.gov.cn/hdxwz/zwgk/zwdt/bmdt/content/post_5753104.html)
+- [慈溪市政府 行政复议决定书（挂烫机 DY-1818 无中文标识，责令改正）](http://www.cixi.gov.cn/col/col1229036710/art/2026/art_966f0fdf2cdd4f92896f90b1699a5e1c.html)
+- [慈溪市政府 行政复议决定书（便携蒸汽挂烫机 FK-618S 不属 CCC 目录，不予立案）](http://www.cixi.gov.cn/col/col1229036710/art/2026/art_173508fb89374a69aad654a5757cbd75.html)
+- [湖北省市监局《关于烟花爆竹等 20 种产品质量监督抽查情况的通报》（电熨斗 4 批不合格，2026-03-27）](https://scjg.hubei.gov.cn/zfxxgk/zcwj/qtwj/202603/t20260331_5902734.shtml)
 
 ## 五、2026 海外官方召回/禁售（v1.1 新增，海淘与跨境平台必查）
 
@@ -65,7 +65,7 @@
 2. **“小零件脱落”是婴幼儿风险，不是维修问题**：SOKANY 6047 的蒸汽按键能被幼儿放入口中，属**窒息级缺陷**，家里有 3 岁以下孩子的直接不买。
 3. **爆款白牌挂烫机别碰**：6047、8016、LM-2401 都是无品牌或杂牌、平台低价走量款；**CCC（电熨斗）/正规厂名＋插头规格**是唯一可核验的门槛。
 
-- 中国质量新闻网《郑州洛蒂娅环保科技有限公司召回部分洛蒂娅牌吸附式熨烫机》（LDY-YT-07，47 台，2026-10-16）：http://m.toutiao.com/group/7697188408132747791/
-- 爱尔兰 CCPC《SHEIN recalls Travel Steam Iron sold on SHEIN marketplace》（SOKANY 6047，2026-04-14）：https://www.ccpc.ie/consumers/product_recalls/shein-recalls-travel-steam-iron-sold-on-shein-marketplace/
-- 英国 OPSS《Product Safety Report: 2200W Vertical Steam Iron sold via eBay (2610-0199)》（8016，2026-11-04）：https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-2200w-vertical-steam-iron-sold-via-ebay-2610-0199
-- 英国 OPSS《Product Safety Report: Handheld Clothes Steamer LM-2401 (2601-0061)》（边境销毁，2026-01-30）：https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-handheld-clothes-steamer-lm-2401-2601-0061
+- [中国质量新闻网《郑州洛蒂娅环保科技有限公司召回部分洛蒂娅牌吸附式熨烫机》（LDY-YT-07，47 台，2026-10-16）](http://m.toutiao.com/group/7697188408132747791/)
+- [爱尔兰 CCPC《SHEIN recalls Travel Steam Iron sold on SHEIN marketplace》（SOKANY 6047，2026-04-14）](https://www.ccpc.ie/consumers/product_recalls/shein-recalls-travel-steam-iron-sold-on-shein-marketplace/)
+- [英国 OPSS《Product Safety Report: 2200W Vertical Steam Iron sold via eBay (2610-0199)》（8016，2026-11-04）](https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-2200w-vertical-steam-iron-sold-via-ebay-2610-0199)
+- [英国 OPSS《Product Safety Report: Handheld Clothes Steamer LM-2401 (2601-0061)》（边境销毁，2026-01-30）](https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-handheld-clothes-steamer-lm-2401-2601-0061)

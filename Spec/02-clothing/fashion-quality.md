@@ -46,11 +46,11 @@
 
 ## 资料来源
 
-- 人民网：《H&M 关联公司以次充好被罚 涉及女裤、女鞋等产品》（2026-03-28）http://finance.people.com.cn/n1/2026/0328/c1004-40690648.html
-- 光明网：《ZARA 曾多次因生产不合格产品被罚》（2026-03-17）https://m.gmw.cn/2026-03/17/content_1304380035.htm
-- 法国经济部：《SHEIN 被罚 4000 万欧元》（2024）https://www.economie.gouv.fr/files/files/directions_services/dgccrf/media-document/cp-dgccrf-SHEIN-sanctionne-amende-40millions.pdf
-- 央视网：《快时尚服装缘何表里不一？》https://jingji.cntv.cn/315dc/special/kuaishishang/index.shtml
-- 中国新闻网：《美特斯邦威被罚 因生产销售不合格男针织裤》（2026-05-07）http://www.chinanews.com.cn/cj/2026/05-07/10617162.shtml
-- 优衣库欧洲官网：UNIQLO x ANYA HINDMARCH 联名包掉色召回（2024-11）https://faq-eu.uniqlo.com/
-- 北京市市场监督管理局：《北京吉芬时装设计股份有限公司主动召回部分型号吉芬（JEFEN）牌女士衬衫》（2026-05-25）https://scjgj.beijing.gov.cn/zwxx/gs/202605/t20260525_4664856.html
-- 中国经济网《中国消费者协会测评 20 款防晒衣 个别样品防晒性能不理想》（2026-09-02，MAMMUT T(UVA)AV 6.45% 不合格、洗后 6.24/6.21/5.87；狼爪与 MAMMUT 标识不规范；19 款达标、单价 124–1540 元）：http://fashion.ce.cn/yw/202609/t20260902_3186440.shtml
+- [人民网：《H&M 关联公司以次充好被罚 涉及女裤、女鞋等产品》（2026-03-28）](http://finance.people.com.cn/n1/2026/0328/c1004-40690648.html)
+- [光明网：《ZARA 曾多次因生产不合格产品被罚》（2026-03-17）](https://m.gmw.cn/2026-03/17/content_1304380035.htm)
+- [法国经济部：《SHEIN 被罚 4000 万欧元》（2024）](https://www.economie.gouv.fr/files/files/directions_services/dgccrf/media-document/cp-dgccrf-SHEIN-sanctionne-amende-40millions.pdf)
+- [央视网：《快时尚服装缘何表里不一？》](https://jingji.cntv.cn/315dc/special/kuaishishang/index.shtml)
+- [中国新闻网：《美特斯邦威被罚 因生产销售不合格男针织裤》（2026-05-07）](http://www.chinanews.com.cn/cj/2026/05-07/10617162.shtml)
+- [优衣库欧洲官网：UNIQLO x ANYA HINDMARCH 联名包掉色召回（2024-11）](https://faq-eu.uniqlo.com/)
+- [北京市市场监督管理局：《北京吉芬时装设计股份有限公司主动召回部分型号吉芬（JEFEN）牌女士衬衫》（2026-05-25）](https://scjgj.beijing.gov.cn/zwxx/gs/202605/t20260525_4664856.html)
+- [中国经济网《中国消费者协会测评 20 款防晒衣 个别样品防晒性能不理想》（2026-09-02，MAMMUT T(UVA)AV 6.45% 不合格、洗后 6.24/6.21/5.87；狼爪与 MAMMUT 标识不规范；19 款达标、单价 124–1540 元）](http://fashion.ce.cn/yw/202609/t20260902_3186440.shtml)

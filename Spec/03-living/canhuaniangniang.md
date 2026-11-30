@@ -53,13 +53,13 @@ GB/T 24252—2019 把**填充物丝绵长度**列为考核项，等级为优等�
 
 ## 资料来源
 
-- 中国质量新闻网《浙江省质监局：4 批次蚕丝被产品质量不合格》（2015 年第 4 季度专项抽查，蚕花娘娘 200×230／0.5kg 符合要求）：https://m.cqn.com.cn/ms/content/2016-01/25/content_2639030.htm
-- 浙江省市场监管局《关于 2025 年度浙江省级蚕丝被等 160 种产品质量监督抽查情况的通告》：http://zjamr.zj.gov.cn/col/col1229248167/art/2026/art_9adc01f99bb14b40ad98ebff9f99506a.html
-- 黑猫投诉 17373274861《蚕花娘娘蚕丝被并非百分百蚕丝，里外不一，虚假销售》（2024-05-21，慕白 2500g／1678 元，阴阳被，平台"商家未匹配成功"）：https://tousu.sina.cn/complaint/view/17373274861
-- 京东「蚕花娘娘 柔桑/梦丝系列 叁序」商品页（等级 合格品；填充物 100%桑蚕丝（长丝+中长丝+短丝）；60 支纯棉；GB 18401 A 类）：https://item.jd.com/product/MgbJzF2xOgZtLGu-sDuY5Q.html
-- 京东「蚕花娘娘 丝语/丝路传奇 伍序」商品页（等级 优等品；100%双宫茧桑蚕长丝；100%纯棉；附质检报告 Gw-2023-A05676）：https://item.jd.com/product/9UfToP6ShBQOPho3hbOpuQ.html
-- 京东「蚕花娘娘 丝路传奇 伍序（子母被 3+5 斤）」商品页（质检报告 Gw-2025-A00216，含油率 0.7%、未检出甲醛）：https://item.jd.com/product/CkcQN3fqks2bgeW8cnawFg.html
-- 企查查 湖州蚕花娘娘蚕丝被有限公司 经营风险页（行政处罚 0、经营异常 0、历史行政处罚 2、产品抽查 14）：https://www.qcc.com/cfengxian/82bb48f3e0c6a5744081057567a16727.html
-- 启信宝 湖州蚕花娘娘蚕丝被有限公司（美欣达集团旗下、产品质量抽查 2 项）：https://www.qixin.com/company/c9d5d59e-a27c-4188-84f2-5bdb85e2391e
-- 新京报《蚕花娘娘连续五年高端蚕丝被全国销冠》（品牌稿，第三方报告编号 WDMR-2025SV-010271，2026-01-14）：https://m.bjnews.com.cn/detail/1768377339129073.html
-- GB/T 24252—2019《蚕丝被》（增加填充物丝绵长度、残胶率、荧光增白剂要求）：https://img.antpedia.com/standard/files/pdfs_ora/GB2025/5/GB_T%2024252-2019.pdf
+- [中国质量新闻网《浙江省质监局：4 批次蚕丝被产品质量不合格》（2015 年第 4 季度专项抽查，蚕花娘娘 200×230／0.5kg 符合要求）](https://m.cqn.com.cn/ms/content/2016-01/25/content_2639030.htm)
+- [浙江省市场监管局《关于 2025 年度浙江省级蚕丝被等 160 种产品质量监督抽查情况的通告》](http://zjamr.zj.gov.cn/col/col1229248167/art/2026/art_9adc01f99bb14b40ad98ebff9f99506a.html)
+- [黑猫投诉 17373274861《蚕花娘娘蚕丝被并非百分百蚕丝，里外不一，虚假销售》（2024-05-21，慕白 2500g／1678 元，阴阳被，平台"商家未匹配成功"）](https://tousu.sina.cn/complaint/view/17373274861)
+- [京东「蚕花娘娘 柔桑/梦丝系列 叁序」商品页（等级 合格品；填充物 100%桑蚕丝（长丝+中长丝+短丝）；60 支纯棉；GB 18401 A 类）](https://item.jd.com/product/MgbJzF2xOgZtLGu-sDuY5Q.html)
+- [京东「蚕花娘娘 丝语/丝路传奇 伍序」商品页（等级 优等品；100%双宫茧桑蚕长丝；100%纯棉；附质检报告 Gw-2023-A05676）](https://item.jd.com/product/9UfToP6ShBQOPho3hbOpuQ.html)
+- [京东「蚕花娘娘 丝路传奇 伍序（子母被 3+5 斤）」商品页（质检报告 Gw-2025-A00216，含油率 0.7%、未检出甲醛）](https://item.jd.com/product/CkcQN3fqks2bgeW8cnawFg.html)
+- [企查查 湖州蚕花娘娘蚕丝被有限公司 经营风险页（行政处罚 0、经营异常 0、历史行政处罚 2、产品抽查 14）](https://www.qcc.com/cfengxian/82bb48f3e0c6a5744081057567a16727.html)
+- [启信宝 湖州蚕花娘娘蚕丝被有限公司（美欣达集团旗下、产品质量抽查 2 项）](https://www.qixin.com/company/c9d5d59e-a27c-4188-84f2-5bdb85e2391e)
+- [新京报《蚕花娘娘连续五年高端蚕丝被全国销冠》（品牌稿，第三方报告编号 WDMR-2025SV-010271，2026-01-14）](https://m.bjnews.com.cn/detail/1768377339129073.html)
+- [GB/T 24252—2019《蚕丝被》（增加填充物丝绵长度、残胶率、荧光增白剂要求）](https://img.antpedia.com/standard/files/pdfs_ora/GB2025/5/GB_T%2024252-2019.pdf)

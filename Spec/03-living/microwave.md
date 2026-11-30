@@ -40,9 +40,9 @@
 
 ## 资料来源
 
-- 上海市监局《2025 年上海市微波炉产品质量监督抽查结果》（10 批次未发现不合格，含宜家/伊莱克斯/美的/松下/格兰仕/纯米/苏泊尔）：http://m.toutiao.com/group/7533162705525260835/
-- 广东省监局 2026 年第 132 号通告解读（105 款不合格中 8 款厨电，微波炉未列入）：https://www.iesdouyin.com/share/video/7704636097456358118
-- 国家标准（GB 4706.21 微波炉安全要求）：https://openstd.samr.gov.cn
+- [上海市监局《2025 年上海市微波炉产品质量监督抽查结果》（10 批次未发现不合格，含宜家/伊莱克斯/美的/松下/格兰仕/纯米/苏泊尔）](http://m.toutiao.com/group/7533162705525260835/)
+- [广东省监局 2026 年第 132 号通告解读（105 款不合格中 8 款厨电，微波炉未列入）](https://www.iesdouyin.com/share/video/7704636097456358118)
+- [国家标准（GB 4706.21 微波炉安全要求）](https://openstd.samr.gov.cn)
 
 ## 五、2026 微波炉用器具具名召回（v0.8 新增）
 
@@ -59,7 +59,7 @@
 3. **门联锁是微波炉唯一“致命件”**：门封条变形、门钩磨损会让微波在开门时继续输出；**门关不严、有异响、面板报错就别用**，别用“按住门”凑合。
 4. **整机侧看 CCC 与能效，不看营销**：抽查合格面很好，真正的坑是**平台白牌套证**（型号与证书不符）；买前用型号去“全国认证认可信息公共服务平台”核 CCC。
 
-- CPSC《Whatever Works Recalls Microwave Grills》（K4001，8,709 台，3 起起火，2026-10-29）：https://www.cpsc.gov/Recalls/2027/Whatever-Works-Recalls-Microwave-Grills-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard
-- CPSC《HSN Recalls Kitchen HQ Thermal Insulated Bowls》（SKN 817800/884907/900600，86,040 台，盖内弹簧起火，2026-06-11）：https://www.cpsc.gov/Recalls/2026/HSN-Recalls-Kitchen-HQ-Thermal-Insulated-Bowls-Due-to-Fire-Hazard
-- CPSC《General Electric Recalls Microwave Combo Wall Ovens》（门开关过热，92,000 台，2007-12-05）：https://www.cpsc.gov/Recalls/2007/general-electric-recalls-microwave-combo-wall-ovens-due-to-fire-hazard
-- 广东省市监局《关于 2025 年电冰箱等 57 种产品质量监督抽查情况的通告》（第四十二项微波炉：未发现不合格，2026-09-20）：https://amr.gd.gov.cn/zwgk/tzgg/content/post_4958429.html
+- [CPSC《Whatever Works Recalls Microwave Grills》（K4001，8,709 台，3 起起火，2026-10-29）](https://www.cpsc.gov/Recalls/2027/Whatever-Works-Recalls-Microwave-Grills-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard)
+- [CPSC《HSN Recalls Kitchen HQ Thermal Insulated Bowls》（SKN 817800/884907/900600，86,040 台，盖内弹簧起火，2026-06-11）](https://www.cpsc.gov/Recalls/2026/HSN-Recalls-Kitchen-HQ-Thermal-Insulated-Bowls-Due-to-Fire-Hazard)
+- [CPSC《General Electric Recalls Microwave Combo Wall Ovens》（门开关过热，92,000 台，2007-12-05）](https://www.cpsc.gov/Recalls/2007/general-electric-recalls-microwave-combo-wall-ovens-due-to-fire-hazard)
+- [广东省市监局《关于 2025 年电冰箱等 57 种产品质量监督抽查情况的通告》（第四十二项微波炉：未发现不合格，2026-09-20）](https://amr.gd.gov.cn/zwgk/tzgg/content/post_4958429.html)

@@ -36,11 +36,11 @@
 
 ## 四、出事找谁
 
-- 12315 / 属地市场监管局；食品类可查 https://spcjsac.gsxt.gov.cn/；批次缺陷 → samrdprc.org.cn。
+- [12315 / 属地市场监管局；食品类可查](https://spcjsac.gsxt.gov.cn/；批次缺陷 → samrdprc.org.cn。)
 
 ## 资料来源
 
-- 市场监管总局《47 批次食品抽检不合格情况通报》（2026-09-14，香菜辣条 柠檬黄）：https://www.samr.gov.cn:7280/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_162db47b754e421eb6f5226e977ebcee.html
-- 市场监管总局《41 批次食品抽检不合格情况通报》（2026-11-16，一口香金钱饼 柠檬黄）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_12246f1dc453438eb9ec695e32cad338.html
-- 市场监管总局《47 批次食品抽检不合格情况通报》（2026-08-17，森林家手撕香菇 山梨酸）：https://www.samr.gov.cn:8063/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_4471df1845994192bfbb8d14035055a3.html
-- 苍溪县市监局《关于 17 批次食品抽检不合格情况的通告（2026 年第 4 号）》：https://www.cncx.gov.cn/news/show/20261102170315903.html
+- [市场监管总局《47 批次食品抽检不合格情况通报》（2026-09-14，香菜辣条 柠檬黄）](https://www.samr.gov.cn:7280/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_162db47b754e421eb6f5226e977ebcee.html)
+- [市场监管总局《41 批次食品抽检不合格情况通报》（2026-11-16，一口香金钱饼 柠檬黄）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_12246f1dc453438eb9ec695e32cad338.html)
+- [市场监管总局《47 批次食品抽检不合格情况通报》（2026-08-17，森林家手撕香菇 山梨酸）](https://www.samr.gov.cn:8063/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_4471df1845994192bfbb8d14035055a3.html)
+- [苍溪县市监局《关于 17 批次食品抽检不合格情况的通告（2026 年第 4 号）》](https://www.cncx.gov.cn/news/show/20261102170315903.html)

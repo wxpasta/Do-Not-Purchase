@@ -41,8 +41,8 @@
 
 ## 资料来源
 
-- 山东省政府《2026 年陶瓷砖产品质量省级监督抽查结果》（32 批次，大将军 断裂模数不合格）：http://www.shandong.gov.cn/art/2026/11/2/art_305299_10369495.html
-- 福建省市监局《陶瓷砖产品质量省级监督抽查质量公告》（国龙瓷业 尺寸、闽梅与征钰 吸水率）：https://scjgj.fujian.gov.cn/zw/zfjd/ccjc/202606/t20260612_7162557.htm
-- 临沂市市监局《2026 年陶瓷砖产品质量市级监督抽查结果（第七批）》（10 批次全部合格）：https://scjg.linyi.gov.cn/info/1710/36455.htm
-- 厦门市市监局《2026 年陶瓷砖产品质量监督抽查情况》（2 批次合格＋选购提示）：https://scjg.xm.gov.cn/xxgk/zfxxgk/zfxxgkml/12/202611/t20261103_3024316.htm
-- 河北省 2026-04 产品质量抽查（陶瓷砖 5 批次不合格）：https://wtt.xianjichina.com/forum/details_621460
+- [山东省政府《2026 年陶瓷砖产品质量省级监督抽查结果》（32 批次，大将军 断裂模数不合格）](http://www.shandong.gov.cn/art/2026/11/2/art_305299_10369495.html)
+- [福建省市监局《陶瓷砖产品质量省级监督抽查质量公告》（国龙瓷业 尺寸、闽梅与征钰 吸水率）](https://scjgj.fujian.gov.cn/zw/zfjd/ccjc/202606/t20260612_7162557.htm)
+- [临沂市市监局《2026 年陶瓷砖产品质量市级监督抽查结果（第七批）》（10 批次全部合格）](https://scjg.linyi.gov.cn/info/1710/36455.htm)
+- [厦门市市监局《2026 年陶瓷砖产品质量监督抽查情况》（2 批次合格＋选购提示）](https://scjg.xm.gov.cn/xxgk/zfxxgk/zfxxgkml/12/202611/t20261103_3024316.htm)
+- [河北省 2026-04 产品质量抽查（陶瓷砖 5 批次不合格）](https://wtt.xianjichina.com/forum/details_621460)

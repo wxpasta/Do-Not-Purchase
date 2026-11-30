@@ -45,7 +45,7 @@
 
 ## 资料来源
 
-- 新浪新闻《羽克 WATERTIME 等泳镜品牌被通报》（上海 11 批次不合格；羽克 光透射比、WATERTIME 零界/YOTTOY 儿童款 标志）：https://www.sina.cn/news/detail/5345638470389848.html
-- 广州市消委会＋澳门消委会 19 款游泳眼镜比较试验（转载）（TOSWIM COMFO 紫外性能、NIKKON K-430002 与浩沙儿童泳镜 顶焦度）：https://www.iesdouyin.com/share/video/7360624063418486068
-- 泳衣抗氯实测（转载，自媒体，仅作线索）：https://www.iesdouyin.com/share/video/7634095324026305939
-- 泳镜使用投诉（转载）《比赛中途镜片脱落、大量进水》（仅作线索，不作点名）：https://www.iesdouyin.com/share/video/7643029340611352485
+- [新浪新闻《羽克 WATERTIME 等泳镜品牌被通报》（上海 11 批次不合格；羽克 光透射比、WATERTIME 零界/YOTTOY 儿童款 标志）](https://www.sina.cn/news/detail/5345638470389848.html)
+- [广州市消委会＋澳门消委会 19 款游泳眼镜比较试验（转载）（TOSWIM COMFO 紫外性能、NIKKON K-430002 与浩沙儿童泳镜 顶焦度）](https://www.iesdouyin.com/share/video/7360624063418486068)
+- [泳衣抗氯实测（转载，自媒体，仅作线索）](https://www.iesdouyin.com/share/video/7634095324026305939)
+- [泳镜使用投诉（转载）《比赛中途镜片脱落、大量进水》（仅作线索，不作点名）](https://www.iesdouyin.com/share/video/7643029340611352485)

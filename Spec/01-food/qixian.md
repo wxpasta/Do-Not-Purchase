@@ -47,10 +47,10 @@
 
 ## 资料来源
 
-- 京通市监处罚〔2025〕3766 号（通州九棵树店 泰国金标龙眼不合格，经信网/风闻报道）：https://user.guancha.cn/wap/content?id=1497187
-- 京丰市监处罚〔2026〕3293 号（丰台万丰路店 黄油可颂混有头发，罚 500 元，经信网·信号新闻报道）：https://m.qcc.com/postnews/6ae2f3de09e5c9116f2c04c8cd61b858.html
-- 长沙市开福区市监局 开市监处罚〔2022〕336 号、337 号（老姜吡虫啉、基围虾呋喃妥因、多起过期食品）：http://www.kaifu.gov.cn/zfxxgk/zfgbm/qscjdglj/tzgg_19018/202212/P020221230428459318750.pdf
-- 北京市朝阳区市监局《2024 年食用农产品监督抽检信息公告（2024 年第 4 期）》（东坝店 土豆毒死蜱、小米椒乙螨唑）：http://www.bjchy.gov.cn/UserFiles/File/690ab31a10274bdb80b525cc44f9905b.pdf
-- 太原市小店区政府《市区联动突击夜查线上配送企业筑牢食品安全全链条监管防线》（七鲜、盒马、小象；冷库温度记录、合格证上传问题）：https://www.tyxd.gov.cn/spypjgly/20260821/30315615.html
-- 企查查（北京七鲜丰台万丰路店 行政处罚 9 条）：https://m.qcc.com/firm/ba46a632e6e00b92f0062ccda1a914e3.html
-- 天眼查（北京七鲜亦庄兴海路店 2025.08.26 行政处罚）：https://www.tianyancha.com/company/5652863983
+- [京通市监处罚〔2025〕3766 号（通州九棵树店 泰国金标龙眼不合格，经信网/风闻报道）](https://user.guancha.cn/wap/content?id=1497187)
+- [京丰市监处罚〔2026〕3293 号（丰台万丰路店 黄油可颂混有头发，罚 500 元，经信网·信号新闻报道）](https://m.qcc.com/postnews/6ae2f3de09e5c9116f2c04c8cd61b858.html)
+- [长沙市开福区市监局 开市监处罚〔2022〕336 号、337 号（老姜吡虫啉、基围虾呋喃妥因、多起过期食品）](http://www.kaifu.gov.cn/zfxxgk/zfgbm/qscjdglj/tzgg_19018/202212/P020221230428459318750.pdf)
+- [北京市朝阳区市监局《2024 年食用农产品监督抽检信息公告（2024 年第 4 期）》（东坝店 土豆毒死蜱、小米椒乙螨唑）](http://www.bjchy.gov.cn/UserFiles/File/690ab31a10274bdb80b525cc44f9905b.pdf)
+- [太原市小店区政府《市区联动突击夜查线上配送企业筑牢食品安全全链条监管防线》（七鲜、盒马、小象；冷库温度记录、合格证上传问题）](https://www.tyxd.gov.cn/spypjgly/20260821/30315615.html)
+- [企查查（北京七鲜丰台万丰路店 行政处罚 9 条）](https://m.qcc.com/firm/ba46a632e6e00b92f0062ccda1a914e3.html)
+- [天眼查（北京七鲜亦庄兴海路店 2025.08.26 行政处罚）](https://www.tianyancha.com/company/5652863983)

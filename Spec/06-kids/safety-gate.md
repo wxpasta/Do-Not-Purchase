@@ -40,9 +40,9 @@
 
 ## 资料来源
 
-- 江苏省市监局《关于爱贝迪拉牌儿童安全床护栏产品的消费提示》（上横杆拐角挂衣致勒伤、无法召回）：https://scjgj.jiangsu.gov.cn/module/download/downfile.jsp?classid=0&filename=620628509e3342069b93ada04fc0defb.pdf
-- 行业合规解读《30w 美金儿童围栏被海关抽查不合格，一个月拿到 CPSC 免召回》（开口尺寸、追踪标签、固定锁结构）：https://www.iesdouyin.com/share/video/7687916038012804773
-- 媒体横评《奉劝各位宝妈买床围栏别踩大坑》（夹头夹手、扶站侧翻、用两个月松动，仅作线索）：https://www.iesdouyin.com/share/video/7658598338921968226
+- [江苏省市监局《关于爱贝迪拉牌儿童安全床护栏产品的消费提示》（上横杆拐角挂衣致勒伤、无法召回）](https://scjgj.jiangsu.gov.cn/module/download/downfile.jsp?classid=0&filename=620628509e3342069b93ada04fc0defb.pdf)
+- [行业合规解读《30w 美金儿童围栏被海关抽查不合格，一个月拿到 CPSC 免召回》（开口尺寸、追踪标签、固定锁结构）](https://www.iesdouyin.com/share/video/7687916038012804773)
+- [媒体横评《奉劝各位宝妈买床围栏别踩大坑》（夹头夹手、扶站侧翻、用两个月松动，仅作线索）](https://www.iesdouyin.com/share/video/7658598338921968226)
 
 ## 五、具名点名（v1.0 新增：广东召回＋美国 CPSC＋北京消协约谈）
 
@@ -76,9 +76,9 @@
 3. **孔洞 7～12 mm 是危险区间**：正好卡住幼儿手指，北京消协点名三家；买之前用手指试插预留孔。
 4. **脚轮必须能锁**：儿童寝具带储物、带轮，轮子锁不住＝床会滑，孩子被挤压。
 
-- 广东省市监局《中山市贝乐斯日用制品有限公司召回部分型号宝宝床护栏》（FP150/FP100，7,104 件）：https://amr.gd.gov.cn/zwgk/zdlyxxgk/cjjc/qtcj/content/post_2648297.html
-- 广东省市监局《中山市湘冠儿童用品有限公司召回部分型号床护栏》（同乐堡/Numer.A，15,000 件）：http://amr.gd.gov.cn/zwgk/zdlyxxgk/cjjc/qtcj/content/post_2648300.html
-- 广东省市监局《消费品召回公告》（中山贝欣 爱丁逊 ADX-019，4,000 件）：http://amr.gd.gov.cn/attachment/0/374/374443/2595924.pdf
-- 美国 CPSC《CPSC Warns Consumers to Stop Using Yulong Tengfei Children's Bed Rails Immediately…》（BR-G-SKY，8,175 件，2026-08-06）：https://www.cpsc.gov/Warnings/2026/CPSC-Warns-Consumers-to-Stop-Using-Yulong-Tengfei-Childrens-Bed-Rails-Immediately-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-Hazard-Violate-Mandatory-Standard-for-Childrens-Portable-Bed-Rails
-- 央视网《产品有害物质超标等 20 家儿童寝具生产企业被约谈》（北京消协，金多喜/禧漫屋/爱果乐/惠千贝，2026-08-17）：http://big5.cctv.com/gate/big5/news.cctv.com/2026/08/17/ARTIaoVH8XrMpY5vUxXx2mjs260817.shtml
-- 深圳市市监局《消费品召回管理》（含 2026-11-24 便携式成人床护栏消费警示）：https://amr.sz.gov.cn/xxgk/qt/ztlm/zlzl/zh/index.html
+- [广东省市监局《中山市贝乐斯日用制品有限公司召回部分型号宝宝床护栏》（FP150/FP100，7,104 件）](https://amr.gd.gov.cn/zwgk/zdlyxxgk/cjjc/qtcj/content/post_2648297.html)
+- [广东省市监局《中山市湘冠儿童用品有限公司召回部分型号床护栏》（同乐堡/Numer.A，15,000 件）](http://amr.gd.gov.cn/zwgk/zdlyxxgk/cjjc/qtcj/content/post_2648300.html)
+- [广东省市监局《消费品召回公告》（中山贝欣 爱丁逊 ADX-019，4,000 件）](http://amr.gd.gov.cn/attachment/0/374/374443/2595924.pdf)
+- [美国 CPSC《CPSC Warns Consumers to Stop Using Yulong Tengfei Children's Bed Rails Immediately…》（BR-G-SKY，8,175 件，2026-08-06）](https://www.cpsc.gov/Warnings/2026/CPSC-Warns-Consumers-to-Stop-Using-Yulong-Tengfei-Childrens-Bed-Rails-Immediately-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-Hazard-Violate-Mandatory-Standard-for-Childrens-Portable-Bed-Rails)
+- [央视网《产品有害物质超标等 20 家儿童寝具生产企业被约谈》（北京消协，金多喜/禧漫屋/爱果乐/惠千贝，2026-08-17）](http://big5.cctv.com/gate/big5/news.cctv.com/2026/08/17/ARTIaoVH8XrMpY5vUxXx2mjs260817.shtml)
+- [深圳市市监局《消费品召回管理》（含 2026-11-24 便携式成人床护栏消费警示）](https://amr.sz.gov.cn/xxgk/qt/ztlm/zlzl/zh/index.html)

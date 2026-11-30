@@ -103,33 +103,33 @@
 
 ## 资料来源
 
-- 央广网《上海奶茶比较试验："无糖"均含糖 咖啡因含量最高的 1 杯=8 罐红牛》（51 件、428 mg/杯、乐堂口）：https://www.cnr.cn/shanghai/tt/20170725/t20170725_523867239.shtml
-- 中国消费者报《一杯奶茶咖啡因含量抵 8 罐红牛》（乐堂口 428、米芝莲、人在茶在、猫的天空之城；仅桂源铺提示）：https://zxb.ccn.com.cn/html/zxb/20170726/85631.html
-- 新浪新闻《市消保委通报比较试验结果》（27 家店 51 件、20 件"无糖"全含糖、奶盖脂肪）：https://news.sina.com.cn/c/2017-07-25/doc-ifyihmmm8478145.shtml
-- 中国宁波网《平均每杯奶茶含糖量 33g》（人在茶在 62g、卡旺卡 52g、乐乐茶 51g；平均 270 mg/L、最高 828 mg/L）：http://daily.cnnb.com.cn/nbwb/images/2017-10/30/A6/nbwb20171030A6.pdf
-- 光明网/今日头条《一杯奶茶=7 罐红牛？十款奶茶测评》（深圳光明区消委会：米芝莲 365 mg/杯、平均 258 mg/kg）：http://m.toutiao.com/group/6751669962894475784/
-- 央视网《市场监管总局通报 46 批次食品抽检不合格 涉及奶茶、酱油、土豆粉等》（嗨tea-泰式奶茶 日落黄）：https://news.cctv.cn/2026/03/28/ARTIQPOFpMYIMy00dfhrER8R260328.shtml
-- 鹿寨县市监局《关于不合格食品核查处置情况的通告（梦幻冰城奶茶店）》（糖精钠 0.0872 g/kg，不得使用）：http://www.luzhai.gov.cn/bmjy/bmjygg/202611/t20261119_3816929.shtml
-- 信用江苏/南通微博《南通一奶茶店被罚》（古茗海门学满奶茶店，腐败变质霉变，罚 0.2 万）：https://m.weibo.cn/detail/5251101852962588
-- 环球网《蜜雪冰城，被立案调查》（宜昌凝聚新天地店：隔夜柠檬橙子切片、杯盖飞虫、原料标签不规范）：https://society.huanqiu.com/article/4LrwIL1VGP2
-- 环球网《蜜雪冰城被立案调查，消费者却选择"原谅"？》（现场执法与扣押细节）：https://society.huanqiu.com/article/4LuRGl6h7HZ
-- 澎湃新闻《网红奶茶又出事：刚被曝用过期材料，又有人在奶盖中喝出蜘蛛》（茶百道过期原料换标签、浙江 710 店查出 36 家问题店）：https://m.thepaper.cn/baijiahao_14839933
-- 长沙市开福区《茶百道原料疑过期？我们的复查结果来了！》（世纪金源店标签过期、索证索票不全）：http://www.kaifu.gov.cn/zfxxgk/zfgbm/qscjdglj/dtyw_19017/202106/t20210601_9981887.html
-- 网易财经检测（经中国蓝新闻转述）：8 品牌糖钠偏高，霸王茶姬/喜茶反式脂肪酸 0.113 g/100g，符合 ≤0.3 g/100g 的"0"声称 — https://www.iesdouyin.com/share/video/7542796406823554330
-- 霸王茶姬咖啡因实测（伯牙绝弦 158 mg、万里木兰 178 mg）：https://www.iesdouyin.com/share/video/7598485113408710385
-- 霸王茶姬轻因版实测（经典 134 mg／轻因 62 mg）：https://www.iesdouyin.com/share/video/7695745223573615481
-- 霸王茶姬"咖啡因"热搜与客服回应（伯牙绝弦约 144 mg，可在小程序"健康计算器"查询）：https://www.iesdouyin.com/share/video/7588069374330670371
-- 36氪《"植脂末大王"佳禾食品，忍痛迎接第二曲线》（招股书客户：CoCo 都可、沪上阿姨、古茗、益禾堂、蜜雪冰城；2019→2023 销量 14.43→16.87 万吨）：https://36kr.com/p/3530923352955780
-- 中国经济网《"奶精第一股"佳禾食品：遭新茶饮"抛弃"》（招股书客户名单；喜茶、奈雪不再用植脂末、奈雪"全部鲜奶不用奶精"）：http://finance.ce.cn//stock/gsgdbd/202105/10/t20210510_36546247.shtml
-- 东方财富研报《佳禾食品：专注茶饮植脂末供应》（2022 年大客户含蜜雪冰城、沪上阿姨、茶百道）：https://pdf.dfcfw.com/pdf/H3_AP202307031591992439_1.pdf
-- 上海证券报《佳禾食品 2025 年年度报告摘要》（"全面实现产品 0 反非氢化"，即 0 反式植脂末仍存在）：http://paper.cnstock.com/html/2026-04/25/content_2205656.htm
-- 澎湃新闻《卖植脂末的 1 点点，哪来的勇气涨价？》（1点点向来主打植脂末、点单页"搭配特选植脂末"后被删）：https://m.thepaper.cn/newsDetail_forward_27531503
-- 梨视频《一点点门店回应使用植脂末》（默认用植脂末，加 3 元可换 A2 牛乳）：https://m.weibo.cn/detail/5271368070596890
-- 1点点官网《云南陈香普洱系列》（文案明写"加入 0 反式脂肪酸植脂末"）：https://www.alittle-tea.com/latestnews-detail/121/
-- 光明网《从"顶流"到"查无此茶"，一点点到底怎么了？》（点单页删去植脂末字样、改标"低脂轻负担"）：https://m.gmw.cn/2023-11/18/content_1303574485.htm
-- 霸王茶姬官网《关于产品·原叶鲜奶茶》（桂馥兰香"牛乳 0 奶精、整杯 0 反式脂肪酸"）：https://chagee.com.hk/product/fresh-milk-tea-series
-- 霸王茶姬《首张"茶饮产品身份证"出炉》（2023-07 宣布升级基底，0 奶精、0 植脂末、0 氢化植物油）：https://chagee.com.hk/media-centre/article/5685fd8f-9f31-46b1-905e-04e18ef9480a
-- 中国新闻网/环球网《霸王茶姬回应"冰勃朗"质疑》（12 品牌被指含冰勃朗；冰勃朗执行 GB/T 21732 含乳饮料标准、非植脂末；伯牙绝弦牛乳约占 19%）：http://m.toutiao.com/group/7456679738208191014/
-- 古茗官方微博《白糯米酸奶》新品（0 植脂末、0 反式脂肪酸、0 氢化植物油，仅指该单品）：https://m.weibo.cn/detail/5315869307833355
-- 蜜雪冰城 OEM 非乳脂奶精（25kg/850g/1kg，用途 bubble tea）：https://www.mixuebubbletea.com/mixue-non-dairy-creamer-25kg-for-bubble-tea-coffee-product/
-- 蜜雪冰城官网（"真茶叶泡好茶""与君乐宝合资雪王牧场"）：https://www.mxbc.com/?seewin
+- [央广网《上海奶茶比较试验："无糖"均含糖 咖啡因含量最高的 1 杯=8 罐红牛》（51 件、428 mg/杯、乐堂口）](https://www.cnr.cn/shanghai/tt/20170725/t20170725_523867239.shtml)
+- [中国消费者报《一杯奶茶咖啡因含量抵 8 罐红牛》（乐堂口 428、米芝莲、人在茶在、猫的天空之城；仅桂源铺提示）](https://zxb.ccn.com.cn/html/zxb/20170726/85631.html)
+- [新浪新闻《市消保委通报比较试验结果》（27 家店 51 件、20 件"无糖"全含糖、奶盖脂肪）](https://news.sina.com.cn/c/2017-07-25/doc-ifyihmmm8478145.shtml)
+- [中国宁波网《平均每杯奶茶含糖量 33g》（人在茶在 62g、卡旺卡 52g、乐乐茶 51g；平均 270 mg/L、最高 828 mg/L）](http://daily.cnnb.com.cn/nbwb/images/2017-10/30/A6/nbwb20171030A6.pdf)
+- [光明网/今日头条《一杯奶茶=7 罐红牛？十款奶茶测评》（深圳光明区消委会：米芝莲 365 mg/杯、平均 258 mg/kg）](http://m.toutiao.com/group/6751669962894475784/)
+- [央视网《市场监管总局通报 46 批次食品抽检不合格 涉及奶茶、酱油、土豆粉等》（嗨tea-泰式奶茶 日落黄）](https://news.cctv.cn/2026/03/28/ARTIQPOFpMYIMy00dfhrER8R260328.shtml)
+- [鹿寨县市监局《关于不合格食品核查处置情况的通告（梦幻冰城奶茶店）》（糖精钠 0.0872 g/kg，不得使用）](http://www.luzhai.gov.cn/bmjy/bmjygg/202611/t20261119_3816929.shtml)
+- [信用江苏/南通微博《南通一奶茶店被罚》（古茗海门学满奶茶店，腐败变质霉变，罚 0.2 万）](https://m.weibo.cn/detail/5251101852962588)
+- [环球网《蜜雪冰城，被立案调查》（宜昌凝聚新天地店：隔夜柠檬橙子切片、杯盖飞虫、原料标签不规范）](https://society.huanqiu.com/article/4LrwIL1VGP2)
+- [环球网《蜜雪冰城被立案调查，消费者却选择"原谅"？》（现场执法与扣押细节）](https://society.huanqiu.com/article/4LuRGl6h7HZ)
+- [澎湃新闻《网红奶茶又出事：刚被曝用过期材料，又有人在奶盖中喝出蜘蛛》（茶百道过期原料换标签、浙江 710 店查出 36 家问题店）](https://m.thepaper.cn/baijiahao_14839933)
+- [长沙市开福区《茶百道原料疑过期？我们的复查结果来了！》（世纪金源店标签过期、索证索票不全）](http://www.kaifu.gov.cn/zfxxgk/zfgbm/qscjdglj/dtyw_19017/202106/t20210601_9981887.html)
+- [网易财经检测（经中国蓝新闻转述）：8 品牌糖钠偏高，霸王茶姬/喜茶反式脂肪酸 0.113 g/100g，符合 ≤0.3 g/100g 的"0"声称 —](https://www.iesdouyin.com/share/video/7542796406823554330)
+- [霸王茶姬咖啡因实测（伯牙绝弦 158 mg、万里木兰 178 mg）](https://www.iesdouyin.com/share/video/7598485113408710385)
+- [霸王茶姬轻因版实测（经典 134 mg／轻因 62 mg）](https://www.iesdouyin.com/share/video/7695745223573615481)
+- [霸王茶姬"咖啡因"热搜与客服回应（伯牙绝弦约 144 mg，可在小程序"健康计算器"查询）](https://www.iesdouyin.com/share/video/7588069374330670371)
+- [36氪《"植脂末大王"佳禾食品，忍痛迎接第二曲线》（招股书客户：CoCo 都可、沪上阿姨、古茗、益禾堂、蜜雪冰城；2019→2023 销量 14.43→16.87 万吨）](https://36kr.com/p/3530923352955780)
+- [中国经济网《"奶精第一股"佳禾食品：遭新茶饮"抛弃"》（招股书客户名单；喜茶、奈雪不再用植脂末、奈雪"全部鲜奶不用奶精"）](http://finance.ce.cn//stock/gsgdbd/202105/10/t20210510_36546247.shtml)
+- [东方财富研报《佳禾食品：专注茶饮植脂末供应》（2022 年大客户含蜜雪冰城、沪上阿姨、茶百道）](https://pdf.dfcfw.com/pdf/H3_AP202307031591992439_1.pdf)
+- [上海证券报《佳禾食品 2025 年年度报告摘要》（"全面实现产品 0 反非氢化"，即 0 反式植脂末仍存在）](http://paper.cnstock.com/html/2026-04/25/content_2205656.htm)
+- [澎湃新闻《卖植脂末的 1 点点，哪来的勇气涨价？》（1点点向来主打植脂末、点单页"搭配特选植脂末"后被删）](https://m.thepaper.cn/newsDetail_forward_27531503)
+- [梨视频《一点点门店回应使用植脂末》（默认用植脂末，加 3 元可换 A2 牛乳）](https://m.weibo.cn/detail/5271368070596890)
+- [1点点官网《云南陈香普洱系列》（文案明写"加入 0 反式脂肪酸植脂末"）](https://www.alittle-tea.com/latestnews-detail/121/)
+- [光明网《从"顶流"到"查无此茶"，一点点到底怎么了？》（点单页删去植脂末字样、改标"低脂轻负担"）](https://m.gmw.cn/2023-11/18/content_1303574485.htm)
+- [霸王茶姬官网《关于产品·原叶鲜奶茶》（桂馥兰香"牛乳 0 奶精、整杯 0 反式脂肪酸"）](https://chagee.com.hk/product/fresh-milk-tea-series)
+- [霸王茶姬《首张"茶饮产品身份证"出炉》（2023-07 宣布升级基底，0 奶精、0 植脂末、0 氢化植物油）](https://chagee.com.hk/media-centre/article/5685fd8f-9f31-46b1-905e-04e18ef9480a)
+- [中国新闻网/环球网《霸王茶姬回应"冰勃朗"质疑》（12 品牌被指含冰勃朗；冰勃朗执行 GB/T 21732 含乳饮料标准、非植脂末；伯牙绝弦牛乳约占 19%）](http://m.toutiao.com/group/7456679738208191014/)
+- [古茗官方微博《白糯米酸奶》新品（0 植脂末、0 反式脂肪酸、0 氢化植物油，仅指该单品）](https://m.weibo.cn/detail/5315869307833355)
+- [蜜雪冰城 OEM 非乳脂奶精（25kg/850g/1kg，用途 bubble tea）](https://www.mixuebubbletea.com/mixue-non-dairy-creamer-25kg-for-bubble-tea-coffee-product/)
+- [蜜雪冰城官网（"真茶叶泡好茶""与君乐宝合资雪王牧场"）](https://www.mxbc.com/?seewin)

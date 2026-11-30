@@ -43,7 +43,7 @@
 
 ## 资料来源
 
-- 上海市市场监督管理局《2026 年上海市皮肤及毛发护理器具产品质量监督抽查结果》（飞美丝 直发梳 S3s、高霏百货 卷发器 CA-002 冒用厂名厂址）：https://scjgj.sh.gov.cn/923/20261030/2c984a72a0c9d5ff01a18b5b5c8d37bd.html
-- CPSC 召回解读（转载，2026-07 吹风机/卷发器缺少浸水保护装置，经 AliExpress 销售）：https://www.iesdouyin.com/share/video/7657895205903462003
-- 王鹏实验（转载，宣称可水洗的机器拆机后电池与 PCB 有水迹；IPX7 定义）：https://www.iesdouyin.com/share/video/7679330305009863976
-- 自媒体“毒直板夹”测评（转载，仅作线索，非官方检测）：https://www.iesdouyin.com/share/video/7485312955144211723
+- [上海市市场监督管理局《2026 年上海市皮肤及毛发护理器具产品质量监督抽查结果》（飞美丝 直发梳 S3s、高霏百货 卷发器 CA-002 冒用厂名厂址）](https://scjgj.sh.gov.cn/923/20261030/2c984a72a0c9d5ff01a18b5b5c8d37bd.html)
+- [CPSC 召回解读（转载，2026-07 吹风机/卷发器缺少浸水保护装置，经 AliExpress 销售）](https://www.iesdouyin.com/share/video/7657895205903462003)
+- [王鹏实验（转载，宣称可水洗的机器拆机后电池与 PCB 有水迹；IPX7 定义）](https://www.iesdouyin.com/share/video/7679330305009863976)
+- [自媒体“毒直板夹”测评（转载，仅作线索，非官方检测）](https://www.iesdouyin.com/share/video/7485312955144211723)

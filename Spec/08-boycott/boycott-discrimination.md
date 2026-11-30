@@ -35,23 +35,23 @@
 
 ## 资料来源
 
-- 潇湘晨报/晨视频：《味多美被指拒招北京户籍求职者》（2026-03-26）https://m.weibo.cn/detail/5280864508315364
-- 上海法治报：《味多美风波：给就业歧视划出"红线"》（2026-04-06）http://m.toutiao.com/group/7625471904472515087/
-- 企业观察网：《味多美"拒招北京人"舆情裂变路径与应对失策复盘》（2026-04-14）https://www.cneo.com.cn/detail96778.html
-- 上海市人社局：《规范招聘流程 维护平等就业》（2026-07-16）https://rsj.sh.gov.cn/dzb/rsj/2026-07-16/aid/02-02.html
-- 澎湃新闻：《老人在星巴克门口被驱赶？星巴克回应》（2024-09-25）https://www.thepaper.cn/newsDetail_forward_28849403
-- 央广网：《巨头宣布：不消费，不能入座》（2026-10-23）http://www.cnr.cn/mspd/sywzl/20261023/t20261023_527850396.shtml
-- 36 氪：《星巴克不消费不让坐了》（2026-10-27）https://36kr.com/p/4042924634166921
-- 光明网：《星巴克门店不消费会被"礼貌劝走"？客服回应》（2024-05-14）https://m.gmw.cn/2024-05/14/content_1303736334.htm
-- 36 氪：《岗位设 30 岁限制，出行巨头哈啰招聘翻车》（2026-03-05）https://36kr.com/p/3708684686996233
-- 广州日报：《哈啰招聘出现不当年龄限制表述，官方致歉》（2026-03-03）https://huacheng.gz-cmc.com/pages/2026/03/03/97960b7cfd514fd099d2c10872a3090e.html
-- 中国政协网：《给35+群体更多的就业空间》（2025-11-04）http://www.cppcc.gov.cn/zxww/2025/11/04/ARTI1762222189036318.shtml
-- 金羊网：《多益网络校招拉黑广东一高校》（2026-01-08）http://news.ycwb.com/ikimvkjtkc/content_53898009.htm
-- 财新网：《钉钉离职员工长文质疑内部管理 陈航辞任 CEO 陈宇森接棒》（2026-06-11）https://www.caixin.com/2026-06-11/102453037.html
-- 环球网：《说完996是福报，马云又出来解释了》（2019-04-13）https://m.huanqiu.com/article/9CaKrnKjKku
-- 人民网江苏：《星宇股份批量劝退应届生 常州发布情况通报》（2026-08-26）http://js.people.com.cn/n2/2026/0826/c360301-41677482.html
-- 央视网：《星宇股份第三次道歉，总经理、人力资源总监等 4 名管理人员被处理》（2026-09-07）https://finance.cctv.cn/2026/09/07/ARTIZz6CM4PzXKSTZkgSZIQm260907.shtml
-- 中国经济网：《超过 25 岁喜茶就不招了？对招聘年龄歧视不应止于愤怒》（2024-08-19）http://views.ce.cn/view//ent/202408/19/t20240819_39108521.shtml
-- 光明网：《月薪 2.5 万骤降至 1.5 万！35 岁主管被 AI 替岗，法院判了》（2026-05-03）https://m.gmw.cn/2026-05/03/content_1304443001.htm
-- 新浪财经：《13 年 Meta 老员工、54 岁被裁》（2026-03-23）https://finance.sina.com.cn/wm/2026-03-23/doc-inhrysxp7855550.shtml
-- HRD Asia：《Microsoft fires 58-year-old exec weeks after his age bias complaint》（2026-10-22）https://www.hcamag.com/us/specialization/employment-law/microsoft-fires-58-year-old-exec-weeks-after-his-age-bias-complaint-suit-alleges/594616
+- [潇湘晨报/晨视频：《味多美被指拒招北京户籍求职者》（2026-03-26）](https://m.weibo.cn/detail/5280864508315364)
+- [上海法治报：《味多美风波：给就业歧视划出"红线"》（2026-04-06）](http://m.toutiao.com/group/7625471904472515087/)
+- [企业观察网：《味多美"拒招北京人"舆情裂变路径与应对失策复盘》（2026-04-14）](https://www.cneo.com.cn/detail96778.html)
+- [上海市人社局：《规范招聘流程 维护平等就业》（2026-07-16）](https://rsj.sh.gov.cn/dzb/rsj/2026-07-16/aid/02-02.html)
+- [澎湃新闻：《老人在星巴克门口被驱赶？星巴克回应》（2024-09-25）](https://www.thepaper.cn/newsDetail_forward_28849403)
+- [央广网：《巨头宣布：不消费，不能入座》（2026-10-23）](http://www.cnr.cn/mspd/sywzl/20261023/t20261023_527850396.shtml)
+- [36 氪：《星巴克不消费不让坐了》（2026-10-27）](https://36kr.com/p/4042924634166921)
+- [光明网：《星巴克门店不消费会被"礼貌劝走"？客服回应》（2024-05-14）](https://m.gmw.cn/2024-05/14/content_1303736334.htm)
+- [36 氪：《岗位设 30 岁限制，出行巨头哈啰招聘翻车》（2026-03-05）](https://36kr.com/p/3708684686996233)
+- [广州日报：《哈啰招聘出现不当年龄限制表述，官方致歉》（2026-03-03）](https://huacheng.gz-cmc.com/pages/2026/03/03/97960b7cfd514fd099d2c10872a3090e.html)
+- [中国政协网：《给35+群体更多的就业空间》（2025-11-04）](http://www.cppcc.gov.cn/zxww/2025/11/04/ARTI1762222189036318.shtml)
+- [金羊网：《多益网络校招拉黑广东一高校》（2026-01-08）](http://news.ycwb.com/ikimvkjtkc/content_53898009.htm)
+- [财新网：《钉钉离职员工长文质疑内部管理 陈航辞任 CEO 陈宇森接棒》（2026-06-11）](https://www.caixin.com/2026-06-11/102453037.html)
+- [环球网：《说完996是福报，马云又出来解释了》（2019-04-13）](https://m.huanqiu.com/article/9CaKrnKjKku)
+- [人民网江苏：《星宇股份批量劝退应届生 常州发布情况通报》（2026-08-26）](http://js.people.com.cn/n2/2026/0826/c360301-41677482.html)
+- [央视网：《星宇股份第三次道歉，总经理、人力资源总监等 4 名管理人员被处理》（2026-09-07）](https://finance.cctv.cn/2026/09/07/ARTIZz6CM4PzXKSTZkgSZIQm260907.shtml)
+- [中国经济网：《超过 25 岁喜茶就不招了？对招聘年龄歧视不应止于愤怒》（2024-08-19）](http://views.ce.cn/view//ent/202408/19/t20240819_39108521.shtml)
+- [光明网：《月薪 2.5 万骤降至 1.5 万！35 岁主管被 AI 替岗，法院判了》（2026-05-03）](https://m.gmw.cn/2026-05/03/content_1304443001.htm)
+- [新浪财经：《13 年 Meta 老员工、54 岁被裁》（2026-03-23）](https://finance.sina.com.cn/wm/2026-03-23/doc-inhrysxp7855550.shtml)
+- [HRD Asia：《Microsoft fires 58-year-old exec weeks after his age bias complaint》（2026-10-22）](https://www.hcamag.com/us/specialization/employment-law/microsoft-fires-58-year-old-exec-weeks-after-his-age-bias-complaint-suit-alleges/594616)

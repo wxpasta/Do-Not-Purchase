@@ -43,8 +43,8 @@
 
 ## 资料来源
 
-- 海南省消费者委员会《海南抽查厨房机械产品发现 1 批次不合格》（中山晨美 CM-802 破壁料理机，5 项不合格）：http://hn315.net.cn/newones.asp?id=19314
-- 信用中国（广东中山）粤中东凤罚〔2026〕16204 号（中山聚宸 YH-S08 料理机 稳定性与机械危险不合格，罚 7440 元）：https://credit.zs.gov.cn/XYGSXZCFDETAIL/94032b883a2d46689532c694e74abf7e.html
-- 英国 OPSS 产品安全报告 2606-0012（Grownsy BFP-5800E 婴儿辅食机，假冒保险丝，High 风险，销毁）：https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-grownsy-baby-food-processor-sold-via-amazon-2606-0012
-- 英国 OPSS 产品安全报告 2604-0086（Jizya 806 搅拌机，假冒保险丝＋电源线电阻过大）：https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-jizya-electric-food-blender-2604-0086
-- 上海市监局《2026 年上海市搅拌机产品质量监督抽查结果》（20 批次未发现不合格）：https://scjgj.sh.gov.cn/923/20260908/2c984a72a0653f7301a07f2f1cba3ca9.html
+- [海南省消费者委员会《海南抽查厨房机械产品发现 1 批次不合格》（中山晨美 CM-802 破壁料理机，5 项不合格）](http://hn315.net.cn/newones.asp?id=19314)
+- [信用中国（广东中山）粤中东凤罚〔2026〕16204 号（中山聚宸 YH-S08 料理机 稳定性与机械危险不合格，罚 7440 元）](https://credit.zs.gov.cn/XYGSXZCFDETAIL/94032b883a2d46689532c694e74abf7e.html)
+- [英国 OPSS 产品安全报告 2606-0012（Grownsy BFP-5800E 婴儿辅食机，假冒保险丝，High 风险，销毁）](https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-grownsy-baby-food-processor-sold-via-amazon-2606-0012)
+- [英国 OPSS 产品安全报告 2604-0086（Jizya 806 搅拌机，假冒保险丝＋电源线电阻过大）](https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-jizya-electric-food-blender-2604-0086)
+- [上海市监局《2026 年上海市搅拌机产品质量监督抽查结果》（20 批次未发现不合格）](https://scjgj.sh.gov.cn/923/20260908/2c984a72a0653f7301a07f2f1cba3ca9.html)

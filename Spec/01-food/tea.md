@@ -43,12 +43,12 @@
 
 ## 资料来源
 
-- 市场监管总局《关于 42 批次食品抽检不合格情况的通报》（绵新茶行 铁观音 氧乐果、冒用厂名）：https://www.samr.gov.cn:8021/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_aa1e96b1b2c04dc2877ca8417b3e7dab.html
-- 市场监管总局《关于 42 批次食品抽检不合格情况的通报》（宇翔天香 云雾绿茶 克百威、冒用梅一枝包装；芊荷 代用茶 二氧化硫）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_57950ddf7c5142ca9a3295b4a5c7789c.html
-- 市场监管总局《关于 37 批次食品抽检不合格情况的通报》（陌上花开 抹茶粉 铅）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_3ab008b361ed4d60a82b11da00047627.html
-- 英山县市监局《不合格食品核查处置、风险控制公告（2026 年第 8 期）》（阿翔茶业 雀舌茶片 铅）：http://www.chinays.gov.cn/zwgk/public/6636688/1814986.html
-- 安吉县市监局《不合格食品核查处置通告（2026 年第 36 期）》（小岙山茶场 铅）：https://www.anji.gov.cn/col/col1229864549/art/2026/art_4de2bb6afd654efb9bf9d557fdd6d4ae.html
-- 市场监管总局《关于 45 批次食品抽检不合格情况的通报》（含茶叶及相关制品附件）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_90d83f2e61be4530903dabe5452cb036.html
+- [市场监管总局《关于 42 批次食品抽检不合格情况的通报》（绵新茶行 铁观音 氧乐果、冒用厂名）](https://www.samr.gov.cn:8021/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_aa1e96b1b2c04dc2877ca8417b3e7dab.html)
+- [市场监管总局《关于 42 批次食品抽检不合格情况的通报》（宇翔天香 云雾绿茶 克百威、冒用梅一枝包装；芊荷 代用茶 二氧化硫）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_57950ddf7c5142ca9a3295b4a5c7789c.html)
+- [市场监管总局《关于 37 批次食品抽检不合格情况的通报》（陌上花开 抹茶粉 铅）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_3ab008b361ed4d60a82b11da00047627.html)
+- [英山县市监局《不合格食品核查处置、风险控制公告（2026 年第 8 期）》（阿翔茶业 雀舌茶片 铅）](http://www.chinays.gov.cn/zwgk/public/6636688/1814986.html)
+- [安吉县市监局《不合格食品核查处置通告（2026 年第 36 期）》（小岙山茶场 铅）](https://www.anji.gov.cn/col/col1229864549/art/2026/art_4de2bb6afd654efb9bf9d557fdd6d4ae.html)
+- [市场监管总局《关于 45 批次食品抽检不合格情况的通报》（含茶叶及相关制品附件）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_90d83f2e61be4530903dabe5452cb036.html)
 
 ## 五、2026 年官方点名（v1.1 新增）
 
@@ -67,8 +67,8 @@
 1. **“名厂/非遗/大师作”先查是不是分装**：本页两条农药超标案，最后都查出是销售者**私自使用他人包装分装**——包装上的厂名与真实生产方不是一回事。
 2. **铅不看年份看产地**：铅来自土壤与加工环节，陈茶不会更安全；散装茶、无产地无执行标准的“口粮茶”风险最高。
 3. **农残靠停药期，不靠“洗茶”**：克百威、氧乐果属高毒农药，吡虫啉是常见超标项；泡前冲洗去不掉已渗入叶片的残留。
-- 总局 42 批次食品抽检不合格通报（云雾绿茶克百威／梅一枝异议核实，2026-04-10）：https://www.samr.gov.cn:8085/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_57950ddf7c5142ca9a3295b4a5c7789c.html
-- 总局 42 批次食品抽检不合格通报（铁观音氧乐果／百年修本异议核实，2026-05-09）：https://www.samr.gov.cn:8021/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_aa1e96b1b2c04dc2877ca8417b3e7dab.html
-- 英山县市监局《不合格食品核查处置、风险控制情况公告（2026 年第 8 期）》（阿翔茶业店 雀舌茶片 铅超标，2026-11-02）：http://www.chinays.gov.cn/zwgk/public/6636688/1814986.html
-- 安吉县市监局《不合格食品核查处置通告（2026 年第 36 期）》（小岙山茶场 铅超标，2026-10-19）：https://www.anji.gov.cn/col/col1229864549/art/2026/art_4de2bb6afd654efb9bf9d557fdd6d4ae.html
-- 永川区市监局《不合格食品核查处置通告（2026 年生产环节第 11 期）》（永川绿茶 吡虫啉，2026-09-04）：https://scjgj.cq.gov.cn/zz/ycq/zwgk/fdzdgknr_146781/jdjc_146793/spyp/jcjg/202609/t20260904_16033564.html
+- [总局 42 批次食品抽检不合格通报（云雾绿茶克百威／梅一枝异议核实，2026-04-10）](https://www.samr.gov.cn:8085/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_57950ddf7c5142ca9a3295b4a5c7789c.html)
+- [总局 42 批次食品抽检不合格通报（铁观音氧乐果／百年修本异议核实，2026-05-09）](https://www.samr.gov.cn:8021/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_aa1e96b1b2c04dc2877ca8417b3e7dab.html)
+- [英山县市监局《不合格食品核查处置、风险控制情况公告（2026 年第 8 期）》（阿翔茶业店 雀舌茶片 铅超标，2026-11-02）](http://www.chinays.gov.cn/zwgk/public/6636688/1814986.html)
+- [安吉县市监局《不合格食品核查处置通告（2026 年第 36 期）》（小岙山茶场 铅超标，2026-10-19）](https://www.anji.gov.cn/col/col1229864549/art/2026/art_4de2bb6afd654efb9bf9d557fdd6d4ae.html)
+- [永川区市监局《不合格食品核查处置通告（2026 年生产环节第 11 期）》（永川绿茶 吡虫啉，2026-09-04）](https://scjgj.cq.gov.cn/zz/ycq/zwgk/fdzdgknr_146781/jdjc_146793/spyp/jcjg/202609/t20260904_16033564.html)

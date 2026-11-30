@@ -47,8 +47,8 @@
 
 ## 资料来源
 
-- 市场监管总局《2025 年室内加热器等 24 种产品质量国家监督抽查情况通报》（电线电缆 2204 批 65 批不合格；延长线插座 18 批；电子门锁 51 批）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_88f0175f97ad4503914cea3b653ca934.html
-- 央视网《市场监管总局抽查 24 种产品 700 批次不合格》（电线电缆、电子门锁抽查细项）：https://news.cctv.com/2026/04/03/ARTIDZJEXfvP3OfcG4CxP79X260403.shtml
-- 南方财经《天天 315｜非标线缆地下流通 七成抽检产品存消防隐患》（24 款送检 18 款不合格；南方珠江 40%、讯道 46%、国缆 72%、金源宇 2.00Ω/km、英牌 热延伸）：https://www.iesdouyin.com/share/video/7687991648576055144
-- 广东省电线电缆抽查通报（转载）《38 家企业不合格，89.3% 为导体电阻超标》：https://www.iesdouyin.com/share/video/7673707315534597419
-- 线缆行业解读（转载）《国标阻燃是离火自熄不是烧不着》（GB/T 19666 阻燃等级）：https://www.iesdouyin.com/share/video/7687046352961834249
+- [市场监管总局《2025 年室内加热器等 24 种产品质量国家监督抽查情况通报》（电线电缆 2204 批 65 批不合格；延长线插座 18 批；电子门锁 51 批）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_88f0175f97ad4503914cea3b653ca934.html)
+- [央视网《市场监管总局抽查 24 种产品 700 批次不合格》（电线电缆、电子门锁抽查细项）](https://news.cctv.com/2026/04/03/ARTIDZJEXfvP3OfcG4CxP79X260403.shtml)
+- [南方财经《天天 315｜非标线缆地下流通 七成抽检产品存消防隐患》（24 款送检 18 款不合格；南方珠江 40%、讯道 46%、国缆 72%、金源宇 2.00Ω/km、英牌 热延伸）](https://www.iesdouyin.com/share/video/7687991648576055144)
+- [广东省电线电缆抽查通报（转载）《38 家企业不合格，89.3% 为导体电阻超标》](https://www.iesdouyin.com/share/video/7673707315534597419)
+- [线缆行业解读（转载）《国标阻燃是离火自熄不是烧不着》（GB/T 19666 阻燃等级）](https://www.iesdouyin.com/share/video/7687046352961834249)

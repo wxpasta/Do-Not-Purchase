@@ -37,11 +37,11 @@
 
 ## 四、出事找谁
 
-- 12315 / 属地市场监管局；食品类可查 https://spcjsac.gsxt.gov.cn/；批次缺陷 → samrdprc.org.cn。
+- [12315 / 属地市场监管局；食品类可查](https://spcjsac.gsxt.gov.cn/；批次缺陷 → samrdprc.org.cn。)
 
 ## 资料来源
 
-- 中国新闻网《洗护产品抽检不合格 兔头妈妈、霸王回应》（兔头妈妈菌落超 48 倍，批号 EC039B）：https://www.chinanews.com/life/2025/11-27/10522355.shtml
-- 星岛头条《消委会测试 35 款婴儿洗发沐浴露》（Mannings CMIT/MIT 比例不符、Sanosan 微量二噁烷、17 款香料致敏物）：https://www.stheadline.com/zh-hans/lifetips/3620971/
-- 深圳市消委会《实测 25 款儿童洗发沐浴二合一产品》（全部未检出汞、二噁烷，10 款五星）：http://m.toutiao.com/group/7176931703926080056/
-- 福建省药监局《化妆品警戒快讯 2026 年第 9 期》（RAPEX 通报含 BMHCA 的洗发水/洗手液）：https://yjj.scjgj.fujian.gov.cn/ztzl/blfyjc/yphzpzyxx/202610/t20261009_7222506.htm
+- [中国新闻网《洗护产品抽检不合格 兔头妈妈、霸王回应》（兔头妈妈菌落超 48 倍，批号 EC039B）](https://www.chinanews.com/life/2025/11-27/10522355.shtml)
+- [星岛头条《消委会测试 35 款婴儿洗发沐浴露》（Mannings CMIT/MIT 比例不符、Sanosan 微量二噁烷、17 款香料致敏物）](https://www.stheadline.com/zh-hans/lifetips/3620971/)
+- [深圳市消委会《实测 25 款儿童洗发沐浴二合一产品》（全部未检出汞、二噁烷，10 款五星）](http://m.toutiao.com/group/7176931703926080056/)
+- [福建省药监局《化妆品警戒快讯 2026 年第 9 期》（RAPEX 通报含 BMHCA 的洗发水/洗手液）](https://yjj.scjgj.fujian.gov.cn/ztzl/blfyjc/yphzpzyxx/202610/t20261009_7222506.htm)

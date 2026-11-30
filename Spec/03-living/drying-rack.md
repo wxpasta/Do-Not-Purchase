@@ -46,7 +46,7 @@
 
 ## 资料来源
 
-- 上海 2025 年电动晾衣架抽查解读（转载，盼盼、宝优妮、TUTTI、PHILIPS SDR106、cobbe 卡贝 5 批不合格，标志说明与接地）：https://www.iesdouyin.com/share/video/7569109677628232955
-- 总局网售国抽解读（转载，不合格率 46.2%，18 批电源软线不合格，courage/卡贝/顾家/瑞丽/欧德宝被点名，手拉位移 81mm）：https://www.iesdouyin.com/share/video/7268117068937973029
-- 央视财经（转载，乌鲁木齐火灾起火点为电动晾衣架、电气故障）：https://www.iesdouyin.com/share/video/7266831826721721639
-- 江苏省消保委比较试验（转载，25 款 17 款不达标、10 款电气安全不合格，含苏泊尔/好太太/箭牌）：https://www.iesdouyin.com/share/video/7356076773387423039
+- [上海 2025 年电动晾衣架抽查解读（转载，盼盼、宝优妮、TUTTI、PHILIPS SDR106、cobbe 卡贝 5 批不合格，标志说明与接地）](https://www.iesdouyin.com/share/video/7569109677628232955)
+- [总局网售国抽解读（转载，不合格率 46.2%，18 批电源软线不合格，courage/卡贝/顾家/瑞丽/欧德宝被点名，手拉位移 81mm）](https://www.iesdouyin.com/share/video/7268117068937973029)
+- [央视财经（转载，乌鲁木齐火灾起火点为电动晾衣架、电气故障）](https://www.iesdouyin.com/share/video/7266831826721721639)
+- [江苏省消保委比较试验（转载，25 款 17 款不达标、10 款电气安全不合格，含苏泊尔/好太太/箭牌）](https://www.iesdouyin.com/share/video/7356076773387423039)

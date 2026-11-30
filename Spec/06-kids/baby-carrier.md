@@ -43,7 +43,7 @@
 
 ## 资料来源
 
-- 腾讯新闻/南都《涉十月结晶、小茵曼等！20 批次儿童及婴幼儿产品不合格》（浙江省级抽查、pH 值）：https://view.inews.qq.com/a/20260414A076UU00
-- 苏州市场监管局通报（转载）《“Oneye.”“迪士尼”婴幼儿背带（袋）不合格》（见来成、芸萱）：https://www.iesdouyin.com/share/video/7571787992181600697
-- 国标测试解读《腰凳上的这个安全保障，宝妈们一定要知道》（背带自由端 ≤22cm、9 款 8 款不符）：https://www.iesdouyin.com/share/video/7217322678087142717
-- 科普《别再面朝外背了，伤骨骼》（半月形坐垫与 M 型腿）：https://www.iesdouyin.com/share/video/7152486873334566174
+- [腾讯新闻/南都《涉十月结晶、小茵曼等！20 批次儿童及婴幼儿产品不合格》（浙江省级抽查、pH 值）](https://view.inews.qq.com/a/20260414A076UU00)
+- [苏州市场监管局通报（转载）《“Oneye.”“迪士尼”婴幼儿背带（袋）不合格》（见来成、芸萱）](https://www.iesdouyin.com/share/video/7571787992181600697)
+- [国标测试解读《腰凳上的这个安全保障，宝妈们一定要知道》（背带自由端 ≤22cm、9 款 8 款不符）](https://www.iesdouyin.com/share/video/7217322678087142717)
+- [科普《别再面朝外背了，伤骨骼》（半月形坐垫与 M 型腿）](https://www.iesdouyin.com/share/video/7152486873334566174)

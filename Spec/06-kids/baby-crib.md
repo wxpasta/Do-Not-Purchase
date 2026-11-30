@@ -41,11 +41,11 @@
 
 ## 四、出事找谁
 
-- 12315 / 属地市场监管局；食品类可查 https://spcjsac.gsxt.gov.cn/；批次缺陷 → samrdprc.org.cn。
+- [12315 / 属地市场监管局；食品类可查](https://spcjsac.gsxt.gov.cn/；批次缺陷 → samrdprc.org.cn。)
 
 ## 资料来源
 
-- 北京市市监局《北京市消费者协会约谈 20 家儿童寝具生产企业 要求限期整改安全隐患》（2026-08-17，含全部点名品牌）：https://scjgj.beijing.gov.cn/zwxx/scjgdt/202608/t20260817_4825140.html
-- 人民网《北京市消协约谈 20 家儿童床生产企业》（3 件双层床、2 件多功能婴儿床不合格）：http://society.people.com.cn/n1/2026/0818/c1008-40781326.html
-- 新华网《北京市消协：20 家儿童家具生产企业被约谈》（金多喜 铬超 2 倍、铅超 10 倍）：https://app.xinhuanet.com/news/article.html?articleId=20260817d827523fd80143d8b678b3877c15d867
-- 中国新闻网《要求限期整改 20 家儿童寝具生产企业被约谈》（脚轮、绳带、毛刺问题）：http://www.chinanews.com.cn/kong/2026/08-17/10678856.shtml
+- [北京市市监局《北京市消费者协会约谈 20 家儿童寝具生产企业 要求限期整改安全隐患》（2026-08-17，含全部点名品牌）](https://scjgj.beijing.gov.cn/zwxx/scjgdt/202608/t20260817_4825140.html)
+- [人民网《北京市消协约谈 20 家儿童床生产企业》（3 件双层床、2 件多功能婴儿床不合格）](http://society.people.com.cn/n1/2026/0818/c1008-40781326.html)
+- [新华网《北京市消协：20 家儿童家具生产企业被约谈》（金多喜 铬超 2 倍、铅超 10 倍）](https://app.xinhuanet.com/news/article.html?articleId=20260817d827523fd80143d8b678b3877c15d867)
+- [中国新闻网《要求限期整改 20 家儿童寝具生产企业被约谈》（脚轮、绳带、毛刺问题）](http://www.chinanews.com.cn/kong/2026/08-17/10678856.shtml)

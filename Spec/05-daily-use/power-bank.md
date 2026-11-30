@@ -39,7 +39,7 @@
 
 ## 资料来源
 
-- 深圳市监局《广东品胜电子股份有限公司召回部分 PISEN 牌移动电源》（11860 个、6 型号批次）：https://news.cctv.com/2026/11/29/ARTIHzWjk4KSQq7ZnHBox8rM261129.shtml
-- 中新网《知名品牌两款充电宝紧急召回》（品胜 TP-D114/TP-D133，起火风险）：https://www.chinanews.com.cn/sh/2026/09-14/10696058.shtml
-- 市场监管总局《“守护消费”铁拳行动充电宝质量安全典型案例》（东莞牌头电子冒用 CCC）：https://www.samr.gov.cn/xw/zj/art/2026/art_f30ca5c4e0634e0287f57356bc162902.html
-- 中国新闻网《GB 47372-2026 移动电源安全技术规范 2027-04-01 实施》：https://www.chinanews.com.cn/sh/2026/09-14/10696058.shtml
+- [深圳市监局《广东品胜电子股份有限公司召回部分 PISEN 牌移动电源》（11860 个、6 型号批次）](https://news.cctv.com/2026/11/29/ARTIHzWjk4KSQq7ZnHBox8rM261129.shtml)
+- [中新网《知名品牌两款充电宝紧急召回》（品胜 TP-D114/TP-D133，起火风险）](https://www.chinanews.com.cn/sh/2026/09-14/10696058.shtml)
+- [市场监管总局《“守护消费”铁拳行动充电宝质量安全典型案例》（东莞牌头电子冒用 CCC）](https://www.samr.gov.cn/xw/zj/art/2026/art_f30ca5c4e0634e0287f57356bc162902.html)
+- [中国新闻网《GB 47372-2026 移动电源安全技术规范 2027-04-01 实施》](https://www.chinanews.com.cn/sh/2026/09-14/10696058.shtml)

@@ -41,9 +41,9 @@
 
 ## 资料来源
 
-- 市场监管总局《2024 年空气净化器等 26 种网售产品质量国家监督抽查情况通报》（加湿器 21 批次未发现不合格）：https://www.samr.gov.cn/zljds/zlgg/bsgg/art/2025/art_2dac570dc84840c18bc2b6ad73aba2f8.html
-- 中国消费者报《加湿器抽检结果来了！“亚都”“华心”“爱普爱家”等 7 批次不合格》（江苏 2020）：http://m.toutiao.com/group/6780773206312616455/
-- 湖北省市监局《关于烟花爆竹等 20 种产品质量监督抽查情况的通报》（2025-12—2026-02，家用小电器含加湿器，893 批次中 43 批不合格，名单见附件）：https://scjg.hubei.gov.cn/zfxxgk/zcwj/qtwj/202603/t20260331_5902734.shtml
+- [市场监管总局《2024 年空气净化器等 26 种网售产品质量国家监督抽查情况通报》（加湿器 21 批次未发现不合格）](https://www.samr.gov.cn/zljds/zlgg/bsgg/art/2025/art_2dac570dc84840c18bc2b6ad73aba2f8.html)
+- [中国消费者报《加湿器抽检结果来了！“亚都”“华心”“爱普爱家”等 7 批次不合格》（江苏 2020）](http://m.toutiao.com/group/6780773206312616455/)
+- [湖北省市监局《关于烟花爆竹等 20 种产品质量监督抽查情况的通报》（2025-12—2026-02，家用小电器含加湿器，893 批次中 43 批不合格，名单见附件）](https://scjg.hubei.gov.cn/zfxxgk/zcwj/qtwj/202603/t20260331_5902734.shtml)
 
 ## 五、2026 境外官方点名（v1.3 新增，赠品与白牌是重灾区）
 
@@ -60,6 +60,6 @@
 3. **“KC/CCC 认证”不等于不出事**：Starbucks 那批明确“按法规取得 KC 电池认证”，仍因电池过热召回——**认证是门槛，不是免死金牌**。
 4. **加湿器的老问题是“水”**：超声波式把水中矿物质、细菌打成气溶胶；**每天换水、每周清洗、只用纯净水/软化水**比换品牌更有效。
 
-- 韩国国家技术标准院 / YTN《"스타벅스 가습기서 화재" 신고…39만 개 전량 리콜》（STH-600G/STH-600P，393,548 台，2026-01-30）：https://m.ytn.co.kr/news_view.php?key=202601301003020740&s_mcd=0102
-- 日本 METI《リコール情報》（山善 EKS-V3 蒸汽加湿器，2026-08-04）：https://www.meti.go.jp/product_safety/recall/file/260804-1.html
-- 韩国消费者院《제품 불량에 의한 부상 위험 있는 가습기 판매차단 안내》（Yamazen EKS-V3 销售阻断，2026-09-29）：https://www.ciss.go.kr/www/selectBbsNttView.do?bbsNo=81&key=70&nttNo=59155
+- [韩国国家技术标准院 / YTN《"스타벅스 가습기서 화재" 신고…39만 개 전량 리콜》（STH-600G/STH-600P，393,548 台，2026-01-30）](https://m.ytn.co.kr/news_view.php?key=202601301003020740&s_mcd=0102)
+- [日本 METI《リコール情報》（山善 EKS-V3 蒸汽加湿器，2026-08-04）](https://www.meti.go.jp/product_safety/recall/file/260804-1.html)
+- [韩国消费者院《제품 불량에 의한 부상 위험 있는 가습기 판매차단 안내》（Yamazen EKS-V3 销售阻断，2026-09-29）](https://www.ciss.go.kr/www/selectBbsNttView.do?bbsNo=81&key=70&nttNo=59155)

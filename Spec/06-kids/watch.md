@@ -40,10 +40,10 @@
 
 ## 资料来源
 
-- 市场监管总局《2025 年童鞋等 21 种产品质量国家监督抽查情况通报》（儿童手表 3 批不合格：2 批无 CCC、1 批假冒、1 批辐射杂散）：https://www.samr.gov.cn:3000/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_e64085e0ac894b6a93da430b963f3206.html
-- 新华网《儿童手表新国标进入实施过渡期 小天才等企业积极推进符合性测试》（GB 46859-2025）：https://www.news.cn/ci/20260616/3f8abee35ef74561958e5853890dc595/c.html
-- 全国网安标委《网络安全标准实践指南——网络安全标识 儿童智能手表安全要求（征求意见稿）》：https://www.cac.gov.cn/cms/pub/interact/downloadfile.jsp
-- InfoCons／REACH 通报（Tynggko 儿童手表 铅 0.072%）：https://partenertv.ro/social/alerta-pentru-parinti-un-smartwatch-pentru-copii-contine-o-concentratie-periculoasa-de-plumb/
+- [市场监管总局《2025 年童鞋等 21 种产品质量国家监督抽查情况通报》（儿童手表 3 批不合格：2 批无 CCC、1 批假冒、1 批辐射杂散）](https://www.samr.gov.cn:3000/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_e64085e0ac894b6a93da430b963f3206.html)
+- [新华网《儿童手表新国标进入实施过渡期 小天才等企业积极推进符合性测试》（GB 46859-2025）](https://www.news.cn/ci/20260616/3f8abee35ef74561958e5853890dc595/c.html)
+- [全国网安标委《网络安全标准实践指南——网络安全标识 儿童智能手表安全要求（征求意见稿）》](https://www.cac.gov.cn/cms/pub/interact/downloadfile.jsp)
+- [InfoCons／REACH 通报（Tynggko 儿童手表 铅 0.072%）](https://partenertv.ro/social/alerta-pentru-parinti-un-smartwatch-pentru-copii-contine-o-concentratie-periculoasa-de-plumb/)
 
 ## 五、型号级点名（v0.8 新增）
 
@@ -63,8 +63,8 @@
 3. **“辐射杂散”是射频指标**：超限会干扰周边设备、也说明射频设计不合规；海南 5 批不合格里出现该型号，**同系列别盲买**。
 4. **GB 46859-2025 过渡期正是筛子**：新国标覆盖沉迷防治、付费管控、内容安全、电池安全，**能出具 5 项实测报告的才值得买**；只讲“定位准、能视频”的不算。
 
-- 河北省工信厅《衡水无线电监督执法局行政处罚结果公示》（冀工信罚决〔2026〕318003 号，魔楽斑马 A106D 没收 2 部，2026-09-02）：https://gxt.hebei.gov.cn/hbgyhxxht/ztzl11/xzzfgs7/shgk61/xzcf28/2026090416062587915/index.html
-- 市场监管总局《2025 年童鞋等 21 种产品质量国家监督抽查情况通报》（儿童手表 20 批 3 批不合格，2026-02-04）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_e64085e0ac894b6a93da430b963f3206.html
-- 海南省市场监管局 2023 年儿童电话手表抽查（20 批 5 批不合格，含一百分 S35+）：http://amr.hainan.gov.cn/zwgk/zdlyxx/zlcc/
-- 新华网《儿童手表新国标落地 小天才 Z12 五项实测合格》（2026-06）：https://www.news.cn/tech/20260612/
-- 罗马尼亚 InfoCons／REACH 通报（Tynggko 铅 0.072%，2026-09）：https://www.infocons.ro/
+- [河北省工信厅《衡水无线电监督执法局行政处罚结果公示》（冀工信罚决〔2026〕318003 号，魔楽斑马 A106D 没收 2 部，2026-09-02）](https://gxt.hebei.gov.cn/hbgyhxxht/ztzl11/xzzfgs7/shgk61/xzcf28/2026090416062587915/index.html)
+- [市场监管总局《2025 年童鞋等 21 种产品质量国家监督抽查情况通报》（儿童手表 20 批 3 批不合格，2026-02-04）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_e64085e0ac894b6a93da430b963f3206.html)
+- [海南省市场监管局 2023 年儿童电话手表抽查（20 批 5 批不合格，含一百分 S35+）](http://amr.hainan.gov.cn/zwgk/zdlyxx/zlcc/)
+- [新华网《儿童手表新国标落地 小天才 Z12 五项实测合格》（2026-06）](https://www.news.cn/tech/20260612/)
+- [罗马尼亚 InfoCons／REACH 通报（Tynggko 铅 0.072%，2026-09）](https://www.infocons.ro/)

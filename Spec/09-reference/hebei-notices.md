@@ -48,16 +48,16 @@
 
 ## 资料来源
 
-- 新乐市政府《新乐市舒达鞋厂生产、销售不合格童鞋案》（童鞋 200/210mm，重金属总量、邻苯二甲酸酯不符 GB 30585—2014）：http://www.xinle.gov.cn/columns/d7051742-114b-4344-9923-c2b31f9354e4/202605/27/49fe66f6-d7a3-4097-a6f3-73be56dd15e0.html
-- 无极县政府《甜甜优选（石家庄）服装有限公司销售以不合格产品冒充合格产品的儿童服饰案》（纤维含量不符 FZ/T 73025—2019）：http://www.wuji.gov.cn/columns/bc90a3ec-cd0e-48b5-8943-a65cb4e3ff06/202609/17/9cc47cb9-842c-4bf3-acbe-afdf500aa95d.html
-- 涞源县政府 涞市监处罚〔2026〕220 号（"格子套"童装纤维含量不符 GB/T 31900，罚 510 元）：http://www.laiyuan.gov.cn/shows/376/22181.html
-- 涞源县政府 涞市监处罚〔2026〕80 号（"亢木昂"牌裤子不合格，罚 300 元）：http://www.laiyuan.gov.cn/shows/376/19633.html
-- 中国质量新闻网《河北省市场监管局公布水泥等产品质量监督抽查结果》（校服 pH 值、纤维含量不合格名单）：http://m.toutiao.com/group/7467815379373457960/
-- 河北省市场监管局《学生服质量安全风险警示》（2026.05.29）：http://scjg.hebei.gov.cn/info/120010
-- 藁城区政府 2026 年第 008 号核查处置通告（玉胜粗粮加工厂玉米粉黄曲霉毒素 B1，含幼儿园食堂）：https://www.gc.gov.cn/attachments/1/202603/19/%E7%9F%B3%E5%AE%B6%E5%BA%84%E5%B8%82%E8%97%81%E5%9F%8E%E5%8C%BA%E5%B8%82%E5%9C%BA%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E5%B1%80%E5%85%B3%E4%BA%8E%E4%B8%8D%E5%90%88%E6%A0%BC%E9%A3%9F%E5%93%81%E9%A3%8E%E9%99%A9%E6%8E%A7%E5%88%B6%E5%92%8C%E6%A0%B8%E6%9F%A5%E5%A4%84%E7%BD%AE%E6%83%85%E5%86%B5%E7%9A%84%E9%80%9A%E5%91%8A2026%E5%B9%B4%E7%AC%AC008%E5%8F%B720260319092315938.pdf
-- 藁城区政府 2026 年第 001 号核查处置通告（鸿瑞祥苏式月饼霉菌、腾达黄庄酥皮月饼菌落总数）：https://www.gc.gov.cn/attachments/1/202601/15/%E7%9F%B3%E5%AE%B6%E5%BA%84%E5%B8%82%E8%97%81%E5%9F%8E%E5%8C%BA%E5%B8%82%E5%9C%BA%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E5%B1%80%E5%85%B3%E4%BA%8E%E4%B8%8D%E5%90%88%E6%A0%BC%E9%A3%9F%E5%93%81%E9%A3%8E%E9%99%A9%E6%8E%A7%E5%88%B6%E5%92%8C%E6%A0%B8%E6%9F%A5%E5%A4%84%E7%BD%AE%E6%83%85%E5%86%B5%E7%9A%84%E9%80%9A%E5%91%8A2026%E5%B9%B4%E7%AC%AC001%E5%8F%B720260115104355614.pdf
-- 衡水市政府《关于对不合格食品核查处置情况的通告》（安平县妙田饮料厂纯净水耗氧量不合格）：http://xxgk.hengshui.gov.cn/eportal/ui/?articleKey=3182984&columnId=792728&pageId=2312805
-- 元氏县政府 2026 年第 2 号核查处置通告（芹菜噻虫胺、龙城山泉纯净水、糖饼铝残留）：http://www.yuanshi.gov.cn/columns/683f1bb9-4980-40dd-b8cb-683f475cf670/202609/09/087b10c7-5f06-42fd-aa6f-152a8bff4782.html
-- 井陉矿区政府 2026 年第 2 号核查处置通告（韭菜氯氟氰菊酯，免予处罚）：http://www.sjzkq.gov.cn/columns/f536959b-4117-4bfe-bd70-de2ac1496fbf/202609/07/8e5c5430-c886-4a86-82ad-0f76c872dc4a.html
-- 市场监管总局办公厅《关于 40 批次食品抽检不合格情况的通报》（河北粟凝香酱菜汁、河北铁锤科技肌酸能量粉）：https://www.samr.gov.cn:8020/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_d2739a902a3249d9a8b9300b5e3230d0.html
-- 央视网《市场监管总局通报 45 批次食品抽检不合格情况》（石家庄高新区阿嗲嗲快餐店烙饼）：http://big5.cctv.com/gate/big5/news.cctv.cn/2026/07/17/ARTIcM0bw45iP5GiCyQhDUf1260717.shtml
+- [新乐市政府《新乐市舒达鞋厂生产、销售不合格童鞋案》（童鞋 200/210mm，重金属总量、邻苯二甲酸酯不符 GB 30585—2014）](http://www.xinle.gov.cn/columns/d7051742-114b-4344-9923-c2b31f9354e4/202605/27/49fe66f6-d7a3-4097-a6f3-73be56dd15e0.html)
+- [无极县政府《甜甜优选（石家庄）服装有限公司销售以不合格产品冒充合格产品的儿童服饰案》（纤维含量不符 FZ/T 73025—2019）](http://www.wuji.gov.cn/columns/bc90a3ec-cd0e-48b5-8943-a65cb4e3ff06/202609/17/9cc47cb9-842c-4bf3-acbe-afdf500aa95d.html)
+- [涞源县政府 涞市监处罚〔2026〕220 号（"格子套"童装纤维含量不符 GB/T 31900，罚 510 元）](http://www.laiyuan.gov.cn/shows/376/22181.html)
+- [涞源县政府 涞市监处罚〔2026〕80 号（"亢木昂"牌裤子不合格，罚 300 元）](http://www.laiyuan.gov.cn/shows/376/19633.html)
+- [中国质量新闻网《河北省市场监管局公布水泥等产品质量监督抽查结果》（校服 pH 值、纤维含量不合格名单）](http://m.toutiao.com/group/7467815379373457960/)
+- [河北省市场监管局《学生服质量安全风险警示》（2026.05.29）](http://scjg.hebei.gov.cn/info/120010)
+- [藁城区政府 2026 年第 008 号核查处置通告（玉胜粗粮加工厂玉米粉黄曲霉毒素 B1，含幼儿园食堂）](https://www.gc.gov.cn/attachments/1/202603/19/%E7%9F%B3%E5%AE%B6%E5%BA%84%E5%B8%82%E8%97%81%E5%9F%8E%E5%8C%BA%E5%B8%82%E5%9C%BA%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E5%B1%80%E5%85%B3%E4%BA%8E%E4%B8%8D%E5%90%88%E6%A0%BC%E9%A3%9F%E5%93%81%E9%A3%8E%E9%99%A9%E6%8E%A7%E5%88%B6%E5%92%8C%E6%A0%B8%E6%9F%A5%E5%A4%84%E7%BD%AE%E6%83%85%E5%86%B5%E7%9A%84%E9%80%9A%E5%91%8A2026%E5%B9%B4%E7%AC%AC008%E5%8F%B720260319092315938.pdf)
+- [藁城区政府 2026 年第 001 号核查处置通告（鸿瑞祥苏式月饼霉菌、腾达黄庄酥皮月饼菌落总数）](https://www.gc.gov.cn/attachments/1/202601/15/%E7%9F%B3%E5%AE%B6%E5%BA%84%E5%B8%82%E8%97%81%E5%9F%8E%E5%8C%BA%E5%B8%82%E5%9C%BA%E7%9B%91%E7%9D%A3%E7%AE%A1%E7%90%86%E5%B1%80%E5%85%B3%E4%BA%8E%E4%B8%8D%E5%90%88%E6%A0%BC%E9%A3%9F%E5%93%81%E9%A3%8E%E9%99%A9%E6%8E%A7%E5%88%B6%E5%92%8C%E6%A0%B8%E6%9F%A5%E5%A4%84%E7%BD%AE%E6%83%85%E5%86%B5%E7%9A%84%E9%80%9A%E5%91%8A2026%E5%B9%B4%E7%AC%AC001%E5%8F%B720260115104355614.pdf)
+- [衡水市政府《关于对不合格食品核查处置情况的通告》（安平县妙田饮料厂纯净水耗氧量不合格）](http://xxgk.hengshui.gov.cn/eportal/ui/?articleKey=3182984&columnId=792728&pageId=2312805)
+- [元氏县政府 2026 年第 2 号核查处置通告（芹菜噻虫胺、龙城山泉纯净水、糖饼铝残留）](http://www.yuanshi.gov.cn/columns/683f1bb9-4980-40dd-b8cb-683f475cf670/202609/09/087b10c7-5f06-42fd-aa6f-152a8bff4782.html)
+- [井陉矿区政府 2026 年第 2 号核查处置通告（韭菜氯氟氰菊酯，免予处罚）](http://www.sjzkq.gov.cn/columns/f536959b-4117-4bfe-bd70-de2ac1496fbf/202609/07/8e5c5430-c886-4a86-82ad-0f76c872dc4a.html)
+- [市场监管总局办公厅《关于 40 批次食品抽检不合格情况的通报》（河北粟凝香酱菜汁、河北铁锤科技肌酸能量粉）](https://www.samr.gov.cn:8020/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_d2739a902a3249d9a8b9300b5e3230d0.html)
+- [央视网《市场监管总局通报 45 批次食品抽检不合格情况》（石家庄高新区阿嗲嗲快餐店烙饼）](http://big5.cctv.com/gate/big5/news.cctv.cn/2026/07/17/ARTIcM0bw45iP5GiCyQhDUf1260717.shtml)

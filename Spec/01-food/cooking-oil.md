@@ -37,12 +37,12 @@
 
 ## 四、出事找谁
 
-- 12315 / 属地市场监管局；不合格批次可查 https://spcjsac.gsxt.gov.cn/。
+- [12315 / 属地市场监管局；不合格批次可查](https://spcjsac.gsxt.gov.cn/。)
 
 ## 资料来源
 
-- 横州市市监局《不合格食品风险控制情况通告》（罗凤德叔油坊 黄曲霉毒素B1 56.7 μg/kg）：http://www.gxhx.gov.cn/xxgk/xxgkml/zdlyxxgk/spaq/blfyjcxx/t6770058.html
-- 横州市市监局《通告》（正香花生油店 过氧化值 0.47）：http://www.gxhx.gov.cn/xxgk/xxgkml/zdlyxxgk/spaq/blfyjcxx/t6770073.html
-- 梧州市长洲区市监局《不合格食品风险控制情况通告》（郑燕芳油坊 过氧化值）：http://www.wzczq.gov.cn/xxgk/zfxxgk/fdzdgknr/qtzdxx/jdjc_/t28263612.shtml
-- 扶绥县市监局《不合格食品核查处置通告 2026 年第 13 号》（陶兄弟榨油坊 黄曲霉毒素B1）：http://www.fusui.gov.cn/xxgk/ztzl/spaq/t28070236.shtml
-- 米东区市监局《不合格产品核查处置通告》（田园葵香菜籽油 脂肪酸异常＋DBP）：http://www.xjmd.gov.cn/P/C/34715.htm
+- [横州市市监局《不合格食品风险控制情况通告》（罗凤德叔油坊 黄曲霉毒素B1 56.7 μg/kg）](http://www.gxhx.gov.cn/xxgk/xxgkml/zdlyxxgk/spaq/blfyjcxx/t6770058.html)
+- [横州市市监局《通告》（正香花生油店 过氧化值 0.47）](http://www.gxhx.gov.cn/xxgk/xxgkml/zdlyxxgk/spaq/blfyjcxx/t6770073.html)
+- [梧州市长洲区市监局《不合格食品风险控制情况通告》（郑燕芳油坊 过氧化值）](http://www.wzczq.gov.cn/xxgk/zfxxgk/fdzdgknr/qtzdxx/jdjc_/t28263612.shtml)
+- [扶绥县市监局《不合格食品核查处置通告 2026 年第 13 号》（陶兄弟榨油坊 黄曲霉毒素B1）](http://www.fusui.gov.cn/xxgk/ztzl/spaq/t28070236.shtml)
+- [米东区市监局《不合格产品核查处置通告》（田园葵香菜籽油 脂肪酸异常＋DBP）](http://www.xjmd.gov.cn/P/C/34715.htm)

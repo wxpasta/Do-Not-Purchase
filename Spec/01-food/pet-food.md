@@ -44,10 +44,10 @@
 
 ## 资料来源
 
-- 邢台市南和区农业农村局行政处罚决定书（悦诺冻干猫粮 粗蛋白 26.3%）：https://nanhe.gov.cn/web/show?id=15777
-- 腾讯新闻/南方都市报《宠粮检出三聚氰胺 人为添加还是包装惹祸》（益和鲜时、K9 Natural 痕量检出）：https://view.inews.qq.com/a/20260703A028SP00
-- 日本农林水产省宠粮检查（CIAO 干粮 DON 超基准 2.1 倍）：https://hamusoku.com/archives/11062059.html
-- 新浪新闻《上海市消保委发布 40 款猫粮测评结果 安全指标均合格》：https://news.sina.com.cn/minsheng/2026-11-13/doc-iniypvhp3706633.shtml
+- [邢台市南和区农业农村局行政处罚决定书（悦诺冻干猫粮 粗蛋白 26.3%）](https://nanhe.gov.cn/web/show?id=15777)
+- [腾讯新闻/南方都市报《宠粮检出三聚氰胺 人为添加还是包装惹祸》（益和鲜时、K9 Natural 痕量检出）](https://view.inews.qq.com/a/20260703A028SP00)
+- [日本农林水产省宠粮检查（CIAO 干粮 DON 超基准 2.1 倍）](https://hamusoku.com/archives/11062059.html)
+- [新浪新闻《上海市消保委发布 40 款猫粮测评结果 安全指标均合格》](https://news.sina.com.cn/minsheng/2026-11-13/doc-iniypvhp3706633.shtml)
 
 ## 五、2026 年新增：痕量三聚氰胺与“猫粮风波”
 

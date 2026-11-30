@@ -43,9 +43,9 @@
 
 ## 资料来源
 
-- 瑞士联邦食品安全局（OFSP）公告《Migros 召回儿童旅行水壶套装 Travel & Co》（邻苯超标，货号 848314200010，2026-02-05）：https://www.admin.ch/fr/newnsb/QT5UM72H0cFfIc3E-YN9o
-- 自媒体光谱送检（转载，新安黛妮保温杯 316 标 304、蒂某叉勺虚标、世喜无问题）：https://www.iesdouyin.com/share/video/7693391103983406838
-- 双酚 A 科普（转载，PC/7 号材质遇热析出、替代品 BPS/BPF 同样存疑）：https://www.iesdouyin.com/share/video/7639591856749202740
+- [瑞士联邦食品安全局（OFSP）公告《Migros 召回儿童旅行水壶套装 Travel & Co》（邻苯超标，货号 848314200010，2026-02-05）](https://www.admin.ch/fr/newnsb/QT5UM72H0cFfIc3E-YN9o)
+- [自媒体光谱送检（转载，新安黛妮保温杯 316 标 304、蒂某叉勺虚标、世喜无问题）](https://www.iesdouyin.com/share/video/7693391103983406838)
+- [双酚 A 科普（转载，PC/7 号材质遇热析出、替代品 BPS/BPF 同样存疑）](https://www.iesdouyin.com/share/video/7639591856749202740)
 
 ## 五、保温杯具名不合格（北京市消协 50 款比较试验，v0.8 新增）
 
@@ -64,7 +64,7 @@
 3. **自家可做 24 小时盐水测试**：装浓盐水或浓茶静置 24 h，**内胆变黑、起锈斑、有异味**＝材质大概率不对，直接退。
 4. **纯钛杯“材质真、功能虚”是 2026 的新情况**：20 款全部材质合格，但**保温效能与耐冲击性有不合格项**——给幼儿用、要摔要保温的，别只看“纯钛”两个字。
 
-- 央视/北京市消协《50 款保温杯比较试验 19 款不合格》（一品瑞家/西乐/凯丽内胆材质不符，锰迁移最高超 34 倍）：https://www.iesdouyin.com/share/video/7039541198100499720
-- 中消协《纯钛保温杯质量比较试验》（20 款材质全部合格、部分保温与耐冲击不达标，2026-05-11）：https://www.iesdouyin.com/share/video/7712777863577114097
-- 光明网/广西消委会《12 款儿童保温杯仅 3 款通过全部测试》（容量、保温效能、标志说明不合格）：http://m.toutiao.com/group/6914445339256685063/
-- 瑞士联邦食品安全局（BLV/OFSP）Migros Travel & Co 儿童水壶套装召回（邻苯超标，2026-02-05）：https://www.blv.admin.ch/blv/de/home/lebensmittel-und-ernaehrung/rueckrufe.html
+- [央视/北京市消协《50 款保温杯比较试验 19 款不合格》（一品瑞家/西乐/凯丽内胆材质不符，锰迁移最高超 34 倍）](https://www.iesdouyin.com/share/video/7039541198100499720)
+- [中消协《纯钛保温杯质量比较试验》（20 款材质全部合格、部分保温与耐冲击不达标，2026-05-11）](https://www.iesdouyin.com/share/video/7712777863577114097)
+- [光明网/广西消委会《12 款儿童保温杯仅 3 款通过全部测试》（容量、保温效能、标志说明不合格）](http://m.toutiao.com/group/6914445339256685063/)
+- [瑞士联邦食品安全局（BLV/OFSP）Migros Travel & Co 儿童水壶套装召回（邻苯超标，2026-02-05）](https://www.blv.admin.ch/blv/de/home/lebensmittel-und-ernaehrung/rueckrufe.html)

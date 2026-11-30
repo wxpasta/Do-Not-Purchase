@@ -43,10 +43,10 @@
 
 ## 资料来源
 
-- 上海市市场监督管理局 2026 年家用空调产品质量监督抽查结果（CHIGO KFR-35GW/ABP271+A1G+Y2V 不合格、下架召回）：https://scjgj.sh.gov.cn/923/20261103/2c984a72a0c9d5ff01a1a0bbb07562ad.html
-- 新浪财经《上海抽检：CHIGO 志格空调 KFR-35GW/ABP271+A1G+Y2V 不合格》（2026-11-04）：https://finance.sina.com.cn/stock/aigc/bwdt/shsjj/2026-11-04/doc-inixpmfe6222857.shtml.md
-- 中国质量新闻网《山东省市场监管局公布 2025 年房间空气调节器抽查结果》（菱机重工 KFRd-35GW/13、中杨智能 KFRd-35GW/DP-ZYA01 接地不合格）：http://m.toutiao.com/group/7630755998868767286/
-- 新浪财经《2026 年房间空气调节器产品质量省级监督抽查结果》（30 批 2 批不合格，电源线与制冷量等项目）：https://finance.sina.com.cn/jjxw/2026-11-19/doc-inizhfae7764058.shtml.md
+- [上海市市场监督管理局 2026 年家用空调产品质量监督抽查结果（CHIGO KFR-35GW/ABP271+A1G+Y2V 不合格、下架召回）](https://scjgj.sh.gov.cn/923/20261103/2c984a72a0c9d5ff01a1a0bbb07562ad.html)
+- [新浪财经《上海抽检：CHIGO 志格空调 KFR-35GW/ABP271+A1G+Y2V 不合格》（2026-11-04）](https://finance.sina.com.cn/stock/aigc/bwdt/shsjj/2026-11-04/doc-inixpmfe6222857.shtml.md)
+- [中国质量新闻网《山东省市场监管局公布 2025 年房间空气调节器抽查结果》（菱机重工 KFRd-35GW/13、中杨智能 KFRd-35GW/DP-ZYA01 接地不合格）](http://m.toutiao.com/group/7630755998868767286/)
+- [新浪财经《2026 年房间空气调节器产品质量省级监督抽查结果》（30 批 2 批不合格，电源线与制冷量等项目）](https://finance.sina.com.cn/jjxw/2026-11-19/doc-inizhfae7764058.shtml.md)
 
 ## 五、2026 年召回点名：两台“会漏电的空调”（v1.1 新增）
 
@@ -72,7 +72,7 @@
 3. **看铭牌额定制冷量**：1.5 匹对应 3500 W 左右，标称与内机尺寸明显不匹配的低价机多为虚标。
 4. **验收接地**：安装完让师傅用接地电阻测试仪测（一般要求 ≤4 Ω），并保留安装单。
 
-- 河南省市监局召回信息（新飞 KFR-36GW/D11C11-1，20 台，2026-11-24 发布／中国消费者报转述）：https://m.weibo.cn/detail/5368840200394596
-- 中杨智能（河南）科技召回 中杨 KFRd-35GW/DP-ZYA01（61 套，接地措施，2025-11-27）：http://m.toutiao.com/group/7577325041679925760/
-- 上海市市监局《2026 年上海市家用空调产品质量监督抽查结果》（20 批未发现不合格，2026-11-03）：https://scjgj.sh.gov.cn/923/20261103/2c984a72a0c9d5ff01a1a0bbb07562ad.html
-- 上海市多联机空调抽查结果（TCL 等符合，2026-07-28）：https://scjgj.sh.gov.cn/923/20260728/2c984a729eef30f0019fa7f8ad3137e1.html
+- [河南省市监局召回信息（新飞 KFR-36GW/D11C11-1，20 台，2026-11-24 发布／中国消费者报转述）](https://m.weibo.cn/detail/5368840200394596)
+- [中杨智能（河南）科技召回 中杨 KFRd-35GW/DP-ZYA01（61 套，接地措施，2025-11-27）](http://m.toutiao.com/group/7577325041679925760/)
+- [上海市市监局《2026 年上海市家用空调产品质量监督抽查结果》（20 批未发现不合格，2026-11-03）](https://scjgj.sh.gov.cn/923/20261103/2c984a72a0c9d5ff01a1a0bbb07562ad.html)
+- [上海市多联机空调抽查结果（TCL 等符合，2026-07-28）](https://scjgj.sh.gov.cn/923/20260728/2c984a729eef30f0019fa7f8ad3137e1.html)

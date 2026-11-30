@@ -41,11 +41,11 @@
 
 ## 资料来源
 
-- 国家药监局《关于 45 批次不符合规定化妆品的通告（2026 年第 36 号）》（佰草世家、贝茵希、韵动丽、WHITELI、Anchuyt 等）：https://www.nmpa.gov.cn/directory/web/nmpa/xxgk/ggtg/hzhpggtg/hzhpchjgg/hzhpcjgjj/20261015173546115.html
-- 钱江晚报/潮新闻《国家药监局通报 45 批次不合格化妆品 防晒类成成分造假重灾区》（Anchuyt 超标 38%）：http://m.toutiao.com/group/7698241002150871586/
-- 光明网《山东抽检：9 批次化妆品不合格》（润可盈、安热沙/VSZE/润初妍/高柏诗 假冒）：https://m.gmw.cn/2026-11/06/content_39087528.htm
-- 福建省药监局《化妆品警戒快讯 2026 年第 9 期》（德国通报 Innovation Anthelios、OUHOE、Maycheer 实测 SPF 0–2）：https://yjj.scjgj.fujian.gov.cn/ztzl/blfyjc/yphzpzyxx/202610/t20261009_7222506.htm
-- 国家药监局药品评价中心《化妆品警戒快讯 2026 年第 10 期》（Maycheer SPF90+ 实测 SPF4）：https://www.cdr-adr.org.cn/hzp_1/Cosmetics_aqjs/Cosmetics_aqjs_jjkx/202610/t20261030_51809.html
+- [国家药监局《关于 45 批次不符合规定化妆品的通告（2026 年第 36 号）》（佰草世家、贝茵希、韵动丽、WHITELI、Anchuyt 等）](https://www.nmpa.gov.cn/directory/web/nmpa/xxgk/ggtg/hzhpggtg/hzhpchjgg/hzhpcjgjj/20261015173546115.html)
+- [钱江晚报/潮新闻《国家药监局通报 45 批次不合格化妆品 防晒类成成分造假重灾区》（Anchuyt 超标 38%）](http://m.toutiao.com/group/7698241002150871586/)
+- [光明网《山东抽检：9 批次化妆品不合格》（润可盈、安热沙/VSZE/润初妍/高柏诗 假冒）](https://m.gmw.cn/2026-11/06/content_39087528.htm)
+- [福建省药监局《化妆品警戒快讯 2026 年第 9 期》（德国通报 Innovation Anthelios、OUHOE、Maycheer 实测 SPF 0–2）](https://yjj.scjgj.fujian.gov.cn/ztzl/blfyjc/yphzpzyxx/202610/t20261009_7222506.htm)
+- [国家药监局药品评价中心《化妆品警戒快讯 2026 年第 10 期》（Maycheer SPF90+ 实测 SPF4）](https://www.cdr-adr.org.cn/hzp_1/Cosmetics_aqjs/Cosmetics_aqjs_jjkx/202610/t20261030_51809.html)
 
 
 ## 五、2026 年防晒新增点名（第 19 号通告）
@@ -65,5 +65,5 @@
 
 **补充来源**
 
-- 国家药监局第 19 号通告（40 批，防晒 16 批；茜妃虚假信息从重）：http://www.chongxin.gov.cn/zfxxgk/bmxzxxgk/bmxxgk/cxxscjdglj/fdzdgknr/cpzljd/xfscyxfxbg/art/2026/art_ca53ed47e8c944d09ffbe901a3951fbf.html
-- 新华网《40 批次化妆品被通报不合格》（防晒为重灾区，缺失/违规添加两类问题）：https://www.news.cn/fashion/20260526/83fd6d138fba48228fce9b26fc068969/c.html
+- [国家药监局第 19 号通告（40 批，防晒 16 批；茜妃虚假信息从重）](http://www.chongxin.gov.cn/zfxxgk/bmxzxxgk/bmxxgk/cxxscjdglj/fdzdgknr/cpzljd/xfscyxfxbg/art/2026/art_ca53ed47e8c944d09ffbe901a3951fbf.html)
+- [新华网《40 批次化妆品被通报不合格》（防晒为重灾区，缺失/违规添加两类问题）](https://www.news.cn/fashion/20260526/83fd6d138fba48228fce9b26fc068969/c.html)

@@ -42,10 +42,10 @@
 
 ## 资料来源
 
-- GB/T 19411-2024《除湿机》标准文本信息（转载，名义除湿量 27℃/RH60%、起草单位清单）：https://www.iesdouyin.com/share/video/7525473088952847676
-- 上海市市场监督管理局《2026 年上海市除湿机产品质量监督抽查结果》（奥戈那 DC16-H43、西屋 WD-P2412）：https://scjgj.sh.gov.cn/923/20260908/2c984a72a0653f7301a07f2e09133ca1.html
-- 新国标选购解读（转载，认 GB/T 19411＋名义除湿量＋压缩机质保）：https://www.iesdouyin.com/share/video/7703848539406830875
-- 消费者实测（转载，标 60L 实测约 10L、湿度回弹快）：https://www.iesdouyin.com/share/video/7662974051514439397
+- [GB/T 19411-2024《除湿机》标准文本信息（转载，名义除湿量 27℃/RH60%、起草单位清单）](https://www.iesdouyin.com/share/video/7525473088952847676)
+- [上海市市场监督管理局《2026 年上海市除湿机产品质量监督抽查结果》（奥戈那 DC16-H43、西屋 WD-P2412）](https://scjgj.sh.gov.cn/923/20260908/2c984a72a0653f7301a07f2e09133ca1.html)
+- [新国标选购解读（转载，认 GB/T 19411＋名义除湿量＋压缩机质保）](https://www.iesdouyin.com/share/video/7703848539406830875)
+- [消费者实测（转载，标 60L 实测约 10L、湿度回弹快）](https://www.iesdouyin.com/share/video/7662974051514439397)
 
 ## 五、除湿机起火：中美两厂具名召回史（v0.8 新增）
 
@@ -65,8 +65,8 @@
 3. **老批次要按年份看**：格力 2013/2023、美的 2016 的召回都是**特定代设计**，不是“现在在卖的同名新品一定有问题”；二手/海淘/贴牌机才是真正的高危来源——**查铭牌型号是否在 CPSC 召回库**。
 4. **除湿量看 GB/T 19411-2024 口径**：厂家宣传的“50L/天”多是 30℃/RH80% 的旧口径，**新国标 27℃/RH60% 下数值会明显下降**，两个数字不能直接对比。
 
-- 美国司法部《Chinese Appliance Company and Subsidiaries Agree to Pay $91 Million》（格力瞒报除湿机缺陷，2021-10-29）：https://www.justice.gov/opa/pr/chinese-appliance-company-and-subsidiaries-agree-pay-91-million
-- CPSC《Gree Recalls 1.6 Million Dehumidifiers》（2023-08-16，起火风险）：https://www.cpsc.gov/Recalls/2023/Gree-Recalls-1-6-Million-Dehumidifiers-Due-to-Fire-and-Burn-Hazards
-- CPSC《Midea Recalls Dehumidifiers》（2016，约 400 万台，连接器过热起火）：https://www.cpsc.gov/Recalls/2016/Midea-Recalls-Dehumidifiers-Due-to-Fire-Hazard
-- 广东省市监局《关于 2025 年电冰箱等 57 种产品质量监督抽查情况的通告》（2026 年第 119 号，除湿机 3 款不合格）：https://amr.gd.gov.cn/zwgk/tzgg/content/post_4958429.html
-- 广东省市监局《2023 年便携式电热工具等 19 种家用电器抽查通告》（除湿机 1 款三项不合格）：https://amr.gd.gov.cn/zwgk/tzgg/content/post_4510592.html
+- [美国司法部《Chinese Appliance Company and Subsidiaries Agree to Pay $91 Million》（格力瞒报除湿机缺陷，2021-10-29）](https://www.justice.gov/opa/pr/chinese-appliance-company-and-subsidiaries-agree-pay-91-million)
+- [CPSC《Gree Recalls 1.6 Million Dehumidifiers》（2023-08-16，起火风险）](https://www.cpsc.gov/Recalls/2023/Gree-Recalls-1-6-Million-Dehumidifiers-Due-to-Fire-and-Burn-Hazards)
+- [CPSC《Midea Recalls Dehumidifiers》（2016，约 400 万台，连接器过热起火）](https://www.cpsc.gov/Recalls/2016/Midea-Recalls-Dehumidifiers-Due-to-Fire-Hazard)
+- [广东省市监局《关于 2025 年电冰箱等 57 种产品质量监督抽查情况的通告》（2026 年第 119 号，除湿机 3 款不合格）](https://amr.gd.gov.cn/zwgk/tzgg/content/post_4958429.html)
+- [广东省市监局《2023 年便携式电热工具等 19 种家用电器抽查通告》（除湿机 1 款三项不合格）](https://amr.gd.gov.cn/zwgk/tzgg/content/post_4510592.html)

@@ -45,6 +45,6 @@
 
 ## 资料来源
 
-- 国家药监局《关于 44 批次不符合规定化妆品的通告（2026 年第 16 号）》（佐伊洁沐浴液 MIT/CMIT；雅丽植沐浴露；静颜花漾沐浴液 菌落）：https://m.gmw.cn/2026-05/13/content_1304455316.htm
-- 国家药监局《关于 40 批次不符合规定化妆品的通告（2026 年第 19 号）》（丝絮珠光沐浴露、妍芳之花沐浴露 菌落总数；叶蓓沐浴液 MIT/CMIT）：http://www.chongxin.gov.cn/zfxxgk/bmxzxxgk/bmxxgk/cxxscjdglj/fdzdgknr/cpzljd/xfscyxfxbg/art/2026/art_ca53ed47e8c944d09ffbe901a3951fbf.html
-- 新华网《40 批次化妆品被通报不合格》（洗护类微生物指标问题梳理）：https://www.news.cn/fashion/20260526/83fd6d138fba48228fce9b26fc068969/c.html
+- [国家药监局《关于 44 批次不符合规定化妆品的通告（2026 年第 16 号）》（佐伊洁沐浴液 MIT/CMIT；雅丽植沐浴露；静颜花漾沐浴液 菌落）](https://m.gmw.cn/2026-05/13/content_1304455316.htm)
+- [国家药监局《关于 40 批次不符合规定化妆品的通告（2026 年第 19 号）》（丝絮珠光沐浴露、妍芳之花沐浴露 菌落总数；叶蓓沐浴液 MIT/CMIT）](http://www.chongxin.gov.cn/zfxxgk/bmxzxxgk/bmxxgk/cxxscjdglj/fdzdgknr/cpzljd/xfscyxfxbg/art/2026/art_ca53ed47e8c944d09ffbe901a3951fbf.html)
+- [新华网《40 批次化妆品被通报不合格》（洗护类微生物指标问题梳理）](https://www.news.cn/fashion/20260526/83fd6d138fba48228fce9b26fc068969/c.html)

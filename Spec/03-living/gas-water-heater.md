@@ -48,7 +48,7 @@
 
 ## 资料来源
 
-- 市场监管总局《关于 2026 年度强制性产品认证（燃气燃烧器具及安全附件）有效性抽查结果的通报》（200 批次、撤销 95 张证书）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/rzjgs/art/2026/art_b4c144fb365a44dda71125d7a5915659.html
-- 总局《2025 年儿童及婴幼儿服装等 41 种产品质量国家监督抽查情况通报》（家用燃气快速热水器 146 批 8 批不合格、3 批 CO）：https://www.samr.gov.cn:3030/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_71f38343435e4a3e96d0910ccc16c085.html
-- 上海发布《沪抽检燃气热水器，这 7 批次不合格》（AOTAL、欧情、美乐、长城、都太、申花、意凡，CO 限值口径）：http://m.toutiao.com/group/6782983372898566663/
-- 新浪财经/中国质量新闻网《燃气热水器抽查结果公布 涉及海尔、美的、华帝、万和、万家乐、长虹等》（成都 18 批全部合格）：https://finance.sina.com.cn/wm/2026-07-06/doc-inifwfpu1900702.shtml
+- [市场监管总局《关于 2026 年度强制性产品认证（燃气燃烧器具及安全附件）有效性抽查结果的通报》（200 批次、撤销 95 张证书）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/rzjgs/art/2026/art_b4c144fb365a44dda71125d7a5915659.html)
+- [总局《2025 年儿童及婴幼儿服装等 41 种产品质量国家监督抽查情况通报》（家用燃气快速热水器 146 批 8 批不合格、3 批 CO）](https://www.samr.gov.cn:3030/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_71f38343435e4a3e96d0910ccc16c085.html)
+- [上海发布《沪抽检燃气热水器，这 7 批次不合格》（AOTAL、欧情、美乐、长城、都太、申花、意凡，CO 限值口径）](http://m.toutiao.com/group/6782983372898566663/)
+- [新浪财经/中国质量新闻网《燃气热水器抽查结果公布 涉及海尔、美的、华帝、万和、万家乐、长虹等》（成都 18 批全部合格）](https://finance.sina.com.cn/wm/2026-07-06/doc-inifwfpu1900702.shtml)

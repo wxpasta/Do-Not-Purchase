@@ -40,14 +40,14 @@
 
 - 质量投诉：12315；劳保用品可同时向当地应急管理部门反映
 - 安全标志核验：特种劳动防护用品安全标志管理中心（LA 标志查询）
-- 缺陷召回查询：市场监管总局召回中心 https://www.samrdprc.org.cn
+- [缺陷召回查询：市场监管总局召回中心](https://www.samrdprc.org.cn)
 
 ## 资料来源
 
-- 国家劳动保护用品质量检验检测中心（北京）《焊接服 检验报告》（福州春晖制衣，A 级不合格，2024-07-26）：https://www.lachina.org.cn/userfiles/rptlist/5Y0pUR7PuGfeOLippbOU7H4JKZp5Er6Pxcps_jcbg.pdf
-- GB 3609.1—2025《眼面部防护 焊接防护 第 1 部分：焊接防护具》（2026-09-01 实施，标准全文转载）：https://xcoss.henan.gov.cn/typtfile/20251014/e2532cac30d246349fd64c4b11bca4e4.pdf
-- 市场监管总局《网络销售重点工业产品清单（2026 年版）》（特种劳动防护用品/安全帽等，2026-06-25）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_35e28090453040c8819710f2e7acbb51.html
-- 广东省市监局 2025 年 46 种产品抽查通告（2026 年第 111 号，含电焊防护服、防护面具）：https://amr.gd.gov.cn/zwgk/tzgg/content/post_4951015.html
+- [国家劳动保护用品质量检验检测中心（北京）《焊接服 检验报告》（福州春晖制衣，A 级不合格，2024-07-26）](https://www.lachina.org.cn/userfiles/rptlist/5Y0pUR7PuGfeOLippbOU7H4JKZp5Er6Pxcps_jcbg.pdf)
+- [GB 3609.1—2025《眼面部防护 焊接防护 第 1 部分：焊接防护具》（2026-09-01 实施，标准全文转载）](https://xcoss.henan.gov.cn/typtfile/20251014/e2532cac30d246349fd64c4b11bca4e4.pdf)
+- [市场监管总局《网络销售重点工业产品清单（2026 年版）》（特种劳动防护用品/安全帽等，2026-06-25）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_35e28090453040c8819710f2e7acbb51.html)
+- [广东省市监局 2025 年 46 种产品抽查通告（2026 年第 111 号，含电焊防护服、防护面具）](https://amr.gd.gov.cn/zwgk/tzgg/content/post_4951015.html)
 
 ## 五、2026 安全帽具名召回（v1.1 新增，劳保防护同源）
 
@@ -67,7 +67,7 @@
 3. **15 元/顶的安全帽不要买**：双安案的成本价 13 元、售价 15 元，材料与工艺不可能达标；正规安全帽有**LA 标志＋生产许可证＋有效期**（塑料帽一般 2.5 年）。
 4. **按批次核对，不是整品牌否定**：新氧只召回 2024-09 批 30 顶；盾安涉三个批次；看帽内标签的生产年月与批次号。
 
-- 缺陷产品召回技术中心《南通新氧安全用品有限公司召回百吉安安全帽》（30 顶，2026-10-09）：https://www.samrdprc.org.cn/xfpzh/art/2026/art_6687bfcea0c648cdaccff3fc015c43e9.html
-- 缺陷产品召回技术中心《如东盾安劳保防护用品厂召回林盾/频安安全帽》（240 顶，三项不合格，2026-10-09）：https://www.samrdprc.org.cn/fzlm/zhgg/xfpzhgg/art/2026/art_eba66f59746a453eabeb6ed8c9d8b18a.html
-- 缺陷产品召回技术中心《南通洁创安全设备科技有限公司召回及创牌安全帽》（高低温/浸水均不合格，2026-10-09）：https://www.samrdprc.org.cn/fzlm/zhgg/xfpzhgg/art/2026/art_dbb20141cee74e219c5f663a3bd78114.html
-- 玉田县市监局《行政处罚决定书 玉田市监处罚〔2026〕8 号》（唐山双安 友邦安全帽 冲击吸收不合格）：https://www.yutian.gov.cn/u/cms/yutian/202601/19100204xzba.pdf
+- [缺陷产品召回技术中心《南通新氧安全用品有限公司召回百吉安安全帽》（30 顶，2026-10-09）](https://www.samrdprc.org.cn/xfpzh/art/2026/art_6687bfcea0c648cdaccff3fc015c43e9.html)
+- [缺陷产品召回技术中心《如东盾安劳保防护用品厂召回林盾/频安安全帽》（240 顶，三项不合格，2026-10-09）](https://www.samrdprc.org.cn/fzlm/zhgg/xfpzhgg/art/2026/art_eba66f59746a453eabeb6ed8c9d8b18a.html)
+- [缺陷产品召回技术中心《南通洁创安全设备科技有限公司召回及创牌安全帽》（高低温/浸水均不合格，2026-10-09）](https://www.samrdprc.org.cn/fzlm/zhgg/xfpzhgg/art/2026/art_dbb20141cee74e219c5f663a3bd78114.html)
+- [玉田县市监局《行政处罚决定书 玉田市监处罚〔2026〕8 号》（唐山双安 友邦安全帽 冲击吸收不合格）](https://www.yutian.gov.cn/u/cms/yutian/202601/19100204xzba.pdf)

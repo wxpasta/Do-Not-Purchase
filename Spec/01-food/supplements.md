@@ -47,7 +47,7 @@
 
 ## 资料来源
 
-- 市场监管总局《网络食品销售虚假宣传典型案例（第一批）》（富川倪三炙 伪造批号＋检出西地那非）：https://www.samr.gov.cn/xw/zj/art/2026/art_7c21a79272864a4382acc083e410ff3d.html
-- 光明网《7 元成本卖到 598 元！涉事企业被罚 3.8 亿元》（美力森压片糖果）：https://m.gmw.cn/2026-08/25/content_1304553392.htm
-- 新华网《网红产品“澳洲优思益”被曝涉嫌产地造假 多部门展开调查》：https://www.news.cn/health/20260403/72762de3dd1849f99a3f2fd44d9a85a8/c.html
-- 市场监管总局《46 批次食品抽检不合格情况通报》（国药特医特膳粉 维生素D 不合格）：https://www.samr.gov.cn:8002/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_cb4d6fdb684f450c986d3811d2c637bc.html
+- [市场监管总局《网络食品销售虚假宣传典型案例（第一批）》（富川倪三炙 伪造批号＋检出西地那非）](https://www.samr.gov.cn/xw/zj/art/2026/art_7c21a79272864a4382acc083e410ff3d.html)
+- [光明网《7 元成本卖到 598 元！涉事企业被罚 3.8 亿元》（美力森压片糖果）](https://m.gmw.cn/2026-08/25/content_1304553392.htm)
+- [新华网《网红产品“澳洲优思益”被曝涉嫌产地造假 多部门展开调查》](https://www.news.cn/health/20260403/72762de3dd1849f99a3f2fd44d9a85a8/c.html)
+- [市场监管总局《46 批次食品抽检不合格情况通报》（国药特医特膳粉 维生素D 不合格）](https://www.samr.gov.cn:8002/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_cb4d6fdb684f450c986d3811d2c637bc.html)

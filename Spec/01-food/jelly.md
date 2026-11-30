@@ -43,6 +43,6 @@
 
 ## 资料来源
 
-- 广东省市场监督管理局《关于 21 批次食品不合格情况的通告（2026 年第 32 期）》（壮康 挤丫吸吸果冻 霉菌；汾汉 可吸果冻 大肠菌群）：https://amr.gd.gov.cn/gkmlpt/content/4/4922/mpost_4922666.html
-- 食品伙伴网《广东检出 21 批次不合格食品，有吸吸果冻、芝麻杏仁饼、牛奶糖等》：https://fsc.foodmate.net/show.php?itemid=747750
-- 塔城市市场监督管理局《不予行政处罚决定书 塔市市监不罚〔2026〕21 号》（榃 乳酸菌饮料 酵母 4.4×10⁴ vs ≤20，GB 7101-2022）：https://www.xjtcsh.gov.cn/zfxxgk/fdzdgknr/cfqz/zevbyjinnu/content_7209
+- [广东省市场监督管理局《关于 21 批次食品不合格情况的通告（2026 年第 32 期）》（壮康 挤丫吸吸果冻 霉菌；汾汉 可吸果冻 大肠菌群）](https://amr.gd.gov.cn/gkmlpt/content/4/4922/mpost_4922666.html)
+- [食品伙伴网《广东检出 21 批次不合格食品，有吸吸果冻、芝麻杏仁饼、牛奶糖等》](https://fsc.foodmate.net/show.php?itemid=747750)
+- [塔城市市场监督管理局《不予行政处罚决定书 塔市市监不罚〔2026〕21 号》（榃 乳酸菌饮料 酵母 4.4×10⁴ vs ≤20，GB 7101-2022）](https://www.xjtcsh.gov.cn/zfxxgk/fdzdgknr/cfqz/zevbyjinnu/content_7209)

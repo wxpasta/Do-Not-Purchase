@@ -44,9 +44,9 @@
 
 ## 资料来源
 
-- 国家药监局《通报 4 起医疗器械网络销售违法违规案件信息》（成都优宜佳 无证卖软镜、广州拾壹 未注册二类）：https://www.nmpa.gov.cn/yaowen/ypjgyw/ylqxyw/20260513155228171.html
-- 双峰县政府《双峰县杏子曾宣眼镜店 未经许可经营第三类医疗器械案》（自然美 NT 软镜＋海俪恩护理液，罚 1.5 万）：https://www.hnloudi.gov.cn/hnsf/tzgg67/202609/17103d19072a42cab1946e57125409ac.shtml
-- 双峰县政府《双峰县甘棠镇老杨名眼镜 未经许可经营海昌新视界软镜案（双市监处罚〔2026〕58 号）》（罚 1.5 万）：https://www.hnsf.gov.cn/hnsf/tzgg67/202609/575ea79bfbdb486a9363d0287dc1e8db.shtml
-- 托克逊县政府《食品药品行政处罚案件信息公示表》（好乐优品 未经许可经营软镜 罚 6000 元）：http://www.tkx.gov.cn/tkxx/c106521/202610/0067aac7c6d2420f9df98197aee89974.shtml
-- 法治网《徐州泉山检察公益诉讼守护群众“睛”彩视界》（9 家眼镜店无证、美妆店卖美瞳）：http://m.legaldaily.com.cn/index_article/content/2026-07/03/content_9417989.htm
-- 今日头条《守护“视”界｜泌阳眼镜行业专项约谈启动》（无人值守售卖隐形眼镜等五类问题）：http://m.toutiao.com/group/7713760748345868851/
+- [国家药监局《通报 4 起医疗器械网络销售违法违规案件信息》（成都优宜佳 无证卖软镜、广州拾壹 未注册二类）](https://www.nmpa.gov.cn/yaowen/ypjgyw/ylqxyw/20260513155228171.html)
+- [双峰县政府《双峰县杏子曾宣眼镜店 未经许可经营第三类医疗器械案》（自然美 NT 软镜＋海俪恩护理液，罚 1.5 万）](https://www.hnloudi.gov.cn/hnsf/tzgg67/202609/17103d19072a42cab1946e57125409ac.shtml)
+- [双峰县政府《双峰县甘棠镇老杨名眼镜 未经许可经营海昌新视界软镜案（双市监处罚〔2026〕58 号）》（罚 1.5 万）](https://www.hnsf.gov.cn/hnsf/tzgg67/202609/575ea79bfbdb486a9363d0287dc1e8db.shtml)
+- [托克逊县政府《食品药品行政处罚案件信息公示表》（好乐优品 未经许可经营软镜 罚 6000 元）](http://www.tkx.gov.cn/tkxx/c106521/202610/0067aac7c6d2420f9df98197aee89974.shtml)
+- [法治网《徐州泉山检察公益诉讼守护群众“睛”彩视界》（9 家眼镜店无证、美妆店卖美瞳）](http://m.legaldaily.com.cn/index_article/content/2026-07/03/content_9417989.htm)
+- [今日头条《守护“视”界｜泌阳眼镜行业专项约谈启动》（无人值守售卖隐形眼镜等五类问题）](http://m.toutiao.com/group/7713760748345868851/)

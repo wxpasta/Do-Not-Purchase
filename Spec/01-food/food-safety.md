@@ -58,34 +58,34 @@
 
 ## 资料来源
 
-- 央广网：《麦当劳肯德基供应商使用过期肉》（2014-07-21）http://www.cnr.cn/360/guoqirou/20140721/t20140721_515985768.shtml
-- 中国新闻网：《福喜认罚 1698 万元 将纳入黑名单》http://m.chinanews.com/wap/detail/chs/zw/8021721.shtml
-- 人民网：《洋品牌缘何在中国丑闻频出》（2014-07-25）http://shipin.people.com.cn/n/2014/0725/c85914-25338986.html
-- 央广网：《星巴克无锡两门店因篡改标签、使用过期食材被罚超百万元》（2022-02-10）http://food.cnr.cn/jdt/20220210/t20220210_525737731.shtml
-- 中国日报网：《罚单来了！星巴克无锡两门店使用过期食材被罚没 140 万元》（2022-02-09）http://caijing.chinadaily.com.cn/a/202202/09/WS620463aaa3107be497a05c15.html
-- 中国经济网：《星巴克深夜发文承认营运违规 无锡两涉事门店停业整改》（2021-12-14）http://www.ce.cn/cysc/sp/bwzg/202112/14/t20211214_37170265.shtml
-- 央广网：《麻六记酸辣粉被曝发霉 代工厂商白家阿宽致歉》（2025-07-28）http://www.cnr.cn/2014jkpd/yg/20250728/t20250728_527286252.shtml
-- 中国新闻网：《麻六记酸辣粉被指发霉 代工方白家阿宽致歉并召回》（2025-07-28）http://www.chinanews.com.cn/cj/2025/07-28/10454926.shtml
-- 中国新闻网：《麻六记酸辣粉再陷发霉风波，代工模式暴露品控漏洞》（2025-09-29）https://m.chinanews.com/wap/detail/chs/zw/10491693.shtml
-- 证券之星：《三只松鼠再亮红灯 食安与业绩的双重溃败》（2026-08-07）https://wap.stockstar.com/detail/IG2026080700010841
-- 中国新闻网：《红牛维生素牛磺酸饮料多地检出泛酸项目不合格》（2026-07-28）http://www.chinanews.com.cn/cj/2026/07-28/10667914.shtml
-- 新浪：《大中华区贡献 70% 增长 寿司郎食安管控问题待解》（2026-11-02）https://k.sina.cn/article_1650111241_625ab30902001hz9c.html
-- 市场监管总局：《47 批次食品抽检不合格情况通报》（2026-09-14）https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_162db47b754e421eb6f5226e977ebcee.html
-- 三亚市综合行政执法局：雅庆冰淇淋厂牛奶雪糕不合格核查处置通告（2025-12-08）https://xzzf.sanya.gov.cn/zhxzjsite/tzgg/202512/a049d014e1c04a6482ab5b7588bbb755.shtml
-- 三亚市综合行政执法局：翰欣食品芒果冰棍不合格核查处置通告（2026-07-15）https://xzzf.sanya.gov.cn/zhxzjsite/tzgg/202607/41c0ea715792472ba7a54f1c44f58b09.shtml
-- 微山县人民政府：山东天泉食品酸酪桑葚口味雪糕不合格处置公告（2026-08-03）http://www.weishan.gov.cn/art/2026/8/3/art_107000_2766223.html
-- 鸡泽县市场监督管理局：河北克力哆小布丁冰棍大肠菌群超标行政处罚决定书（2026-07-03）http://www.jize.gov.cn/sszt-jzxxxgk/web/goverInfo?id=31490
-- 市场监管总局：《42 批次食品抽检不合格情况通报》（2026-05-09）https://www.samr.gov.cn:8021/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_aa1e96b1b2c04dc2877ca8417b3e7dab.html
-- 央广网：《市场监管总局通报 42 批次食品不合格 涉及"华北制药""港中花"等》（2026-05-14）http://www.cnr.cn/mspd/yw/20260514/t20260514_527620194.shtml
-- 光明网：《盒马爆款产品标注和实物不符？有人吃后身体不适》（2026-06-09）https://m.gmw.cn/2026-06/09/content_1304489263.htm
-- 京报网：《巧克力礼盒"隐形混搭"起底，30 颗"费列罗"仅 10 颗真货？》（2025-05-28）https://xinwen.bjd.com.cn/content/s68367d9ee4b0380e186cb18b.html
-- 黑猫投诉：《趣多多脏脏黑巧曲奇含 19% 代可可脂，亿滋食品拒赔》（2025-12-20）https://tousu.sina.cn/complaint/view/17391479409
-- 红星新闻：《315 回头看｜哈根达斯、好丽友……国际品牌为何频因代可可脂"翻车"》（2022-03-15，哈根达斯通用磨坊上海公司罚款 1 万元；好丽友中外配料表争议）https://news.sicau.edu.cn/info/1133/66964.htm
-- 郯城县市场监督管理局：《行政处罚决定书 郯市监处罚〔2025〕292 号》（2025-07-19，郯城利群食品有限公司）http://www.tancheng.gov.cn/info/4732/287026.htm
-- 南宁市市场监督管理局：《2026 年第三批网络食品销售虚假宣传专项整治典型案例》（2026-08-14，巧尼芙代可可脂巧克力制品虚假宣传案）https://scjgj.nanning.gov.cn/yfxz/yasf/t6703858.html
-- 石家庄市新华区人民政府：《河北云迪森食品销售有限公司涉嫌生产经营标注虚假生产日期、保质期食品案》（2026-07-08）http://www.xhqsjz.gov.cn/columns/65ba42a9-4403-4e9b-9137-03745b478944/202607/08/7e1e2b49-4ae1-4a63-ba4e-5641d222a8b9.html
-- 莆田市监局：《城厢区好运来食品厂糖水荔枝蜜饯罐头不合格行政处罚告知书》（2026-11-06）https://scjgj.putian.gov.cn/xxgk/tzgg/202611/t20261106_2243425.htm
-- 广州市白云区市监局：JEEDJARD 酸甜罗望子蜜饯不合格核查处置通告（2026-10-20）https://www.by.gov.cn/zwgk/zdlyxxgkzl/spypaqxxgkzl/aqsj/blfysj/content/post_11058203.html
-- 中国新闻网：《稻香村一门店被罚：虚标蛋糕生产日期，虎皮蛋糕两个保质期相差 75 天》（2026-08-10）http://www.chinanews.com.cn/cj/2026/08-10/10675156.shtml
-- 中国经济网：《全聚德王府井店儿童餐中吃出钢丝球碎屑 门店被罚 2000 元》（2026-08-18）http://finance.ce.cn/stock/gsgdbd/202608/t20260818_3154303.shtml
-- 光明网：《包子皮放抹布上？北京"小杨生煎"检查情况通报》（2026-04-16）https://m.gmw.cn/2026-04/16/content_1304421304.htm
+- [央广网：《麦当劳肯德基供应商使用过期肉》（2014-07-21）](http://www.cnr.cn/360/guoqirou/20140721/t20140721_515985768.shtml)
+- [中国新闻网：《福喜认罚 1698 万元 将纳入黑名单》](http://m.chinanews.com/wap/detail/chs/zw/8021721.shtml)
+- [人民网：《洋品牌缘何在中国丑闻频出》（2014-07-25）](http://shipin.people.com.cn/n/2014/0725/c85914-25338986.html)
+- [央广网：《星巴克无锡两门店因篡改标签、使用过期食材被罚超百万元》（2022-02-10）](http://food.cnr.cn/jdt/20220210/t20220210_525737731.shtml)
+- [中国日报网：《罚单来了！星巴克无锡两门店使用过期食材被罚没 140 万元》（2022-02-09）](http://caijing.chinadaily.com.cn/a/202202/09/WS620463aaa3107be497a05c15.html)
+- [中国经济网：《星巴克深夜发文承认营运违规 无锡两涉事门店停业整改》（2021-12-14）](http://www.ce.cn/cysc/sp/bwzg/202112/14/t20211214_37170265.shtml)
+- [央广网：《麻六记酸辣粉被曝发霉 代工厂商白家阿宽致歉》（2025-07-28）](http://www.cnr.cn/2014jkpd/yg/20250728/t20250728_527286252.shtml)
+- [中国新闻网：《麻六记酸辣粉被指发霉 代工方白家阿宽致歉并召回》（2025-07-28）](http://www.chinanews.com.cn/cj/2025/07-28/10454926.shtml)
+- [中国新闻网：《麻六记酸辣粉再陷发霉风波，代工模式暴露品控漏洞》（2025-09-29）](https://m.chinanews.com/wap/detail/chs/zw/10491693.shtml)
+- [证券之星：《三只松鼠再亮红灯 食安与业绩的双重溃败》（2026-08-07）](https://wap.stockstar.com/detail/IG2026080700010841)
+- [中国新闻网：《红牛维生素牛磺酸饮料多地检出泛酸项目不合格》（2026-07-28）](http://www.chinanews.com.cn/cj/2026/07-28/10667914.shtml)
+- [新浪：《大中华区贡献 70% 增长 寿司郎食安管控问题待解》（2026-11-02）](https://k.sina.cn/article_1650111241_625ab30902001hz9c.html)
+- [市场监管总局：《47 批次食品抽检不合格情况通报》（2026-09-14）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_162db47b754e421eb6f5226e977ebcee.html)
+- [三亚市综合行政执法局：雅庆冰淇淋厂牛奶雪糕不合格核查处置通告（2025-12-08）](https://xzzf.sanya.gov.cn/zhxzjsite/tzgg/202512/a049d014e1c04a6482ab5b7588bbb755.shtml)
+- [三亚市综合行政执法局：翰欣食品芒果冰棍不合格核查处置通告（2026-07-15）](https://xzzf.sanya.gov.cn/zhxzjsite/tzgg/202607/41c0ea715792472ba7a54f1c44f58b09.shtml)
+- [微山县人民政府：山东天泉食品酸酪桑葚口味雪糕不合格处置公告（2026-08-03）](http://www.weishan.gov.cn/art/2026/8/3/art_107000_2766223.html)
+- [鸡泽县市场监督管理局：河北克力哆小布丁冰棍大肠菌群超标行政处罚决定书（2026-07-03）](http://www.jize.gov.cn/sszt-jzxxxgk/web/goverInfo?id=31490)
+- [市场监管总局：《42 批次食品抽检不合格情况通报》（2026-05-09）](https://www.samr.gov.cn:8021/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_aa1e96b1b2c04dc2877ca8417b3e7dab.html)
+- [央广网：《市场监管总局通报 42 批次食品不合格 涉及"华北制药""港中花"等》（2026-05-14）](http://www.cnr.cn/mspd/yw/20260514/t20260514_527620194.shtml)
+- [光明网：《盒马爆款产品标注和实物不符？有人吃后身体不适》（2026-06-09）](https://m.gmw.cn/2026-06/09/content_1304489263.htm)
+- [京报网：《巧克力礼盒"隐形混搭"起底，30 颗"费列罗"仅 10 颗真货？》（2025-05-28）](https://xinwen.bjd.com.cn/content/s68367d9ee4b0380e186cb18b.html)
+- [黑猫投诉：《趣多多脏脏黑巧曲奇含 19% 代可可脂，亿滋食品拒赔》（2025-12-20）](https://tousu.sina.cn/complaint/view/17391479409)
+- [红星新闻：《315 回头看｜哈根达斯、好丽友……国际品牌为何频因代可可脂"翻车"》（2022-03-15，哈根达斯通用磨坊上海公司罚款 1 万元；好丽友中外配料表争议）](https://news.sicau.edu.cn/info/1133/66964.htm)
+- [郯城县市场监督管理局：《行政处罚决定书 郯市监处罚〔2025〕292 号》（2025-07-19，郯城利群食品有限公司）](http://www.tancheng.gov.cn/info/4732/287026.htm)
+- [南宁市市场监督管理局：《2026 年第三批网络食品销售虚假宣传专项整治典型案例》（2026-08-14，巧尼芙代可可脂巧克力制品虚假宣传案）](https://scjgj.nanning.gov.cn/yfxz/yasf/t6703858.html)
+- [石家庄市新华区人民政府：《河北云迪森食品销售有限公司涉嫌生产经营标注虚假生产日期、保质期食品案》（2026-07-08）](http://www.xhqsjz.gov.cn/columns/65ba42a9-4403-4e9b-9137-03745b478944/202607/08/7e1e2b49-4ae1-4a63-ba4e-5641d222a8b9.html)
+- [莆田市监局：《城厢区好运来食品厂糖水荔枝蜜饯罐头不合格行政处罚告知书》（2026-11-06）](https://scjgj.putian.gov.cn/xxgk/tzgg/202611/t20261106_2243425.htm)
+- [广州市白云区市监局：JEEDJARD 酸甜罗望子蜜饯不合格核查处置通告（2026-10-20）](https://www.by.gov.cn/zwgk/zdlyxxgkzl/spypaqxxgkzl/aqsj/blfysj/content/post_11058203.html)
+- [中国新闻网：《稻香村一门店被罚：虚标蛋糕生产日期，虎皮蛋糕两个保质期相差 75 天》（2026-08-10）](http://www.chinanews.com.cn/cj/2026/08-10/10675156.shtml)
+- [中国经济网：《全聚德王府井店儿童餐中吃出钢丝球碎屑 门店被罚 2000 元》（2026-08-18）](http://finance.ce.cn/stock/gsgdbd/202608/t20260818_3154303.shtml)
+- [光明网：《包子皮放抹布上？北京"小杨生煎"检查情况通报》（2026-04-16）](https://m.gmw.cn/2026-04/16/content_1304421304.htm)

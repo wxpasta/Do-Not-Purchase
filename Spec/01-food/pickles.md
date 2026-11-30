@@ -43,9 +43,9 @@
 
 ## 资料来源
 
-- 广东省市场监管局《关于 16 批次食品不合格情况的通告（2026 年第 50 期）》（东驰腌制厂潮汕贡菜大肠菌群；金之辉潮州咸菜、灿香菜脯粒；正樂话梅糖糖精钠与甜蜜素；博罗凉菜沙门氏菌）：https://amr.gd.gov.cn/zwgk/tzgg/content/post_4986025.html
-- 同通告视频解读（16 批不合格、6 类食品 806 批次、微生物与添加剂问题）：https://www.iesdouyin.com/share/video/7713235442078530411
-- 国家标准（GB 2714 酱腌菜卫生要求）：https://openstd.samr.gov.cn
+- [广东省市场监管局《关于 16 批次食品不合格情况的通告（2026 年第 50 期）》（东驰腌制厂潮汕贡菜大肠菌群；金之辉潮州咸菜、灿香菜脯粒；正樂话梅糖糖精钠与甜蜜素；博罗凉菜沙门氏菌）](https://amr.gd.gov.cn/zwgk/tzgg/content/post_4986025.html)
+- [同通告视频解读（16 批不合格、6 类食品 806 批次、微生物与添加剂问题）](https://www.iesdouyin.com/share/video/7713235442078530411)
+- [国家标准（GB 2714 酱腌菜卫生要求）](https://openstd.samr.gov.cn)
 
 
 ## 五、口径补全：那三家的“不合格项”究竟是什么（v1.1）
@@ -62,5 +62,5 @@
 
 **补充来源（第 50 期通告原文逐条）**
 
-- 广东省市监局《关于 16 批次食品不合格情况的通告（2026 年第 50 期）》全文（含潮兴福利菜脯粒三项、外砂利诚萝卜干安赛蜜、金之辉咸菜二氧化硫）：https://m.itouchtv.cn/article/77cbd4fc6c422f183df4f4f8e5c6cb52
-- 广东省市监局食品抽检栏目（历期通告）：https://amr.gd.gov.cn/zwgk/zdlyxxgk/cjjc/spcj/
+- [广东省市监局《关于 16 批次食品不合格情况的通告（2026 年第 50 期）》全文（含潮兴福利菜脯粒三项、外砂利诚萝卜干安赛蜜、金之辉咸菜二氧化硫）](https://m.itouchtv.cn/article/77cbd4fc6c422f183df4f4f8e5c6cb52)
+- [广东省市监局食品抽检栏目（历期通告）](https://amr.gd.gov.cn/zwgk/zdlyxxgk/cjjc/spcj/)

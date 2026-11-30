@@ -36,11 +36,11 @@
 
 ## 四、出事找谁
 
-- 12315 / 属地市场监管局；食品类可查 https://spcjsac.gsxt.gov.cn/；批次缺陷 → samrdprc.org.cn。
+- [12315 / 属地市场监管局；食品类可查](https://spcjsac.gsxt.gov.cn/；批次缺陷 → samrdprc.org.cn。)
 
 ## 资料来源
 
-- 广东省市监局《关于 2025 年度经营环节 16 批次食品相关产品不合格情况的通告》（小狮王乔治店 硅胶奶嘴 挥发性物质）：https://amr.gd.gov.cn/zwgk/tzgg/content/post_4845923.html
-- 广州市市监局《广州市澳比亚婴童用品有限公司召回部分婴儿安抚奶嘴》（2026-09-22）：https://scjgj.gz.gov.cn/zwgk/zdlyxxgk/xfpzh/content/post_11015671.html
-- 象山区政府《象市监处罚〔2026〕24 号》（销售假冒贝亲奶嘴）：http://www.glxsqzf.gov.cn/zfxxgk/fdzdgknr/zdlyxxgk/spypjg/spypzf/t28023809.shtml
-- 市场监管总局《2025 年食品接触用纸容器等 18 种产品质量国家监督抽查情况通报》（硅橡胶奶嘴 2 批不合格、奶瓶全合格）：https://news.cctv.com/2026/01/26/ARTIQlhc2ia73Jv6FbUuVtU3260126.shtml
+- [广东省市监局《关于 2025 年度经营环节 16 批次食品相关产品不合格情况的通告》（小狮王乔治店 硅胶奶嘴 挥发性物质）](https://amr.gd.gov.cn/zwgk/tzgg/content/post_4845923.html)
+- [广州市市监局《广州市澳比亚婴童用品有限公司召回部分婴儿安抚奶嘴》（2026-09-22）](https://scjgj.gz.gov.cn/zwgk/zdlyxxgk/xfpzh/content/post_11015671.html)
+- [象山区政府《象市监处罚〔2026〕24 号》（销售假冒贝亲奶嘴）](http://www.glxsqzf.gov.cn/zfxxgk/fdzdgknr/zdlyxxgk/spypjg/spypzf/t28023809.shtml)
+- [市场监管总局《2025 年食品接触用纸容器等 18 种产品质量国家监督抽查情况通报》（硅橡胶奶嘴 2 批不合格、奶瓶全合格）](https://news.cctv.com/2026/01/26/ARTIQlhc2ia73Jv6FbUuVtU3260126.shtml)

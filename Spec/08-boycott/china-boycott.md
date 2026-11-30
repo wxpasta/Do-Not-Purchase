@@ -54,12 +54,12 @@
 
 ## 资料来源
 
-- 人民网：D&G 设计师辱华 上海大秀取消（2018-11-21）http://world.people.com.cn/n1/2018/1121/c1002-30414363.html
-- 央视网：宝马 MINI 冰淇淋事件致歉（2023-04-21）https://news.cctv.com/2023/04/21/ARTIXzH4m2JgbpkebwptqE1b230421.shtml
-- 中国新闻网：雪铁龙恶搞毛泽东道歉（2008-01-16）http://www.chinanews.com.cn/gj/kong/news/2008/01-16/1136405.shtml
-- 中国新闻网：Grey Worldwide 侮辱毛主席道歉（2009-04-17）https://www.chinanews.com/gj/ywdd/news/2009/04-17/1650345.shtml
-- 中国新闻网：H&M 抵制新疆棉花（2021-03-25）https://www.chinanews.com/cj/2021/03-25/9440407.shtml
-- 中国网：范思哲蔻驰纪梵希港澳台列国家（2019-08-12）http://news.china.com.cn/2019-08/12/content_75092779.htm
-- 凤凰网：蒙牛终止与姆巴佩全部合作（2026-10-27）https://news.ifeng.com/c/8xYnuGL3Sqf
-- 澎湃新闻：姆巴佩涉华不当言论，东鹏蒙牛等迅速切割（2026-10-27）https://m.thepaper.cn/newsDetail_forward_34341097
-- 南方网：姆巴佩涉华不当言论，多品牌终止合作（2026-10-27）https://news.southcn.com/node_08203b6b14/6fee33171c.shtml
+- [人民网：D&G 设计师辱华 上海大秀取消（2018-11-21）](http://world.people.com.cn/n1/2018/1121/c1002-30414363.html)
+- [央视网：宝马 MINI 冰淇淋事件致歉（2023-04-21）](https://news.cctv.com/2023/04/21/ARTIXzH4m2JgbpkebwptqE1b230421.shtml)
+- [中国新闻网：雪铁龙恶搞毛泽东道歉（2008-01-16）](http://www.chinanews.com.cn/gj/kong/news/2008/01-16/1136405.shtml)
+- [中国新闻网：Grey Worldwide 侮辱毛主席道歉（2009-04-17）](https://www.chinanews.com/gj/ywdd/news/2009/04-17/1650345.shtml)
+- [中国新闻网：H&M 抵制新疆棉花（2021-03-25）](https://www.chinanews.com/cj/2021/03-25/9440407.shtml)
+- [中国网：范思哲蔻驰纪梵希港澳台列国家（2019-08-12）](http://news.china.com.cn/2019-08/12/content_75092779.htm)
+- [凤凰网：蒙牛终止与姆巴佩全部合作（2026-10-27）](https://news.ifeng.com/c/8xYnuGL3Sqf)
+- [澎湃新闻：姆巴佩涉华不当言论，东鹏蒙牛等迅速切割（2026-10-27）](https://m.thepaper.cn/newsDetail_forward_34341097)
+- [南方网：姆巴佩涉华不当言论，多品牌终止合作（2026-10-27）](https://news.southcn.com/node_08203b6b14/6fee33171c.shtml)

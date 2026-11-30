@@ -47,7 +47,7 @@
 
 ## 资料来源
 
-- 央视网《产品有害物质超标等 20 家儿童寝具生产企业被约谈》（金多喜 铅超 10 倍铬超 2 倍；禧漫屋/惠千贝 外角 2mm、脚轮无法锁定；哈妙 绳带勒颈）：http://big5.cctv.com/gate/big5/news.cctv.com/2026/08/17/ARTIaoVH8XrMpY5vUxXx2mjs260817.shtml
-- 每日经济新闻（转载）《20 款大牌儿童床抽检 15 款有问题，不合格率 75%》（Babycare/全友/快乐小米/好孩子 4 款达标）：https://www.iesdouyin.com/share/video/7674909261872303402
-- 行业解读（转载）《GB 28007-2024 于 2026-01-01 实施：外角 R≥10mm、孔洞 <6 或 ≥12mm、脚轮须锁定》：https://www.iesdouyin.com/share/video/7706010383949693625
-- 北京市市监局 2026-03-20 通报（转载）《快乐小米/贵人缘/木容尚品/七彩人生/爱丁堡等 8 批次婴童家具不合格》：https://www.iesdouyin.com/share/video/7620386874108635642
+- [央视网《产品有害物质超标等 20 家儿童寝具生产企业被约谈》（金多喜 铅超 10 倍铬超 2 倍；禧漫屋/惠千贝 外角 2mm、脚轮无法锁定；哈妙 绳带勒颈）](http://big5.cctv.com/gate/big5/news.cctv.com/2026/08/17/ARTIaoVH8XrMpY5vUxXx2mjs260817.shtml)
+- [每日经济新闻（转载）《20 款大牌儿童床抽检 15 款有问题，不合格率 75%》（Babycare/全友/快乐小米/好孩子 4 款达标）](https://www.iesdouyin.com/share/video/7674909261872303402)
+- [行业解读（转载）《GB 28007-2024 于 2026-01-01 实施：外角 R≥10mm、孔洞 <6 或 ≥12mm、脚轮须锁定》](https://www.iesdouyin.com/share/video/7706010383949693625)
+- [北京市市监局 2026-03-20 通报（转载）《快乐小米/贵人缘/木容尚品/七彩人生/爱丁堡等 8 批次婴童家具不合格》](https://www.iesdouyin.com/share/video/7620386874108635642)

@@ -40,13 +40,13 @@
 
 ## 资料来源
 
-- 央视网《【315 曝光】耐克时隔 5 年又现"气垫门"》（2017 气垫门全过程、2011 年 487 万罚单）：http://m.news.cctv.com/2017/03/15/ARTIbUHM2pJWITenkkaIPT5A170315.shtml
-- 央广网《耐克"气垫门"商品今起可退货 侵害消费者权益被罚 487 万》：http://china.cnr.cn/ygxw/20170403/t20170403_523690925.shtml
-- 中新网《耐克"气垫门"尘埃落定：90 天内退货并三倍赔款》：http://www.chinanews.com.cn/m/cj/2017/04-03/8190590.shtml
-- 新浪财经《海关总署六一通报：81 批次进口儿童用品不合格 涉乐高耐克等》（儿童服装耐湿摩擦色牢度）：https://finance.sina.com.cn/7x24/2021-06-01/doc-ikmyaawc8721752.shtml
-- 海南省市监局《2021 年海南省流通市场儿童鞋产品质量监督抽查结果》（含耐克商业（中国）三亚凤凰路分公司 款号 BQ0102-024）：https://amr.hainan.gov.cn/zjfwcs/zlcc/202201/P020220127376144493870.pdf
-- 中国质量新闻网《海南省市场监管局抽查 25 批次儿童鞋产品 7 批次不合格》（不合格项说明）：http://m.toutiao.com/group/7058190652676244005/
-- 保定市清苑区市监局 清市监处罚〔2025〕90013 号（假冒耐克运动鞋 25 双）：https://qingyuanqu.gov.cn/qingyuanqu/userfiles/177f0e61db7747669a9745e45197be15/files/photo/2025/07/%E6%B8%85%E5%B8%82%E7%9B%91%E5%A4%84%E7%BD%9A%E3%80%942025%E3%80%9590013%E5%8F%B7.pdf
-- 海口市市监局 海市监美处罚〔2025〕213 号、海市监秀处罚〔2025〕185 号（假冒耐克行礼包、拖鞋等）：https://amr.haikou.gov.cn/xxgk/spgsxx/xzcfangsxx/202601/t1494170.shtml
-- 固镇县市监局 固市监商罚〔2025〕227 号（假冒耐克棉服）：https://www.guzhen.gov.cn/zfxxgk/public/25841/52410361.html
-- 市场监管总局《2025 年童鞋等 21 种产品质量国家监督抽查情况通报》（童鞋 25 批次不合格：邻苯二甲酸酯 14、重金属 6、甲醛 3）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_e64085e0ac894b6a93da430b963f3206.html
+- [央视网《【315 曝光】耐克时隔 5 年又现"气垫门"》（2017 气垫门全过程、2011 年 487 万罚单）](http://m.news.cctv.com/2017/03/15/ARTIbUHM2pJWITenkkaIPT5A170315.shtml)
+- [央广网《耐克"气垫门"商品今起可退货 侵害消费者权益被罚 487 万》](http://china.cnr.cn/ygxw/20170403/t20170403_523690925.shtml)
+- [中新网《耐克"气垫门"尘埃落定：90 天内退货并三倍赔款》](http://www.chinanews.com.cn/m/cj/2017/04-03/8190590.shtml)
+- [新浪财经《海关总署六一通报：81 批次进口儿童用品不合格 涉乐高耐克等》（儿童服装耐湿摩擦色牢度）](https://finance.sina.com.cn/7x24/2021-06-01/doc-ikmyaawc8721752.shtml)
+- [海南省市监局《2021 年海南省流通市场儿童鞋产品质量监督抽查结果》（含耐克商业（中国）三亚凤凰路分公司 款号 BQ0102-024）](https://amr.hainan.gov.cn/zjfwcs/zlcc/202201/P020220127376144493870.pdf)
+- [中国质量新闻网《海南省市场监管局抽查 25 批次儿童鞋产品 7 批次不合格》（不合格项说明）](http://m.toutiao.com/group/7058190652676244005/)
+- [保定市清苑区市监局 清市监处罚〔2025〕90013 号（假冒耐克运动鞋 25 双）](https://qingyuanqu.gov.cn/qingyuanqu/userfiles/177f0e61db7747669a9745e45197be15/files/photo/2025/07/%E6%B8%85%E5%B8%82%E7%9B%91%E5%A4%84%E7%BD%9A%E3%80%942025%E3%80%9590013%E5%8F%B7.pdf)
+- [海口市市监局 海市监美处罚〔2025〕213 号、海市监秀处罚〔2025〕185 号（假冒耐克行礼包、拖鞋等）](https://amr.haikou.gov.cn/xxgk/spgsxx/xzcfangsxx/202601/t1494170.shtml)
+- [固镇县市监局 固市监商罚〔2025〕227 号（假冒耐克棉服）](https://www.guzhen.gov.cn/zfxxgk/public/25841/52410361.html)
+- [市场监管总局《2025 年童鞋等 21 种产品质量国家监督抽查情况通报》（童鞋 25 批次不合格：邻苯二甲酸酯 14、重金属 6、甲醛 3）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_e64085e0ac894b6a93da430b963f3206.html)

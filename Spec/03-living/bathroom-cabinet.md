@@ -43,13 +43,13 @@
 ## 四、出事找谁
 
 - 质量投诉：12315；建材市场可同时找市场管理方留证
-- 缺陷召回：市场监管总局召回中心 https://www.samrdprc.org.cn ；河南召回 https://www.recall.ha.cn
+- [缺陷召回：市场监管总局召回中心 https://www.samrdprc.org.cn ；河南召回](https://www.recall.ha.cn)
 - 甲醛争议：按《室内空气甲醛治理和检测乱象整治工作方案》（总局＋住建部 2026）——检测机构不得承接治理业务、不得与治理企业利益关联，报告须可溯源
 
 ## 资料来源
 
-- 河南省缺陷产品召回中心 红宝莱 生态实木浴室柜 M25-80 / M27-80 召回 30 件（甲醛释放量偏高，2026-11-13）：https://gszjy.org.cn/article/3639.html
-- 陕西省市监局《关于 2025 年卫浴家具等 24 种产品质量监督抽查情况的通告》（陕市监通告〔2026〕16 号，含中宇/尚高/特瓷名单）：https://snamr.shaanxi.gov.cn/zfxxgk/zfxxgkzl/zc/tzgg/202604/t20260409_3628486.html
-- 山东省市监局《2026 年卫浴家具产品质量省级监督抽查结果》（21 批 1 批放射性核素不合格，2026-11）：https://finance.sina.com.cn/jjxw/2026-11-19/doc-inizhfac6238186.shtml
-- 山东省市监局《2025 年卫浴家具产品质量省级监督抽查结果》（金牌 RF85228M-13 甲醛不合格＋合格名单）：http://m.toutiao.com/group/7638896036714463790/
-- 市场监管总局、住建部《室内空气甲醛治理和检测乱象整治工作方案》（2026-06）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/rkjcs/art/2026/art_fa9fa56197404dd391f95d677cc8052a.html
+- [河南省缺陷产品召回中心 红宝莱 生态实木浴室柜 M25-80 / M27-80 召回 30 件（甲醛释放量偏高，2026-11-13）](https://gszjy.org.cn/article/3639.html)
+- [陕西省市监局《关于 2025 年卫浴家具等 24 种产品质量监督抽查情况的通告》（陕市监通告〔2026〕16 号，含中宇/尚高/特瓷名单）](https://snamr.shaanxi.gov.cn/zfxxgk/zfxxgkzl/zc/tzgg/202604/t20260409_3628486.html)
+- [山东省市监局《2026 年卫浴家具产品质量省级监督抽查结果》（21 批 1 批放射性核素不合格，2026-11）](https://finance.sina.com.cn/jjxw/2026-11-19/doc-inizhfac6238186.shtml)
+- [山东省市监局《2025 年卫浴家具产品质量省级监督抽查结果》（金牌 RF85228M-13 甲醛不合格＋合格名单）](http://m.toutiao.com/group/7638896036714463790/)
+- [市场监管总局、住建部《室内空气甲醛治理和检测乱象整治工作方案》（2026-06）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/rkjcs/art/2026/art_fa9fa56197404dd391f95d677cc8052a.html)

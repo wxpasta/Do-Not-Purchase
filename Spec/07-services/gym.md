@@ -42,9 +42,9 @@
 
 ## 资料来源
 
-- 都市快报《大量充值数周后，两家健身房同时关门》（女王普拉提两店 5-1 闭店、上百会员上百万元）：https://mdaily.hangzhou.com.cn/dskb/2026/05/30/article_detail_2_20260530A041.html
-- 新浪财经/环球网《“大促”刚过，杭州两家店突然同时关门！上百会员充值 100 多万元，警方已介入》：https://finance.sina.com.cn/roll/2026-05-30/doc-inhzshar6976146.shtml
-- 三湘都市报《傻眼了，一个月前还在促销，健身器材却一夜搬空，长沙“健时光”突发闭店》（81 名会员 87 万余元）：https://sxdsb.voc.com.cn/content/32996435
-- 楚天都市报《武汉一普拉提馆被指“圈钱跑路”》（沁扬普拉提 开业不到 2 个月）：https://ctdsbepaper.hubeidaily.net/pad/content/202611/27/content_364235.html
-- 光明网/杭州交通918《毫无预兆，凌晨突然发布闭店通知！杭州网友：前一天还在发上课通知》（也有一颗球 7-7 闭店）：https://m.gmw.cn/2026-07/08/content_1304524856.htm
-- 黑猫投诉（迈欧健身 闭店不退剩余私教课 5327 元）：https://hainan.tousu.sina.com.cn/company/view/?couid=5591065244
+- [都市快报《大量充值数周后，两家健身房同时关门》（女王普拉提两店 5-1 闭店、上百会员上百万元）](https://mdaily.hangzhou.com.cn/dskb/2026/05/30/article_detail_2_20260530A041.html)
+- [新浪财经/环球网《“大促”刚过，杭州两家店突然同时关门！上百会员充值 100 多万元，警方已介入》](https://finance.sina.com.cn/roll/2026-05-30/doc-inhzshar6976146.shtml)
+- [三湘都市报《傻眼了，一个月前还在促销，健身器材却一夜搬空，长沙“健时光”突发闭店》（81 名会员 87 万余元）](https://sxdsb.voc.com.cn/content/32996435)
+- [楚天都市报《武汉一普拉提馆被指“圈钱跑路”》（沁扬普拉提 开业不到 2 个月）](https://ctdsbepaper.hubeidaily.net/pad/content/202611/27/content_364235.html)
+- [光明网/杭州交通918《毫无预兆，凌晨突然发布闭店通知！杭州网友：前一天还在发上课通知》（也有一颗球 7-7 闭店）](https://m.gmw.cn/2026-07/08/content_1304524856.htm)
+- [黑猫投诉（迈欧健身 闭店不退剩余私教课 5327 元）](https://hainan.tousu.sina.com.cn/company/view/?couid=5591065244)

@@ -47,12 +47,12 @@
 
 ## 资料来源
 
-- 市场监管总局《山西公布一批酒类执法典型案例》（王某某假汾酒罚 25 万、汾河缘勾兑标固态法、千龄老酒坊吊证）：https://www.samr.gov.cn:8000/zt/pgt/art/2026/art_1c993b86b2eb40c0b50cba9f2aede593.html
-- 许昌市市监局《查处某食品店生产经营不符合食品安全标准、标签虚假及虚假宣传案》（露酒甲醇＋虚假生产者＋刷单）：https://scjg.xuchang.gov.cn/zwgk/002013/20261113/97383ee0-062c-4ee3-bbf4-4c212dbfbef5.html
-- 郧西县市监局《不合格食品风险控制和核查处置通告（2026 年第 2 期）》（鱼洞泉 纯粮原浆 甲醇）：http://www.yunxi.gov.cn/xxgk/fdzdgk/zdmsxx/spjg/202603/t20260331_4916963.shtml
-- 寻甸县市监局《不合格食品核查处置通告（2026 年 1101 号）》（包谷酒 甲醇 1.24 g/L 罚 3000）：http://www.kmxd.gov.cn/c/2026-07-27/7164651.shtml
-- 宁波市市监局《省抽不合格食品核查处置通告（2026 年第 10 期）》（明港 米烧 甲醇 罚 1 万）：http://scjgj.ningbo.gov.cn/col/col1229135609/art/2026/art_fb5d100dc9e04a1ead7665724a3b6814.html
-- 市场监管总局《关于 45 批次食品抽检不合格情况的通报》（韩香 糯米米酒 山梨酸；半天 人参酒 酒精度）：https://www.samr.gov.cn:1935/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_b8f3aa920adf475b80391c0dbce186f5.html
+- [市场监管总局《山西公布一批酒类执法典型案例》（王某某假汾酒罚 25 万、汾河缘勾兑标固态法、千龄老酒坊吊证）](https://www.samr.gov.cn:8000/zt/pgt/art/2026/art_1c993b86b2eb40c0b50cba9f2aede593.html)
+- [许昌市市监局《查处某食品店生产经营不符合食品安全标准、标签虚假及虚假宣传案》（露酒甲醇＋虚假生产者＋刷单）](https://scjg.xuchang.gov.cn/zwgk/002013/20261113/97383ee0-062c-4ee3-bbf4-4c212dbfbef5.html)
+- [郧西县市监局《不合格食品风险控制和核查处置通告（2026 年第 2 期）》（鱼洞泉 纯粮原浆 甲醇）](http://www.yunxi.gov.cn/xxgk/fdzdgk/zdmsxx/spjg/202603/t20260331_4916963.shtml)
+- [寻甸县市监局《不合格食品核查处置通告（2026 年 1101 号）》（包谷酒 甲醇 1.24 g/L 罚 3000）](http://www.kmxd.gov.cn/c/2026-07-27/7164651.shtml)
+- [宁波市市监局《省抽不合格食品核查处置通告（2026 年第 10 期）》（明港 米烧 甲醇 罚 1 万）](http://scjgj.ningbo.gov.cn/col/col1229135609/art/2026/art_fb5d100dc9e04a1ead7665724a3b6814.html)
+- [市场监管总局《关于 45 批次食品抽检不合格情况的通报》（韩香 糯米米酒 山梨酸；半天 人参酒 酒精度）](https://www.samr.gov.cn:1935/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_b8f3aa920adf475b80391c0dbce186f5.html)
 
 
 ## 五、2026 年广东抽检新增（v1.1）：酒精度“不符标示”

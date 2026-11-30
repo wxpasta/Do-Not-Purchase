@@ -43,12 +43,12 @@
 
 ## 资料来源
 
-- 市场监管总局《关于 52 批次食品抽检不合格情况的通报》（临都小镇 花生酱 黄曲霉 B1；葵叔叔 葵花籽 过氧化值）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_5b7200efca0644f593c3fd6659b20a22.html
-- 市场监管总局《关于 44 批次食品抽检不合格情况的通报》（咏茂祥 多味葵花籽 二氧化硫）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_5b7b33ce0ca74b619f6d5eb80e823fad.html
-- 市场监管总局《关于 32 批次食品抽检不合格情况的通报》（庆阳赛鲜 黄甘桃干 二氧化硫）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_903993c56d254e89b01c5a4dc341162d.html
-- 西安市鄠邑区市监局《第 29 期食品监督抽检通告》（梓婷超市 干炒花生 1.4 g/100g）：https://www.xa.gov.cn:7443/gk/spypaq/aqsj/2111011039596343297.html
-- 西咸新区秦汉分局《不合格食品核查处置公告》（海贤食品 炒葵花籽 过氧化值，警告＋罚没）：http://qhxc.xixianxinqu.gov.cn/zwgk/fdzdgknr/ggjg/spypjd/2114545304018116609.html
-- 重庆市江津区市监局《4 批次不合格食品风险控制通告（2026 年第 40 号）》（福客多 炒花生 0.92 g/100g）：https://scjgj.cq.gov.cn/zz/jjq/zwgk/fdzdgknr_146781/jdjc_146793/spyp/jcjg/202608/t20260817_15941936.html
+- [市场监管总局《关于 52 批次食品抽检不合格情况的通报》（临都小镇 花生酱 黄曲霉 B1；葵叔叔 葵花籽 过氧化值）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_5b7200efca0644f593c3fd6659b20a22.html)
+- [市场监管总局《关于 44 批次食品抽检不合格情况的通报》（咏茂祥 多味葵花籽 二氧化硫）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_5b7b33ce0ca74b619f6d5eb80e823fad.html)
+- [市场监管总局《关于 32 批次食品抽检不合格情况的通报》（庆阳赛鲜 黄甘桃干 二氧化硫）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_903993c56d254e89b01c5a4dc341162d.html)
+- [西安市鄠邑区市监局《第 29 期食品监督抽检通告》（梓婷超市 干炒花生 1.4 g/100g）](https://www.xa.gov.cn:7443/gk/spypaq/aqsj/2111011039596343297.html)
+- [西咸新区秦汉分局《不合格食品核查处置公告》（海贤食品 炒葵花籽 过氧化值，警告＋罚没）](http://qhxc.xixianxinqu.gov.cn/zwgk/fdzdgknr/ggjg/spypjd/2114545304018116609.html)
+- [重庆市江津区市监局《4 批次不合格食品风险控制通告（2026 年第 40 号）》（福客多 炒花生 0.92 g/100g）](https://scjgj.cq.gov.cn/zz/jjq/zwgk/fdzdgknr_146781/jdjc_146793/spyp/jcjg/202608/t20260817_15941936.html)
 
 ## 五、2026 年官方点名（v1.1 新增，总局通报逐条具名）
 
@@ -68,7 +68,7 @@
 1. **原味都氧化，就别信“新鲜现炒”**：葵花籽、松子、瓜子三项都是过氧化值，说明问题在贮存与周转，不在配方。
 2. **“奶香/焦糖/多味”优先查二氧化硫**：多味瓜子被查出二氧化硫，是漂白与防霉的痕迹，不是“口味工艺”。
 3. **花生制品只看黄曲霉毒素**：花生酱、花生酥、带皮花生，霉变风险不可逆，价格再低也不碰散装无标签的。
-- 总局办公厅《关于 52 批次食品抽检不合格情况的通报》市监食检发〔2026〕124 号（东北松子/原味葵花籽/花生酱，2026-10-12）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_5b7200efca0644f593c3fd6659b20a22.html
-- 总局办公厅《关于 44 批次食品抽检不合格情况的通报》市监食检发〔2026〕116 号（多味葵花籽二氧化硫，2026-09-18）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_5b7b33ce0ca74b619f6d5eb80e823fad.html
-- 潼南区市监局《关于 1 批次不合格食品风险控制情况的通告（2026 年第 17003 号）》（赖记炒货店 原味瓜子，2026-11-20）：https://scjgj.cq.gov.cn/zz/tnq/zwgk/fdzdgknr_146781/jdjc_146793/spyp/jcjg/202611/t20261120_16447255.html
-- 潼南区市监局《关于 1 批次不合格食品核查处置情况的通告（2026 年第 16004 号）》（樊记水果店 散装瓜子，2026-11-20）：https://scjgj.cq.gov.cn/zz/tnq/zwgk/fdzdgknr_146781/jdjc_146793/spyp/jcjg/202611/t20261120_16447105.html
+- [总局办公厅《关于 52 批次食品抽检不合格情况的通报》市监食检发〔2026〕124 号（东北松子/原味葵花籽/花生酱，2026-10-12）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_5b7200efca0644f593c3fd6659b20a22.html)
+- [总局办公厅《关于 44 批次食品抽检不合格情况的通报》市监食检发〔2026〕116 号（多味葵花籽二氧化硫，2026-09-18）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_5b7b33ce0ca74b619f6d5eb80e823fad.html)
+- [潼南区市监局《关于 1 批次不合格食品风险控制情况的通告（2026 年第 17003 号）》（赖记炒货店 原味瓜子，2026-11-20）](https://scjgj.cq.gov.cn/zz/tnq/zwgk/fdzdgknr_146781/jdjc_146793/spyp/jcjg/202611/t20261120_16447255.html)
+- [潼南区市监局《关于 1 批次不合格食品核查处置情况的通告（2026 年第 16004 号）》（樊记水果店 散装瓜子，2026-11-20）](https://scjgj.cq.gov.cn/zz/tnq/zwgk/fdzdgknr_146781/jdjc_146793/spyp/jcjg/202611/t20261120_16447105.html)

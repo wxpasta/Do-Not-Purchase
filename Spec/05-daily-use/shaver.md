@@ -43,6 +43,6 @@
 
 ## 资料来源
 
-- 上海市市场监督管理局《2026 年上海市电动剃须刀产品质量监督抽查结果》（麦克赛尔泉 IZF-V571C、酷博 CB-S1、屈臣氏 SERIES 4 结构不合格）：https://scjgj.sh.gov.cn/923/20260918/2c984a72a08215f201a0b28c04da0149.html
-- 王鹏实验（转载，宣称全身水洗的剃须刀拆机后电池与 PCB 有水迹；IPX7 需 1 米深 30 分钟）：https://www.iesdouyin.com/share/video/7679330305009863976
-- GB/T 23132-2024 检测报告解读（转载，刀网温升 ≤30K、噪声 ≤75dB、锋利度卷曲率 <15%）：https://www.iesdouyin.com/share/video/7686482258899081969
+- [上海市市场监督管理局《2026 年上海市电动剃须刀产品质量监督抽查结果》（麦克赛尔泉 IZF-V571C、酷博 CB-S1、屈臣氏 SERIES 4 结构不合格）](https://scjgj.sh.gov.cn/923/20260918/2c984a72a08215f201a0b28c04da0149.html)
+- [王鹏实验（转载，宣称全身水洗的剃须刀拆机后电池与 PCB 有水迹；IPX7 需 1 米深 30 分钟）](https://www.iesdouyin.com/share/video/7679330305009863976)
+- [GB/T 23132-2024 检测报告解读（转载，刀网温升 ≤30K、噪声 ≤75dB、锋利度卷曲率 <15%）](https://www.iesdouyin.com/share/video/7686482258899081969)

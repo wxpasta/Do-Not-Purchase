@@ -69,13 +69,13 @@
 
 ## 资料来源
 
-- 桐乡市市场监督管理局 桐市监处罚〔2023〕430 号（淘宝"瑞帛汇丝绸真丝平价店"宣传"护肤美容除螨抗菌""长期使用可以防皮肤衰老"，罚 14000 元，2023-04-14）：https://shuidi.cn/company-bc234da7d3fe6b7427da9661d0172609.html
-- 企查查 浙江瑞帛汇丝绸有限公司 经营风险页（2026-06-30 破产案件、2026-08-27 限制高消费、被执行人 24000 元、2026-04-01 欠税公告、金融借款与买卖合同纠纷执行）：https://www.qcc.com/cfengxian/61984d1de8dec31f10283edc619e03d1.html
-- 企查查 浙江瑞帛汇丝绸有限公司 企业页（成立 2016、桐乡洲泉坝桥村北九曲 8 号、历史行政处罚 2 条）：https://www.qcc.com/creport/61984d1de8dec31f10283edc619e03d1.html
-- 天眼查 桐乡市瑞帛家纺有限公司 2025 年报（成立 2006-04-25，法人桑涛，洲泉镇坝桥村九曲港北岸）：https://m.tianyancha.com/nianbao/64186588
-- 京东在售页「瑞帛蚕丝被 100% 桑蚕丝 子母被 200×230 总重 7.8 斤 ¥1288；"权威质检&PICC 承保 假一赔四"；产品参数：优等品/100% 桑蚕丝长丝/执行标准 GB/T24252-2019」：https://item.jd.com/product/QVlRx2OYedcno41KUUl1EA.html
-- 淘宝「瑞帛丝绸馆」在售页（5 斤 100% 桑蚕丝 ¥2650，优等品、长丝、蚕丝含量 100%）：https://pcdetail.taobao.com/VTZLWnkwUXZSRnZsRDhaanpqQnlUUT09.html
-- 新京报（日照新闻网转载）《瑞帛｜六秩非遗匠心铸品…》软文（"28 家权威机构联合认证 2020–2025 高端蚕丝被非遗品质榜首""GB/T 24252-2024 特级标准""桐乡手工蚕丝被品牌指数第一"——均为品牌方口径，非政府抽检结论）：https://m.bjnews.com.cn/detail/1774421026129196.html
-- 2018 中国国际家用纺织品及辅料（春夏）博览会展商名单（浙江瑞帛汇丝绸有限公司，展位 4.2L05）：https://intertextile-shanghai-hometextiles-spring.hk.messefrankfurt.com/content/dam/messefrankfurt-redaktion/intertextile_shanghai_hometextiles_spring/download/ITSHs18_Exhibitor-list.pdf
-- 江苏省市场监管局 2025 年蚕丝被省级抽查（104 批 7 批不合格，名单无"瑞帛"）：https://scjgj.jiangsu.gov.cn/art/2026/1/4/art_78969_11705277.html
-- 海南省市场监督管理局 2025 年流通市场蚕丝被专项抽查（15 批 3 批不合格，名单无"瑞帛"）：https://amr.hainan.gov.cn/zw/zlcc/202505/t20250522_3868057.html
+- [桐乡市市场监督管理局 桐市监处罚〔2023〕430 号（淘宝"瑞帛汇丝绸真丝平价店"宣传"护肤美容除螨抗菌""长期使用可以防皮肤衰老"，罚 14000 元，2023-04-14）](https://shuidi.cn/company-bc234da7d3fe6b7427da9661d0172609.html)
+- [企查查 浙江瑞帛汇丝绸有限公司 经营风险页（2026-06-30 破产案件、2026-08-27 限制高消费、被执行人 24000 元、2026-04-01 欠税公告、金融借款与买卖合同纠纷执行）](https://www.qcc.com/cfengxian/61984d1de8dec31f10283edc619e03d1.html)
+- [企查查 浙江瑞帛汇丝绸有限公司 企业页（成立 2016、桐乡洲泉坝桥村北九曲 8 号、历史行政处罚 2 条）](https://www.qcc.com/creport/61984d1de8dec31f10283edc619e03d1.html)
+- [天眼查 桐乡市瑞帛家纺有限公司 2025 年报（成立 2006-04-25，法人桑涛，洲泉镇坝桥村九曲港北岸）](https://m.tianyancha.com/nianbao/64186588)
+- [京东在售页「瑞帛蚕丝被 100% 桑蚕丝 子母被 200×230 总重 7.8 斤 ¥1288；"权威质检&PICC 承保 假一赔四"；产品参数：优等品/100% 桑蚕丝长丝/执行标准 GB/T24252-2019」](https://item.jd.com/product/QVlRx2OYedcno41KUUl1EA.html)
+- [淘宝「瑞帛丝绸馆」在售页（5 斤 100% 桑蚕丝 ¥2650，优等品、长丝、蚕丝含量 100%）](https://pcdetail.taobao.com/VTZLWnkwUXZSRnZsRDhaanpqQnlUUT09.html)
+- [新京报（日照新闻网转载）《瑞帛｜六秩非遗匠心铸品…》软文（"28 家权威机构联合认证 2020–2025 高端蚕丝被非遗品质榜首""GB/T 24252-2024 特级标准""桐乡手工蚕丝被品牌指数第一"——均为品牌方口径，非政府抽检结论）](https://m.bjnews.com.cn/detail/1774421026129196.html)
+- [2018 中国国际家用纺织品及辅料（春夏）博览会展商名单（浙江瑞帛汇丝绸有限公司，展位 4.2L05）](https://intertextile-shanghai-hometextiles-spring.hk.messefrankfurt.com/content/dam/messefrankfurt-redaktion/intertextile_shanghai_hometextiles_spring/download/ITSHs18_Exhibitor-list.pdf)
+- [江苏省市场监管局 2025 年蚕丝被省级抽查（104 批 7 批不合格，名单无"瑞帛"）](https://scjgj.jiangsu.gov.cn/art/2026/1/4/art_78969_11705277.html)
+- [海南省市场监督管理局 2025 年流通市场蚕丝被专项抽查（15 批 3 批不合格，名单无"瑞帛"）](https://amr.hainan.gov.cn/zw/zlcc/202505/t20250522_3868057.html)

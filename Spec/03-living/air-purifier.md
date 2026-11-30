@@ -43,10 +43,10 @@
 
 ## 资料来源
 
-- 市场监管总局《2025 年室内加热器等 24 种产品质量国家监督抽查情况通报》（空气净化器 4 批次异议处理后仍不合格）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_88f0175f97ad4503914cea3b653ca934.html
-- 总局抽查解读（转载）《超 30% 空气净化器 CADR 实测低于标称 20% 以上》：https://www.iesdouyin.com/share/video/7613725544554810650
-- 第三方测评（转载）《某大牌 CCM 报告 F3 却标 F4；甲醛 CADR 323.5 需 CCM ≥1500》（GB/T 18801-2022，仅作线索）：https://www.iesdouyin.com/share/video/7396230732085038376
-- 选购指南（转载）《别被详情页 CADR 忽悠，看 CMA/CNAS 实测报告，偏差 ≤±10%》：https://www.iesdouyin.com/share/video/7713052824879976282
+- [市场监管总局《2025 年室内加热器等 24 种产品质量国家监督抽查情况通报》（空气净化器 4 批次异议处理后仍不合格）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_88f0175f97ad4503914cea3b653ca934.html)
+- [总局抽查解读（转载）《超 30% 空气净化器 CADR 实测低于标称 20% 以上》](https://www.iesdouyin.com/share/video/7613725544554810650)
+- [第三方测评（转载）《某大牌 CCM 报告 F3 却标 F4；甲醛 CADR 323.5 需 CCM ≥1500》（GB/T 18801-2022，仅作线索）](https://www.iesdouyin.com/share/video/7396230732085038376)
+- [选购指南（转载）《别被详情页 CADR 忽悠，看 CMA/CNAS 实测报告，偏差 ≤±10%》](https://www.iesdouyin.com/share/video/7713052824879976282)
 
 ## 五、2026 具名召回与销售阻断（v0.8 新增）
 
@@ -64,9 +64,9 @@
 3. **紫外线/消毒机型要看“潮湿环境”条款**：飞利浦 3,727 台召回的直接触发条件是**严重潮湿**（浴室、南方梅雨季、靠窗），家里湿度常年 >70% 的别选带高压电路的消毒机型。
 4. **CADR 只信“标称 90%”这条线**：GB/T 18801 判定是**实测 ≥ 标称值 90%**，所以看到“实测 88%”就已是边界；**甲醛 CADR 与颗粒物 CADR 必须分开看**，用颗粒物数值冒充甲醛的一律视为虚标。
 
-- CPSC《Airova Recalls Aroeve Air Purifiers Due to Fire and Burn Hazards》（MK04，191,390 台，2026-02-09）：https://www.cpsc.gov/Recalls/2026/Airova-Recalls-Aroeve-Air-Purifiers-Due-to-Fire-and-Burn-Hazards
-- Intertek 产品安全通告《Aroeve MK04》（cETLus 控制号 5022030，代工广东斗和，2026 年第 121 号）：https://www.intertek.com/siteassets/resources/pn/2026/intertek-pn-2026-121-guangdong-douhe-technology.pdf
-- 韩国消费者院《과열 및 발화 가능성 있는 공기청정기 판매차단 안내》（Aroeve MK04，2026-04-08 阻断）：https://www.ciss.go.kr/www/selectBbsNttView.do?bbsNo=81&key=70&nttNo=55565
-- 上海市监局《上海申花云网络科技有限公司召回部分复旦申花牌除醛仪（空气净化器）》（FDO-01GP，8 件，2025-11）：http://scjgj.sh.gov.cn/1435/
-- 上海市监局《昕诺飞（中国）投资有限公司召回部分飞利浦牌紫外线空气消毒机》（UVCA 系列，3,727 件，2024-10-30）：http://scjgj.sh.gov.cn/1435/20241030/2c984ad692d7ad3d0192dbcd45970f31.html
-- 市场监管总局《2025 年室内加热器等 24 种产品质量国家监督抽查情况通报》（空气净化器 4 批次异议后仍不合格，2026-04-03）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_88f0175f97ad4503914cea3b653ca934.html
+- [CPSC《Airova Recalls Aroeve Air Purifiers Due to Fire and Burn Hazards》（MK04，191,390 台，2026-02-09）](https://www.cpsc.gov/Recalls/2026/Airova-Recalls-Aroeve-Air-Purifiers-Due-to-Fire-and-Burn-Hazards)
+- [Intertek 产品安全通告《Aroeve MK04》（cETLus 控制号 5022030，代工广东斗和，2026 年第 121 号）](https://www.intertek.com/siteassets/resources/pn/2026/intertek-pn-2026-121-guangdong-douhe-technology.pdf)
+- [韩国消费者院《과열 및 발화 가능성 있는 공기청정기 판매차단 안내》（Aroeve MK04，2026-04-08 阻断）](https://www.ciss.go.kr/www/selectBbsNttView.do?bbsNo=81&key=70&nttNo=55565)
+- [上海市监局《上海申花云网络科技有限公司召回部分复旦申花牌除醛仪（空气净化器）》（FDO-01GP，8 件，2025-11）](http://scjgj.sh.gov.cn/1435/)
+- [上海市监局《昕诺飞（中国）投资有限公司召回部分飞利浦牌紫外线空气消毒机》（UVCA 系列，3,727 件，2024-10-30）](http://scjgj.sh.gov.cn/1435/20241030/2c984ad692d7ad3d0192dbcd45970f31.html)
+- [市场监管总局《2025 年室内加热器等 24 种产品质量国家监督抽查情况通报》（空气净化器 4 批次异议后仍不合格，2026-04-03）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_88f0175f97ad4503914cea3b653ca934.html)

@@ -48,12 +48,12 @@
 
 ## 资料来源
 
-- 光明网《"土坑酸菜"涉事企业多次被查，为何仍铤而走险？》（康师傅、统一、五谷渔粉回应与下架）：http://m.toutiao.com/group/7075651354844201509/
-- 央视网《统一、康师傅回应土坑酸菜：均采取封存》：https://news.cctv.com/2022/03/16/ARTInABVNJzekKZl9kOibNHD220316.shtml
-- 环球网《"土坑酸菜"涉事企业累计被罚近千万》（插旗 548.8 万、5 家累计超 990 万）：https://m.huanqiu.com/article/4C4cPe7n8sy
-- 青海新闻网《优衣库两款羽绒服抽检不合格 涉嫌欺骗消费者》（充绒量少 20.4%、灰鸭绒 70%→50.3%）：http://www.qhnews.com/index/system/2013/04/09/011058495.shtml
-- 人民网《H&M 连续三年抽检不合格 优衣库被罚近百万元》：http://gongyi.people.com.cn/n/2015/0216/c152509-26574010.html
-- 新浪财经《海关总署六一通报：81 批次进口儿童用品不合格 涉乐高耐克等》（无印良品、GAP、H&M、ZARA 儿童服装色牢度）：https://finance.sina.com.cn/7x24/2021-06-01/doc-ikmyaawc8721752.shtml
-- 海报新闻《上海市市场监管局抽查童鞋饰品 名创优品、melissa 等品牌不合格》（婴幼儿鞋小附件要求）：http://m.toutiao.com/group/7568488244023755304/
-- 武汉市场监管《知名零售店又双叒叕出事了！指甲油致癌物超标 1400 倍！》（三氯甲烷 589.449 μg/g、复检仍不合格）：http://m.toutiao.com/group/6877533450908205582/
-- 名创优品《关于一次性内裤网络舆情的情况说明》（自行送检 30 批次合格、未取得涉事实物）：https://www.miniso.cn/brand/news.html
+- [光明网《"土坑酸菜"涉事企业多次被查，为何仍铤而走险？》（康师傅、统一、五谷渔粉回应与下架）](http://m.toutiao.com/group/7075651354844201509/)
+- [央视网《统一、康师傅回应土坑酸菜：均采取封存》](https://news.cctv.com/2022/03/16/ARTInABVNJzekKZl9kOibNHD220316.shtml)
+- [环球网《"土坑酸菜"涉事企业累计被罚近千万》（插旗 548.8 万、5 家累计超 990 万）](https://m.huanqiu.com/article/4C4cPe7n8sy)
+- [青海新闻网《优衣库两款羽绒服抽检不合格 涉嫌欺骗消费者》（充绒量少 20.4%、灰鸭绒 70%→50.3%）](http://www.qhnews.com/index/system/2013/04/09/011058495.shtml)
+- [人民网《H&M 连续三年抽检不合格 优衣库被罚近百万元》](http://gongyi.people.com.cn/n/2015/0216/c152509-26574010.html)
+- [新浪财经《海关总署六一通报：81 批次进口儿童用品不合格 涉乐高耐克等》（无印良品、GAP、H&M、ZARA 儿童服装色牢度）](https://finance.sina.com.cn/7x24/2021-06-01/doc-ikmyaawc8721752.shtml)
+- [海报新闻《上海市市场监管局抽查童鞋饰品 名创优品、melissa 等品牌不合格》（婴幼儿鞋小附件要求）](http://m.toutiao.com/group/7568488244023755304/)
+- [武汉市场监管《知名零售店又双叒叕出事了！指甲油致癌物超标 1400 倍！》（三氯甲烷 589.449 μg/g、复检仍不合格）](http://m.toutiao.com/group/6877533450908205582/)
+- [名创优品《关于一次性内裤网络舆情的情况说明》（自行送检 30 批次合格、未取得涉事实物）](https://www.miniso.cn/brand/news.html)

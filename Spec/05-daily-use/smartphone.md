@@ -43,11 +43,11 @@
 
 ## 资料来源
 
-- 深圳市市场监督管理局《2025 年深圳市移动用户终端等 11 类产品质量监督抽查结果通告》（80 批次 4 批不合格，GB 4943.1-2022）：https://amr.sz.gov.cn/gkmlpt/content/12/12867/mpost_12867036.html
-- 厦门市市场监督管理局《2026 年锂离子电池产品质量监督抽查情况》（4 批次全部合格，GB 31241/44240/38031）：https://scjg.xm.gov.cn/xxgk/zfxxgk/zfxxgkml/12/202611/t20261103_3024320.htm
-- 市场监管总局《重拳整治无 CCC 认证充电宝》（2024-08-01 起未获 CCC 不得出厂销售、禁止冒用标志）：https://www.samr.gov.cn:8085/xw/mtjj/art/2026/art_f6d852e62e0140b39017e1a65c2ad667.html
-- 认监委《移动电源、锂离子电池和电池组 CCC 认证实施细则 CNCA-C09-02:2026》（GB 4943.1、GB 31241 依据）：https://www.cnca.gov.cn/cms_files/filemanager/953091537/attach/20265/a4685f7d247a4b4d80809495c18fbc91.pdf
-- 中国网络安全审查认证和市场监管大数据中心《关于强制性产品认证业务调整的通知》（注销锂电池与移动电源 CCC 指定资质）：https://www.isccc.gov.cn/xxgk1/zxgg/202609/t20260924_11832.htm
+- [深圳市市场监督管理局《2025 年深圳市移动用户终端等 11 类产品质量监督抽查结果通告》（80 批次 4 批不合格，GB 4943.1-2022）](https://amr.sz.gov.cn/gkmlpt/content/12/12867/mpost_12867036.html)
+- [厦门市市场监督管理局《2026 年锂离子电池产品质量监督抽查情况》（4 批次全部合格，GB 31241/44240/38031）](https://scjg.xm.gov.cn/xxgk/zfxxgk/zfxxgkml/12/202611/t20261103_3024320.htm)
+- [市场监管总局《重拳整治无 CCC 认证充电宝》（2024-08-01 起未获 CCC 不得出厂销售、禁止冒用标志）](https://www.samr.gov.cn:8085/xw/mtjj/art/2026/art_f6d852e62e0140b39017e1a65c2ad667.html)
+- [认监委《移动电源、锂离子电池和电池组 CCC 认证实施细则 CNCA-C09-02:2026》（GB 4943.1、GB 31241 依据）](https://www.cnca.gov.cn/cms_files/filemanager/953091537/attach/20265/a4685f7d247a4b4d80809495c18fbc91.pdf)
+- [中国网络安全审查认证和市场监管大数据中心《关于强制性产品认证业务调整的通知》（注销锂电池与移动电源 CCC 指定资质）](https://www.isccc.gov.cn/xxgk1/zxgg/202609/t20260924_11832.htm)
 
 ## 五、2026 深圳官方点名（手机/适配器，v0.8 新增）
 
@@ -65,7 +65,7 @@
 3. **辐射杂散骚扰不是“信号差”**：它意味着设备在非工作频段外泄电磁能量，**会干扰周边设备**，也说明射频设计不合规——这类机型常见于贴牌/老人机。
 4. **二手/翻新看电池与 CCC**：厦门 2026 抽锂电池 4 批全合格说明**合规电芯没问题**，问题在**换电时用无 CCC 的杂牌电池**；换电要求出具电池 CCC 编号。
 
-- 深圳市监局《关于 TD-LTE 数字移动电话机产品的消费警示》（亚创达、企业已注销无法召回，2026-04-10）：https://amr.sz.gov.cn/xxgk/qt/ztlm/zlzl/zh/content/post_12729124.html
-- 深圳市监局《深圳市众鑫百合科技有限公司召回部分 BIHEE 牌 A30》（适配器抗电强度，100 台）：https://amr.sz.gov.cn/xxgk/qt/ztlm/zlzl/zh/content/post_11497512.html
-- 深圳市监局《深圳市众鑫百合科技有限公司召回部分 BIHEE 牌 A35》（适配器五项＋辐射杂散，100 台，2024-12-16）：https://amr.sz.gov.cn/xxgk/qt/ztlm/zlzl/zh/content/post_11895826.html
-- 深圳市监局《关于发布 2025 年深圳市移动用户终端等 11 类产品质量监督抽查结果的通告》（80 批 4 批不合格，2026-06-29）：https://amr.sz.gov.cn/xxgk/qt/tzgg/content/post_12868260.html
+- [深圳市监局《关于 TD-LTE 数字移动电话机产品的消费警示》（亚创达、企业已注销无法召回，2026-04-10）](https://amr.sz.gov.cn/xxgk/qt/ztlm/zlzl/zh/content/post_12729124.html)
+- [深圳市监局《深圳市众鑫百合科技有限公司召回部分 BIHEE 牌 A30》（适配器抗电强度，100 台）](https://amr.sz.gov.cn/xxgk/qt/ztlm/zlzl/zh/content/post_11497512.html)
+- [深圳市监局《深圳市众鑫百合科技有限公司召回部分 BIHEE 牌 A35》（适配器五项＋辐射杂散，100 台，2024-12-16）](https://amr.sz.gov.cn/xxgk/qt/ztlm/zlzl/zh/content/post_11895826.html)
+- [深圳市监局《关于发布 2025 年深圳市移动用户终端等 11 类产品质量监督抽查结果的通告》（80 批 4 批不合格，2026-06-29）](https://amr.sz.gov.cn/xxgk/qt/tzgg/content/post_12868260.html)

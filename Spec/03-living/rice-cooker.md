@@ -42,11 +42,11 @@
 
 ## 资料来源
 
-- 广东省市监局 2025 年家用电器等 34 类产品质量跟踪抽查（智创 ZC8500-3A、尚奔腾 WCF-XB50-B1）：http://news.bandao.cn/a/1793688303518700600.html
-- 河北省监局抽查（南极人 JWS-1.2L666 机械强度、利仁 FB-D1880 耐潮湿）：https://m.qcc.com/postnews/ab657b14c7c430202cec7bde793de537.html
-- 湛江市市监局《2026 年度产品质量安全违法典型案例》（电饭煲铝迁移量/总迁移量不合格）：https://zjamr.zhanjiang.gov.cn/zwdt/gzdt/content/post_2216364.html
-- 市场监管总局 2024 年网售抽查（24 批次自动电饭锅不合格，网易严选等）：http://m.toutiao.com/group/7491216582862225956/
-- 上海市市监局《2026 年电饭锅（含电压力锅）产品质量监督抽查结果》（20 批次 1 批不合格）：https://scjgj.sh.gov.cn/923/20260908/2c984a72a0653f7301a07f2beb203c95.html
+- [广东省市监局 2025 年家用电器等 34 类产品质量跟踪抽查（智创 ZC8500-3A、尚奔腾 WCF-XB50-B1）](http://news.bandao.cn/a/1793688303518700600.html)
+- [河北省监局抽查（南极人 JWS-1.2L666 机械强度、利仁 FB-D1880 耐潮湿）](https://m.qcc.com/postnews/ab657b14c7c430202cec7bde793de537.html)
+- [湛江市市监局《2026 年度产品质量安全违法典型案例》（电饭煲铝迁移量/总迁移量不合格）](https://zjamr.zhanjiang.gov.cn/zwdt/gzdt/content/post_2216364.html)
+- [市场监管总局 2024 年网售抽查（24 批次自动电饭锅不合格，网易严选等）](http://m.toutiao.com/group/7491216582862225956/)
+- [上海市市监局《2026 年电饭锅（含电压力锅）产品质量监督抽查结果》（20 批次 1 批不合格）](https://scjgj.sh.gov.cn/923/20260908/2c984a72a0653f7301a07f2beb203c95.html)
 
 ## 五、2025 年国抽补充：43.6% 不合格率的结构
 

@@ -41,11 +41,11 @@
 
 ## 资料来源
 
-- 中国质量新闻网《艾莱依、水星家纺、梦天姿等标称品牌蚕丝被被检出不合格》（内蒙古工商局 2014 年抽检，50 批 25 批不合格；水星 230×200 使用说明、填充物质量偏差率不合格）：https://m.cqn.com.cn/ms/content/2014-09/18/content_2306068.htm
-- 百姓呼声《销售假冒"水星家纺"，一商家被罚 5000 元！》（广西上思 2025.07，没收 7 条侵权被子，涉简·大豆亲肤特厚被、绒耀 STAR 系列）：https://people.rednet.cn/front/messages/articleDetail?id=52722
-- 证券之星 12315 投诉公示（丝棉被掺杂掺假、以假充真，商家拒绝调解）：https://wap.stockstar.com/detail/RB2026031700008826
-- 证券之星 12315 投诉公示（被罩不符合产品说明表明的质量状况，商家拒绝调解）：https://wap.stockstar.com/detail/RB2026060400032794
-- 黑猫投诉 水星家纺企业页（结婚四件套掉毛絮、1.58 万套装掉色等记录）：https://ln.tousu.sina.com.cn/company/view/?couid=1847713752
-- 黑猫投诉（254 元被子半年起球、起毛、褪色）：https://tousu.sina.cn/complaint/view/17387815617
-- 黑猫投诉（淘宝旗舰店四件套掉红毛、洗两次仍掉）：https://tousu.sina.cn/complaint/view/17392754479
-- 水星家纺 2025 年年度报告（全球销量第一、CNAS 检测中心、专利与团体标准）：http://shuixing.com.cn/static/upload/file/20260430/1777537746174692.pdf
+- [中国质量新闻网《艾莱依、水星家纺、梦天姿等标称品牌蚕丝被被检出不合格》（内蒙古工商局 2014 年抽检，50 批 25 批不合格；水星 230×200 使用说明、填充物质量偏差率不合格）](https://m.cqn.com.cn/ms/content/2014-09/18/content_2306068.htm)
+- [百姓呼声《销售假冒"水星家纺"，一商家被罚 5000 元！》（广西上思 2025.07，没收 7 条侵权被子，涉简·大豆亲肤特厚被、绒耀 STAR 系列）](https://people.rednet.cn/front/messages/articleDetail?id=52722)
+- [证券之星 12315 投诉公示（丝棉被掺杂掺假、以假充真，商家拒绝调解）](https://wap.stockstar.com/detail/RB2026031700008826)
+- [证券之星 12315 投诉公示（被罩不符合产品说明表明的质量状况，商家拒绝调解）](https://wap.stockstar.com/detail/RB2026060400032794)
+- [黑猫投诉 水星家纺企业页（结婚四件套掉毛絮、1.58 万套装掉色等记录）](https://ln.tousu.sina.com.cn/company/view/?couid=1847713752)
+- [黑猫投诉（254 元被子半年起球、起毛、褪色）](https://tousu.sina.cn/complaint/view/17387815617)
+- [黑猫投诉（淘宝旗舰店四件套掉红毛、洗两次仍掉）](https://tousu.sina.cn/complaint/view/17392754479)
+- [水星家纺 2025 年年度报告（全球销量第一、CNAS 检测中心、专利与团体标准）](http://shuixing.com.cn/static/upload/file/20260430/1777537746174692.pdf)
