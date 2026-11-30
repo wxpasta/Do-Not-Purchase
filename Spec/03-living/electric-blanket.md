@@ -45,7 +45,7 @@
 
 - [总局缺陷产品召回技术中心《深圳市街猫科技有限公司召回 Ocoopa 牌 UT3Lite 暖手宝、UT4Young 暖手宝》（853 个，UT3053/UT3056，短路过热熔化冒烟）](https://www.samrdprc.org.cn/xfpzh/art/2026/art_984b92e8aebe4b9595b8ec45ea8e44c6.html)
 - CPSC 召回解读《150 万台暖手宝致 1 死 350 烧伤、15 起火灾》（转载摘要，无官方原文链接，仅作线索）
-- CPSC 召回解读《JKMAX 电热毯 19.5 万条召回，577 起冒烟、53 起烧伤》（转载摘要，无官方原文链接，仅作线索）
+- [CPSC《JKMAX Recalls Heated Blankets and Heating Pads Due to Fire and Burn Hazards》（195,000 件，型号 JKMAX-002/7284B/6284B/10090B/8490B，577 起冒烟/熔化/燃烧、53 起烧伤，2026-09-17）](https://www.cpsc.gov/Recalls/2026/JKMAX-Recalls-Heated-Blankets-and-Heating-Pads-Due-to-Fire-and-Burn-Hazards)
 - 央视财经调查《非标劣质电热毯公然打上 3C 认证，9.4 元一条》（转载摘要，无官方原文链接，仅作线索）
 - [市场监管总局《2025 年室内加热器等 24 种产品质量国家监督抽查情况通报》（室内加热器列入违法违规 52 批次）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_88f0175f97ad4503914cea3b653ca934.html)
 
