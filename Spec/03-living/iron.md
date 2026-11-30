@@ -1,6 +1,6 @@
 # 电熨斗 / 挂烫机 / 蒸汽熨烫机：哪些不能买
 
-> 版本：v1.0｜状态：🟡 部分点名｜更新：2026-11-30
+> 版本：v1.1｜状态：✅ 完成｜更新：2026-11-30
 
 > 结论：**这一品类的第一件事不是挑品牌，而是先分清“电熨斗”和“挂烫机”——两者的强制认证要求不一样。** 带平底板的**电熨斗**（CCC 目录 28 类 / 代码 0710）必须过 CCC；而**织物蒸汽机（蒸汽熨刷、挂烫机）根本不在强制 CCC 目录内**（慈溪市局 2026 年两份复议答复已明确按 2023 年修订版目录界定）。也就是说：挂烫机没有 CCC 不算违法，“三无＋无中文标识”才是可举报的点。
 
@@ -50,3 +50,22 @@
 - 慈溪市政府 行政复议决定书（挂烫机 DY-1818 无中文标识，责令改正）：http://www.cixi.gov.cn/col/col1229036710/art/2026/art_966f0fdf2cdd4f92896f90b1699a5e1c.html
 - 慈溪市政府 行政复议决定书（便携蒸汽挂烫机 FK-618S 不属 CCC 目录，不予立案）：http://www.cixi.gov.cn/col/col1229036710/art/2026/art_173508fb89374a69aad654a5757cbd75.html
 - 湖北省市监局《关于烟花爆竹等 20 种产品质量监督抽查情况的通报》（电熨斗 4 批不合格，2026-03-27）：https://scjg.hubei.gov.cn/zfxxgk/zcwj/qtwj/202603/t20260331_5902734.shtml
+
+## 五、2026 海外官方召回/禁售（v1.1 新增，海淘与跨境平台必查）
+
+| 品牌 / 主体 | 型号 | 事实（通报、日期） | 结论 |
+| ---- | ---- | ---- | ---- |
+| **SOKANY**（SHEIN 平台第三方卖家广州 Liuyne 经贸售出） | 便携旅行蒸汽熨斗 **6047**（item No.6047，SHEIN ref sc25021827338196266） | 爱尔兰 CCPC **2026-04-14** 召回：**电源线电线可能松脱、带电部件可触及**（触电风险）；**蒸汽按键易脱落**，属小零件，幼儿可入口致**窒息**；爱尔兰涉 **29 件**，要求立即停用并丢弃 | 不能买 |
+| 无品牌 2200W 立式蒸汽熨斗（eBay 售） | **8016**（eBay ID 176632030530，中国产） | 英国 OPSS 产品安全报告 **2610-0199**（2026-11-04）：**插头无保险丝**、不符合 BS 1363 尺寸要求，故障时插头可**过热甚至爆裂**，判**高风险火灾**；listing 已下架 | 不能买 |
+| 无品牌 手持挂烫机 | **LM-2401**（箱码 RVG8926-250828-0001-6 / NM-GSYD） | 英国 OPSS 报告 **2601-0061**（2026-01-30）：插头不满足 BS 1363 尺寸要求，**高风险火灾**；**进口在边境被拒并销毁** | 不能买 |
+
+**三条补充口径（v1.1）**：
+
+1. **插头就是火灾点**：本页两起英国案例（8016、LM-2401）全部是**插头无保险丝/尺寸不合规**——跨境买欧规/英规插头的挂烫机，等于把保险丝省掉。
+2. **“小零件脱落”是婴幼儿风险，不是维修问题**：SOKANY 6047 的蒸汽按键能被幼儿放入口中，属**窒息级缺陷**，家里有 3 岁以下孩子的直接不买。
+3. **爆款白牌挂烫机别碰**：6047、8016、LM-2401 都是无品牌或杂牌、平台低价走量款；**CCC（电熨斗）/正规厂名＋插头规格**是唯一可核验的门槛。
+
+- 中国质量新闻网《郑州洛蒂娅环保科技有限公司召回部分洛蒂娅牌吸附式熨烫机》（LDY-YT-07，47 台，2026-10-16）：http://m.toutiao.com/group/7697188408132747791/
+- 爱尔兰 CCPC《SHEIN recalls Travel Steam Iron sold on SHEIN marketplace》（SOKANY 6047，2026-04-14）：https://www.ccpc.ie/consumers/product_recalls/shein-recalls-travel-steam-iron-sold-on-shein-marketplace/
+- 英国 OPSS《Product Safety Report: 2200W Vertical Steam Iron sold via eBay (2610-0199)》（8016，2026-11-04）：https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-2200w-vertical-steam-iron-sold-via-ebay-2610-0199
+- 英国 OPSS《Product Safety Report: Handheld Clothes Steamer LM-2401 (2601-0061)》（边境销毁，2026-01-30）：https://www.gov.uk/product-safety-alerts-reports-recalls/product-safety-report-handheld-clothes-steamer-lm-2401-2601-0061
