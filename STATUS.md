@@ -209,7 +209,7 @@
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
 | [car-fluids.md](Spec/04-travel/car-fluids.md) | ✅ | v1.1 | 2026-11-30 |
-| [lodging.md](Spec/04-travel/lodging.md) | ✅ | v1.0 |  |
+| [lodging.md](Spec/04-travel/lodging.md) | ✅ | v1.0 | 2026-11-30 |
 | [travel-pitfalls.md](Spec/04-travel/travel-pitfalls.md) | ✅ | v1.0 | 2026-11-13 |
 
 ### 日化 / 日用（`05-daily-use`）
@@ -339,7 +339,7 @@
 | ---- | ---- | ---- | ---- |
 | [315-exposed.md](Spec/09-reference/315-exposed.md) | ✅ | v1.0 | 2026-11-13 |
 | [acquired-foreign-brands.md](Spec/09-reference/acquired-foreign-brands.md) | ✅ | v1.0 | 2026-11-13 |
-| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v2.8 | 2026-11-30 |
+| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v2.9 | 2026-11-30 |
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.0 | 2026-11-26 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-11-28 |
 | [e-platforms.md](Spec/09-reference/e-platforms.md) | ✅ | v1.0 | 2026-11-30 |
