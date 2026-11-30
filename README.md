@@ -89,7 +89,7 @@
 ### 03 · 住（living）
 | 文件 | 分级 | 覆盖范围 |
 | ---- | ---- | ---- |
-| [hand-dryer.md](Spec/03-living/hand-dryer.md) | 不能买 / 少买 | 干手器：Modundry **GSQ-M-798ABS-S** 无保险丝插头，英国判严重火灾风险并销毁；广东 2025 年干手器 3 款不合格（输入功率和电流、耐潮湿，未具名）；口径：CCC＋三脚接地插头＋IPX4 |
+| [hand-dryer.md](Spec/03-living/hand-dryer.md) | ✅ 完成 | 干手器：广东创点智能干手器 2026-10-29 被通告（触及带电部件防护、非正常工作、稳定性与机械危险）；台山捷达 XinDa GSX-1900A 342 台＋GSX-1900 6 台召回（探棒可触 PCB）；Modundry GSQ-M-798ABS-S 英国判严重火灾风险销毁；干手器属 CCC 目录、风温 35–45℃ |
 | [small-heater.md](Spec/03-living/small-heater.md) | 不能买 / 少买 | 电炒锅/电煮锅/电香炉/暖脚器：浏阳红太阳 **XS-35A-XSL 暖脚器**（螺钉连接）、**XS-30A 实木电取暖器**（五项不合格，已售无法召回）；潮州 **万达通** 24 cm 电煮锅无 3C＋不合格；**东泳 DY-18070D** 电源软线/接地缺陷召回；无 CCC 一律不买 |
 | [office-chair.md](Spec/03-living/office-chair.md) | 不能买 / 少买 | 办公椅：安吉汇鑫 **615 型**四项力学不合格（稳定性/座面冲击/扶手/底座，罚没 2350 元）；济南启贺 **人体工学椅 W2026** 脚轮磨损且门店失联；总局 2020 年 90 批 21 批（23.3%，17 批为转椅）；QB/T 2280 硬指标对照 |
 | [bathroom-cabinet.md](Spec/03-living/bathroom-cabinet.md) | 不能买 / 少买 | 浴室柜：红宝莱 M25-80/M27-80 甲醛召回 30 件；金牌 RF85228M-13 甲醛不合格；中宇 JY68589、尚高 SGYC1080、特瓷 3580-603 台面耐磨/抗冲击不合格；山东 1 批放射性核素；口诀：**按型号不按品牌**，石材台面要 A 类 |
@@ -137,7 +137,7 @@
 | [air-purifier.md](Spec/03-living/air-purifier.md) | 不能买 / 少买 | 空气净化器起火：Aroeve MK04（广东斗和代工）召回 191,390 台（37 起过热含 1 起起火）、韩国 2026-04-08 阻断销售；复旦申花 FDO-01GP 8 件（结构）、飞利浦 UVCA 系列 3,727 件（潮湿电弧）；国抽超 30% CADR 实测低于标称 20% |
 | [coffee-juicer.md](Spec/03-living/coffee-juicer.md) | 不能买 | 咖啡机/法压壶：Kidisle KC101B 召回 17,600 台（27 人烫伤）、SOKANY CM-102 插头不合规被禁售、Bodum 法压壶 590 万台召回（48 起烫伤）、TONE Touch 04/03 电路板缺陷停售；口径：看召回不看国抽 |
 | [blender.md](Spec/03-living/blender.md) | 不能买 / 少买 | 破壁机：中山聚宸 YH-S08 料理机 稳定性与机械危险不合格（英氏天猫售）；迷你破壁豆浆机 输入功率和电流不符；盖未锁死能启动=机械危险 |
-| [robot-vacuum.md](Spec/03-living/robot-vacuum.md) | 不能买 / 少买 | 扫地机/吸尘器：央视2026曝直播测评造假（换机/拖慢竞品/破坏探头）；上海30批吸尘器全合格；追觅MOVA 无配件、首日划地板等投诉 |
+| [robot-vacuum.md](Spec/03-living/robot-vacuum.md) | ✅ 完成 | 扫地机/吸尘器：广东 2025 抽扫地机器人 3 款不合格（稳定性与机械危险）、上海 10 批 1 批；米家扫地机充电底座线路故障引燃可燃物（消防认定）；X-FORCE FLEX 15.60 电池批次塞浦路斯撤回 341 台；云鲸 YJCC023/YJSC003 合格；央视曝直播测评造假 |
 | [dishwasher.md](Spec/03-living/dishwasher.md) | 不能买 / 少买 | 消毒柜/洗碗机：山东康晟/鑫皓智/众益 3批不合格（结构/内部布线/接地）；总局2022 网售9批（科荣/方帅/帅人等）；无星级标识=不合格；洗碗机“七星”为自创 |
 | [air-conditioner.md](Spec/03-living/air-conditioner.md) | 不能买 / 少买 | 空调：CHIGO 志格 KFR-35GW/ABP271 上海抽检不合格；菱机重工 KFRd-35GW/13、中杨智能 KFRd-35GW/DP-ZYA01（接地）山东不合格；虚标制冷量与APF |
 | [electric-water-heater.md](Spec/03-living/electric-water-heater.md) | 不能买 / 少买 | 电热水器：山东 鑫亿/摩鲸/康斯拓普 3批不合格（防触电、耐潮湿）；总局115批32批不合格、29批能效虚标、25批容量不足、2批CCC撤销；安全年限8年 |

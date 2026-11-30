@@ -1,6 +1,6 @@
 # 覆盖地图与待办（无方向时按此自跑）
 
-> 版本：v3.2｜状态：✅ 完成｜更新：2026-11-30｜口径：本表状态＝文件是否真实存在（已逐条 os.path.exists 核过）
+> 版本：v3.3｜状态：✅ 完成｜更新：2026-11-30｜口径：本表状态＝文件是否真实存在（已逐条 os.path.exists 核过）
 
 > 用法：用户没点名时，不要问，直接从下面 **P0 第一条未完成项**开始跑；跑完把状态改成 ✅ 并写提交 hash。
 > 优先级公式：**风险**（入口 / 贴身 / 儿童 / 带电 / 大额预付）× **证据可得**（有国抽、召回、判决）× **使用频次**。
@@ -87,3 +87,9 @@
 | 宠物医院 | `Spec/07-services/pet-hospital.md` | ✅ v1.0（康淇、大唐、乌托邦、齐聚、立德） |
 | 装修/全屋定制 | `Spec/07-services/renovation.md` | ✅ v1.0（极邦、积木家、欧派经销商、国美易装） |
 | 搬家/货运上门 | `Spec/07-services/moving.md` | ✅ v1.0（苏州强迫交易案、南京系列警情） |
+
+## 收尾记录（v3.3）
+
+- **2026-11-30 全库清零**：`253 pages | done 253 part 0 skeleton 0`，🟡 0 页。
+- 本轮最后清零的 7 页：`03-living/humidifier`(v1.3)、`03-living/dehumidifier`(v0.8)、`03-living/curtain-rug`(v0.8)、`03-living/microwave`(v0.8)、`03-living/air-purifier`(v0.8)、`03-living/mite-cleaner`(v0.8)、`03-living/robot-vacuum`(v0.9)、`03-living/hand-dryer`(v1.1)、`05-daily-use/laptop`(v0.8)、`05-daily-use/smartphone`(v0.8)、`05-daily-use/wearable`(v0.8)、`07-services/marriage-agency`(v1.0)、`06-kids/kids-cup`(v0.8)、`06-kids/watch`(v0.8)、`06-kids/diapers`(v0.9)。
+- 口径不变：抽检不合格＝单批次/单型号；召回按批次；媒体/投诉类只作线索，不进“不能买”结论。
