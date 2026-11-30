@@ -61,5 +61,6 @@
 3. **学步车帮不了学步**：跳过爬→扶站→独走的发力序列，多项追踪研究显示使用学步车的孩子独立行走反而更晚。
 
 - [河南省市监局《关于儿童及婴幼儿服装等产品质量监督抽查情况的通报》（童车 40 批次、6 批不合格，2026-08-17）](https://scjg.henan.gov.cn/2026/08-17/3399833.html)
-- 中国消费者报《“美诺车业”等生产的 6 批次童车不合格》（美诺车业学步车、美乐童学步车、浩硕推车）（转载摘要，无官方原文链接，仅作线索）
+- [吉林省市场监管厅《2026 年吉林省防汛产品等 16 类产品质量监督抽查结果信息通告》（2026-10-27：16 类 411 批次，不合格 7 批次；婴儿学步车抽 4 家 4 批次，1 批次不合格——邯郸市童儿乐车业有限公司生产，学步车脚轮项目不符；儿童三轮车、儿童推车均全合格）](http://scjg.jl.gov.cn/jianguan/zlcc/202610/t20261027_9734150.html)
+- 中国消费者报《“美诺车业”等生产的 6 批次童车不合格》（美诺车业学步车、美乐童学步车、浩硕推车）：对应省局通告页未取到，仅作线索
 - [美国 CPSC《Wnttmt Baby Walkers Recalled…Violate Mandatory Standard for Infant Walkers》（1,310 台，2026-08-06）](https://www.cpsc.gov/Recalls/2026/Wnttmt-Baby-Walkers-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-Infant-Walkers-Sold-on-Amazon-by-WURUI-BABY)
