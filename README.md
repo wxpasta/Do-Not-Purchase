@@ -197,7 +197,7 @@
 | [hairdryer.md](Spec/05-daily-use/hairdryer.md) | 不能买 / 少买 | 吹风机/直发器：飞美丝 直发梳 S3s 标志和说明不合格、高霏百货 卷发器 CA-002 冒用厂名厂址；CPSC 召回缺浸水保护吹风机；可水洗≠IPX7 |
 | [shaver.md](Spec/05-daily-use/shaver.md) | 不能买 / 少买 | 剃须刀：麦克赛尔泉 IZF-V571C 标志说明、酷博 CB-S1 标志说明、屈臣氏 SERIES 4 结构不合格；宣称全身水洗拆机见水迹，IPX7 才真防水 |
 | [smartphone.md](Spec/05-daily-use/smartphone.md) | 不能买 / 少买 | 手机：深圳80批移动终端4批不合格；非原装无CCC电池=热失控；充电宝2024-08起无CCC禁售；卡贴机/扩容机一票否决 |
-| [laptop.md](Spec/05-daily-use/laptop.md) | 不能买 / 少买 | 笔记本/平板：上海25批平板全合格；爱尔轩“小轩Pro”用2016年乐视旧电芯、鼓包顶壳；续航18h实测5h属虚标 |
+| [laptop.md](Spec/05-daily-use/laptop.md) | 不能买 / 少买 | 笔记本/平板：整机抽查干净（上海平板25批全合格）；风险在电池/电源——HP 电池召回计划（2026-05 仍在更新）、Lenovo PBLG2W 2,850 台（螺丝短路）、Dell 混合适配器（外壳破裂触电）；爱尔轩“小轩Pro”用 2016 年乐视旧电芯 |
 | [foot-bath.md](Spec/05-daily-use/foot-bath.md) | 不能买 / 少买 | 足浴盆/按摩仪：江苏20批2批不合格（骚扰功率/端子骚扰）；苏宁宜品、尚格SG-ZDA、顺亿LC-663、南芯PX-P02、志高、创悦 防触电或结构不合格 |
 | [garment-steamer.md](Spec/05-daily-use/garment-steamer.md) | 不能买 / 少买 | 挂烫机：国抽63批10批不合格（15.9%）；普迩/琨驭/捷力/华心城/博焕 稳定性翻倒，宝客/艾贝丽/石崎秀儿 结构（排气孔1.39mm）；衣模缘罚没10.1万 |
 | [wearable.md](Spec/05-daily-use/wearable.md) | 不能买 / 少买 | 智能手表/儿童电话手表：总局20批3批不合格（2批无CCC、1批假冒、1批辐射杂散）；深圳一百分S35+ 辐射杂散；绑胶带也能测心率血氧 |
