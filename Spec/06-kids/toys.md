@@ -267,9 +267,9 @@
 - [广州市市监局《广州市澳比亚婴童用品有限公司召回部分婴儿安抚奶嘴》（250 个，2026-09-22）](https://scjgj.gz.gov.cn/zwgk/zdlyxxgk/xfpzh/content/post_11015671.html)
 - [佛山市市监局《佛山市安配婴儿用品有限公司召回部分安配牌全硅胶安抚奶嘴》（280 个，2026-08-06）](https://fsamr.foshan.gov.cn/gkmlpt/content/7/7207/mpost_7207217.html)
 - [汕头市市监局《汕头市融凯玩具实业有限公司召回部分婴儿玩具》（150 盒，牙胶可入咽喉，2026-08-10）](https://www.shantou.gov.cn/stssjgj/gkmlpt/content/2/2559/mpost_2559156.html)
-- 中国质量新闻网《广州创贝婴童用品有限公司召回部分贝因爱牌卡通硅胶牙胶》（80 个，包装袋，2026-06-12）（转载摘要，无官方原文链接，仅作线索）
+- [广州市市场监督管理局《广州创贝婴童用品有限公司召回部分贝因爱牌卡通硅胶牙胶》（BYA193，80 个，2025-04-08 批次；包装塑料袋厚度不足且未打孔，可致窒息，2026-06-10）](https://scjgj.gz.gov.cn/zwgk/zdlyxxgk/xfpzh/content/post_10849197.html)
 - [美国 CPSC《SHEIN Distribution Corporation Recalls Baby Rattle and Teether Toy Sets…》（2,657 件，2026-11-12）](https://www.cpsc.gov/Recalls/2027/SHEIN-Distribution-Corporation-Recalls-Baby-Rattle-and-Teether-Toy-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Violate-Mandatory-Small-Parts-Ban)
 - [美国 CPSC《GOPO Toys Recalls Pull String Teething Toys…》（70,410 件，2026-06-18）](https://www.cpsc.gov/Recalls/2026/GOPO-Toys-Recalls-Pull-String-Teething-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Choking-Violate-Mandatory-Standard-for-Toys)
-- 中国质量新闻网《邢台萌仔儿童玩具有限公司召回嘟米图牌儿童滑板车》（DMT-001，50 辆，折叠空隙）（转载摘要，无官方原文链接，仅作线索）
+- 邢台萌仔儿童玩具有限公司召回嘟米图牌 DMT-001 儿童滑板车（50 辆，2023-08-02 制造；折叠空隙不符 GB 6675.12-2014，可夹伤手指；河北省缺陷产品召回管理中心 www.hebdprac.cn 公告，原文页未检索到，仅作线索）
 - [缺陷产品召回技术中心《【广东】汕头市澄海区酷米玩具有限公司召回部分酷米玩具牌趣味玩具》（KM3082，360 个，锐利尖端，2026-10-14）](https://www.samrdprc.org.cn/xfpzh/art/2026/art_69e90d82c04a4f77b7cb7470de04cf69.html)
 - [缺陷产品召回技术中心《【广东】汕头市澄海区汇豆玩具厂召回部分塑胶玩具》（HD-25，20 套，小零件无警示，2026-09-10）](https://www.samrdprc.org.cn/xfpzh/art/2026/art_a9cf2db2bd59469d99076a1279998cc6.html)
