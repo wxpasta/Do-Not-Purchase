@@ -200,7 +200,7 @@
 | [laptop.md](Spec/05-daily-use/laptop.md) | 不能买 / 少买 | 笔记本/平板：整机抽查干净（上海平板25批全合格）；风险在电池/电源——HP 电池召回计划（2026-05 仍在更新）、Lenovo PBLG2W 2,850 台（螺丝短路）、Dell 混合适配器（外壳破裂触电）；爱尔轩“小轩Pro”用 2016 年乐视旧电芯 |
 | [foot-bath.md](Spec/05-daily-use/foot-bath.md) | 不能买 / 少买 | 足浴盆/按摩仪：江苏20批2批不合格（骚扰功率/端子骚扰）；苏宁宜品、尚格SG-ZDA、顺亿LC-663、南芯PX-P02、志高、创悦 防触电或结构不合格 |
 | [garment-steamer.md](Spec/05-daily-use/garment-steamer.md) | 不能买 / 少买 | 挂烫机：国抽63批10批不合格（15.9%）；普迩/琨驭/捷力/华心城/博焕 稳定性翻倒，宝客/艾贝丽/石崎秀儿 结构（排气孔1.39mm）；衣模缘罚没10.1万 |
-| [wearable.md](Spec/05-daily-use/wearable.md) | 不能买 / 少买 | 智能手表/儿童电话手表：总局20批3批不合格（2批无CCC、1批假冒、1批辐射杂散）；深圳一百分S35+ 辐射杂散；绑胶带也能测心率血氧 |
+| [wearable.md](Spec/05-daily-use/wearable.md) | 不能买 / 少买 | 穿戴召回：Fitbit Ionic 约 169 万台（118 起烧伤，退款 299 美元）、Altafit af28 2,900 只（39 起熔化燃烧、6 起烧伤）、影目 INMO AIR3 2026-11 召回；儿童手表国抽 20 批 3 批不合格（2 批无 CCC、1 批假冒） |
 | [shampoo.md](Spec/05-daily-use/shampoo.md) | 不能买 / 少买 | 洗发水/护发素：发刻舒 丙烯酰胺；佐伊洁/雅丽植/静颜花漾/荣凯/尹熙/花速/叶蓓 MIT-CMIT 超限；今井制妍 0.0020% 超 ≤0.0015% 限值；古草集发膜 菌落 |
 | [body-wash.md](Spec/05-daily-use/body-wash.md) | 不能买 / 少买 | 沐浴露：佐伊洁/叶蓓/雅丽植 MIT-CMIT；丝絮、妍芳之花、静颜花漾 菌落总数；宣称杀菌须消字号 |
 | [face-cream.md](Spec/05-daily-use/face-cream.md) | 不能买 / 少买 | 儿童面霜：仙艾止痒霜 氯倍他索丙酸酯254ppm＋咪康唑14442ppm；麻哈婴乐霜 恩康唑；企业注销仍售；消字号禁加激素 |
