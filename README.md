@@ -171,6 +171,9 @@
 | [foot-bath.md](Spec/05-daily-use/foot-bath.md) | 不能买 / 少买 | 足浴盆/按摩仪：江苏20批2批不合格（骚扰功率/端子骚扰）；苏宁宜品、尚格SG-ZDA、顺亿LC-663、南芯PX-P02、志高、创悦 防触电或结构不合格 |
 | [garment-steamer.md](Spec/05-daily-use/garment-steamer.md) | 不能买 / 少买 | 挂烫机：国抽63批10批不合格（15.9%）；普迩/琨驭/捷力/华心城/博焕 稳定性翻倒，宝客/艾贝丽/石崎秀儿 结构（排气孔1.39mm）；衣模缘罚没10.1万 |
 | [wearable.md](Spec/05-daily-use/wearable.md) | 不能买 / 少买 | 智能手表/儿童电话手表：总局20批3批不合格（2批无CCC、1批假冒、1批辐射杂散）；深圳一百分S35+ 辐射杂散；绑胶带也能测心率血氧 |
+| [shampoo.md](Spec/05-daily-use/shampoo.md) | 不能买 / 少买 | 洗发水/护发素：发刻舒 丙烯酰胺；佐伊洁/雅丽植/静颜花漾/荣凯/尹熙/花速/叶蓓 MIT-CMIT 超限；今井制妍 0.0020% 超 ≤0.0015% 限值；古草集发膜 菌落 |
+| [body-wash.md](Spec/05-daily-use/body-wash.md) | 不能买 / 少买 | 沐浴露：佐伊洁/叶蓓/雅丽植 MIT-CMIT；丝絮、妍芳之花、静颜花漾 菌落总数；宣称杀菌须消字号 |
+| [face-cream.md](Spec/05-daily-use/face-cream.md) | 不能买 / 少买 | 儿童面霜：仙艾止痒霜 氯倍他索丙酸酯254ppm＋咪康唑14442ppm；麻哈婴乐霜 恩康唑；企业注销仍售；消字号禁加激素 |
 | [bottles.md](Spec/06-kids/bottles.md) | 不能买 / 少买 | 奶瓶奶嘴：小狮王乔治硅胶奶嘴 挥发性物质不合、澳比亚安抚奶嘴召回（奶嘴头脱落）、假冒贝亲奶嘴；奶嘴风险高于奶瓶 |
 | [baby-crib.md](Spec/06-kids/baby-crib.md) | 不能买 / 少买 | 婴儿床：北京消协点名 金多喜（铅超 10 倍）、禧漫屋/惠千贝（R2 锐角＋脚轮不锁）、HXG/1号起点（护栏不足）、哈妙（绳带） |
 | [kids-bath.md](Spec/06-kids/kids-bath.md) | 不能买 / 少买 | 儿童洗护：兔头妈妈洗发水菌落超 48 倍（批号 EC039B）、万宁 CMIT/MIT 比例不符、17 款检出香料致敏物；认小金盾 |
