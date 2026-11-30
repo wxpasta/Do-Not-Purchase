@@ -164,7 +164,7 @@
 | [humidifier.md](Spec/03-living/humidifier.md) | 🟡 | v1.2 | 2026-11-30 |
 | [induction-cooker.md](Spec/03-living/induction-cooker.md) | ✅ | v1.0 | 2026-11-30 |
 | [iron.md](Spec/03-living/iron.md) | 🟡 | v1.0 | 2026-11-30 |
-| [kettle.md](Spec/03-living/kettle.md) | ✅ | v1.2 | 2026-11-30 |
+| [kettle.md](Spec/03-living/kettle.md) | ✅ | v1.3 | 2026-11-30 |
 | [lighting.md](Spec/03-living/lighting.md) | 🟡 | v0.8 | 2026-11-30 |
 | [luolai.md](Spec/03-living/luolai.md) | ✅ | v1.0 | 2026-11-26 |
 | [major-appliance.md](Spec/03-living/major-appliance.md) | ✅ | v1.0 | 2026-11-30 |
@@ -338,7 +338,7 @@
 | ---- | ---- | ---- | ---- |
 | [315-exposed.md](Spec/09-reference/315-exposed.md) | ✅ | v1.0 | 2026-11-13 |
 | [acquired-foreign-brands.md](Spec/09-reference/acquired-foreign-brands.md) | ✅ | v1.0 | 2026-11-13 |
-| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v2.5 | 2026-11-30 |
+| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v2.6 | 2026-11-30 |
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.0 | 2026-11-26 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-11-28 |
 | [e-platforms.md](Spec/09-reference/e-platforms.md) | ✅ | v1.0 | 2026-11-30 |
