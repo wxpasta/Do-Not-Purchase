@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **117** 页：✅ 完成 **104**｜🟡 部分点名 **8**｜📄 骨架 **5**，完成率 **89%**。
+> 自动生成：`python3 scripts/status.py`。共 **117** 页：✅ 完成 **108**｜🟡 部分点名 **9**｜📄 骨架 **0**，完成率 **92%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -9,14 +9,14 @@
 | ---- | ---: | ---: | ---: | ---: | ---: |
 | 食品 / 入口（`01-food`） | 18 | 15 | 3 | 0 | 83% |
 | 服装（`02-clothing`） | 8 | 8 | 0 | 0 | 100% |
-| 居家 / 家电 / 出行硬件（`03-living`） | 37 | 33 | 3 | 1 | 89% |
+| 居家 / 家电 / 出行硬件（`03-living`） | 37 | 34 | 3 | 0 | 92% |
 | 出行（`04-travel`） | 1 | 1 | 0 | 0 | 100% |
-| 日化 / 日用（`05-daily-use`） | 12 | 8 | 0 | 4 | 67% |
+| 日化 / 日用（`05-daily-use`） | 12 | 11 | 1 | 0 | 92% |
 | 儿童（`06-kids`） | 15 | 13 | 2 | 0 | 87% |
 | 服务 / 预付（`07-services`） | 9 | 9 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 13 | 13 | 0 | 0 | 100% |
-| **合计** | **117** | **104** | **8** | **5** | **89%** |
+| **合计** | **117** | **108** | **9** | **0** | **92%** |
 
 ## 二、P0 / P1 任务完成情况
 
@@ -42,17 +42,17 @@
 | P1 | 电饭煲/压力锅 | [rice-cooker.md](Spec/03-living/rice-cooker.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 取暖器 | [heater.md](Spec/03-living/heater.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 加湿器 | [humidifier.md](Spec/03-living/humidifier.md) | 🟡 | v1.1 | 2026-11-30 |
-| P1 | 洗手液/消毒液 | [hand-wash.md](Spec/05-daily-use/hand-wash.md) | 📄 | v0.1 | 2026-11-30 |
-| P1 | 防晒霜 | [sunscreen.md](Spec/05-daily-use/sunscreen.md) | 📄 | v0.1 | 2026-11-30 |
-| P1 | 面膜 | [mask.md](Spec/05-daily-use/mask.md) | 📄 | v0.1 | 2026-11-30 |
-| P1 | 儿童牙膏 | [kids-toothpaste.md](Spec/05-daily-use/kids-toothpaste.md) | 📄 | v0.1 | 2026-11-30 |
+| P1 | 洗手液/消毒液 | [hand-wash.md](Spec/05-daily-use/hand-wash.md) | 🟡 | v0.5 | 2026-11-30 |
+| P1 | 防晒霜 | [sunscreen.md](Spec/05-daily-use/sunscreen.md) | ✅ | v1.0 | 2026-11-30 |
+| P1 | 面膜 | [mask.md](Spec/05-daily-use/mask.md) | ✅ | v1.0 | 2026-11-30 |
+| P1 | 儿童牙膏 | [kids-toothpaste.md](Spec/05-daily-use/kids-toothpaste.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 头盔 | [helmet.md](Spec/03-living/helmet.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 儿童泳圈 | [swim-ring.md](Spec/03-living/swim-ring.md) | 🟡 | v0.5 | 2026-11-30 |
 | P1 | 滑板车/平衡车 | [scooter.md](Spec/03-living/scooter.md) | 🟡 | v0.5 | 2026-11-30 |
 | P1 | 板材/涂料 | [board-paint.md](Spec/03-living/board-paint.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 床垫 | [mattress.md](Spec/03-living/mattress.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 瓷砖/石材 | [tile.md](Spec/03-living/tile.md) | ✅ | v1.0 | 2026-11-30 |
-| P1 | 智能门锁 | [smart-lock.md](Spec/03-living/smart-lock.md) | 📄 | v0.1 | 2026-11-30 |
+| P1 | 智能门锁 | [smart-lock.md](Spec/03-living/smart-lock.md) | ✅ | v1.0 | 2026-11-30 |
 
 ## 三、全部页面明细
 
@@ -125,7 +125,7 @@
 | [shanshui.md](Spec/03-living/shanshui.md) | ✅ | v1.0 | 2026-11-26 |
 | [shuixing.md](Spec/03-living/shuixing.md) | ✅ | v1.0 | 2026-11-26 |
 | [silk-quilt.md](Spec/03-living/silk-quilt.md) | ✅ | v1.0 | 2026-11-26 |
-| [smart-lock.md](Spec/03-living/smart-lock.md) | 📄 | v0.1 | 2026-11-30 |
+| [smart-lock.md](Spec/03-living/smart-lock.md) | ✅ | v1.0 | 2026-11-30 |
 | [swim-ring.md](Spec/03-living/swim-ring.md) | 🟡 | v0.5 | 2026-11-30 |
 | [taihuxue.md](Spec/03-living/taihuxue.md) | ✅ | v1.0 | 2026-11-26 |
 | [tile.md](Spec/03-living/tile.md) | ✅ | v1.0 | 2026-11-30 |
@@ -147,14 +147,14 @@
 | [daily-chemical.md](Spec/05-daily-use/daily-chemical.md) | ✅ | v1.0 | 2026-11-28 |
 | [daily-items.md](Spec/05-daily-use/daily-items.md) | ✅ | v1.0 | 2026-11-13 |
 | [gold.md](Spec/05-daily-use/gold.md) | ✅ | v1.0 | 2026-11-29 |
-| [hand-wash.md](Spec/05-daily-use/hand-wash.md) | 📄 | v0.1 | 2026-11-30 |
+| [hand-wash.md](Spec/05-daily-use/hand-wash.md) | 🟡 | v0.5 | 2026-11-30 |
 | [kao.md](Spec/05-daily-use/kao.md) | ✅ | v1.0 | 2026-11-28 |
-| [kids-toothpaste.md](Spec/05-daily-use/kids-toothpaste.md) | 📄 | v0.1 | 2026-11-30 |
+| [kids-toothpaste.md](Spec/05-daily-use/kids-toothpaste.md) | ✅ | v1.0 | 2026-11-30 |
 | [lion.md](Spec/05-daily-use/lion.md) | ✅ | v1.0 | 2026-11-28 |
-| [mask.md](Spec/05-daily-use/mask.md) | 📄 | v0.1 | 2026-11-30 |
+| [mask.md](Spec/05-daily-use/mask.md) | ✅ | v1.0 | 2026-11-30 |
 | [oem-licensed.md](Spec/05-daily-use/oem-licensed.md) | ✅ | v1.0 | 2026-11-13 |
 | [power-bank.md](Spec/05-daily-use/power-bank.md) | ✅ | v1.0 | 2026-11-30 |
-| [sunscreen.md](Spec/05-daily-use/sunscreen.md) | 📄 | v0.1 | 2026-11-30 |
+| [sunscreen.md](Spec/05-daily-use/sunscreen.md) | ✅ | v1.0 | 2026-11-30 |
 | [women.md](Spec/05-daily-use/women.md) | ✅ | v1.0 | 2026-11-28 |
 
 ### 儿童（`06-kids`）
