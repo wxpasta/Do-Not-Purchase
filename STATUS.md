@@ -24,7 +24,7 @@
 | ---- | ---- | ---- | ---- | ---- | ---- |
 | P0 | 儿童安全座椅 | [safety-seat.md](Spec/06-kids/safety-seat.md) | ✅ | v1.0 | 2026-11-30 |
 | P0 | 婴儿推车 | [stroller.md](Spec/06-kids/stroller.md) | ✅ | v1.1 | 2026-11-30 |
-| P0 | 儿童玩具 | [toys.md](Spec/06-kids/toys.md) | ✅ | v1.0 | 2026-11-30 |
+| P0 | 儿童玩具 | [toys.md](Spec/06-kids/toys.md) | ✅ | v1.2 | 2026-11-30 |
 | P0 | 婴儿纸尿裤 | [diapers.md](Spec/06-kids/diapers.md) | 🟡 | v0.8 | 2026-11-30 |
 | P0 | 学生文具/书包/书皮 | [school-supplies.md](Spec/06-kids/school-supplies.md) | ✅ | v1.1 | 2026-11-30 |
 | P0 | 护眼台灯 | [study-lamp.md](Spec/06-kids/study-lamp.md) | ✅ | v1.0 | 2026-11-30 |
@@ -296,7 +296,7 @@
 | [tableware.md](Spec/06-kids/tableware.md) | ✅ | v1.0 | 2026-11-30 |
 | [toddler-shoes.md](Spec/06-kids/toddler-shoes.md) | ✅ | v1.0 | 2026-11-30 |
 | [toxic-textbooks.md](Spec/06-kids/toxic-textbooks.md) | ✅ | v1.0 | 2026-11-28 |
-| [toys.md](Spec/06-kids/toys.md) | ✅ | v1.0 | 2026-11-30 |
+| [toys.md](Spec/06-kids/toys.md) | ✅ | v1.2 | 2026-11-30 |
 | [walker.md](Spec/06-kids/walker.md) | ✅ | v1.0 | 2026-11-30 |
 | [watch.md](Spec/06-kids/watch.md) | 🟡 | v0.7 | 2026-11-30 |
 | [wipes.md](Spec/06-kids/wipes.md) | ✅ | v1.0 | 2026-11-28 |
