@@ -120,6 +120,11 @@
 | [water-purifier.md](Spec/03-living/water-purifier.md) | 不能买 / 少买 | 净水器：上海 2026 抽 50 批 8 批不合格（16%），夏普 WH-RD010M-W、摩恩 WD3130（召回100件）、龙巍、蓝宝、欧萨、福阔、一目、双立人；荣事达 RSD-RO800-E01 总净水量/流量虚标罚51360 |
 | [air-freshener.md](Spec/03-living/air-freshener.md) | 不能买 / 少买 | 空气清新剂/喷雾：香世界 茉莉香型 甲醇偏高 召回300瓶（批号FDM0417）、花印 防晒喷雾 苯2.63mg/kg（京东旗舰店）、宝洁潘婷 喷雾 苯召回；气雾罐丙烷丁烷易燃 |
 | [gas-water-heater.md](Spec/03-living/gas-water-heater.md) | 不能买 / 少买 | 燃气具：总局2026 CCC抽查200批撤95张证；国抽热水器146批8批不合格（3批CO超标）；AOTAL/欧情/长城/都太/申花/美乐/意凡 上海抽检不合格（多数CO） |
+| [air-fryer.md](Spec/03-living/air-fryer.md) | 不能买 / 少买 | 空气炸锅：荣事达 RS-B821 假温控1000台 罚76.14万、RS-AF3728 再罚945元；荣事达 KY-1039KXP-15 烤盘总迁移量不合格、扬子 kx-2501 达4.7倍；志高/容声 百元机 旋钮摆设 |
+| [rice-cooker.md](Spec/03-living/rice-cooker.md) | 不能买 / 少买 | 电饭锅：国抽55批24批不合格（43.6%）；网易严选 铝迁移+能效 复检仍不合格、夏普 铝钴镍三项超标；18批合金迁移、6批塑料迁移；铝合金上盖慎买 |
+| [electric-fan.md](Spec/03-living/electric-fan.md) | 不能买 / 少买 | 电风扇：山东2026 辰丰/泽羽/琪之梦 3批不合格（能效虚标、端子骚扰、电源线、防触电）；2025 31批1批 输出风量+能效不合格 |
+| [dehumidifier.md](Spec/03-living/dehumidifier.md) | 不能买 / 少买 | 除湿机：GB/T19411-2024 按27℃/RH60% 名义除湿量；标60L实测10L；认CCC+能效+压缩机质保 |
+| [blender.md](Spec/03-living/blender.md) | 不能买 / 少买 | 破壁机：中山聚宸 YH-S08 料理机 稳定性与机械危险不合格（英氏天猫售）；迷你破壁豆浆机 输入功率和电流不符；盖未锁死能启动=机械危险 |
 
 ### 05 · 用（daily-use）
 
