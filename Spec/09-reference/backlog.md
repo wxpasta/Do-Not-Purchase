@@ -1,6 +1,6 @@
 # 覆盖地图与待办（无方向时按此自跑）
 
-> 版本：v2.4｜状态：✅ 完成｜更新：2026-11-30｜口径：本表状态＝文件是否真实存在（已逐条 os.path.exists 核过）
+> 版本：v2.5｜状态：✅ 完成｜更新：2026-11-30｜口径：本表状态＝文件是否真实存在（已逐条 os.path.exists 核过）
 
 > 用法：用户没点名时，不要问，直接从下面 **P0 第一条未完成项**开始跑；跑完把状态改成 ✅ 并写提交 hash。
 > 优先级公式：**风险**（入口 / 贴身 / 儿童 / 带电 / 大额预付）× **证据可得**（有国抽、召回、判决）× **使用频次**。
@@ -44,7 +44,7 @@
 | 分组 | 专题与文件 | 状态 |
 | ---- | ---- | ---- |
 | 食品延伸 | 坚果炒货 `nuts.md` **v1.1**、茶叶 `tea.md` **v1.1**、蜂蜜 `honey.md` **v1.1**（均已补 2026 总局/省局具名）；糖果 `candy.md` v1.0 待补 | ✅ 3/4 已补具名 |
-| 家电延伸 | 空调 `air-conditioner.md`、电热水器 `electric-water-heater.md`、洗碗机 `dishwasher.md`、电风扇 `electric-fan.md` | ✅ 已建，待补地方通告点名 |
+| 家电延伸 | 电风扇 `electric-fan.md` **v1.1**（2026 四起召回具名：扬子华美 FX-30A／仁武 RW-A01／简高 DG-YXS042／皇将 PL-C5022·PL-Y6260＋广东 17 号复查仍不合格）；空调 `air-conditioner.md`、电热水器 `electric-water-heater.md`、洗碗机 `dishwasher.md` 仍 v1.0 待补具名 | ✅ 1/4 已补 |
 | 日化延伸 | 洗衣液 `detergent-liquid.md`、洗衣粉 `laundry-powder.md`、湿巾 `wipes.md`、纸巾 `tissue.md` | ✅ 已建，待补“防腐剂/荧光增白剂”具名 |
 | 出行 | 旅行箱包 `luggage.md`（已 v1.1）；**住宿/酒店民宿**仅 1 页，需补卫生抽检与消防 | 🟡 偏薄 |
 | 居家材料 | 板材涂料 `board-paint.md`、瓷砖 `tile.md`、床垫 `mattress.md`、智能门锁 `smart-lock.md` | ✅ 已建 |
