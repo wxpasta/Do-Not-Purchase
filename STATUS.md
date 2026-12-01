@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **275** 页：✅ 完成 **275**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
+> 自动生成：`python3 scripts/status.py`。共 **279** 页：✅ 完成 **279**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -13,10 +13,10 @@
 | 出行（`04-travel`） | 3 | 3 | 0 | 0 | 100% |
 | 日化 / 日用（`05-daily-use`） | 48 | 48 | 0 | 0 | 100% |
 | 儿童（`06-kids`） | 34 | 34 | 0 | 0 | 100% |
-| 服务 / 预付（`07-services`） | 30 | 30 | 0 | 0 | 100% |
+| 服务 / 预付（`07-services`） | 33 | 33 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
-| 方法与索引（`09-reference`） | 16 | 16 | 0 | 0 | 100% |
-| **合计** | **275** | **275** | **0** | **0** | **100%** |
+| 方法与索引（`09-reference`） | 17 | 17 | 0 | 0 | 100% |
+| **合计** | **279** | **279** | **0** | **0** | **100%** |
 
 ## 二、证据质量看板
 
@@ -24,12 +24,12 @@
 
 | 证据等级 | 页数 | 占比 | 含义 |
 | ---- | ---: | ---: | ---- |
-| A | 236 | 86% | 可直接引用原始文书 |
+| A | 239 | 86% | 可直接引用原始文书 |
 | B | 36 | 13% | 权威媒体转述，可作依据 |
-| C | 3 | 1% | 需补官方文书（下一阶段 P0） |
-| **合计** | **275** | **100%** | — |
+| C | 4 | 1% | 需补官方文书（下一阶段 P0） |
+| **合计** | **279** | **100%** | — |
 
-- 全库外链 **2050** 条；官方原始链接 **1244** 条；自媒体/短视频转载链接 **4** 条。
+- 全库外链 **2091** 条；官方原始链接 **1275** 条；自媒体/短视频转载链接 **4** 条。
 - 仍含转载来源的页面 **4** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/06-kids/rain-gear.md`
@@ -338,21 +338,24 @@
 | [blue-planet.md](Spec/07-services/blue-planet.md) | ✅ | v1.0 | 2026-11-30 |
 | [capitaland.md](Spec/07-services/capitaland.md) | ✅ | v1.0 | 2026-12-01 |
 | [car-rental.md](Spec/07-services/car-rental.md) | ✅ | v1.0 | 2026-12-01 |
+| [cert-exam-scams.md](Spec/07-services/cert-exam-scams.md) | ✅ | v1.0 |  |
 | [courses.md](Spec/07-services/courses.md) | ✅ | v1.0 | 2026-11-30 |
 | [dental.md](Spec/07-services/dental.md) | ✅ | v1.0 | 2026-11-30 |
-| [driving-schools.md](Spec/07-services/driving-schools.md) | ✅ | v1.0 |  |
-| [funeral-services.md](Spec/07-services/funeral-services.md) | ✅ | v1.0 |  |
+| [driving-schools.md](Spec/07-services/driving-schools.md) | ✅ | v1.0 | 2026-12-01 |
+| [funeral-goods.md](Spec/07-services/funeral-goods.md) | ✅ | v1.0 |  |
+| [funeral-services.md](Spec/07-services/funeral-services.md) | ✅ | v1.0 | 2026-12-01 |
 | [gym.md](Spec/07-services/gym.md) | ✅ | v1.0 | 2026-11-30 |
 | [home-cleaning.md](Spec/07-services/home-cleaning.md) | ✅ | v1.0 | 2026-12-01 |
 | [home-repair.md](Spec/07-services/home-repair.md) | ✅ | v1.0 | 2026-11-30 |
 | [housekeeping.md](Spec/07-services/housekeeping.md) | ✅ | v1.0 | 2026-12-01 |
+| [loan-intermediary.md](Spec/07-services/loan-intermediary.md) | ✅ | v1.0 |  |
 | [mall-prepaid.md](Spec/07-services/mall-prepaid.md) | ✅ | v1.0 | 2026-12-01 |
 | [marriage-agency.md](Spec/07-services/marriage-agency.md) | ✅ | v1.1 | 2026-12-01 |
 | [medical-aesthetic.md](Spec/07-services/medical-aesthetic.md) | ✅ | v1.0 | 2026-11-30 |
 | [membership.md](Spec/07-services/membership.md) | ✅ | v1.0 | 2026-11-30 |
 | [moving.md](Spec/07-services/moving.md) | ✅ | v1.0 | 2026-11-30 |
 | [online-services.md](Spec/07-services/online-services.md) | ✅ | v1.0 | 2026-12-01 |
-| [pet-funeral.md](Spec/07-services/pet-funeral.md) | ✅ | v1.0 |  |
+| [pet-funeral.md](Spec/07-services/pet-funeral.md) | ✅ | v1.0 | 2026-12-01 |
 | [pet-hospital.md](Spec/07-services/pet-hospital.md) | ✅ | v1.0 | 2026-11-30 |
 | [postpartum-center.md](Spec/07-services/postpartum-center.md) | ✅ | v1.0 | 2026-11-30 |
 | [prepaid-card-rules.md](Spec/07-services/prepaid-card-rules.md) | ✅ | v1.0 | 2026-12-01 |
@@ -392,5 +395,6 @@
 | [mass-brands.md](Spec/09-reference/mass-brands.md) | ✅ | v1.0 | 2026-11-30 |
 | [muji.md](Spec/09-reference/muji.md) | ✅ | v1.0 | 2026-11-30 |
 | [official-sources.md](Spec/09-reference/official-sources.md) | ✅ | v1.0 | 2026-11-30 |
-| [quick-lookup.md](Spec/09-reference/quick-lookup.md) | ✅ | v1.0 |  |
+| [quick-lookup.md](Spec/09-reference/quick-lookup.md) | ✅ | v1.0 | 2026-12-01 |
 | [shandong-notices.md](Spec/09-reference/shandong-notices.md) | ✅ | v1.0 | 2026-12-01 |
+| [verdict-card.md](Spec/09-reference/verdict-card.md) | ✅ | v1.0 |  |

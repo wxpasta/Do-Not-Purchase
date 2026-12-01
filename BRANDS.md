@@ -172,7 +172,7 @@
 | T3 出行 | 司机违规加收高速费 |
 | 景区杂牌共享单车 | "单车刺客"起步价畸高 |
 
-### 10. 预付跑路 / 会销坑老 / 预付卡 / 教培闭店 / 美容美发 / 家政 / 线上服务 / 清洁 / 租车 / 婚庆 / 驾校考证 / 殡葬 / 宠物殡葬 — [prepaid-scams.md](Spec/07-services/prepaid-scams.md) · [prepaid-card-rules.md](Spec/07-services/prepaid-card-rules.md) · [training-closure.md](Spec/07-services/training-closure.md) · [beauty-salon-prepaid.md](Spec/07-services/beauty-salon-prepaid.md) · [housekeeping.md](Spec/07-services/housekeeping.md) · [online-services.md](Spec/07-services/online-services.md) · [home-cleaning.md](Spec/07-services/home-cleaning.md) · [car-rental.md](Spec/07-services/car-rental.md) · [wedding-services.md](Spec/07-services/wedding-services.md) · [marriage-agency.md](Spec/07-services/marriage-agency.md) · [driving-schools.md](Spec/07-services/driving-schools.md) · [funeral-services.md](Spec/07-services/funeral-services.md) · [pet-funeral.md](Spec/07-services/pet-funeral.md)
+### 10. 预付跑路 / 会销坑老 / 预付卡 / 教培闭店 / 美容美发 / 家政 / 线上服务 / 清洁 / 租车 / 婚庆 / 驾校考证 / 殡葬 / 宠物殡葬 / 贷款中介 / 高价考证 — [prepaid-scams.md](Spec/07-services/prepaid-scams.md) · [prepaid-card-rules.md](Spec/07-services/prepaid-card-rules.md) · [training-closure.md](Spec/07-services/training-closure.md) · [beauty-salon-prepaid.md](Spec/07-services/beauty-salon-prepaid.md) · [housekeeping.md](Spec/07-services/housekeeping.md) · [online-services.md](Spec/07-services/online-services.md) · [home-cleaning.md](Spec/07-services/home-cleaning.md) · [car-rental.md](Spec/07-services/car-rental.md) · [wedding-services.md](Spec/07-services/wedding-services.md) · [marriage-agency.md](Spec/07-services/marriage-agency.md) · [driving-schools.md](Spec/07-services/driving-schools.md) · [funeral-services.md](Spec/07-services/funeral-services.md) · [pet-funeral.md](Spec/07-services/pet-funeral.md) · [funeral-goods.md](Spec/07-services/funeral-goods.md) · [loan-intermediary.md](Spec/07-services/loan-intermediary.md) · [cert-exam-scams.md](Spec/07-services/cert-exam-scams.md)
 
 | 品牌 / 主体 | 问题 | 证据等级 |
 | ---- | ---- | ---- |
@@ -228,6 +228,15 @@
 | 上海叠望（拾光宠物善终） | 无证从事病死动物无害化处理，罚 3500＋没收 1663 | 监管处罚 |
 | 恩宠堂（宠物善终连锁） | 改装流动火化车、无证处理，罚 8000＋没收 600 | 监管处罚 |
 | 宣城市永乐宠物服务 | 长期停业未办注销，吊销营业执照 | 监管处罚 |
+| 明光市三关顺学食杂店 | 寿衣花圈冥纸未明码标价，罚 2000 | 监管处罚 |
+| 怀远县荆山滕家殡葬用品批发部 | 寿衣、丝棉被未标价，罚 1000 | 监管处罚 |
+| 营口市诚信殡葬（田久林） | 强卖高价骨灰盒，加价 8.5 倍，主犯判 20 年 | 法院判决 |
+| 上海涞富（贷款中介） | 冒充五家银行群发短信、AI 外呼，罚 30 万 | 监管处罚 |
+| 重庆财立信（助贷） | 虚构 21 家银行"战略合作"，罚 5 万 | 监管处罚 |
+| 柳州盛融（贷款中介） | 员工冒充银行客户经理，罚 30 万 | 监管处罚 |
+| 中津国信系（代办证件） | 代办电工焊工证诈骗 1000 余万元，主犯判 5 年 10 个月 | 刑事判决 |
+| 北京国信建业教育科技 | 二建"包过"诈骗 3000 余万元、800 余人受骗 | 公安通报 |
+| 连云港大立教育 | 二建考试当天 QQ 群发答案，负责人刑拘 | 公安通报 |
 
 ### 11. 儿童用品 — [kids-products.md](Spec/06-kids/kids-products.md)
 
