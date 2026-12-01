@@ -71,5 +71,5 @@
 - [美国 CPSC《Branch Recalls Ergonomic Chairs Due to Fall Hazard》（16,000 把，2026-09-03）](https://www.cpsc.gov/Recalls/2026/Branch-Recalls-Ergonomic-Chairs-Due-to-Fall-Hazard)
 - [美国 CPSC《Tainoki Fine Furniture Recalls Office Chairs…》（2,200 件，底座弯曲，2026-03-19）](https://www.cpsc.gov/Recalls/2026/Tainoki-Fine-Furniture-Recalls-Office-Chairs-Due-to-Risk-of-Serious-Injury-and-Fall-Hazard)
 - [四川省市监局《关于成都金华轩家具有限公司召回（部分）餐椅的公告》（T-9/TB07，104 把，甲醛＋铅，2026-07-28）](https://scjgj.sc.gov.cn/scsjgj/c101376/2026/7/28/904ca1ba96d14a768123bff5cb73fe4c.shtml)
-- 中国质量新闻网《徐州亮辉家具有限公司召回 ABC 牌书椅》（4 把，6～12 mm 孔，2026-11-06）（转载摘要，无官方原文链接，仅作线索）（文号/期号：2026-11-06 徐州亮辉家具 ABC 牌书椅主动召回 4 把；原因：召回公告原文未在总局缺陷产品召回中心及属地市场监管部门官网检索到可访问直链，仅媒体转述）
+- [市场监管总局缺陷产品召回技术中心《徐州亮辉家具有限公司召回 ABC 牌书椅》（4 把；座面底部构件存在 6～12mm 刚性孔；2026-06-12～2026-07-12 制造批次；2026-11-05 发布；中国质量新闻网 2026-11-06 同题转载）](https://www.samrdprc.org.cn/xfpzh/art/2026/art_9c1883b6814544dd82bd979e58c09d7a.html?type=nFZcuWzfh2c41ylKrWj7k)
 - [日本 METI《リコール製品の概要》（KOKUYO ingLIFE C05 系列，12,375 台，2026-10-07）](https://www.meti.go.jp/product_safety/recall/file/261006-1.html)

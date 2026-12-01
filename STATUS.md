@@ -29,7 +29,7 @@
 | C | 2 | 1% | 需补官方文书（下一阶段 P0） |
 | **合计** | **263** | **100%** | — |
 
-- 全库外链 **1936** 条；官方原始链接 **1150** 条；自媒体/短视频转载链接 **2** 条。
+- 全库外链 **1945** 条；官方原始链接 **1159** 条；自媒体/短视频转载链接 **2** 条。
 - 仍含转载来源的页面 **2** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/06-kids/rain-gear.md`
@@ -333,12 +333,12 @@
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
 | [blue-planet.md](Spec/07-services/blue-planet.md) | ✅ | v1.0 | 2026-11-30 |
-| [capitaland.md](Spec/07-services/capitaland.md) | ✅ | v1.0 | 2026-11-30 |
+| [capitaland.md](Spec/07-services/capitaland.md) | ✅ | v1.0 | 2026-12-01 |
 | [courses.md](Spec/07-services/courses.md) | ✅ | v1.0 | 2026-11-30 |
 | [dental.md](Spec/07-services/dental.md) | ✅ | v1.0 | 2026-11-30 |
 | [gym.md](Spec/07-services/gym.md) | ✅ | v1.0 | 2026-11-30 |
 | [home-repair.md](Spec/07-services/home-repair.md) | ✅ | v1.0 | 2026-11-30 |
-| [mall-prepaid.md](Spec/07-services/mall-prepaid.md) | ✅ | v1.0 | 2026-11-30 |
+| [mall-prepaid.md](Spec/07-services/mall-prepaid.md) | ✅ | v1.0 | 2026-12-01 |
 | [marriage-agency.md](Spec/07-services/marriage-agency.md) | ✅ | v1.0 | 2026-11-30 |
 | [medical-aesthetic.md](Spec/07-services/medical-aesthetic.md) | ✅ | v1.0 | 2026-11-30 |
 | [membership.md](Spec/07-services/membership.md) | ✅ | v1.0 | 2026-11-30 |
@@ -356,7 +356,7 @@
 
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
-| [boycott-discrimination.md](Spec/08-boycott/boycott-discrimination.md) | ✅ | v1.0 | 2026-11-30 |
+| [boycott-discrimination.md](Spec/08-boycott/boycott-discrimination.md) | ✅ | v1.0 | 2026-12-01 |
 | [china-boycott.md](Spec/08-boycott/china-boycott.md) | ✅ | v1.0 | 2026-11-30 |
 | [pyramid-scheme.md](Spec/08-boycott/pyramid-scheme.md) | ✅ | v1.0 | 2026-11-30 |
 | [toxic-celebrities.md](Spec/08-boycott/toxic-celebrities.md) | ✅ | v1.0 | 2026-11-30 |
@@ -368,15 +368,15 @@
 | [315-exposed.md](Spec/09-reference/315-exposed.md) | ✅ | v1.0 | 2026-11-30 |
 | [acquired-foreign-brands.md](Spec/09-reference/acquired-foreign-brands.md) | ✅ | v1.0 | 2026-11-30 |
 | [backlog.md](Spec/09-reference/backlog.md) | ✅ | v4.0 | 2026-11-30 |
-| [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.0 | 2026-11-30 |
-| [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-11-30 |
+| [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.0 | 2026-12-01 |
+| [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-12-01 |
 | [e-platforms.md](Spec/09-reference/e-platforms.md) | ✅ | v1.0 | 2026-11-30 |
 | [guangdong-notices.md](Spec/09-reference/guangdong-notices.md) | ✅ | v1.2 | 2026-11-30 |
-| [hebei-notices.md](Spec/09-reference/hebei-notices.md) | ✅ | v1.0 | 2026-11-30 |
-| [jilin-notices.md](Spec/09-reference/jilin-notices.md) | ✅ | v1.0 | 2026-11-30 |
-| [jingzao.md](Spec/09-reference/jingzao.md) | ✅ | v1.0 | 2026-11-30 |
-| [live-commerce.md](Spec/09-reference/live-commerce.md) | ✅ | v1.0 | 2026-11-30 |
+| [hebei-notices.md](Spec/09-reference/hebei-notices.md) | ✅ | v1.0 | 2026-12-01 |
+| [jilin-notices.md](Spec/09-reference/jilin-notices.md) | ✅ | v1.0 | 2026-12-01 |
+| [jingzao.md](Spec/09-reference/jingzao.md) | ✅ | v1.0 | 2026-12-01 |
+| [live-commerce.md](Spec/09-reference/live-commerce.md) | ✅ | v1.0 | 2026-12-01 |
 | [mass-brands.md](Spec/09-reference/mass-brands.md) | ✅ | v1.0 | 2026-11-30 |
 | [muji.md](Spec/09-reference/muji.md) | ✅ | v1.0 | 2026-11-30 |
 | [official-sources.md](Spec/09-reference/official-sources.md) | ✅ | v1.0 | 2026-11-30 |
-| [shandong-notices.md](Spec/09-reference/shandong-notices.md) | ✅ | v1.0 | 2026-11-30 |
+| [shandong-notices.md](Spec/09-reference/shandong-notices.md) | ✅ | v1.0 | 2026-12-01 |
