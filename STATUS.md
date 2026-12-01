@@ -24,12 +24,12 @@
 
 | 证据等级 | 页数 | 占比 | 含义 |
 | ---- | ---: | ---: | ---- |
-| A | 224 | 85% | 可直接引用原始文书 |
-| B | 37 | 14% | 权威媒体转述，可作依据 |
+| A | 225 | 86% | 可直接引用原始文书 |
+| B | 36 | 14% | 权威媒体转述，可作依据 |
 | C | 2 | 1% | 需补官方文书（下一阶段 P0） |
 | **合计** | **263** | **100%** | — |
 
-- 全库外链 **1918** 条；官方原始链接 **1132** 条；自媒体/短视频转载链接 **2** 条。
+- 全库外链 **1934** 条；官方原始链接 **1148** 条；自媒体/短视频转载链接 **2** 条。
 - 仍含转载来源的页面 **2** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/06-kids/rain-gear.md`
@@ -132,7 +132,7 @@
 | [sevenwolves.md](Spec/02-clothing/sevenwolves.md) | ✅ | v1.0 | 2026-11-30 |
 | [socks.md](Spec/02-clothing/socks.md) | ✅ | v1.0 | 2026-11-30 |
 | [synthetic-fabric.md](Spec/02-clothing/synthetic-fabric.md) | ✅ | v1.0 | 2026-11-30 |
-| [underwear-pants.md](Spec/02-clothing/underwear-pants.md) | ✅ | v1.0 | 2026-11-30 |
+| [underwear-pants.md](Spec/02-clothing/underwear-pants.md) | ✅ | v1.0 | 2026-12-01 |
 | [underwear.md](Spec/02-clothing/underwear.md) | ✅ | v1.0 | 2026-11-30 |
 | [uniqlo.md](Spec/02-clothing/uniqlo.md) | ✅ | v1.0 | 2026-11-30 |
 
