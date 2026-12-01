@@ -29,7 +29,7 @@
 | C | 2 | 1% | 需补官方文书（下一阶段 P0） |
 | **合计** | **263** | **100%** | — |
 
-- 全库外链 **1934** 条；官方原始链接 **1148** 条；自媒体/短视频转载链接 **2** 条。
+- 全库外链 **1936** 条；官方原始链接 **1150** 条；自媒体/短视频转载链接 **2** 条。
 - 仍含转载来源的页面 **2** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/06-kids/rain-gear.md`
@@ -39,8 +39,8 @@
 
 | 优先级 | 专题 | 页面 | 状态 | 版本 | 更新 |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| P0 | 儿童安全座椅 | [safety-seat.md](Spec/06-kids/safety-seat.md) | ✅ | v1.0 | 2026-11-30 |
-| P0 | 婴儿推车 | [stroller.md](Spec/06-kids/stroller.md) | ✅ | v1.1 | 2026-11-30 |
+| P0 | 儿童安全座椅 | [safety-seat.md](Spec/06-kids/safety-seat.md) | ✅ | v1.0 | 2026-12-01 |
+| P0 | 婴儿推车 | [stroller.md](Spec/06-kids/stroller.md) | ✅ | v1.1 | 2026-12-01 |
 | P0 | 儿童玩具 | [toys.md](Spec/06-kids/toys.md) | ✅ | v1.5 | 2026-11-30 |
 | P0 | 婴儿纸尿裤 | [diapers.md](Spec/06-kids/diapers.md) | ✅ | v0.9 | 2026-11-30 |
 | P0 | 学生文具/书包/书皮 | [school-supplies.md](Spec/06-kids/school-supplies.md) | ✅ | v1.1 | 2026-11-30 |
@@ -58,14 +58,14 @@
 | P1 | 空气炸锅 | [air-fryer.md](Spec/03-living/air-fryer.md) | ✅ | v1.1 | 2026-11-30 |
 | P1 | 电饭煲/压力锅 | [rice-cooker.md](Spec/03-living/rice-cooker.md) | ✅ | v1.1 | 2026-11-30 |
 | P1 | 取暖器 | [heater.md](Spec/03-living/heater.md) | ✅ | v1.1 | 2026-11-30 |
-| P1 | 加湿器 | [humidifier.md](Spec/03-living/humidifier.md) | ✅ | v1.3 | 2026-11-30 |
+| P1 | 加湿器 | [humidifier.md](Spec/03-living/humidifier.md) | ✅ | v1.3 | 2026-12-01 |
 | P1 | 洗手液/消毒液 | [hand-wash.md](Spec/05-daily-use/hand-wash.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 防晒霜 | [sunscreen.md](Spec/05-daily-use/sunscreen.md) | ✅ | v1.1 | 2026-11-30 |
 | P1 | 面膜 | [mask.md](Spec/05-daily-use/mask.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 儿童牙膏 | [kids-toothpaste.md](Spec/05-daily-use/kids-toothpaste.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 头盔 | [helmet.md](Spec/03-living/helmet.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 儿童泳圈 | [swim-ring.md](Spec/03-living/swim-ring.md) | ✅ | v1.0 | 2026-11-30 |
-| P1 | 滑板车/平衡车 | [scooter.md](Spec/03-living/scooter.md) | ✅ | v1.0 | 2026-11-30 |
+| P1 | 滑板车/平衡车 | [scooter.md](Spec/03-living/scooter.md) | ✅ | v1.0 | 2026-12-01 |
 | P1 | 板材/涂料 | [board-paint.md](Spec/03-living/board-paint.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 床垫 | [mattress.md](Spec/03-living/mattress.md) | ✅ | v1.0 | 2026-11-30 |
 | P1 | 瓷砖/石材 | [tile.md](Spec/03-living/tile.md) | ✅ | v1.0 | 2026-11-30 |
@@ -84,16 +84,16 @@
 | [coffee.md](Spec/01-food/coffee.md) | ✅ | v1.0 | 2026-11-30 |
 | [condiment.md](Spec/01-food/condiment.md) | ✅ | v1.1 | 2026-11-30 |
 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.0 | 2026-11-30 |
-| [cured-meat.md](Spec/01-food/cured-meat.md) | ✅ | v1.0 | 2026-11-30 |
+| [cured-meat.md](Spec/01-food/cured-meat.md) | ✅ | v1.0 | 2026-12-01 |
 | [dairy-guide.md](Spec/01-food/dairy-guide.md) | ✅ | v1.0 | 2026-11-30 |
-| [dried-fruit.md](Spec/01-food/dried-fruit.md) | ✅ | v1.1 | 2026-11-30 |
+| [dried-fruit.md](Spec/01-food/dried-fruit.md) | ✅ | v1.1 | 2026-12-01 |
 | [food-safety.md](Spec/01-food/food-safety.md) | ✅ | v1.0 | 2026-11-30 |
 | [frozen-food.md](Spec/01-food/frozen-food.md) | ✅ | v1.0 | 2026-11-30 |
-| [hema.md](Spec/01-food/hema.md) | ✅ | v1.0 | 2026-11-30 |
+| [hema.md](Spec/01-food/hema.md) | ✅ | v1.0 | 2026-12-01 |
 | [honey.md](Spec/01-food/honey.md) | ✅ | v1.1 | 2026-11-30 |
 | [ice-cream.md](Spec/01-food/ice-cream.md) | ✅ | v1.0 | 2026-11-30 |
 | [infant-food.md](Spec/01-food/infant-food.md) | ✅ | v1.0 | 2026-11-30 |
-| [infant-formula.md](Spec/01-food/infant-formula.md) | ✅ | v1.0 | 2026-11-30 |
+| [infant-formula.md](Spec/01-food/infant-formula.md) | ✅ | v1.0 | 2026-12-01 |
 | [instant-noodles.md](Spec/01-food/instant-noodles.md) | ✅ | v1.0 | 2026-11-30 |
 | [jelly.md](Spec/01-food/jelly.md) | ✅ | v1.0 | 2026-11-30 |
 | [kids-snacks.md](Spec/01-food/kids-snacks.md) | ✅ | v1.0 | 2026-11-30 |
@@ -103,12 +103,12 @@
 | [nuts.md](Spec/01-food/nuts.md) | ✅ | v1.1 | 2026-11-30 |
 | [pet-food.md](Spec/01-food/pet-food.md) | ✅ | v1.1 | 2026-11-30 |
 | [pickles.md](Spec/01-food/pickles.md) | ✅ | v1.1 | 2026-11-30 |
-| [prepared-food.md](Spec/01-food/prepared-food.md) | ✅ | v1.0 | 2026-11-30 |
+| [prepared-food.md](Spec/01-food/prepared-food.md) | ✅ | v1.0 | 2026-12-01 |
 | [qixian.md](Spec/01-food/qixian.md) | ✅ | v1.0 | 2026-11-30 |
 | [restaurant-food.md](Spec/01-food/restaurant-food.md) | ✅ | v1.0 | 2026-11-30 |
 | [rice.md](Spec/01-food/rice.md) | ✅ | v1.0 | 2026-11-30 |
 | [sams.md](Spec/01-food/sams.md) | ✅ | v1.1 | 2026-12-01 |
-| [shanzhai-food.md](Spec/01-food/shanzhai-food.md) | ✅ | v1.0 | 2026-11-30 |
+| [shanzhai-food.md](Spec/01-food/shanzhai-food.md) | ✅ | v1.0 | 2026-12-01 |
 | [shrimp.md](Spec/01-food/shrimp.md) | ✅ | v1.0 | 2026-11-30 |
 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.1 | 2026-11-30 |
 | [spicy-strips.md](Spec/01-food/spicy-strips.md) | ✅ | v1.0 | 2026-11-30 |
@@ -120,112 +120,112 @@
 
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
-| [bosideng.md](Spec/02-clothing/bosideng.md) | ✅ | v1.0 | 2026-11-30 |
+| [bosideng.md](Spec/02-clothing/bosideng.md) | ✅ | v1.0 | 2026-12-01 |
 | [elderly-wear.md](Spec/02-clothing/elderly-wear.md) | ✅ | v1.0 | 2026-11-30 |
 | [fashion-quality.md](Spec/02-clothing/fashion-quality.md) | ✅ | v1.0 | 2026-11-30 |
 | [fleece-top.md](Spec/02-clothing/fleece-top.md) | ✅ | v1.0 | 2026-11-30 |
-| [hm.md](Spec/02-clothing/hm.md) | ✅ | v1.0 | 2026-11-30 |
-| [lining.md](Spec/02-clothing/lining.md) | ✅ | v1.0 | 2026-11-30 |
-| [nike.md](Spec/02-clothing/nike.md) | ✅ | v1.0 | 2026-11-30 |
-| [rainwear.md](Spec/02-clothing/rainwear.md) | ✅ | v1.0 | 2026-11-30 |
-| [school-uniform.md](Spec/02-clothing/school-uniform.md) | ✅ | v1.0 | 2026-11-30 |
+| [hm.md](Spec/02-clothing/hm.md) | ✅ | v1.0 | 2026-12-01 |
+| [lining.md](Spec/02-clothing/lining.md) | ✅ | v1.0 | 2026-12-01 |
+| [nike.md](Spec/02-clothing/nike.md) | ✅ | v1.0 | 2026-12-01 |
+| [rainwear.md](Spec/02-clothing/rainwear.md) | ✅ | v1.0 | 2026-12-01 |
+| [school-uniform.md](Spec/02-clothing/school-uniform.md) | ✅ | v1.0 | 2026-12-01 |
 | [sevenwolves.md](Spec/02-clothing/sevenwolves.md) | ✅ | v1.0 | 2026-11-30 |
-| [socks.md](Spec/02-clothing/socks.md) | ✅ | v1.0 | 2026-11-30 |
+| [socks.md](Spec/02-clothing/socks.md) | ✅ | v1.0 | 2026-12-01 |
 | [synthetic-fabric.md](Spec/02-clothing/synthetic-fabric.md) | ✅ | v1.0 | 2026-11-30 |
 | [underwear-pants.md](Spec/02-clothing/underwear-pants.md) | ✅ | v1.0 | 2026-12-01 |
 | [underwear.md](Spec/02-clothing/underwear.md) | ✅ | v1.0 | 2026-11-30 |
-| [uniqlo.md](Spec/02-clothing/uniqlo.md) | ✅ | v1.0 | 2026-11-30 |
+| [uniqlo.md](Spec/02-clothing/uniqlo.md) | ✅ | v1.0 | 2026-12-01 |
 
 ### 居家 / 家电 / 出行硬件（`03-living`）
 
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
-| [aima.md](Spec/03-living/aima.md) | ✅ | v1.0 | 2026-11-30 |
+| [aima.md](Spec/03-living/aima.md) | ✅ | v1.0 | 2026-12-01 |
 | [air-conditioner.md](Spec/03-living/air-conditioner.md) | ✅ | v1.1 | 2026-11-30 |
 | [air-freshener.md](Spec/03-living/air-freshener.md) | ✅ | v1.0 | 2026-11-30 |
 | [air-fryer.md](Spec/03-living/air-fryer.md) | ✅ | v1.1 | 2026-11-30 |
-| [air-purifier.md](Spec/03-living/air-purifier.md) | ✅ | v0.8 | 2026-11-30 |
-| [bathroom-cabinet.md](Spec/03-living/bathroom-cabinet.md) | ✅ | v1.0 | 2026-11-30 |
+| [air-purifier.md](Spec/03-living/air-purifier.md) | ✅ | v0.8 | 2026-12-01 |
+| [bathroom-cabinet.md](Spec/03-living/bathroom-cabinet.md) | ✅ | v1.0 | 2026-12-01 |
 | [bed-sheet.md](Spec/03-living/bed-sheet.md) | ✅ | v1.0 | 2026-11-30 |
 | [bedding.md](Spec/03-living/bedding.md) | ✅ | v1.1 | 2026-11-30 |
-| [bicycle.md](Spec/03-living/bicycle.md) | ✅ | v1.0 | 2026-11-30 |
-| [blanket.md](Spec/03-living/blanket.md) | ✅ | v1.0 | 2026-11-30 |
-| [blender.md](Spec/03-living/blender.md) | ✅ | v1.0 | 2026-11-30 |
+| [bicycle.md](Spec/03-living/bicycle.md) | ✅ | v1.0 | 2026-12-01 |
+| [blanket.md](Spec/03-living/blanket.md) | ✅ | v1.0 | 2026-12-01 |
+| [blender.md](Spec/03-living/blender.md) | ✅ | v1.0 | 2026-12-01 |
 | [board-paint.md](Spec/03-living/board-paint.md) | ✅ | v1.0 | 2026-11-30 |
-| [boyang.md](Spec/03-living/boyang.md) | ✅ | v1.0 | 2026-11-30 |
+| [boyang.md](Spec/03-living/boyang.md) | ✅ | v1.0 | 2026-12-01 |
 | [canhuaniangniang.md](Spec/03-living/canhuaniangniang.md) | ✅ | v1.0 | 2026-11-30 |
 | [ciyun.md](Spec/03-living/ciyun.md) | ✅ | v1.0 | 2026-11-30 |
 | [clothes-dryer.md](Spec/03-living/clothes-dryer.md) | ✅ | v1.0 | 2026-11-30 |
 | [coffee-juicer.md](Spec/03-living/coffee-juicer.md) | ✅ | v1.0 | 2026-11-30 |
-| [curtain-rug.md](Spec/03-living/curtain-rug.md) | ✅ | v0.8 | 2026-11-30 |
+| [curtain-rug.md](Spec/03-living/curtain-rug.md) | ✅ | v0.8 | 2026-12-01 |
 | [dehumidifier.md](Spec/03-living/dehumidifier.md) | ✅ | v0.8 | 2026-11-30 |
 | [dishwasher.md](Spec/03-living/dishwasher.md) | ✅ | v1.1 | 2026-11-30 |
 | [drain.md](Spec/03-living/drain.md) | ✅ | v1.0 | 2026-11-30 |
 | [drying-rack.md](Spec/03-living/drying-rack.md) | ✅ | v1.0 | 2026-11-30 |
-| [e-bike-charger.md](Spec/03-living/e-bike-charger.md) | ✅ | v1.0 | 2026-11-30 |
+| [e-bike-charger.md](Spec/03-living/e-bike-charger.md) | ✅ | v1.0 | 2026-12-01 |
 | [e-bike.md](Spec/03-living/e-bike.md) | ✅ | v1.0 | 2026-11-30 |
-| [electric-blanket.md](Spec/03-living/electric-blanket.md) | ✅ | v1.3 | 2026-11-30 |
+| [electric-blanket.md](Spec/03-living/electric-blanket.md) | ✅ | v1.3 | 2026-12-01 |
 | [electric-fan.md](Spec/03-living/electric-fan.md) | ✅ | v1.1 | 2026-11-30 |
 | [electric-water-heater.md](Spec/03-living/electric-water-heater.md) | ✅ | v1.1 | 2026-11-30 |
-| [electrical.md](Spec/03-living/electrical.md) | ✅ | v1.0 | 2026-11-30 |
+| [electrical.md](Spec/03-living/electrical.md) | ✅ | v1.0 | 2026-12-01 |
 | [ev-bankrupt-brands.md](Spec/03-living/ev-bankrupt-brands.md) | ✅ | v1.0 | 2026-11-30 |
-| [faucet-shower.md](Spec/03-living/faucet-shower.md) | ✅ | v1.0 | 2026-11-30 |
-| [floor-scrubber.md](Spec/03-living/floor-scrubber.md) | ✅ | v1.0 | 2026-11-30 |
-| [fuanna.md](Spec/03-living/fuanna.md) | ✅ | v1.0 | 2026-11-30 |
-| [furniture.md](Spec/03-living/furniture.md) | ✅ | v1.0 | 2026-11-30 |
+| [faucet-shower.md](Spec/03-living/faucet-shower.md) | ✅ | v1.0 | 2026-12-01 |
+| [floor-scrubber.md](Spec/03-living/floor-scrubber.md) | ✅ | v1.0 | 2026-12-01 |
+| [fuanna.md](Spec/03-living/fuanna.md) | ✅ | v1.0 | 2026-12-01 |
+| [furniture.md](Spec/03-living/furniture.md) | ✅ | v1.0 | 2026-12-01 |
 | [gas-appliance.md](Spec/03-living/gas-appliance.md) | ✅ | v1.0 | 2026-11-30 |
 | [gas-stove.md](Spec/03-living/gas-stove.md) | ✅ | v1.0 | 2026-11-30 |
 | [gas-water-heater.md](Spec/03-living/gas-water-heater.md) | ✅ | v1.0 | 2026-11-30 |
 | [hand-dryer.md](Spec/03-living/hand-dryer.md) | ✅ | v1.1 | 2026-11-30 |
-| [hand-warmer.md](Spec/03-living/hand-warmer.md) | ✅ | v1.0 | 2026-11-30 |
+| [hand-warmer.md](Spec/03-living/hand-warmer.md) | ✅ | v1.0 | 2026-12-01 |
 | [heater.md](Spec/03-living/heater.md) | ✅ | v1.1 | 2026-11-30 |
-| [heating-pad.md](Spec/03-living/heating-pad.md) | ✅ | v1.0 | 2026-11-30 |
+| [heating-pad.md](Spec/03-living/heating-pad.md) | ✅ | v1.0 | 2026-12-01 |
 | [helmet.md](Spec/03-living/helmet.md) | ✅ | v1.0 | 2026-11-30 |
-| [hengyuanxiang.md](Spec/03-living/hengyuanxiang.md) | ✅ | v1.0 | 2026-11-30 |
+| [hengyuanxiang.md](Spec/03-living/hengyuanxiang.md) | ✅ | v1.0 | 2026-12-01 |
 | [home-appliance.md](Spec/03-living/home-appliance.md) | ✅ | v1.1 | 2026-11-30 |
 | [home-renovation.md](Spec/03-living/home-renovation.md) | ✅ | v1.0 | 2026-11-30 |
-| [humidifier.md](Spec/03-living/humidifier.md) | ✅ | v1.3 | 2026-11-30 |
+| [humidifier.md](Spec/03-living/humidifier.md) | ✅ | v1.3 | 2026-12-01 |
 | [induction-cooker.md](Spec/03-living/induction-cooker.md) | ✅ | v1.0 | 2026-11-30 |
-| [iron.md](Spec/03-living/iron.md) | ✅ | v1.1 | 2026-11-30 |
-| [kettle.md](Spec/03-living/kettle.md) | ✅ | v1.3 | 2026-11-30 |
+| [iron.md](Spec/03-living/iron.md) | ✅ | v1.1 | 2026-12-01 |
+| [kettle.md](Spec/03-living/kettle.md) | ✅ | v1.3 | 2026-12-01 |
 | [lighting.md](Spec/03-living/lighting.md) | ✅ | v1.0 | 2026-11-30 |
 | [luolai.md](Spec/03-living/luolai.md) | ✅ | v1.0 | 2026-11-30 |
 | [major-appliance.md](Spec/03-living/major-appliance.md) | ✅ | v1.0 | 2026-11-30 |
 | [mattress.md](Spec/03-living/mattress.md) | ✅ | v1.0 | 2026-11-30 |
-| [microwave.md](Spec/03-living/microwave.md) | ✅ | v0.8 | 2026-11-30 |
+| [microwave.md](Spec/03-living/microwave.md) | ✅ | v0.8 | 2026-12-01 |
 | [mite-cleaner.md](Spec/03-living/mite-cleaner.md) | ✅ | v0.8 | 2026-11-30 |
 | [new-energy-car.md](Spec/03-living/new-energy-car.md) | ✅ | v1.0 | 2026-11-30 |
-| [ninebot.md](Spec/03-living/ninebot.md) | ✅ | v1.0 | 2026-11-30 |
-| [niu.md](Spec/03-living/niu.md) | ✅ | v1.0 | 2026-11-30 |
-| [office-chair.md](Spec/03-living/office-chair.md) | ✅ | v1.1 | 2026-11-30 |
+| [ninebot.md](Spec/03-living/ninebot.md) | ✅ | v1.0 | 2026-12-01 |
+| [niu.md](Spec/03-living/niu.md) | ✅ | v1.0 | 2026-12-01 |
+| [office-chair.md](Spec/03-living/office-chair.md) | ✅ | v1.1 | 2026-12-01 |
 | [oven.md](Spec/03-living/oven.md) | ✅ | v1.0 | 2026-11-30 |
 | [pillow.md](Spec/03-living/pillow.md) | ✅ | v1.0 | 2026-11-30 |
-| [pressure-cooker.md](Spec/03-living/pressure-cooker.md) | ✅ | v1.0 | 2026-11-30 |
-| [qianhuang.md](Spec/03-living/qianhuang.md) | ✅ | v1.0 | 2026-11-30 |
+| [pressure-cooker.md](Spec/03-living/pressure-cooker.md) | ✅ | v1.0 | 2026-12-01 |
+| [qianhuang.md](Spec/03-living/qianhuang.md) | ✅ | v1.0 | 2026-12-01 |
 | [range-hood.md](Spec/03-living/range-hood.md) | ✅ | v1.0 | 2026-11-30 |
 | [refrigerator.md](Spec/03-living/refrigerator.md) | ✅ | v1.0 | 2026-11-30 |
 | [rice-cooker.md](Spec/03-living/rice-cooker.md) | ✅ | v1.1 | 2026-11-30 |
 | [robot-vacuum.md](Spec/03-living/robot-vacuum.md) | ✅ | v0.9 | 2026-11-30 |
 | [ruibai.md](Spec/03-living/ruibai.md) | ✅ | v1.0 | 2026-11-30 |
-| [ruide.md](Spec/03-living/ruide.md) | ✅ | v1.0 | 2026-11-30 |
-| [scooter.md](Spec/03-living/scooter.md) | ✅ | v1.0 | 2026-11-30 |
+| [ruide.md](Spec/03-living/ruide.md) | ✅ | v1.0 | 2026-12-01 |
+| [scooter.md](Spec/03-living/scooter.md) | ✅ | v1.0 | 2026-12-01 |
 | [security-camera.md](Spec/03-living/security-camera.md) | ✅ | v1.0 | 2026-11-30 |
 | [shanshui.md](Spec/03-living/shanshui.md) | ✅ | v1.0 | 2026-11-30 |
 | [shuixing.md](Spec/03-living/shuixing.md) | ✅ | v1.0 | 2026-11-30 |
-| [silk-quilt.md](Spec/03-living/silk-quilt.md) | ✅ | v1.0 | 2026-11-30 |
+| [silk-quilt.md](Spec/03-living/silk-quilt.md) | ✅ | v1.0 | 2026-12-01 |
 | [small-heater.md](Spec/03-living/small-heater.md) | ✅ | v1.0 | 2026-11-30 |
 | [smart-lock.md](Spec/03-living/smart-lock.md) | ✅ | v1.1 | 2026-11-30 |
 | [sofa.md](Spec/03-living/sofa.md) | ✅ | v1.0 | 2026-11-30 |
 | [swim-ring.md](Spec/03-living/swim-ring.md) | ✅ | v1.0 | 2026-11-30 |
-| [taihuxue.md](Spec/03-living/taihuxue.md) | ✅ | v1.0 | 2026-11-30 |
+| [taihuxue.md](Spec/03-living/taihuxue.md) | ✅ | v1.0 | 2026-12-01 |
 | [tile.md](Spec/03-living/tile.md) | ✅ | v1.0 | 2026-11-30 |
-| [toilet.md](Spec/03-living/toilet.md) | ✅ | v1.1 | 2026-11-30 |
+| [toilet.md](Spec/03-living/toilet.md) | ✅ | v1.1 | 2026-12-01 |
 | [ventilation-fan.md](Spec/03-living/ventilation-fan.md) | ✅ | v1.0 | 2026-11-30 |
 | [washing-machine.md](Spec/03-living/washing-machine.md) | ✅ | v1.0 | 2026-11-30 |
 | [water-dispenser.md](Spec/03-living/water-dispenser.md) | ✅ | v1.0 | 2026-11-30 |
 | [water-purifier.md](Spec/03-living/water-purifier.md) | ✅ | v1.1 | 2026-11-30 |
 | [xinyuan.md](Spec/03-living/xinyuan.md) | ✅ | v1.0 | 2026-11-30 |
-| [yadea.md](Spec/03-living/yadea.md) | ✅ | v1.0 | 2026-11-30 |
+| [yadea.md](Spec/03-living/yadea.md) | ✅ | v1.0 | 2026-12-01 |
 | [yinsang.md](Spec/03-living/yinsang.md) | ✅ | v1.0 | 2026-11-30 |
 
 ### 出行（`04-travel`）
@@ -241,32 +241,32 @@
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
 | [apple-accessory.md](Spec/05-daily-use/apple-accessory.md) | ✅ | v1.0 | 2026-11-30 |
-| [beauty-device.md](Spec/05-daily-use/beauty-device.md) | ✅ | v1.0 | 2026-11-30 |
+| [beauty-device.md](Spec/05-daily-use/beauty-device.md) | ✅ | v1.0 | 2026-12-01 |
 | [body-wash.md](Spec/05-daily-use/body-wash.md) | ✅ | v1.0 | 2026-11-30 |
-| [ceramics.md](Spec/05-daily-use/ceramics.md) | ✅ | v1.0 | 2026-11-30 |
-| [contact-lens.md](Spec/05-daily-use/contact-lens.md) | ✅ | v1.0 | 2026-11-30 |
-| [cookware.md](Spec/05-daily-use/cookware.md) | ✅ | v1.0 | 2026-11-30 |
+| [ceramics.md](Spec/05-daily-use/ceramics.md) | ✅ | v1.0 | 2026-12-01 |
+| [contact-lens.md](Spec/05-daily-use/contact-lens.md) | ✅ | v1.0 | 2026-12-01 |
+| [cookware.md](Spec/05-daily-use/cookware.md) | ✅ | v1.0 | 2026-12-01 |
 | [cosmetics.md](Spec/05-daily-use/cosmetics.md) | ✅ | v1.0 | 2026-11-30 |
 | [cutting-board.md](Spec/05-daily-use/cutting-board.md) | ✅ | v1.0 | 2026-11-30 |
 | [daily-chemical.md](Spec/05-daily-use/daily-chemical.md) | ✅ | v1.0 | 2026-11-30 |
-| [daily-items.md](Spec/05-daily-use/daily-items.md) | ✅ | v1.0 | 2026-11-30 |
+| [daily-items.md](Spec/05-daily-use/daily-items.md) | ✅ | v1.0 | 2026-12-01 |
 | [detergent-liquid.md](Spec/05-daily-use/detergent-liquid.md) | ✅ | v1.1 | 2026-11-30 |
 | [disposable-tableware.md](Spec/05-daily-use/disposable-tableware.md) | ✅ | v1.0 | 2026-11-30 |
-| [disposable-underwear.md](Spec/05-daily-use/disposable-underwear.md) | ✅ | v1.0 | 2026-11-30 |
+| [disposable-underwear.md](Spec/05-daily-use/disposable-underwear.md) | ✅ | v1.0 | 2026-12-01 |
 | [earphones.md](Spec/05-daily-use/earphones.md) | ✅ | v1.0 | 2026-11-30 |
 | [face-cream.md](Spec/05-daily-use/face-cream.md) | ✅ | v1.0 | 2026-11-30 |
 | [food-container.md](Spec/05-daily-use/food-container.md) | ✅ | v1.0 | 2026-11-30 |
-| [food-wrap.md](Spec/05-daily-use/food-wrap.md) | ✅ | v1.0 | 2026-11-30 |
-| [foot-bath.md](Spec/05-daily-use/foot-bath.md) | ✅ | v1.0 | 2026-11-30 |
-| [garment-steamer.md](Spec/05-daily-use/garment-steamer.md) | ✅ | v1.0 | 2026-11-30 |
+| [food-wrap.md](Spec/05-daily-use/food-wrap.md) | ✅ | v1.0 | 2026-12-01 |
+| [foot-bath.md](Spec/05-daily-use/foot-bath.md) | ✅ | v1.0 | 2026-12-01 |
+| [garment-steamer.md](Spec/05-daily-use/garment-steamer.md) | ✅ | v1.0 | 2026-12-01 |
 | [glasses.md](Spec/05-daily-use/glasses.md) | ✅ | v1.1 | 2026-11-30 |
-| [gold.md](Spec/05-daily-use/gold.md) | ✅ | v1.0 | 2026-11-30 |
+| [gold.md](Spec/05-daily-use/gold.md) | ✅ | v1.0 | 2026-12-01 |
 | [hairdryer.md](Spec/05-daily-use/hairdryer.md) | ✅ | v1.0 | 2026-11-30 |
 | [hand-wash.md](Spec/05-daily-use/hand-wash.md) | ✅ | v1.0 | 2026-11-30 |
 | [huawei.md](Spec/05-daily-use/huawei.md) | ✅ | v1.0 | 2026-11-30 |
-| [kao.md](Spec/05-daily-use/kao.md) | ✅ | v1.0 | 2026-11-30 |
+| [kao.md](Spec/05-daily-use/kao.md) | ✅ | v1.0 | 2026-12-01 |
 | [kids-toothpaste.md](Spec/05-daily-use/kids-toothpaste.md) | ✅ | v1.0 | 2026-11-30 |
-| [laptop.md](Spec/05-daily-use/laptop.md) | ✅ | v0.9 | 2026-11-30 |
+| [laptop.md](Spec/05-daily-use/laptop.md) | ✅ | v0.9 | 2026-12-01 |
 | [laundry-powder.md](Spec/05-daily-use/laundry-powder.md) | ✅ | v1.1 | 2026-11-30 |
 | [lion.md](Spec/05-daily-use/lion.md) | ✅ | v1.0 | 2026-11-30 |
 | [luggage.md](Spec/05-daily-use/luggage.md) | ✅ | v1.1 | 2026-11-30 |
@@ -296,12 +296,12 @@
 | [baby-carrier.md](Spec/06-kids/baby-carrier.md) | ✅ | v1.0 | 2026-11-30 |
 | [baby-crib.md](Spec/06-kids/baby-crib.md) | ✅ | v1.0 | 2026-11-30 |
 | [baby-food-maker.md](Spec/06-kids/baby-food-maker.md) | ✅ | v1.0 | 2026-11-30 |
-| [baby-laundry.md](Spec/06-kids/baby-laundry.md) | ✅ | v1.0 | 2026-11-30 |
+| [baby-laundry.md](Spec/06-kids/baby-laundry.md) | ✅ | v1.0 | 2026-12-01 |
 | [bottles.md](Spec/06-kids/bottles.md) | ✅ | v1.0 | 2026-11-30 |
 | [diapers.md](Spec/06-kids/diapers.md) | ✅ | v0.9 | 2026-11-30 |
 | [hair-clipper.md](Spec/06-kids/hair-clipper.md) | ✅ | v1.0 | 2026-11-30 |
 | [high-chair.md](Spec/06-kids/high-chair.md) | ✅ | v1.0 | 2026-11-30 |
-| [kids-bath.md](Spec/06-kids/kids-bath.md) | ✅ | v1.0 | 2026-11-30 |
+| [kids-bath.md](Spec/06-kids/kids-bath.md) | ✅ | v1.0 | 2026-12-01 |
 | [kids-bedding.md](Spec/06-kids/kids-bedding.md) | ✅ | v1.0 | 2026-11-30 |
 | [kids-clothing.md](Spec/06-kids/kids-clothing.md) | ✅ | v1.0 | 2026-11-30 |
 | [kids-cup.md](Spec/06-kids/kids-cup.md) | ✅ | v0.8 | 2026-11-30 |
@@ -312,17 +312,17 @@
 | [kids-thermos.md](Spec/06-kids/kids-thermos.md) | ✅ | v1.0 | 2026-11-30 |
 | [play-mat.md](Spec/06-kids/play-mat.md) | ✅ | v1.0 | 2026-11-30 |
 | [primary-school.md](Spec/06-kids/primary-school.md) | ✅ | v1.0 | 2026-11-30 |
-| [rain-gear.md](Spec/06-kids/rain-gear.md) | ✅ | v1.0 | 2026-11-30 |
+| [rain-gear.md](Spec/06-kids/rain-gear.md) | ✅ | v1.0 | 2026-12-01 |
 | [safety-gate.md](Spec/06-kids/safety-gate.md) | ✅ | v1.0 | 2026-11-30 |
-| [safety-seat.md](Spec/06-kids/safety-seat.md) | ✅ | v1.0 | 2026-11-30 |
+| [safety-seat.md](Spec/06-kids/safety-seat.md) | ✅ | v1.0 | 2026-12-01 |
 | [school-supplies.md](Spec/06-kids/school-supplies.md) | ✅ | v1.1 | 2026-11-30 |
 | [shoes.md](Spec/06-kids/shoes.md) | ✅ | v1.0 | 2026-11-30 |
-| [stroller.md](Spec/06-kids/stroller.md) | ✅ | v1.1 | 2026-11-30 |
+| [stroller.md](Spec/06-kids/stroller.md) | ✅ | v1.1 | 2026-12-01 |
 | [study-desk.md](Spec/06-kids/study-desk.md) | ✅ | v1.0 | 2026-11-30 |
 | [study-lamp.md](Spec/06-kids/study-lamp.md) | ✅ | v1.0 | 2026-11-30 |
 | [tableware.md](Spec/06-kids/tableware.md) | ✅ | v1.0 | 2026-11-30 |
 | [toddler-shoes.md](Spec/06-kids/toddler-shoes.md) | ✅ | v1.0 | 2026-11-30 |
-| [toxic-textbooks.md](Spec/06-kids/toxic-textbooks.md) | ✅ | v1.0 | 2026-11-30 |
+| [toxic-textbooks.md](Spec/06-kids/toxic-textbooks.md) | ✅ | v1.0 | 2026-12-01 |
 | [toys.md](Spec/06-kids/toys.md) | ✅ | v1.5 | 2026-11-30 |
 | [walker.md](Spec/06-kids/walker.md) | ✅ | v1.0 | 2026-11-30 |
 | [watch.md](Spec/06-kids/watch.md) | ✅ | v0.8 | 2026-11-30 |
