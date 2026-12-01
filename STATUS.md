@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **267** 页：✅ 完成 **267**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
+> 自动生成：`python3 scripts/status.py`。共 **271** 页：✅ 完成 **271**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 
 ## 一、按分类统计
@@ -13,10 +13,10 @@
 | 出行（`04-travel`） | 3 | 3 | 0 | 0 | 100% |
 | 日化 / 日用（`05-daily-use`） | 48 | 48 | 0 | 0 | 100% |
 | 儿童（`06-kids`） | 34 | 34 | 0 | 0 | 100% |
-| 服务 / 预付（`07-services`） | 23 | 23 | 0 | 0 | 100% |
+| 服务 / 预付（`07-services`） | 27 | 27 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 15 | 15 | 0 | 0 | 100% |
-| **合计** | **267** | **267** | **0** | **0** | **100%** |
+| **合计** | **271** | **271** | **0** | **0** | **100%** |
 
 ## 二、证据质量看板
 
@@ -24,15 +24,16 @@
 
 | 证据等级 | 页数 | 占比 | 含义 |
 | ---- | ---: | ---: | ---- |
-| A | 229 | 86% | 可直接引用原始文书 |
+| A | 233 | 86% | 可直接引用原始文书 |
 | B | 36 | 13% | 权威媒体转述，可作依据 |
 | C | 2 | 1% | 需补官方文书（下一阶段 P0） |
-| **合计** | **267** | **100%** | — |
+| **合计** | **271** | **100%** | — |
 
-- 全库外链 **1976** 条；官方原始链接 **1185** 条；自媒体/短视频转载链接 **2** 条。
-- 仍含转载来源的页面 **2** 页，清单见 `README.md` 末尾说明；优先处理清单：
+- 全库外链 **2017** 条；官方原始链接 **1219** 条；自媒体/短视频转载链接 **3** 条。
+- 仍含转载来源的页面 **3** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/06-kids/rain-gear.md`
+  - `Spec/07-services/car-rental.md`
   - `Spec/07-services/dental.md`
 
 ## 三、P0 / P1 任务完成情况
@@ -332,29 +333,33 @@
 
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
-| [beauty-salon-prepaid.md](Spec/07-services/beauty-salon-prepaid.md) | ✅ | v1.0 |  |
+| [beauty-salon-prepaid.md](Spec/07-services/beauty-salon-prepaid.md) | ✅ | v1.0 | 2026-12-01 |
 | [blue-planet.md](Spec/07-services/blue-planet.md) | ✅ | v1.0 | 2026-11-30 |
 | [capitaland.md](Spec/07-services/capitaland.md) | ✅ | v1.0 | 2026-12-01 |
+| [car-rental.md](Spec/07-services/car-rental.md) | ✅ | v1.0 |  |
 | [courses.md](Spec/07-services/courses.md) | ✅ | v1.0 | 2026-11-30 |
 | [dental.md](Spec/07-services/dental.md) | ✅ | v1.0 | 2026-11-30 |
 | [gym.md](Spec/07-services/gym.md) | ✅ | v1.0 | 2026-11-30 |
+| [home-cleaning.md](Spec/07-services/home-cleaning.md) | ✅ | v1.0 |  |
 | [home-repair.md](Spec/07-services/home-repair.md) | ✅ | v1.0 | 2026-11-30 |
-| [housekeeping.md](Spec/07-services/housekeeping.md) | ✅ | v1.0 |  |
+| [housekeeping.md](Spec/07-services/housekeeping.md) | ✅ | v1.0 | 2026-12-01 |
 | [mall-prepaid.md](Spec/07-services/mall-prepaid.md) | ✅ | v1.0 | 2026-12-01 |
-| [marriage-agency.md](Spec/07-services/marriage-agency.md) | ✅ | v1.0 | 2026-11-30 |
+| [marriage-agency.md](Spec/07-services/marriage-agency.md) | ✅ | v1.1 | 2026-11-30 |
 | [medical-aesthetic.md](Spec/07-services/medical-aesthetic.md) | ✅ | v1.0 | 2026-11-30 |
 | [membership.md](Spec/07-services/membership.md) | ✅ | v1.0 | 2026-11-30 |
 | [moving.md](Spec/07-services/moving.md) | ✅ | v1.0 | 2026-11-30 |
+| [online-services.md](Spec/07-services/online-services.md) | ✅ | v1.0 |  |
 | [pet-hospital.md](Spec/07-services/pet-hospital.md) | ✅ | v1.0 | 2026-11-30 |
 | [postpartum-center.md](Spec/07-services/postpartum-center.md) | ✅ | v1.0 | 2026-11-30 |
-| [prepaid-card-rules.md](Spec/07-services/prepaid-card-rules.md) | ✅ | v1.0 |  |
+| [prepaid-card-rules.md](Spec/07-services/prepaid-card-rules.md) | ✅ | v1.0 | 2026-12-01 |
 | [prepaid-scams.md](Spec/07-services/prepaid-scams.md) | ✅ | v1.0 | 2026-11-30 |
 | [renovation.md](Spec/07-services/renovation.md) | ✅ | v1.0 | 2026-11-30 |
 | [runaway-brands.md](Spec/07-services/runaway-brands.md) | ✅ | v1.0 | 2026-11-30 |
 | [study-tour.md](Spec/07-services/study-tour.md) | ✅ | v1.0 | 2026-11-30 |
-| [training-closure.md](Spec/07-services/training-closure.md) | ✅ | v1.0 |  |
+| [training-closure.md](Spec/07-services/training-closure.md) | ✅ | v1.0 | 2026-12-01 |
 | [wanda.md](Spec/07-services/wanda.md) | ✅ | v1.0 | 2026-11-30 |
 | [wanxianghui.md](Spec/07-services/wanxianghui.md) | ✅ | v1.0 | 2026-11-30 |
+| [wedding-services.md](Spec/07-services/wedding-services.md) | ✅ | v1.0 |  |
 
 ### 抵制类（`08-boycott`）
 
@@ -371,7 +376,7 @@
 | ---- | ---- | ---- | ---- |
 | [315-exposed.md](Spec/09-reference/315-exposed.md) | ✅ | v1.0 | 2026-11-30 |
 | [acquired-foreign-brands.md](Spec/09-reference/acquired-foreign-brands.md) | ✅ | v1.0 | 2026-11-30 |
-| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v4.0 | 2026-11-30 |
+| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v4.0 | 2026-12-01 |
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.0 | 2026-12-01 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-12-01 |
 | [e-platforms.md](Spec/09-reference/e-platforms.md) | ✅ | v1.0 | 2026-11-30 |

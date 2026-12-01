@@ -172,7 +172,7 @@
 | T3 出行 | 司机违规加收高速费 |
 | 景区杂牌共享单车 | "单车刺客"起步价畸高 |
 
-### 10. 预付跑路 / 会销坑老 / 预付卡 / 教培闭店 / 美容美发 / 家政中介 — [prepaid-scams.md](Spec/07-services/prepaid-scams.md) · [prepaid-card-rules.md](Spec/07-services/prepaid-card-rules.md) · [training-closure.md](Spec/07-services/training-closure.md) · [beauty-salon-prepaid.md](Spec/07-services/beauty-salon-prepaid.md) · [housekeeping.md](Spec/07-services/housekeeping.md)
+### 10. 预付跑路 / 会销坑老 / 预付卡 / 教培闭店 / 美容美发 / 家政 / 线上服务 / 清洁 / 租车 / 婚庆 — [prepaid-scams.md](Spec/07-services/prepaid-scams.md) · [prepaid-card-rules.md](Spec/07-services/prepaid-card-rules.md) · [training-closure.md](Spec/07-services/training-closure.md) · [beauty-salon-prepaid.md](Spec/07-services/beauty-salon-prepaid.md) · [housekeeping.md](Spec/07-services/housekeeping.md) · [online-services.md](Spec/07-services/online-services.md) · [home-cleaning.md](Spec/07-services/home-cleaning.md) · [car-rental.md](Spec/07-services/car-rental.md) · [wedding-services.md](Spec/07-services/wedding-services.md) · [marriage-agency.md](Spec/07-services/marriage-agency.md)
 
 | 品牌 / 主体 | 问题 | 证据等级 |
 | ---- | ---- | ---- |
@@ -200,6 +200,24 @@
 | 阿姨来了（北京嘉乐会家政） | 虚假宣传培训体系与"三证五证"，罚 6 万 | 监管处罚 |
 | 玲玲家政（佛山顺德） | 虚假住所材料取得登记后失联，拟撤销设立登记 | 监管处罚 |
 | 爱母婴优美（佛山南海） | 中介合同纠纷，退定金 2400＋退中介费 4800 | 法院判决 |
+| 恋爱课信息技术（广州越秀） | 虚构虚拟会员骗签 5 单，罚没 59.665 万 | 监管处罚 |
+| 上善若水（东莞） | 拒退费＋不公平格式条款，拟罚没 3.2 万 | 监管处罚 |
+| 喜媒婆（贵州） | 团伙化婚恋诈骗，29 人刑拘、9 家 120 余人 | 公安通报（线索） |
+| 上海茗步（省呗权益包） | 自动续费前未显著提醒，罚 0.6 万 | 监管处罚 |
+| 保定恰学（线上设计课） | “最终解释权”条款＋宣传落差，罚没 2.1 万 | 监管处罚 |
+| 北京万门教育 | “全退费＋VIP”诱饵后关站拒退，拟罚 200 万＋吊照 | 监管处罚（告知书） |
+| 悦管家（上海） | 保洁/家电清洗虚假划线价，罚 5 万 | 监管处罚 |
+| 青岛洁都保洁 | 保洁服务合同纠纷，判退押金 10 万 | 法院判决 |
+| 西安益轩君康家政 | 返还不当得利 3800 元 | 法院判决 |
+| 三亚小叮当租车 | 强制搭售车衣、拒供车，罚 3000＋清退下架 | 监管处罚 |
+| 海南任天行（卓众租车） | 拒供车强制增值服务，顶格罚 1.8 万＋没收 6299 | 监管处罚 |
+| 成都路易顺安租车 | 押金/租金不退，判退 1 万＋509 元 | 法院判决 |
+| 腾游宝君（四川） | 未备案经营＋GPS 自定超速扣押金，责令停业 | 监管处罚 |
+| 珠海辛朵瑞拉摄影 | 虚假广告＋“订单金额不退”，合并罚 20.6 万 | 监管处罚 |
+| 怀远玖玖婚纱摄影 | “定金不退＋免责＋最终解释权”，罚 1000 | 监管处罚 |
+| 寿县莫奈婚纱礼服馆 | “定金概不退还＋最终解释权”，罚 1000 | 监管处罚 |
+| 上海芳菲阁（旅拍） | 谎称“服装化妆一客一洗”，罚 1 万 | 监管处罚 |
+| 景洪风逸美拍 | 199 元引流后临时加价、失联搬空 | 媒体线索 |
 
 ### 11. 儿童用品 — [kids-products.md](Spec/06-kids/kids-products.md)
 
