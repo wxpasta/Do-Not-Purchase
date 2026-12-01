@@ -338,17 +338,17 @@
 | [blue-planet.md](Spec/07-services/blue-planet.md) | ✅ | v1.0 | 2026-11-30 |
 | [capitaland.md](Spec/07-services/capitaland.md) | ✅ | v1.0 | 2026-12-01 |
 | [car-rental.md](Spec/07-services/car-rental.md) | ✅ | v1.0 | 2026-12-01 |
-| [cert-exam-scams.md](Spec/07-services/cert-exam-scams.md) | ✅ | v1.0 |  |
+| [cert-exam-scams.md](Spec/07-services/cert-exam-scams.md) | ✅ | v1.0 | 2026-12-01 |
 | [courses.md](Spec/07-services/courses.md) | ✅ | v1.0 | 2026-11-30 |
 | [dental.md](Spec/07-services/dental.md) | ✅ | v1.0 | 2026-11-30 |
 | [driving-schools.md](Spec/07-services/driving-schools.md) | ✅ | v1.0 | 2026-12-01 |
-| [funeral-goods.md](Spec/07-services/funeral-goods.md) | ✅ | v1.0 |  |
+| [funeral-goods.md](Spec/07-services/funeral-goods.md) | ✅ | v1.0 | 2026-12-01 |
 | [funeral-services.md](Spec/07-services/funeral-services.md) | ✅ | v1.0 | 2026-12-01 |
 | [gym.md](Spec/07-services/gym.md) | ✅ | v1.0 | 2026-11-30 |
 | [home-cleaning.md](Spec/07-services/home-cleaning.md) | ✅ | v1.0 | 2026-12-01 |
 | [home-repair.md](Spec/07-services/home-repair.md) | ✅ | v1.0 | 2026-11-30 |
 | [housekeeping.md](Spec/07-services/housekeeping.md) | ✅ | v1.0 | 2026-12-01 |
-| [loan-intermediary.md](Spec/07-services/loan-intermediary.md) | ✅ | v1.0 |  |
+| [loan-intermediary.md](Spec/07-services/loan-intermediary.md) | ✅ | v1.0 | 2026-12-01 |
 | [mall-prepaid.md](Spec/07-services/mall-prepaid.md) | ✅ | v1.0 | 2026-12-01 |
 | [marriage-agency.md](Spec/07-services/marriage-agency.md) | ✅ | v1.1 | 2026-12-01 |
 | [medical-aesthetic.md](Spec/07-services/medical-aesthetic.md) | ✅ | v1.0 | 2026-11-30 |
@@ -397,4 +397,4 @@
 | [official-sources.md](Spec/09-reference/official-sources.md) | ✅ | v1.0 | 2026-11-30 |
 | [quick-lookup.md](Spec/09-reference/quick-lookup.md) | ✅ | v1.0 | 2026-12-01 |
 | [shandong-notices.md](Spec/09-reference/shandong-notices.md) | ✅ | v1.0 | 2026-12-01 |
-| [verdict-card.md](Spec/09-reference/verdict-card.md) | ✅ | v1.0 |  |
+| [verdict-card.md](Spec/09-reference/verdict-card.md) | ✅ | v1.0 | 2026-12-01 |

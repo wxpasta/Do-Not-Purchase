@@ -317,6 +317,23 @@
 4. 新增条目直接往对应目录的文件表格里追加，不要新建散落文件。
 5. 第一列永远是品牌名；企业/代工厂名单独成列，不要和品牌混在一格。
 
+## CI（自动校验）
+
+推送和 PR 都会跑 [`.github/workflows/ci.yml`](.github/workflows/ci.yml)，Python 3.11，检查四项，任一失败即红：
+
+1. `scripts/check_links.py`：全库 `.md` 的相对内链与相对图片必须指向真实文件，死链 0；
+2. `scripts/status.py` 重算 `STATUS.md`，提交里的 `STATUS.md` 必须与重算结果一字不差（防止看板过期）；
+3. 页数覆盖断言：`STATUS.md` 的总页数等于 `Spec/**/*.md` 实际文件数，且全部 ✅ 完成、🟡/📄 为 0、完成率 100%；
+4. 仓库内不得出现 `.pem / .key / .p12 / id_rsa / .env / secrets.*` 等疑似密钥文件。
+
+本地复跑同一套校验（一条命令，在仓库根目录）：
+
+```bash
+python3 scripts/check_links.py && python3 scripts/status.py && git diff --exit-code -- STATUS.md && echo "CI OK"
+```
+
+图卡：`Spec/09-reference/verdict-card.md` 顶部的 3 张竖版图卡（1242×1656）由该页 29 条逐条压成，源图在 `Spec/09-reference/assets/`，改条目后需同步重渲染。
+
 ## 全量索引补全（2026-11-30）
 
 以下 56 页原先未进上方索引，现补齐（状态以各页版本头为准）：

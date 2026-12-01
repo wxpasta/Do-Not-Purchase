@@ -6,6 +6,22 @@
 
 > 口径：本页是 [速查表](./quick-lookup.md) 的压缩版，同一条场景只留一句判断＋一条最短硬证据＋一个入口，不重复速查表 49 条原文；"可以买"只写官方抽查明确"未发现不合格 / 全部合格"的场景，没有合格证据就不硬凑。
 
+## 图卡（可直接转发，3 张竖版 3:4）
+
+**图卡① 食品 / 服装童装**
+
+[![图卡① 食品 / 服装童装](./assets/verdict-card-1-food-clothing.png)](./assets/verdict-card-1-food-clothing.png)
+
+**图卡② 家电数码 / 化妆品日用**
+
+[![图卡② 家电数码 / 化妆品日用](./assets/verdict-card-2-appliance-beauty.png)](./assets/verdict-card-2-appliance-beauty.png)
+
+**图卡③ 服务预付**
+
+[![图卡③ 服务预付](./assets/verdict-card-3-services.png)](./assets/verdict-card-3-services.png)
+
+> 图卡由本页 29 条逐条压成，不含新增事实；原文文号、金额与入口仍以本页与 [速查表](./quick-lookup.md) 为准。渲染脚本不进仓库，图卡更新时按本页条目重渲染。
+
 ## 一、食品
 
 ### 别买

@@ -1,0 +1,73 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 内链 / 图片链接校验（死链必须为 0）
+        run: python3 scripts/check_links.py
+
+      - name: 重算 STATUS.md
+        run: python3 scripts/status.py
+
+      - name: STATUS.md 必须与本仓提交一致（防止看板过期）
+        run: |
+          if ! git diff --quiet -- STATUS.md; then
+            echo "::error::STATUS.md 未随页面变更更新，请本地跑 python3 scripts/status.py 后一起提交"
+            git diff -- STATUS.md | head -40
+            exit 1
+          fi
+
+      - name: 页数覆盖断言（共 N 页 = 全 ✅，无 🟡 / 📄，完成率 100%）
+        run: |
+          python3 - <<'PY'
+          import glob, re, sys
+
+          md_pages = glob.glob("Spec/**/*.md", recursive=True)
+          actual = len(md_pages)
+
+          head = open("STATUS.md", encoding="utf-8").read()
+          m = re.search(
+              r"共 \*\*(\d+)\*\* 页：✅ 完成 \*\*(\d+)\*\*｜🟡 部分点名 \*\*(\d+)\*\*｜📄 骨架 \*\*(\d+)\*\*，完成率 \*\*(\d+)%\*\*",
+              head,
+          )
+          if not m:
+              sys.exit("STATUS.md 顶部汇总行格式不符合预期，无法断言")
+          total, done, partial, skeleton, rate = (int(x) for x in m.groups())
+
+          problems = []
+          if total != actual:
+              problems.append(f"STATUS 记 {total} 页，实际 Spec 下 {actual} 个 md")
+          if done != actual:
+              problems.append(f"✅ 完成 {done} 页，不等于总页数 {actual}（存在未完成页）")
+          if partial != 0:
+              problems.append(f"仍有 🟡 部分点名 {partial} 页")
+          if skeleton != 0:
+              problems.append(f"仍有 📄 骨架 {skeleton} 页")
+          if rate != 100:
+              problems.append(f"完成率 {rate}% ≠ 100%")
+
+          if problems:
+              for p in problems:
+                  print(f"::error::{p}")
+              sys.exit(1)
+          print(f"OK: {actual} 页全部 ✅，完成率 100%")
+          PY
+
+      - name: 禁止提交 secrets / 私钥文件
+        run: |
+          if git ls-files | grep -Ei '(\.pem|\.key|\.p12|id_rsa|id_ed25519|secrets\.(ya?ml|json)|\.env$)' ; then
+            echo "::error::仓库中出现疑似密钥文件，请移除后再提交"
+            exit 1
+          fi
+          echo "no secret-like files"
