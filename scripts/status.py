@@ -132,6 +132,7 @@ def main():
     L.append("")
     L.append(f"> 自动生成：`python3 scripts/status.py`。共 **{total}** 页：✅ 完成 **{done}**｜🟡 部分点名 **{part}**｜📄 骨架 **{skel}**，完成率 **{done*100/total:.0f}%**。")
     L.append("> 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。")
+    L.append("> 当前阶段：**E**（E1 发布闭环 → E2 证据存量分级 → E3 覆盖矩阵＋补页 → E4 月度官方 feed → E5 可读性 → E6 质量守门）；阶段 A–D 已收尾，设计见 `ROADMAP.md` v2.0。")
     L.append("")
     L.append("## 一、按分类统计")
     L.append("")
