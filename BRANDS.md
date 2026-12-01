@@ -147,6 +147,12 @@
 | 厨房用品 | 多款"0 涂层"锅 | 0 涂层宣称不实 |
 | 厨房用品 | IKEA 宜家 | 炒锅涂层标识缺失召回 |
 | 厨房用品 | 双立人 / 张小泉 / 菲仕乐 / WMF / 巴拉利尼 | 锅具标签标识不完整 |
+| 宠物食品 | 江西小巴宠物用品 | 冻干零食标签不符，罚没 14063.1 元 |
+| 宠物食品 | 河北诺凡宠物食品 | 拆包分装＋标签不符，罚没 45957.51 元 |
+| 宠物食品 | 临沂浩宇宠物用品 | 宠物零食鸡肝标签不符，罚没 30871.95 元 |
+| 孕产用品 | 高梵化妆品（稚芽） | 普通化妆品冒充"孕妇专用"，罚款 1 万元 |
+| 孕产用品 | 湖南道多商贸（发芽时光） | 无证据宣称孕妇专用，罚款 2000 元 |
+| 孕产用品 | 合肥陶陶乐（mitaobei） | 束腰带虚假功效广告，罚款 8000 元 |
 
 ### 8. 装修 / 家居 — [home-renovation.md](Spec/03-living/home-renovation.md)
 
@@ -159,7 +165,7 @@
 | 居然之家新塘店 | 店内 4 品牌店爆雷 |
 | 天地和装饰 | 全包暗藏增项 |
 
-### 9. 出行 / 交通 — [travel-pitfalls.md](Spec/04-travel/travel-pitfalls.md)
+### 9. 出行 / 交通 — [travel-pitfalls.md](Spec/04-travel/travel-pitfalls.md) · [car-accessories.md](Spec/03-living/car-accessories.md)
 
 | 品牌 / 主体 | 问题 |
 | ---- | ---- |
@@ -171,6 +177,11 @@
 | 高德打车 | 合作平台管理不到位被约谈 |
 | T3 出行 | 司机违规加收高速费 |
 | 景区杂牌共享单车 | "单车刺客"起步价畸高 |
+| 盯盯拍 DDPAI | 行车记录仪 MINI5 电源端骚扰电压不合格 |
+| 江山市亮鑫汽车饰品厂 | 傍路易威登商标的汽车脚垫，罚款 1.5 万元 |
+| 白城市车翼酷车 | 车膜隔热率演示 61.1%、实测 11.6% |
+| 嘉儿美妆（襄阳） | 无化妆品生产许可证灌装香水 |
+| 固铂 / 马斯特 / 米奇汤普森 | 胎侧缺陷召回 2339 条 |
 
 ### 10. 预付跑路 / 会销坑老 / 预付卡 / 教培闭店 / 美容美发 / 家政 / 线上服务 / 清洁 / 租车 / 婚庆 / 驾校考证 / 殡葬 / 宠物殡葬 / 贷款中介 / 高价考证 — [prepaid-scams.md](Spec/07-services/prepaid-scams.md) · [prepaid-card-rules.md](Spec/07-services/prepaid-card-rules.md) · [training-closure.md](Spec/07-services/training-closure.md) · [beauty-salon-prepaid.md](Spec/07-services/beauty-salon-prepaid.md) · [housekeeping.md](Spec/07-services/housekeeping.md) · [online-services.md](Spec/07-services/online-services.md) · [home-cleaning.md](Spec/07-services/home-cleaning.md) · [car-rental.md](Spec/07-services/car-rental.md) · [wedding-services.md](Spec/07-services/wedding-services.md) · [marriage-agency.md](Spec/07-services/marriage-agency.md) · [driving-schools.md](Spec/07-services/driving-schools.md) · [funeral-services.md](Spec/07-services/funeral-services.md) · [pet-funeral.md](Spec/07-services/pet-funeral.md) · [funeral-goods.md](Spec/07-services/funeral-goods.md) · [loan-intermediary.md](Spec/07-services/loan-intermediary.md) · [cert-exam-scams.md](Spec/07-services/cert-exam-scams.md)
 
