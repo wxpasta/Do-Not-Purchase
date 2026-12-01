@@ -57,6 +57,62 @@ OFFICIAL_HOST = ("gov.cn", "samrdprc.org.cn", "cpsc.gov", "justice.gov", "europa
 REPOST_HOST = ("iesdouyin.com", "douyin.com", "toutiao.com", "weibo.cn", "weibo.com", "baijiahao.baidu.com", "xiaohongshu.com")
 MEDIA_HOST = ("cctv.com", "cnr.cn", "gmw.cn", "news.cn", "xinhuanet.com", "people.com.cn", "thepaper.cn", "sina.com.cn", "caixin.com", "jiemian.com")
 
+# ---- 证据存量分级（E-2）----
+# 线索 = 页内标注"（转载摘要，无官方原文链接，仅作线索）"的条目；
+# 分类只按关键词与字段特征判定，条目明细不硬编码，人工只维护下面这几组词。
+CLUE_MARK = "（转载摘要，无官方原文链接，仅作线索）"
+CLUE_S2_KW = r"消委会|消保委|消费者协会|消费者委员会"
+CLUE_S2_TEST = r"比较试验|测评|测试|抽查"
+CLUE_S1_KW = r"自购|送检|实测|自测|测评|拆解|实验|读数|比较试验"
+CLUE_S5_KW = r"致歉|声明|自查|个案|投诉|舆情|财报|业绩|撤店|失联|回应"
+CLUE_S3_DOC = r"〔|第\s*\d+\s*期|号|公告|通告|抽查|判决|案例"
+CLUE_S3_HINT = r"需登录|不可达|未公开|未上网|已下线|附件|详情页|登录态|无收录|封死"
+CLUE_LABEL = {
+    "S1": "媒体自购送检 / 实测",
+    "S2": "消委会・消保委比较试验",
+    "S3": "官方文书未上网 / 检索不可达",
+    "S5": "企业声明 / 个案舆情",
+    "S9": "未分类（解读 / 科普 / 方法学）",
+}
+CLUE_ACTION = {
+    "S1": "永久保留档（无机关文书，不做点名依据）",
+    "S2": "永久保留档（机构比较试验，非行政文书）",
+    "S3": "可升级存量：进 `Spec/09-reference/evidence-backlog.md` 逐条取证",
+    "S5": "永久保留档（企业单方 / 消费者个案）",
+    "S9": "永久保留档（方法学与解读类）",
+}
+
+def backlog_split():
+    """从 S3 取证台账里读“可升级 / 封死”两档条数，台账不存在则返回 (None, None)。"""
+    path = os.path.join(ROOT, "Spec/09-reference/evidence-backlog.md")
+    if not os.path.exists(path):
+        return None, None
+    up = dead = 0
+    for line in open(path, encoding="utf-8"):
+        if not re.match(r"^\|\s*\d+\s*\|", line):
+            continue
+        if "**可升级" in line:
+            up += 1
+        elif "**封死" in line:
+            dead += 1
+    return up, dead
+
+def classify_clue(s):
+    """把一条线索归入 S1 / S2 / S3 / S5 / S9。顺序即优先级。"""
+    if re.search(CLUE_S2_KW, s) and re.search(CLUE_S2_TEST, s):
+        return "S2"
+    if re.search(CLUE_S1_KW, s):
+        return "S1"
+    if re.search(CLUE_S5_KW, s):
+        return "S5"
+    m = re.search(r"文号/期号：([^；）]*)", s)
+    if m and m.group(1).strip() not in ("无", "—", "") and re.search(CLUE_S3_DOC, m.group(1)):
+        return "S3"
+    if re.search(CLUE_S3_HINT, s):
+        return "S3"
+    return "S9"
+
+
 def evidence(s):
     """返回 (外链数, 官方数, 转载数, 等级)。A=官方≥2；B=官方1或权威媒体≥1；C=仅转载/无外链。"""
     urls = re.findall(r"\]\((https?://[^)]+)\)", s)
@@ -95,12 +151,17 @@ def parse(path):
         return icon or ("✅" if ver >= "v1.0" else "📄"), ver
     return "✅", "v1.0"
 
+# 台账页：只登记线索取证结论，不计入正文页数，也不参与 A/B/C 与官方占比统计
+NON_PAGE = ("Spec/09-reference/evidence-backlog.md",)
+
 def main():
     pages = []
     for root, _, files in os.walk(os.path.join(ROOT, "Spec")):
         for f in files:
             if f.endswith(".md"):
                 p = os.path.relpath(os.path.join(root, f), ROOT)
+                if p.replace(os.sep, "/") in NON_PAGE:
+                    continue
                 pages.append(p)
     pages.sort()
 
@@ -122,6 +183,15 @@ def main():
         ev_tot[e[3]] += 1
         if e[2] > 0:
             rep_pages.append(p)
+    clue_counts = defaultdict(int)
+    clue_pages = defaultdict(set)
+    for p in pages:
+        for line in open(os.path.join(ROOT, p), encoding="utf-8"):
+            if CLUE_MARK in line:
+                code = classify_clue(line)
+                clue_counts[code] += 1
+                clue_pages[code].add(p)
+
     total = len(pages)
     done = sum(v["✅"] for v in cat.values())
     part = sum(v["🟡"] for v in cat.values())
@@ -162,7 +232,28 @@ def main():
     if len(rep_pages) > 12:
         L.append(f"  - 其余 {len(rep_pages)-12} 页见 `Spec/09-reference/backlog.md` 阶段 A 清单")
     L.append("")
-    L.append("## 三、P0 / P1 任务完成情况")
+    clue_total = sum(clue_counts.values())
+    keep = sum(clue_counts.get(c, 0) for c in ("S1", "S2", "S5", "S9"))
+    upg = clue_counts.get("S3", 0)
+    L.append("## 三、证据存量分级")
+    L.append("")
+    L.append("> 口径：**线索** = 页内标注“（转载摘要，无官方原文链接，仅作线索）”的条目；按关键词与“文号/期号 / 机关 / 试过入口”字段特征自动归类——**S1** 媒体自购送检与实测、**S2** 消委会・消保委比较试验、**S3** 官方文书未上网或检索不可达、**S5** 企业声明与个案舆情、**S9** 解读 / 科普 / 方法学等无法归入前四类者。")
+    L.append("")
+    L.append("| 档 | 含义 | 条数 | 涉及页 | 处置 |")
+    L.append("| ---- | ---- | ---: | ---: | ---- |")
+    for code in ("S1", "S2", "S3", "S5", "S9"):
+        L.append(f"| {code} | {CLUE_LABEL[code]} | {clue_counts.get(code, 0)} | {len(clue_pages.get(code, []))} | {CLUE_ACTION[code]} |")
+    L.append(f"| **合计** | 线索总数 | **{clue_total}** | — | — |")
+    L.append("")
+    up_n, dead_n = backlog_split()
+    if up_n is None:
+        L.append(f"- **可升级存量（S3）**：**{upg}** 条 —— 逐条机关、文号、已试入口与结论见 `Spec/09-reference/evidence-backlog.md`。")
+    else:
+        L.append(f"- **可升级存量（S3）**：**{upg}** 条 —— 其中**需登录态可升级 {up_n}** 条、**已封死 {dead_n}** 条（KPI 线：需登录态 ≤10，当前 {up_n}）。逐条机关、文号、已试入口与结论见 `Spec/09-reference/evidence-backlog.md`。")
+    L.append(f"- **永久保留量（S1＋S2＋S5＋S9）**：**{keep}** 条（S1 {clue_counts.get('S1', 0)} / S2 {clue_counts.get('S2', 0)} / S5 {clue_counts.get('S5', 0)} / S9 {clue_counts.get('S9', 0)}）——这些档位不产机关文书，永久作线索保留，不参与点名。")
+    L.append(f"- 线索总数 **{clue_total}** 条 ＝ 各档之和，随页面增删自动重算。")
+    L.append("")
+    L.append("## 四、P0 / P1 任务完成情况")
     L.append("")
     L.append("| 优先级 | 专题 | 页面 | 状态 | 版本 | 更新 |")
     L.append("| ---- | ---- | ---- | ---- | ---- | ---- |")
@@ -174,7 +265,7 @@ def main():
         icon, ver = parse(full)
         L.append(f"| {pri} | {name} | [{os.path.basename(p)}]({p}) | {icon} | {ver} | {last_commit_date(p)} |")
     L.append("")
-    L.append("## 四、全部页面明细")
+    L.append("## 五、全部页面明细")
     L.append("")
     for d in sorted(detail):
         L.append(f"### {CAT_NAMES.get(d, d)}（`{d}`）")
