@@ -172,7 +172,7 @@
 | T3 出行 | 司机违规加收高速费 |
 | 景区杂牌共享单车 | "单车刺客"起步价畸高 |
 
-### 10. 预付跑路 / 会销坑老 / 预付卡 / 教培闭店 / 美容美发 / 家政 / 线上服务 / 清洁 / 租车 / 婚庆 — [prepaid-scams.md](Spec/07-services/prepaid-scams.md) · [prepaid-card-rules.md](Spec/07-services/prepaid-card-rules.md) · [training-closure.md](Spec/07-services/training-closure.md) · [beauty-salon-prepaid.md](Spec/07-services/beauty-salon-prepaid.md) · [housekeeping.md](Spec/07-services/housekeeping.md) · [online-services.md](Spec/07-services/online-services.md) · [home-cleaning.md](Spec/07-services/home-cleaning.md) · [car-rental.md](Spec/07-services/car-rental.md) · [wedding-services.md](Spec/07-services/wedding-services.md) · [marriage-agency.md](Spec/07-services/marriage-agency.md)
+### 10. 预付跑路 / 会销坑老 / 预付卡 / 教培闭店 / 美容美发 / 家政 / 线上服务 / 清洁 / 租车 / 婚庆 / 驾校考证 / 殡葬 / 宠物殡葬 — [prepaid-scams.md](Spec/07-services/prepaid-scams.md) · [prepaid-card-rules.md](Spec/07-services/prepaid-card-rules.md) · [training-closure.md](Spec/07-services/training-closure.md) · [beauty-salon-prepaid.md](Spec/07-services/beauty-salon-prepaid.md) · [housekeeping.md](Spec/07-services/housekeeping.md) · [online-services.md](Spec/07-services/online-services.md) · [home-cleaning.md](Spec/07-services/home-cleaning.md) · [car-rental.md](Spec/07-services/car-rental.md) · [wedding-services.md](Spec/07-services/wedding-services.md) · [marriage-agency.md](Spec/07-services/marriage-agency.md) · [driving-schools.md](Spec/07-services/driving-schools.md) · [funeral-services.md](Spec/07-services/funeral-services.md) · [pet-funeral.md](Spec/07-services/pet-funeral.md)
 
 | 品牌 / 主体 | 问题 | 证据等级 |
 | ---- | ---- | ---- |
@@ -218,6 +218,16 @@
 | 寿县莫奈婚纱礼服馆 | “定金概不退还＋最终解释权”，罚 1000 | 监管处罚 |
 | 上海芳菲阁（旅拍） | 谎称“服装化妆一客一洗”，罚 1 万 | 监管处罚 |
 | 景洪风逸美拍 | 199 元引流后临时加价、失联搬空 | 媒体线索 |
+| 宣恩县恒顺驾校 | 拆教练车计时设备装私家车、刷学时打卡，罚 1900 | 监管处罚 |
+| 重庆耀驾 | 教练车学时弄虚作假 3 次及以上，罚 1000 | 监管处罚 |
+| 延长县汽车驾驶培训学校 | “高通过率”广告，罚 1400 | 监管处罚 |
+| 巴中 12 家驾校＋道路运输协会 | 串通固定价格，协会罚 50 万（驾校见附件） | 监管处罚 |
+| 江山市殡仪馆（公墓管理所） | 骨灰盒进销差价率 100%–588.46%，罚没 73.78 万 | 监管处罚 |
+| 四平市万芳园公墓 | 44 座超标墓穴＋2 座格位，罚没 424.76 万 | 监管处罚 |
+| 双河市天福殡葬 | 未明码标价、超标准收费，罚没 9635.75 元 | 监管处罚 |
+| 上海叠望（拾光宠物善终） | 无证从事病死动物无害化处理，罚 3500＋没收 1663 | 监管处罚 |
+| 恩宠堂（宠物善终连锁） | 改装流动火化车、无证处理，罚 8000＋没收 600 | 监管处罚 |
+| 宣城市永乐宠物服务 | 长期停业未办注销，吊销营业执照 | 监管处罚 |
 
 ### 11. 儿童用品 — [kids-products.md](Spec/06-kids/kids-products.md)
 
