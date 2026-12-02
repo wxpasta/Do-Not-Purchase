@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **288** 页：✅ 完成 **288**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
+> 自动生成：`python3 scripts/status.py`。共 **290** 页：✅ 完成 **290**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 > 当前阶段：**E**（E1 发布闭环 → E2 证据存量分级 → E3 覆盖矩阵＋补页 → E4 月度官方 feed → E5 可读性 → E6 质量守门）；阶段 A–D 已收尾，设计见 `ROADMAP.md` v2.0。
 
@@ -8,7 +8,7 @@
 
 | 分类 | 总页 | ✅ 完成 | 🟡 部分 | 📄 骨架 | 完成率 |
 | ---- | ---: | ---: | ---: | ---: | ---: |
-| 食品 / 入口（`01-food`） | 40 | 40 | 0 | 0 | 100% |
+| 食品 / 入口（`01-food`） | 42 | 42 | 0 | 0 | 100% |
 | 服装（`02-clothing`） | 15 | 15 | 0 | 0 | 100% |
 | 居家 / 家电 / 出行硬件（`03-living`） | 88 | 88 | 0 | 0 | 100% |
 | 出行（`04-travel`） | 3 | 3 | 0 | 0 | 100% |
@@ -17,7 +17,7 @@
 | 服务 / 预付（`07-services`） | 33 | 33 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 21 | 21 | 0 | 0 | 100% |
-| **合计** | **288** | **288** | **0** | **0** | **100%** |
+| **合计** | **290** | **290** | **0** | **0** | **100%** |
 
 ## 二、证据质量看板
 
@@ -25,15 +25,17 @@
 
 | 证据等级 | 页数 | 占比 | 含义 |
 | ---- | ---: | ---: | ---- |
-| A | 247 | 86% | 可直接引用原始文书 |
+| A | 249 | 86% | 可直接引用原始文书 |
 | B | 36 | 12% | 权威媒体转述，可作依据 |
 | C | 5 | 2% | 需补官方文书（下一阶段 P0） |
-| **合计** | **288** | **100%** | — |
+| **合计** | **290** | **100%** | — |
 
-- 全库外链 **2357** 条；官方原始链接 **1458** 条；自媒体/短视频转载链接 **7** 条。
-- 仍含转载来源的页面 **5** 页，清单见 `README.md` 末尾说明；优先处理清单：
+- 全库外链 **2385** 条；官方原始链接 **1466** 条；自媒体/短视频转载链接 **11** 条。
+- 仍含转载来源的页面 **7** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
+  - `Spec/01-food/cotti.md`
   - `Spec/01-food/luckin.md`
+  - `Spec/01-food/mixue.md`
   - `Spec/06-kids/rain-gear.md`
   - `Spec/07-services/car-rental.md`
   - `Spec/07-services/dental.md`
@@ -105,6 +107,7 @@
 | [coffee.md](Spec/01-food/coffee.md) | ✅ | v2.0 | 2026-12-02 |
 | [condiment.md](Spec/01-food/condiment.md) | ✅ | v1.1 | 2026-11-30 |
 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.0 | 2026-11-30 |
+| [cotti.md](Spec/01-food/cotti.md) | ✅ | v1.0 | 2026-12-02 |
 | [cured-meat.md](Spec/01-food/cured-meat.md) | ✅ | v1.0 | 2026-12-01 |
 | [dairy-guide.md](Spec/01-food/dairy-guide.md) | ✅ | v1.0 | 2026-11-30 |
 | [dried-fruit.md](Spec/01-food/dried-fruit.md) | ✅ | v1.1 | 2026-12-01 |
@@ -122,6 +125,7 @@
 | [liquor.md](Spec/01-food/liquor.md) | ✅ | v1.1 | 2026-11-30 |
 | [luckin.md](Spec/01-food/luckin.md) | ✅ | v2.0 | 2026-12-02 |
 | [milk-tea.md](Spec/01-food/milk-tea.md) | ✅ | v1.2 | 2026-12-02 |
+| [mixue.md](Spec/01-food/mixue.md) | ✅ | v1.0 | 2026-12-02 |
 | [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | ✅ | v1.0 | 2026-11-30 |
 | [nuts.md](Spec/01-food/nuts.md) | ✅ | v1.1 | 2026-11-30 |
 | [pet-food.md](Spec/01-food/pet-food.md) | ✅ | v1.1 | 2026-11-30 |
@@ -407,7 +411,7 @@
 | ---- | ---- | ---- | ---- |
 | [315-exposed.md](Spec/09-reference/315-exposed.md) | ✅ | v1.0 | 2026-11-30 |
 | [acquired-foreign-brands.md](Spec/09-reference/acquired-foreign-brands.md) | ✅ | v1.0 | 2026-11-30 |
-| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v4.8 | 2026-12-02 |
+| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v4.9 | 2026-12-02 |
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.0 | 2026-12-01 |
 | [catalog.md](Spec/09-reference/catalog.md) | ✅ | v1.0 | 2026-12-02 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-12-01 |
