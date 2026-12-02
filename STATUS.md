@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **283** 页：✅ 完成 **283**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
+> 自动生成：`python3 scripts/status.py`。共 **285** 页：✅ 完成 **285**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 > 当前阶段：**E**（E1 发布闭环 → E2 证据存量分级 → E3 覆盖矩阵＋补页 → E4 月度官方 feed → E5 可读性 → E6 质量守门）；阶段 A–D 已收尾，设计见 `ROADMAP.md` v2.0。
 
@@ -16,21 +16,21 @@
 | 儿童（`06-kids`） | 34 | 34 | 0 | 0 | 100% |
 | 服务 / 预付（`07-services`） | 33 | 33 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
-| 方法与索引（`09-reference`） | 18 | 18 | 0 | 0 | 100% |
-| **合计** | **283** | **283** | **0** | **0** | **100%** |
+| 方法与索引（`09-reference`） | 20 | 20 | 0 | 0 | 100% |
+| **合计** | **285** | **285** | **0** | **0** | **100%** |
 
 ## 二、证据质量看板
 
-> 定义：**A** = 本页含 ≥2 条官方原始文书链接（gov.cn / 总局 / 召回中心 / 海外监管）；**B** = 1 条官方或权威媒体（央视、央广、新华社、人民网、光明网）；**C** = 仅有自媒体/短视频转载或无外链。
+> 定义：**A** = 本页含 ≥2 条官方原始文书链接（gov.cn / 总局 / 召回中心 / 海外监管）；**B** = 1 条官方或权威媒体（央视、央广、新华社、人民网、光明网）；**C** = 仅有自媒体/短视频转载或无外链。官方原文域含欧盟 EUR-Lex、美国 eCFR/Federal Register、Codex 官方文本域（codex.fao.org / codexalimentarius.org），另含国家标准全文公开系统（openstd/std.samr）。
 
 | 证据等级 | 页数 | 占比 | 含义 |
 | ---- | ---: | ---: | ---- |
-| A | 243 | 86% | 可直接引用原始文书 |
+| A | 245 | 86% | 可直接引用原始文书 |
 | B | 36 | 13% | 权威媒体转述，可作依据 |
 | C | 4 | 1% | 需补官方文书（下一阶段 P0） |
-| **合计** | **283** | **100%** | — |
+| **合计** | **285** | **100%** | — |
 
-- 全库外链 **2201** 条；官方原始链接 **1347** 条；自媒体/短视频转载链接 **4** 条。
+- 全库外链 **2220** 条；官方原始链接 **1385** 条；自媒体/短视频转载链接 **4** 条。
 - 仍含转载来源的页面 **4** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/06-kids/rain-gear.md`
@@ -404,7 +404,7 @@
 | ---- | ---- | ---- | ---- |
 | [315-exposed.md](Spec/09-reference/315-exposed.md) | ✅ | v1.0 | 2026-11-30 |
 | [acquired-foreign-brands.md](Spec/09-reference/acquired-foreign-brands.md) | ✅ | v1.0 | 2026-11-30 |
-| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v4.2 | 2026-12-02 |
+| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v4.3 | 2026-12-02 |
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.0 | 2026-12-01 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-12-01 |
 | [e-platforms.md](Spec/09-reference/e-platforms.md) | ✅ | v1.0 | 2026-11-30 |
@@ -416,7 +416,9 @@
 | [live-commerce.md](Spec/09-reference/live-commerce.md) | ✅ | v1.0 | 2026-12-01 |
 | [mass-brands.md](Spec/09-reference/mass-brands.md) | ✅ | v1.0 | 2026-11-30 |
 | [muji.md](Spec/09-reference/muji.md) | ✅ | v1.0 | 2026-11-30 |
+| [official-feed.md](Spec/09-reference/official-feed.md) | ✅ | v1.0 | 2026-12-02 |
 | [official-sources.md](Spec/09-reference/official-sources.md) | ✅ | v1.0 | 2026-11-30 |
 | [quick-lookup.md](Spec/09-reference/quick-lookup.md) | ✅ | v1.0 | 2026-12-01 |
 | [shandong-notices.md](Spec/09-reference/shandong-notices.md) | ✅ | v1.0 | 2026-12-01 |
+| [standards-watch.md](Spec/09-reference/standards-watch.md) | ✅ | v1.0 | 2026-12-02 |
 | [verdict-card.md](Spec/09-reference/verdict-card.md) | ✅ | v1.0 | 2026-12-01 |

@@ -53,7 +53,9 @@ CAT_NAMES = {
 }
 
 
-OFFICIAL_HOST = ("gov.cn", "samrdprc.org.cn", "cpsc.gov", "justice.gov", "europa.eu", "gov.cy", "opss", "admin.ch", "fsai.ie", "fda.gov", "canada.ca", "conso.gouv.fr")
+OFFICIAL_HOST = ("gov.cn", "samrdprc.org.cn", "cpsc.gov", "justice.gov", "europa.eu", "gov.cy", "opss", "admin.ch", "fsai.ie", "fda.gov", "canada.ca", "conso.gouv.fr",
+                # 批次 103：官方原文域（确认均直接承载官方文书，非二手镜像；openstd/std/eur-lex 与已有 gov.cn、europa.eu 重叠，写上便于审计）
+                "eur-lex.europa.eu", "ecfr.gov", "federalregister.gov", "codex.fao.org", "codexalimentarius.org", "openstd.samr.gov.cn", "std.samr.gov.cn")
 REPOST_HOST = ("iesdouyin.com", "douyin.com", "toutiao.com", "weibo.cn", "weibo.com", "baijiahao.baidu.com", "xiaohongshu.com")
 MEDIA_HOST = ("cctv.com", "cnr.cn", "gmw.cn", "news.cn", "xinhuanet.com", "people.com.cn", "thepaper.cn", "sina.com.cn", "caixin.com", "jiemian.com")
 
@@ -215,7 +217,7 @@ def main():
     L.append("")
     L.append("## 二、证据质量看板")
     L.append("")
-    L.append("> 定义：**A** = 本页含 ≥2 条官方原始文书链接（gov.cn / 总局 / 召回中心 / 海外监管）；**B** = 1 条官方或权威媒体（央视、央广、新华社、人民网、光明网）；**C** = 仅有自媒体/短视频转载或无外链。")
+    L.append("> 定义：**A** = 本页含 ≥2 条官方原始文书链接（gov.cn / 总局 / 召回中心 / 海外监管）；**B** = 1 条官方或权威媒体（央视、央广、新华社、人民网、光明网）；**C** = 仅有自媒体/短视频转载或无外链。官方原文域含欧盟 EUR-Lex、美国 eCFR/Federal Register、Codex 官方文本域（codex.fao.org / codexalimentarius.org），另含国家标准全文公开系统（openstd/std.samr）。")
     L.append("")
     L.append("| 证据等级 | 页数 | 占比 | 含义 |")
     L.append("| ---- | ---: | ---: | ---- |")
