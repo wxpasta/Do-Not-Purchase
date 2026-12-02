@@ -34,9 +34,9 @@
 
 ## 三、地方局：先查"生产地"和"销售地"
 
-- 北京：https://scjgj.beijing.gov.cn
-- 上海：https://scjgj.sh.gov.cn
-- 广州：https://scjgj.gz.gov.cn（案例质量高，处罚决定书写得细）
+- [北京](https://scjgj.beijing.gov.cn)
+- [上海](https://scjgj.sh.gov.cn)
+- [广州](https://scjgj.gz.gov.cn（案例质量高，处罚决定书写得细）)
 - 其余省市：`省名 + 市场监督管理局` 官网 → 政务公开 → 抽查公告 / 行政处罚
 - 逻辑：**生产企业在哪，就查那个省/市；电商销售就查平台所在地或发货地。**
 

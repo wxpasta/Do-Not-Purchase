@@ -55,3 +55,9 @@
 4. **回写顺序**：先改条文（filler-list）→ 再改品类页 → 最后改本页记录与 README／backlog 索引，保证引用链不指向旧条号。
 
 > 口径：本页不点名品牌、不写结论；只维护“文书－复核日－影响页”的对应关系。页数统计按 `scripts/status.py` 扫描结果为准。
+
+## 资料来源
+
+- [市场监管总局](https://www.samr.gov.cn/)
+- [国家标准全文公开系统](https://openstd.samr.gov.cn/)
+- [EU EUR-Lex](https://eur-lex.europa.eu/)

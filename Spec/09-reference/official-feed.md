@@ -37,3 +37,9 @@
 - 变更一旦确认，先改条文页，再改品类页，最后改索引与本页月度表（顺序见 standards-watch C 节）。
 
 > 口径：本页只做入口与月度索引；品牌点名与“不能买”结论只在品类页出现，且必须有机关＋文号或标准原文。
+
+## 资料来源
+
+- [市场监管总局](https://www.samr.gov.cn/)
+- [总局食品安全抽检监测司](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/)
+- [市场监管总局召回中心](https://www.samrdprc.org.cn/)

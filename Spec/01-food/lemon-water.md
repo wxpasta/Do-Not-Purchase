@@ -75,16 +75,16 @@
 
 ## 资料来源
 
-- 市场监管总局令第 100 号《食品标识监督管理办法》：https://www.gov.cn/gongbao/2025/issue_12006/202504/content_7021456.html
-- 永登县市监局 （永登）市监罚〔2026〕35 号（小青柠汁铅超标）：https://credit.lanzhou.gov.cn/creditsearch.infodetail.dhtml?id=2800_8a76c5b39ef297c5019f8455367f326f
-- 杭州市临安区市监局 2026 年第 3 期通告（维C水柠檬风味饮料）：https://www.linan.gov.cn/col/col1229292356/art/2026/art_8177970bab2f4f21a67078b8ef4adecc.html
-- 宾阳县市监局 桂南宾市监处罚〔2026〕389 号（鸭屎香柠檬茶）：https://www.nanning.gov.cn/zwgk/fdzdgknr/zdxxgk/spaq/blfyjcxx/t6681394.html
-- 邵阳市双清区市监局 2024 年处罚决定书（柠檬味风味饮料）：https://www.shuangqing.gov.cn/shuangqing/cfqze/202407/53d21f2c52484b1e9fa65cd50aa16e39.shtml
-- 合浦县市监局 风险控制通告（柠檬味碳酸饮料）：http://www.hepu.gov.cn/zfxxgk/fdzdgknr/qtzdxxgk/jgzfxxgk/sgs/t27856815.shtml
-- 合浦县市监局 核查处置通告（柠檬味碳酸饮料，二次违法）：http://www.hepu.gov.cn/zfxxgk/fdzdgknr/qtzdxxgk/jgzfxxgk/sgs/t27856797.shtml
-- 中国网《百莲好荷柠檬味苏打汽水不合格 生产商被罚 6.5 万》：http://big5.china.com.cn/gate/big5/food.china.com.cn/2021-03/29/content_77357351.htm?f=pad
-- 央广网《喜茶、奈雪、T COMMA 等 10 家品牌柠檬茶实验室评测》：http://food.cnr.cn/rdjx/20220318/t20220318_525769807.shtml
-- 新华网《娃哈哈一茶饮因含甜蜜素遭美国 FDA 进口预警》：http://www.xinhuanet.com/food/20260706/b61e4358287a461bac9576657c5b2796/c.html
-- 蜜雪冰城官方产品页（冰鲜柠檬水）：https://www.mxbc.com/product_strength.html
-- 封面新闻《蜜雪冰城隔夜柠檬水“塌房”》（转载，仅作线索）：http://m.toutiao.com/group/7483048586671669814/
-- 中国消费者报《多地抽查这款网红饮品，问题多是检出禁用食品添加剂》（转载，仅作线索）：http://m.toutiao.com/group/7005063914060775966/
+- [市场监管总局令第 100 号《食品标识监督管理办法》](https://www.gov.cn/gongbao/2025/issue_12006/202504/content_7021456.html)
+- [永登县市监局 （永登）市监罚〔2026〕35 号（小青柠汁铅超标）](https://credit.lanzhou.gov.cn/creditsearch.infodetail.dhtml?id=2800_8a76c5b39ef297c5019f8455367f326f)
+- [杭州市临安区市监局 2026 年第 3 期通告（维C水柠檬风味饮料）](https://www.linan.gov.cn/col/col1229292356/art/2026/art_8177970bab2f4f21a67078b8ef4adecc.html)
+- [宾阳县市监局 桂南宾市监处罚〔2026〕389 号（鸭屎香柠檬茶）](https://www.nanning.gov.cn/zwgk/fdzdgknr/zdxxgk/spaq/blfyjcxx/t6681394.html)
+- [邵阳市双清区市监局 2024 年处罚决定书（柠檬味风味饮料）](https://www.shuangqing.gov.cn/shuangqing/cfqze/202407/53d21f2c52484b1e9fa65cd50aa16e39.shtml)
+- [合浦县市监局 风险控制通告（柠檬味碳酸饮料）](http://www.hepu.gov.cn/zfxxgk/fdzdgknr/qtzdxxgk/jgzfxxgk/sgs/t27856815.shtml)
+- [合浦县市监局 核查处置通告（柠檬味碳酸饮料，二次违法）](http://www.hepu.gov.cn/zfxxgk/fdzdgknr/qtzdxxgk/jgzfxxgk/sgs/t27856797.shtml)
+- [中国网《百莲好荷柠檬味苏打汽水不合格 生产商被罚 6.5 万》](http://big5.china.com.cn/gate/big5/food.china.com.cn/2021-03/29/content_77357351.htm?f=pad)
+- [央广网《喜茶、奈雪、T COMMA 等 10 家品牌柠檬茶实验室评测》](http://food.cnr.cn/rdjx/20220318/t20220318_525769807.shtml)
+- [新华网《娃哈哈一茶饮因含甜蜜素遭美国 FDA 进口预警》](http://www.xinhuanet.com/food/20260706/b61e4358287a461bac9576657c5b2796/c.html)
+- [蜜雪冰城官方产品页（冰鲜柠檬水）](https://www.mxbc.com/product_strength.html)
+- [封面新闻《蜜雪冰城隔夜柠檬水“塌房”》（转载，仅作线索）](http://m.toutiao.com/group/7483048586671669814/)
+- [中国消费者报《多地抽查这款网红饮品，问题多是检出禁用食品添加剂》（转载，仅作线索）](http://m.toutiao.com/group/7005063914060775966/)

@@ -89,19 +89,19 @@ GB/T 20712—2022《火腿肠质量通则》把火腿肠定义为：以鲜（冻
 
 ## 资料来源
 
-- GB/T 20712—2022《火腿肠质量通则》（邹城市政府公开 PDF）：http://www.zoucheng.gov.cn/module/download/downfile.jsp?classid=0&filename=9516fc7391664422b25106d26d02db6b.pdf
-- 辽宁省市场监管局《买火腿肠 要区分“肉肠”与“风味肠”》：https://scjg.ln.gov.cn/scjdglj/xw/mtbd/2024042309325789834/index.shtml
-- 央广网《火爆大街小巷的淀粉肠到底是什么做的？》：https://m.gmw.cn/2024-03/15/content_1303686831.htm
-- 央广网《15 批次肉制品实测 个别样品淀粉含量达 15.8%》：http://food.cnr.cn/gstj/20260802/t20260802_527742511.shtml
-- 礼泉县市监局 礼市监通告〔2026〕18 号：http://www.liquan.gov.cn/zfxxgk/fdzdgknr/spyp/spaq/202610/t20261014_2124003.html
-- 南皮县市监局 南市监处罚〔2026〕190 号：http://www.nanpi.gov.cn/nanpi/ADD02089/202611/ea1fbcaf2ae744328bc77d46fd114324.shtml
-- 郎溪县市监局 郎市监处罚〔2026〕152 号：https://www.ahlx.gov.cn/OpennessContent/show/3833310.html
-- 松原市市监局 2026-11-23 核查处置通告：https://scjg.jlsy.gov.cn/zzbjsczl/spcjxx/202611/t20261123_583596.html
-- 市场监管总局 市监食检发〔2026〕73 号：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_3ab008b361ed4d60a82b11da00047627.html
-- 市场监管总局 市监食检发〔2026〕81 号：https://www.samr.gov.cn:8002/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_cb4d6fdb684f450c986d3811d2c637bc.html
-- 沈阳市苏家屯区市监局 2026-3 号通告：https://www.sjtq.gov.cn/zwgk/fdzdgknr/qtzfxx/scjg/scjg/202608/t20260826_5078368.html
-- 石家庄高新区市监局 2023 年第 20 号通告：http://www.shidz.gov.cn/atm/7/2023111516101283.pdf
-- 重庆市沙坪坝区市监局 2026 年第 32 号通告：https://scjgj.cq.gov.cn/zz/spbq/zwgk/fdzdgknr_146781/jdjc_146793/spyp/jcjg/202609/t20260903_16024657.html
-- 澎湃新闻《“抗生素超标 37.5 倍”，双汇致歉》：https://m.thepaper.cn/newsDetail_forward_33253588
-- 中证网《公司及相关高管被处罚 双汇发展发布六项整改措施》：https://www.cs.com.cn/ssgs/01/2026/10/09/detail_2026100910043675.html
-- 中国经济网《食药总局公布食品安全抽检公告 得利斯雨润等上黑榜》：http://www.ce.cn/cysc/sp/info/201412/05/t20141205_4059911.shtml
+- [GB/T 20712—2022《火腿肠质量通则》（邹城市政府公开 PDF）](http://www.zoucheng.gov.cn/module/download/downfile.jsp?classid=0&filename=9516fc7391664422b25106d26d02db6b.pdf)
+- [辽宁省市场监管局《买火腿肠 要区分“肉肠”与“风味肠”》](https://scjg.ln.gov.cn/scjdglj/xw/mtbd/2024042309325789834/index.shtml)
+- [央广网《火爆大街小巷的淀粉肠到底是什么做的？》](https://m.gmw.cn/2024-03/15/content_1303686831.htm)
+- [央广网《15 批次肉制品实测 个别样品淀粉含量达 15.8%》](http://food.cnr.cn/gstj/20260802/t20260802_527742511.shtml)
+- [礼泉县市监局 礼市监通告〔2026〕18 号](http://www.liquan.gov.cn/zfxxgk/fdzdgknr/spyp/spaq/202610/t20261014_2124003.html)
+- [南皮县市监局 南市监处罚〔2026〕190 号](http://www.nanpi.gov.cn/nanpi/ADD02089/202611/ea1fbcaf2ae744328bc77d46fd114324.shtml)
+- [郎溪县市监局 郎市监处罚〔2026〕152 号](https://www.ahlx.gov.cn/OpennessContent/show/3833310.html)
+- [松原市市监局 2026-11-23 核查处置通告](https://scjg.jlsy.gov.cn/zzbjsczl/spcjxx/202611/t20261123_583596.html)
+- [市场监管总局 市监食检发〔2026〕73 号](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_3ab008b361ed4d60a82b11da00047627.html)
+- [市场监管总局 市监食检发〔2026〕81 号](https://www.samr.gov.cn:8002/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_cb4d6fdb684f450c986d3811d2c637bc.html)
+- [沈阳市苏家屯区市监局 2026-3 号通告](https://www.sjtq.gov.cn/zwgk/fdzdgknr/qtzfxx/scjg/scjg/202608/t20260826_5078368.html)
+- [石家庄高新区市监局 2023 年第 20 号通告](http://www.shidz.gov.cn/atm/7/2023111516101283.pdf)
+- [重庆市沙坪坝区市监局 2026 年第 32 号通告](https://scjgj.cq.gov.cn/zz/spbq/zwgk/fdzdgknr_146781/jdjc_146793/spyp/jcjg/202609/t20260903_16024657.html)
+- [澎湃新闻《“抗生素超标 37.5 倍”，双汇致歉》](https://m.thepaper.cn/newsDetail_forward_33253588)
+- [中证网《公司及相关高管被处罚 双汇发展发布六项整改措施》](https://www.cs.com.cn/ssgs/01/2026/10/09/detail_2026100910043675.html)
+- [中国经济网《食药总局公布食品安全抽检公告 得利斯雨润等上黑榜》](http://www.ce.cn/cysc/sp/info/201412/05/t20141205_4059911.shtml)
