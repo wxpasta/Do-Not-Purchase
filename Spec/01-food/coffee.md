@@ -1,12 +1,12 @@
 # 咖啡：哪些不能买
 
-> 版本：v1.1｜状态：✅ 完成｜更新：2026-12-02
+> 版本：v1.2｜状态：✅ 完成｜更新：2026-12-02
 
 > 结论：**咖啡的第一条红线是配料表**——配料表前三位出现 **植脂末、奶精、植脂末（含氢化植物油）、代可可脂 / 植脂奶油、咖啡香精** 的，直接放下。中招集中在三类：**三合一 / 二合一速溶**、**瓶装罐装“咖啡饮料”**、**现制“奶咖”用奶精替代牛奶**。**第二条红线是赭曲霉毒素 A**（GB 2761 限 5 μg/kg）：2026 年 Bialetti（焦糖 / 榛果 / Caramello 三线）、家乐福自有品牌、Monoprix 因该毒素被召回，RASFF 明确“销至中国”。
 
 ## 一、配料表判定：一条规则覆盖三类商品
 
-> 判定线：**前三位**。配料按加入量递减排列（GB 7718 第 4.3.2 条），能排进前三说明它是主要原料之一，不是“微量带入”，也不存在“少喝点没事”的空间。
+> 判定线：**前三位**。配料按加入量递减排列（GB 7718-2011 第 4.1.3.1.2 条，新版 GB 7718-2025 对应第 4.3.2 条），能排进前三说明它是主要原料之一，不是“微量带入”，也不存在“少喝点没事”的空间。
 
 | 商品类型 | 典型“雷”配料表写法 | 判定 | 依据 |
 | ---- | ---- | ---- | ---- |
@@ -74,6 +74,18 @@
 2. **看日期与批次**：烘焙日期 3 个月内、有 EAN / 批次号可核（进口款尤其），别买无日期散豆。
 3. **闻味道 + 看渠道**：霉味、哈喇味直接弃；要中文标签＋报关 / 检测，门店要问得出“奶底是鲜奶还是基底乳”。
 
+## 六之二、多法域视角（中国 / 欧盟 / 美国）
+
+> 同一包三合一咖啡，三个法域查的**不是同一个数**；但三条读法收敛到同一个动作——**看配料表，有植脂末 / 奶精 / 氢化植物油就不买**。完整的五列标准矩阵（含 Codex）见[filler-list 第二节](../09-reference/filler-list.md)。
+
+| 法域 | 拿什么判 | 对“三合一速溶 / 瓶装咖啡饮料”怎么用 |
+| ---- | ---- | ---- |
+| 中国 | GB 7718-2011（现行，2027-03-16 起 2025 版）第 4.1.3.2 条表 1：植物油经氢化须标“氢化 / 部分氢化”；第 3.4 条不得虚假、夸大、误导。GB 28050-2011 第 4.4 条：配料含或使用氢化 / 部分氢化油脂，**营养表必须标反式脂肪酸**；附录 C 表 C.1“0”＝≤0.3 g/100g | 植脂末排第 2 位＝主要原料，直接放下；配料有氢化油却没有反式脂肪酸栏＝违规；标“0”不等于零、更不等于没用植脂末 |
+| 欧盟 | Regulation (EU) 2019/649 第 1 条：非动物来源天然反式脂肪**每 100 g 脂肪不得超过 2 g**（2021-04-02 起适用）。Regulation (EU) No 1169/2011 附件七 Part B 第 8 点：氢化油须标“fully / partly hydrogenated”，植物油须列具体来源；第 7(1)(d) 条：以其他成分替代本应存在的成分＝误导 | 不看“0 g”声称，看每 100 g 脂肪的反式克数；配料只写“hydrogenated”不分完全 / 部分＝不合规；用牛奶图、乳名而实为植脂，落第 7 条 |
+| 美国 | FDA 80 FR 34650（2015-06-17）裁定 PHOs 不再 GRAS，**2018-06-18 起不得用于新制造食品**（延期令 83 FR 23358）；21 CFR 101.9(c)(2)(ii)：每份反式脂肪 <0.5 g 可标 0 g；101.4(b)(14)：完全 / 部分氢化须在配料名写 hydrogenated / partially hydrogenated | 2018 年后新配方配料仍见“partially hydrogenated”＝违规或历史库存；营养表“0 g trans fat”只是取整规则 |
+
+**结论不变**：三法域的判据最终都落到**配料表**——出现植脂末、奶精、氢化（部分氢化）植物油即不买；跨境款多一步：欧盟看“2 g/100 g 脂肪”、美国看“每份 <0.5 g 可标 0”。国内官方抽检中仍**没有“标含乳实为植脂末”的咖啡实锤**，本页不用它指认品牌。
+
 ## 七、出事找谁
 
 - 预包装咖啡标签 / 抽检问题 → **12315**；食品抽检结果查询 → **spcjsac.gsxt.gov.cn**。
@@ -104,5 +116,10 @@
 - [香港食物安全中心《Food Incident Post》（2026-11-24 收录 FSAI 对 Bialetti 咖啡的召回通告）](https://www.cfs.gov.hk/english/rc/subject/fi_list.html)
 - [食品伙伴网《风险警示：进口焦糖风味咖啡粉检出霉菌毒素超标》（RASFF 2026.8868，6.5 µg/kg vs 3.0 µg/kg，销至中国，2026-11-17）](http://news.foodmate.net/2026/11/wap_757321.html)
 - [NationalWorld《TK Maxx recalls Bialetti coffee over mould toxin》（批次 LC5 BD149T，2026-10-29）](https://www.nationalworld.com/business/consumer/tk-maxx-coffee-recall-bialetti-ochratoxin-a-9318013)
+- [Commission Regulation (EU) 2019/649（CELEX 32019R0649；第 1 条非天然反式脂肪 ≤2 g/100 g 脂肪，第 4 条 2021-04-01 前可继续销售）](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R0649)
+- [Regulation (EU) No 1169/2011（FIC；附件七 Part B 第 8 点氢化油须标 fully / partly hydrogenated、植物油须列具体来源；第 7 条不得误导）](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011R1169)
+- [FDA《Final Determination Regarding Partially Hydrogenated Oils》80 FR 34650（PHOs 不再 GRAS，2015-06-17）](https://www.federalregister.gov/documents/2015/06/17/2015-14883/final-determination-regarding-partially-hydrogenated-oils)
+- [FDA 延期令 83 FR 23358（合规期 2018-06-18，库存可售至 2020-01-01，2018-05-21）](https://www.federalregister.gov/documents/2018/05/21/2018-10714/final-determination-regarding-partially-hydrogenated-oils)
+- [21 CFR 101.9(c)(2)(ii)（每份反式脂肪 <0.5 g 可标示为 0 g）](https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.9)
 
 > 口径补注：北京西城警方 2025-03 假冒咖啡案（旱厕旁存豆、糖浆长毛）原通报页未检索到，仅作线索；“赭曲霉毒素 A ≤5 µg/kg”为 GB 2761 限量，属标准常识；国内“标含乳实为植脂末”的咖啡案例**未取到**，试过总局通报列表、安徽 / 湖北 / 广东 / 广西省市局通告与南宁两区处罚公示，均无咖啡品类实例，同类案例仅见于烘焙、奶茶（见 [filler-list.md](../09-reference/filler-list.md)）。
