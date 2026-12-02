@@ -34,7 +34,9 @@ jobs:
           import glob, re, sys
 
           md_pages = glob.glob("Spec/**/*.md", recursive=True)
-          actual = len(md_pages)
+          # 与 scripts/status.py 的 NON_PAGE 保持一致：台账页不计入正文页数
+          NON_PAGE = {"Spec/09-reference/evidence-backlog.md"}
+          actual = len([p for p in md_pages if p not in NON_PAGE])
 
           head = open("STATUS.md", encoding="utf-8").read()
           m = re.search(
