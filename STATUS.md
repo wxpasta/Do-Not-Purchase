@@ -30,7 +30,7 @@
 | C | 5 | 2% | 需补官方文书（下一阶段 P0） |
 | **合计** | **287** | **100%** | — |
 
-- 全库外链 **2242** 条；官方原始链接 **1389** 条；自媒体/短视频转载链接 **4** 条。
+- 全库外链 **2323** 条；官方原始链接 **1452** 条；自媒体/短视频转载链接 **4** 条。
 - 仍含转载来源的页面 **4** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/06-kids/rain-gear.md`
@@ -101,7 +101,7 @@
 | [bakery.md](Spec/01-food/bakery.md) | ✅ | v1.2 | 2026-12-02 |
 | [beef.md](Spec/01-food/beef.md) | ✅ | v1.0 | 2026-11-30 |
 | [candy.md](Spec/01-food/candy.md) | ✅ | v1.1 | 2026-11-30 |
-| [coffee.md](Spec/01-food/coffee.md) | ✅ | v1.3 | 2026-12-02 |
+| [coffee.md](Spec/01-food/coffee.md) | ✅ | v2.0 | 2026-12-02 |
 | [condiment.md](Spec/01-food/condiment.md) | ✅ | v1.1 | 2026-11-30 |
 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.0 | 2026-11-30 |
 | [cured-meat.md](Spec/01-food/cured-meat.md) | ✅ | v1.0 | 2026-12-01 |
@@ -405,7 +405,7 @@
 | ---- | ---- | ---- | ---- |
 | [315-exposed.md](Spec/09-reference/315-exposed.md) | ✅ | v1.0 | 2026-11-30 |
 | [acquired-foreign-brands.md](Spec/09-reference/acquired-foreign-brands.md) | ✅ | v1.0 | 2026-11-30 |
-| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v4.5 | 2026-12-02 |
+| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v4.6 | 2026-12-02 |
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.0 | 2026-12-01 |
 | [catalog.md](Spec/09-reference/catalog.md) | ✅ | v1.0 | 2026-12-02 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-12-01 |
