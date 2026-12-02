@@ -30,7 +30,7 @@
 | C | 5 | 2% | 需补官方文书（下一阶段 P0） |
 | **合计** | **288** | **100%** | — |
 
-- 全库外链 **2346** 条；官方原始链接 **1458** 条；自媒体/短视频转载链接 **7** 条。
+- 全库外链 **2357** 条；官方原始链接 **1458** 条；自媒体/短视频转载链接 **7** 条。
 - 仍含转载来源的页面 **5** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/luckin.md`
@@ -120,7 +120,7 @@
 | [jelly.md](Spec/01-food/jelly.md) | ✅ | v1.0 | 2026-11-30 |
 | [kids-snacks.md](Spec/01-food/kids-snacks.md) | ✅ | v1.0 | 2026-11-30 |
 | [liquor.md](Spec/01-food/liquor.md) | ✅ | v1.1 | 2026-11-30 |
-| [luckin.md](Spec/01-food/luckin.md) | ✅ | v1.0 | 2026-12-02 |
+| [luckin.md](Spec/01-food/luckin.md) | ✅ | v2.0 | 2026-12-02 |
 | [milk-tea.md](Spec/01-food/milk-tea.md) | ✅ | v1.2 | 2026-12-02 |
 | [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | ✅ | v1.0 | 2026-11-30 |
 | [nuts.md](Spec/01-food/nuts.md) | ✅ | v1.1 | 2026-11-30 |
@@ -407,7 +407,7 @@
 | ---- | ---- | ---- | ---- |
 | [315-exposed.md](Spec/09-reference/315-exposed.md) | ✅ | v1.0 | 2026-11-30 |
 | [acquired-foreign-brands.md](Spec/09-reference/acquired-foreign-brands.md) | ✅ | v1.0 | 2026-11-30 |
-| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v4.7 | 2026-12-02 |
+| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v4.8 | 2026-12-02 |
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.0 | 2026-12-01 |
 | [catalog.md](Spec/09-reference/catalog.md) | ✅ | v1.0 | 2026-12-02 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-12-01 |
