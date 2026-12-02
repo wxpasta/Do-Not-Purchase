@@ -77,5 +77,5 @@
 - 本页为索引盘点，不引外部文书；页数与等级来自本仓 `STATUS.md`（`python3 scripts/status.py` 生成）。
 - 缺口判断所依据的通报入口见 [official-feed](official-feed.md)；证据分级规则见 [evidence-backlog](evidence-backlog.md)。
 - 阶段 E 的验收线见 [ROADMAP](../../ROADMAP.md)。
-- 市场监管总局 食品安全抽检监测司（抽检通报栏目）：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/
-- 食品安全抽检结果查询平台（总局）：https://spcjsac.gsxt.gov.cn/
+- [市场监管总局 食品安全抽检监测司（抽检通报栏目）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/)
+- [食品安全抽检结果查询平台（总局）](https://spcjsac.gsxt.gov.cn/)
