@@ -4,6 +4,8 @@
 
 > 结论：**30 个最常被问的问题，全部给一句话答案并直达对应页。** 判读口径与全库一致：只把官方文书、法院判决、消协比较试验当依据；媒体调查只能作线索，不单独支撑“不能买”。
 >
+> 一句话：30 个最常被问的问题，全部给一句话答案并直达对应页。
+>
 > 同主题互链：[quick-lookup](quick-lookup.md)（场景速查）、[verdict-card](verdict-card.md)（结论卡）、[evidence-backlog](evidence-backlog.md)（证据分级）、[official-sources](official-sources.md)（官方来源检索）、[ROADMAP](../../ROADMAP.md)（阶段计划）。
 
 ## 一、判读口径（Q1–Q10）
