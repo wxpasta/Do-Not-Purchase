@@ -73,7 +73,7 @@
 - [广州市市场监管局《6 起预付式消费领域典型案例》（私教合同免责条款罚 3 万）](https://scjgj.gz.gov.cn/zzzq/tzgg/content/post_10341554.html)
 - [广州市公安局《连环充值设圈套 虚假入股是陷阱》（增城美容美发店 5 万"免单返还"＋3.5 万"入股分红"，累计 8.5 万）](https://gaj.gz.gov.cn/gaxw/tpxw/content/post_11063403.html)
 - [启东市市场监管局行政处罚决定书 启市监处罚〔2026〕392 号（芭彩→圆方美发店转让后不退款）](http://www.qidong.gov.cn/qdsscjgj/gggs/content/afad17ee-5880-4d04-ac86-f443bce40dc2.html)
-- [番禺区文广旅体局行政处罚（广州星潮力健身 486 元、广州星汇锦城健身 860 元，未经许可经营高危体育项目）](https://www.panyu.gov.cn/gzpywglt/gkmlpt/content/10/10984/post_10984920.html、https://www.panyu.gov.cn/jgzy/qzfbm/fzqwhgdlytyj/lyj/xzzf/content/post_11008488.html)
+- [番禺区文广旅体局行政处罚（广州星潮力健身 486 元、广州星汇锦城健身 860 元，未经许可经营高危体育项目）](https://www.panyu.gov.cn/gzpywglt/gkmlpt/content/10/10984/post_10984920.html)，另见 [第二份处罚公示](https://www.panyu.gov.cn/jgzy/qzfbm/fzqwhgdlytyj/lyj/xzzf/content/post_11008488.html)
 - [海报新闻《9.9 元优惠变 35 元月扣，优酷会员自动续费遭用户质疑，记者实测：取消续费如"迷宫寻路"》](http://hb.dzwww.com/p/peAfsihUDGa.html)
 - [央广网/中国消费者报《网络平台会员"自动续费"四大套路曝光 开通之前务必看清协议》（石家庄市监局提示）](http://www.cnr.cn/mspd/yw/20260903/t20260903_527803162.shtml)
 - [新浪财经《多起低价引流强制"自动续费"行为被罚》（默认勾选、退订设卡，罚 5 万）](https://finance.sina.com.cn/wm/2026-06-22/doc-iniehscr7006598.shtml)

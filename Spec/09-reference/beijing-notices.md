@@ -64,5 +64,6 @@
 - [北京市市场监管局 食品抽检不合格产品信息附件（鼎臣世纪红房子猪腰五氯酚酸钠、燕鑫华冠豆腐丝苯甲酸）](https://scjgj.beijing.gov.cn/zwxx/gs/spzlgs/202412/P020241220640002856022.pdf)
 - [北京市西城区市场监管局 2026 年第 7 期、第 9 期、第 10 期食品安全抽检公告（美惠万家木瓜/蜜薯/荔枝、王道祥黄鳝恩诺沙星）](https://www.bjxch.gov.cn/xxgk/xxxq/pnidpv1002881.html)
 - [北京市市场监管局《公布第一批食品安全突出问题专项整治典型案例》（延庆散装牛肉检出猪源性成分）](https://scjgj.beijing.gov.cn/zwxx/scjgdt/202608/t20260806_4811380.html)
-- [北京市市场监管局 召回公告：京密大名府香油房（2026.07.16）](https://scjgj.beijing.gov.cn/zwxx/gs/202607/t20260716_4766929.html；亿惠京顺食品虾皮（2026.06.09)）：https://scjgj.beijing.gov.cn/zwxx/gs/zhxxzx/202606/t20260609_4692081.html
+- [北京市市场监管局 召回公告：京密大名府香油房（2026.07.16）](https://scjgj.beijing.gov.cn/zwxx/gs/202607/t20260716_4766929.html)
+- [北京市市场监管局 召回公告：亿惠京顺食品虾皮（2026.06.09）](https://scjgj.beijing.gov.cn/zwxx/gs/zhxxzx/202606/t20260609_4692081.html)
 - [北京市市场监督管理局《北京爱得宝贸易有限公司主动召回部分型号欧育牌童鞋》（粉色小兔 24–25 码，320 双，邻苯二甲酸酯不符 GB 30585-2014，2025-09-09）](https://scjgj.beijing.gov.cn/zwxx/gs/zhxxzx/202509/t20250915_4201624.html)

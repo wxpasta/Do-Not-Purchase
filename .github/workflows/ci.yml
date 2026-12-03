@@ -32,10 +32,12 @@ jobs:
         run: |
           python3 - <<'PY'
           import glob, re, sys
+          sys.path.insert(0, "scripts")
+          import status
 
           md_pages = glob.glob("Spec/**/*.md", recursive=True)
           # 与 scripts/status.py 的 NON_PAGE 保持一致：台账页不计入正文页数
-          NON_PAGE = {"Spec/09-reference/evidence-backlog.md"}
+          NON_PAGE = status.NON_PAGE
           actual = len([p for p in md_pages if p not in NON_PAGE])
 
           head = open("STATUS.md", encoding="utf-8").read()
@@ -73,7 +75,7 @@ jobs:
           sys.path.insert(0, "scripts")
           import status
 
-          NON_PAGE = {"Spec/09-reference/evidence-backlog.md"}
+          NON_PAGE = status.NON_PAGE
           pages = [p for p in glob.glob("Spec/**/*.md", recursive=True) if p not in NON_PAGE]
 
           # 允许无“点名表”的页：FAQ / 结论卡为索引形态，品牌页仅有 2 个可具名主体
@@ -139,7 +141,7 @@ jobs:
 
       - name: 禁止提交 secrets / 私钥文件
         run: |
-          if git ls-files | grep -Ei '(\.pem|\.key|\.p12|id_rsa|id_ed25519|secrets\.(ya?ml|json)|\.env$)' ; then
+          if git ls-files | grep -Ei '(\.pem|\.key|\.p12|\.pfx|\.jks|\.keystore|id_rsa|id_ed25519|secrets\.(ya?ml|json)|\.env(\..*)?$)' ; then
             echo "::error::仓库中出现疑似密钥文件，请移除后再提交"
             exit 1
           fi

@@ -55,9 +55,16 @@ CAT_NAMES = {
 
 OFFICIAL_HOST = ("gov.cn", "samrdprc.org.cn", "cpsc.gov", "justice.gov", "europa.eu", "gov.cy", "opss", "admin.ch", "fsai.ie", "fda.gov", "canada.ca", "conso.gouv.fr",
                 # 批次 103：官方原文域（确认均直接承载官方文书，非二手镜像；openstd/std/eur-lex 与已有 gov.cn、europa.eu 重叠，写上便于审计）
-                "eur-lex.europa.eu", "ecfr.gov", "federalregister.gov", "codex.fao.org", "codexalimentarius.org", "openstd.samr.gov.cn", "std.samr.gov.cn")
+                "eur-lex.europa.eu", "ecfr.gov", "federalregister.gov", "codex.fao.org", "codexalimentarius.org", "openstd.samr.gov.cn", "std.samr.gov.cn",
+                # 批次 140：逐条核实后的境外监管 / 政府公共机构 / 国家级公益事业单位
+                "gov.hk", "gov.uk", "gov.mo", "gov.sg", "oag.ca.gov", "nhtsa.gov", "elsakerhetsverket.se", "ccpc.ie",
+                "meti.go.jp", "economie.gouv.fr", "cfsa.net.cn", "cdr-adr.org.cn", "who.int", "ciss.go.kr")
 REPOST_HOST = ("iesdouyin.com", "douyin.com", "toutiao.com", "weibo.cn", "weibo.com", "baijiahao.baidu.com", "xiaohongshu.com")
-MEDIA_HOST = ("cctv.com", "cnr.cn", "gmw.cn", "news.cn", "xinhuanet.com", "people.com.cn", "thepaper.cn", "sina.com.cn", "caixin.com", "jiemian.com")
+MEDIA_HOST = ("cctv.com", "cnr.cn", "gmw.cn", "news.cn", "xinhuanet.com", "people.com.cn", "thepaper.cn", "sina.com.cn", "caixin.com", "jiemian.com",
+              # 批次 140：核实为主管单位直属 / 中央主流新闻网站
+              "chinanews.com", "ce.cn", "bjd.com.cn", "huanqiu.com", "southcn.com", "nfnews.com", "cctv.cn", "cqn.com.cn",
+              "stcn.com", "cs.com.cn", "cnstock.com", "jjckb.cn", "chinadaily.com.cn", "jcrb.com", "legaldaily.com.cn", "ycwb.com",
+              "chinanews.com.cn")
 
 # ---- 证据存量分级（E-2）----
 # 线索 = 页内标注"（转载摘要，无官方原文链接，仅作线索）"的条目；
@@ -115,17 +122,24 @@ def classify_clue(s):
     return "S9"
 
 
+def _host(u):
+    """从 URL 提取主机名：去协议 / 路径 / 端口，剥离尾部标点与中文残留。"""
+    h = re.sub(r"^https?://", "", u).split("/")[0].lower()
+    h = h.split(":")[0]
+    return re.sub(r"[^a-z0-9.\-]", "", h)
+
+
 def evidence(s):
     """返回 (外链数, 官方数, 转载数, 等级)。A=官方≥2；B=官方1或权威媒体≥1；C=仅转载/无外链。"""
     urls = re.findall(r"\]\((https?://[^)]+)\)", s)
     off = rep = med = 0
     for u in urls:
-        h = re.sub(r"^https?://", "", u).split("/")[0].lower()
-        if any(h.endswith(x) or x in h for x in OFFICIAL_HOST):
+        h = _host(u)
+        if any(h.endswith(x) for x in OFFICIAL_HOST):
             off += 1
-        elif any(x in h for x in REPOST_HOST):
+        elif any(h.endswith(x) for x in REPOST_HOST):
             rep += 1
-        elif any(x in h for x in MEDIA_HOST):
+        elif any(h.endswith(x) for x in MEDIA_HOST):
             med += 1
     if off >= 2:
         lv = "A"
@@ -143,14 +157,19 @@ def last_commit_date(path):
     except Exception:
         return "—"
 
+def _ver_tuple(v):
+    return tuple(int(x) for x in v.split("."))
+
+
 def parse(path):
     """读取页内版本头；没有头的旧页按 ✅ v1.0 处理。"""
     s = open(path, encoding="utf-8").read()
     m = re.search(r"版本：v(\d+(?:\.\d+)?)\s*｜\s*状态：(📄|🟡|✅)?\s*([^｜\n]*)", s)
     if m:
         ver = "v" + m.group(1)
-        icon = m.group(2) or ""
-        return icon or ("✅" if ver >= "v1.0" else "📄"), ver
+        done = _ver_tuple(m.group(1)) >= (1, 0)
+        icon = m.group(2) or ("✅" if done else "📄")
+        return icon, ver
     return "✅", "v1.0"
 
 # 台账页：只登记线索取证结论，不计入正文页数，也不参与 A/B/C 与官方占比统计

@@ -39,7 +39,7 @@
 
 ## 四、出事找谁
 
-- [12315 / 属地市场监管局；食品类可查](https://spcjsac.gsxt.gov.cn/；批次缺陷 → samrdprc.org.cn。)
+- [12315 / 属地市场监管局；食品类可查](https://spcjsac.gsxt.gov.cn/)；批次缺陷 → samrdprc.org.cn。
 
 ## 资料来源
 
