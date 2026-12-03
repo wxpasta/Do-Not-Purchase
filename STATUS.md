@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **316** 页：✅ 完成 **316**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
+> 自动生成：`python3 scripts/status.py`。共 **317** 页：✅ 完成 **317**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 > 当前阶段：**E**（E1 发布闭环 → E2 证据存量分级 → E3 覆盖矩阵＋补页 → E4 月度官方 feed → E5 可读性 → E6 质量守门）；阶段 A–D 已收尾，设计见 `ROADMAP.md` v2.0。
 
@@ -8,7 +8,7 @@
 
 | 分类 | 总页 | ✅ 完成 | 🟡 部分 | 📄 骨架 | 完成率 |
 | ---- | ---: | ---: | ---: | ---: | ---: |
-| 食品 / 入口（`01-food`） | 44 | 44 | 0 | 0 | 100% |
+| 食品 / 入口（`01-food`） | 45 | 45 | 0 | 0 | 100% |
 | 服装（`02-clothing`） | 33 | 33 | 0 | 0 | 100% |
 | 居家 / 家电 / 出行硬件（`03-living`） | 89 | 89 | 0 | 0 | 100% |
 | 出行（`04-travel`） | 3 | 3 | 0 | 0 | 100% |
@@ -17,7 +17,7 @@
 | 服务 / 预付（`07-services`） | 33 | 33 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 23 | 23 | 0 | 0 | 100% |
-| **合计** | **316** | **316** | **0** | **0** | **100%** |
+| **合计** | **317** | **317** | **0** | **0** | **100%** |
 
 ## 二、证据质量看板
 
@@ -25,12 +25,12 @@
 
 | 证据等级 | 页数 | 占比 | 含义 |
 | ---- | ---: | ---: | ---- |
-| A | 276 | 87% | 可直接引用原始文书 |
+| A | 277 | 87% | 可直接引用原始文书 |
 | B | 37 | 12% | 权威媒体转述，可作依据 |
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
-| **合计** | **316** | **100%** | — |
+| **合计** | **317** | **100%** | — |
 
-- 全库外链 **2587** 条；官方原始链接 **1590** 条；自媒体/短视频转载链接 **32** 条。
+- 全库外链 **2592** 条；官方原始链接 **1595** 条；自媒体/短视频转载链接 **32** 条。
 - 仍含转载来源的页面 **18** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/cotti.md`
@@ -117,6 +117,7 @@
 | [cured-meat.md](Spec/01-food/cured-meat.md) | ✅ | v1.0 | 2026-12-02 |
 | [dairy-guide.md](Spec/01-food/dairy-guide.md) | ✅ | v1.0 | 2026-12-02 |
 | [dried-fruit.md](Spec/01-food/dried-fruit.md) | ✅ | v1.1 | 2026-12-02 |
+| [eggs.md](Spec/01-food/eggs.md) | ✅ | v1.0 |  |
 | [food-safety.md](Spec/01-food/food-safety.md) | ✅ | v1.1 | 2026-12-02 |
 | [frozen-food.md](Spec/01-food/frozen-food.md) | ✅ | v1.0 | 2026-12-02 |
 | [ham-sausage.md](Spec/01-food/ham-sausage.md) | ✅ | v1.0 | 2026-12-02 |
@@ -172,7 +173,7 @@
 | [loungewear.md](Spec/02-clothing/loungewear.md) | ✅ | v1.0 | 2026-12-03 |
 | [nike.md](Spec/02-clothing/nike.md) | ✅ | v1.0 | 2026-12-02 |
 | [outerwear-suit.md](Spec/02-clothing/outerwear-suit.md) | ✅ | v1.0 | 2026-12-03 |
-| [outlet-vs-counter.md](Spec/02-clothing/outlet-vs-counter.md) | ✅ | v1.0 |  |
+| [outlet-vs-counter.md](Spec/02-clothing/outlet-vs-counter.md) | ✅ | v1.0 | 2026-12-03 |
 | [rainwear.md](Spec/02-clothing/rainwear.md) | ✅ | v1.1 | 2026-12-03 |
 | [school-uniform.md](Spec/02-clothing/school-uniform.md) | ✅ | v1.1 | 2026-12-03 |
 | [sevenwolves.md](Spec/02-clothing/sevenwolves.md) | ✅ | v1.0 | 2026-12-02 |
