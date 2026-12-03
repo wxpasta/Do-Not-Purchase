@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **308** 页：✅ 完成 **308**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
+> 自动生成：`python3 scripts/status.py`。共 **312** 页：✅ 完成 **312**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 > 当前阶段：**E**（E1 发布闭环 → E2 证据存量分级 → E3 覆盖矩阵＋补页 → E4 月度官方 feed → E5 可读性 → E6 质量守门）；阶段 A–D 已收尾，设计见 `ROADMAP.md` v2.0。
 
@@ -9,7 +9,7 @@
 | 分类 | 总页 | ✅ 完成 | 🟡 部分 | 📄 骨架 | 完成率 |
 | ---- | ---: | ---: | ---: | ---: | ---: |
 | 食品 / 入口（`01-food`） | 44 | 44 | 0 | 0 | 100% |
-| 服装（`02-clothing`） | 25 | 25 | 0 | 0 | 100% |
+| 服装（`02-clothing`） | 29 | 29 | 0 | 0 | 100% |
 | 居家 / 家电 / 出行硬件（`03-living`） | 89 | 89 | 0 | 0 | 100% |
 | 出行（`04-travel`） | 3 | 3 | 0 | 0 | 100% |
 | 日化 / 日用（`05-daily-use`） | 53 | 53 | 0 | 0 | 100% |
@@ -17,7 +17,7 @@
 | 服务 / 预付（`07-services`） | 33 | 33 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 23 | 23 | 0 | 0 | 100% |
-| **合计** | **308** | **308** | **0** | **0** | **100%** |
+| **合计** | **312** | **312** | **0** | **0** | **100%** |
 
 ## 二、证据质量看板
 
@@ -25,26 +25,27 @@
 
 | 证据等级 | 页数 | 占比 | 含义 |
 | ---- | ---: | ---: | ---- |
-| A | 269 | 87% | 可直接引用原始文书 |
+| A | 273 | 88% | 可直接引用原始文书 |
 | B | 36 | 12% | 权威媒体转述，可作依据 |
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
-| **合计** | **308** | **100%** | — |
+| **合计** | **312** | **100%** | — |
 
-- 全库外链 **2550** 条；官方原始链接 **1569** 条；自媒体/短视频转载链接 **22** 条。
-- 仍含转载来源的页面 **12** 页，清单见 `README.md` 末尾说明；优先处理清单：
+- 全库外链 **2571** 条；官方原始链接 **1581** 条；自媒体/短视频转载链接 **28** 条。
+- 仍含转载来源的页面 **15** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/cotti.md`
   - `Spec/01-food/ham-sausage.md`
   - `Spec/01-food/lemon-water.md`
   - `Spec/01-food/luckin.md`
   - `Spec/01-food/mixue.md`
+  - `Spec/02-clothing/hosiery-leggings.md`
+  - `Spec/02-clothing/knitwear.md`
+  - `Spec/02-clothing/outerwear-suit.md`
   - `Spec/02-clothing/shirt.md`
   - `Spec/02-clothing/skirts-dresses.md`
   - `Spec/02-clothing/trousers.md`
   - `Spec/06-kids/rain-gear.md`
-  - `Spec/07-services/car-rental.md`
-  - `Spec/07-services/dental.md`
-  - `Spec/07-services/pet-funeral.md`
+  - 其余 3 页见 `Spec/09-reference/backlog.md` 阶段 A 清单
 
 ## 三、证据存量分级
 
@@ -154,28 +155,32 @@
 
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
-| [bags.md](Spec/02-clothing/bags.md) | ✅ | v1.0 |  |
+| [accessories.md](Spec/02-clothing/accessories.md) | ✅ | v1.0 |  |
+| [bags.md](Spec/02-clothing/bags.md) | ✅ | v1.0 | 2026-12-03 |
 | [bosideng.md](Spec/02-clothing/bosideng.md) | ✅ | v1.0 | 2026-12-02 |
-| [down-jacket.md](Spec/02-clothing/down-jacket.md) | ✅ | v1.0 |  |
+| [down-jacket.md](Spec/02-clothing/down-jacket.md) | ✅ | v1.0 | 2026-12-03 |
 | [elderly-wear.md](Spec/02-clothing/elderly-wear.md) | ✅ | v1.0 | 2026-12-02 |
 | [fashion-quality.md](Spec/02-clothing/fashion-quality.md) | ✅ | v1.0 | 2026-12-02 |
 | [fleece-top.md](Spec/02-clothing/fleece-top.md) | ✅ | v1.0 | 2026-12-02 |
 | [hm.md](Spec/02-clothing/hm.md) | ✅ | v1.0 | 2026-12-02 |
+| [hosiery-leggings.md](Spec/02-clothing/hosiery-leggings.md) | ✅ | v1.0 |  |
+| [knitwear.md](Spec/02-clothing/knitwear.md) | ✅ | v1.0 |  |
 | [lining.md](Spec/02-clothing/lining.md) | ✅ | v1.0 | 2026-12-02 |
-| [loungewear.md](Spec/02-clothing/loungewear.md) | ✅ | v1.0 |  |
+| [loungewear.md](Spec/02-clothing/loungewear.md) | ✅ | v1.0 | 2026-12-03 |
 | [nike.md](Spec/02-clothing/nike.md) | ✅ | v1.0 | 2026-12-02 |
+| [outerwear-suit.md](Spec/02-clothing/outerwear-suit.md) | ✅ | v1.0 |  |
 | [rainwear.md](Spec/02-clothing/rainwear.md) | ✅ | v1.0 | 2026-12-02 |
 | [school-uniform.md](Spec/02-clothing/school-uniform.md) | ✅ | v1.0 | 2026-12-02 |
 | [sevenwolves.md](Spec/02-clothing/sevenwolves.md) | ✅ | v1.0 | 2026-12-02 |
 | [shirt.md](Spec/02-clothing/shirt.md) | ✅ | v1.0 | 2026-12-03 |
-| [shoes.md](Spec/02-clothing/shoes.md) | ✅ | v1.0 |  |
-| [skirts-dresses.md](Spec/02-clothing/skirts-dresses.md) | ✅ | v1.0 |  |
+| [shoes.md](Spec/02-clothing/shoes.md) | ✅ | v1.0 | 2026-12-03 |
+| [skirts-dresses.md](Spec/02-clothing/skirts-dresses.md) | ✅ | v1.0 | 2026-12-03 |
 | [socks.md](Spec/02-clothing/socks.md) | ✅ | v1.1 | 2026-12-03 |
 | [sun-protective-clothing.md](Spec/02-clothing/sun-protective-clothing.md) | ✅ | v1.0 | 2026-12-03 |
 | [sweatshirt.md](Spec/02-clothing/sweatshirt.md) | ✅ | v1.0 | 2026-12-03 |
 | [synthetic-fabric.md](Spec/02-clothing/synthetic-fabric.md) | ✅ | v1.0 | 2026-12-02 |
-| [trousers.md](Spec/02-clothing/trousers.md) | ✅ | v1.0 | 2026-12-03 |
-| [tshirt.md](Spec/02-clothing/tshirt.md) | ✅ | v1.0 |  |
+| [trousers.md](Spec/02-clothing/trousers.md) | ✅ | v1.1 | 2026-12-03 |
+| [tshirt.md](Spec/02-clothing/tshirt.md) | ✅ | v1.0 | 2026-12-03 |
 | [underwear-pants.md](Spec/02-clothing/underwear-pants.md) | ✅ | v1.2 | 2026-12-03 |
 | [underwear.md](Spec/02-clothing/underwear.md) | ✅ | v1.0 | 2026-12-02 |
 | [uniqlo.md](Spec/02-clothing/uniqlo.md) | ✅ | v1.0 | 2026-12-02 |
@@ -436,7 +441,7 @@
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.0 | 2026-12-02 |
 | [catalog.md](Spec/09-reference/catalog.md) | ✅ | v1.0 | 2026-12-03 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-12-02 |
-| [coverage-matrix.md](Spec/09-reference/coverage-matrix.md) | ✅ | v1.0 | 2026-12-03 |
+| [coverage-matrix.md](Spec/09-reference/coverage-matrix.md) | ✅ | v1.1 | 2026-12-03 |
 | [e-platforms.md](Spec/09-reference/e-platforms.md) | ✅ | v1.0 | 2026-12-02 |
 | [faq.md](Spec/09-reference/faq.md) | ✅ | v1.0 | 2026-12-02 |
 | [filler-list.md](Spec/09-reference/filler-list.md) | ✅ | v1.1 | 2026-12-02 |
