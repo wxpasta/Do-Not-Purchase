@@ -156,24 +156,24 @@
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
 | [accessories.md](Spec/02-clothing/accessories.md) | ✅ | v1.0 | 2026-12-03 |
-| [activewear.md](Spec/02-clothing/activewear.md) | ✅ | v1.0 |  |
+| [activewear.md](Spec/02-clothing/activewear.md) | ✅ | v1.0 | 2026-12-03 |
 | [bags.md](Spec/02-clothing/bags.md) | ✅ | v1.0 | 2026-12-03 |
 | [bosideng.md](Spec/02-clothing/bosideng.md) | ✅ | v1.0 | 2026-12-02 |
-| [chinese-style.md](Spec/02-clothing/chinese-style.md) | ✅ | v1.0 |  |
+| [chinese-style.md](Spec/02-clothing/chinese-style.md) | ✅ | v1.0 | 2026-12-03 |
 | [down-jacket.md](Spec/02-clothing/down-jacket.md) | ✅ | v1.0 | 2026-12-03 |
 | [elderly-wear.md](Spec/02-clothing/elderly-wear.md) | ✅ | v1.0 | 2026-12-02 |
 | [fashion-quality.md](Spec/02-clothing/fashion-quality.md) | ✅ | v1.0 | 2026-12-02 |
-| [fleece-top.md](Spec/02-clothing/fleece-top.md) | ✅ | v1.0 | 2026-12-02 |
+| [fleece-top.md](Spec/02-clothing/fleece-top.md) | ✅ | v1.1 | 2026-12-02 |
 | [hm.md](Spec/02-clothing/hm.md) | ✅ | v1.0 | 2026-12-02 |
 | [hosiery-leggings.md](Spec/02-clothing/hosiery-leggings.md) | ✅ | v1.0 | 2026-12-03 |
 | [knitwear.md](Spec/02-clothing/knitwear.md) | ✅ | v1.0 | 2026-12-03 |
-| [leather.md](Spec/02-clothing/leather.md) | ✅ | v1.0 |  |
+| [leather.md](Spec/02-clothing/leather.md) | ✅ | v1.0 | 2026-12-03 |
 | [lining.md](Spec/02-clothing/lining.md) | ✅ | v1.0 | 2026-12-02 |
 | [loungewear.md](Spec/02-clothing/loungewear.md) | ✅ | v1.0 | 2026-12-03 |
 | [nike.md](Spec/02-clothing/nike.md) | ✅ | v1.0 | 2026-12-02 |
 | [outerwear-suit.md](Spec/02-clothing/outerwear-suit.md) | ✅ | v1.0 | 2026-12-03 |
-| [rainwear.md](Spec/02-clothing/rainwear.md) | ✅ | v1.0 | 2026-12-02 |
-| [school-uniform.md](Spec/02-clothing/school-uniform.md) | ✅ | v1.0 | 2026-12-02 |
+| [rainwear.md](Spec/02-clothing/rainwear.md) | ✅ | v1.1 | 2026-12-02 |
+| [school-uniform.md](Spec/02-clothing/school-uniform.md) | ✅ | v1.1 | 2026-12-02 |
 | [sevenwolves.md](Spec/02-clothing/sevenwolves.md) | ✅ | v1.0 | 2026-12-02 |
 | [shirt.md](Spec/02-clothing/shirt.md) | ✅ | v1.0 | 2026-12-03 |
 | [shoes.md](Spec/02-clothing/shoes.md) | ✅ | v1.0 | 2026-12-03 |
@@ -181,11 +181,11 @@
 | [socks.md](Spec/02-clothing/socks.md) | ✅ | v1.1 | 2026-12-03 |
 | [sun-protective-clothing.md](Spec/02-clothing/sun-protective-clothing.md) | ✅ | v1.0 | 2026-12-03 |
 | [sweatshirt.md](Spec/02-clothing/sweatshirt.md) | ✅ | v1.0 | 2026-12-03 |
-| [synthetic-fabric.md](Spec/02-clothing/synthetic-fabric.md) | ✅ | v1.0 | 2026-12-02 |
+| [synthetic-fabric.md](Spec/02-clothing/synthetic-fabric.md) | ✅ | v1.1 | 2026-12-02 |
 | [trousers.md](Spec/02-clothing/trousers.md) | ✅ | v1.1 | 2026-12-03 |
 | [tshirt.md](Spec/02-clothing/tshirt.md) | ✅ | v1.0 | 2026-12-03 |
 | [underwear-pants.md](Spec/02-clothing/underwear-pants.md) | ✅ | v1.2 | 2026-12-03 |
-| [underwear.md](Spec/02-clothing/underwear.md) | ✅ | v1.0 | 2026-12-02 |
+| [underwear.md](Spec/02-clothing/underwear.md) | ✅ | v1.1 | 2026-12-02 |
 | [uniqlo.md](Spec/02-clothing/uniqlo.md) | ✅ | v1.0 | 2026-12-02 |
 
 ### 居家 / 家电 / 出行硬件（`03-living`）
