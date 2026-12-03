@@ -195,7 +195,7 @@
 | [drain.md](Spec/03-living/drain.md) | ✅ | v1.0 | 2026-12-02 |
 | [drying-rack.md](Spec/03-living/drying-rack.md) | ✅ | v1.0 | 2026-12-02 |
 | [e-bike-charger.md](Spec/03-living/e-bike-charger.md) | ✅ | v1.0 | 2026-12-02 |
-| [e-bike.md](Spec/03-living/e-bike.md) | ✅ | v1.1 | 2026-12-02 |
+| [e-bike.md](Spec/03-living/e-bike.md) | ✅ | v1.2 | 2026-12-03 |
 | [electric-blanket.md](Spec/03-living/electric-blanket.md) | ✅ | v1.3 | 2026-12-02 |
 | [electric-fan.md](Spec/03-living/electric-fan.md) | ✅ | v1.1 | 2026-12-02 |
 | [electric-water-heater.md](Spec/03-living/electric-water-heater.md) | ✅ | v1.1 | 2026-12-02 |
