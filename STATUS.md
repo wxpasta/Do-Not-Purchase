@@ -110,7 +110,7 @@
 | [bakery.md](Spec/01-food/bakery.md) | ✅ | v1.2 | 2026-12-02 |
 | [beef.md](Spec/01-food/beef.md) | ✅ | v1.0 | 2026-12-02 |
 | [candy.md](Spec/01-food/candy.md) | ✅ | v1.1 | 2026-12-02 |
-| [canned-food.md](Spec/01-food/canned-food.md) | ✅ | v1.0 |  |
+| [canned-food.md](Spec/01-food/canned-food.md) | ✅ | v1.0 | 2026-12-03 |
 | [coffee.md](Spec/01-food/coffee.md) | ✅ | v2.0 | 2026-12-02 |
 | [condiment.md](Spec/01-food/condiment.md) | ✅ | v1.1 | 2026-12-02 |
 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.0 | 2026-12-02 |
@@ -133,7 +133,7 @@
 | [infant-formula.md](Spec/01-food/infant-formula.md) | ✅ | v1.0 | 2026-12-02 |
 | [instant-noodles.md](Spec/01-food/instant-noodles.md) | ✅ | v1.0 | 2026-12-02 |
 | [jelly.md](Spec/01-food/jelly.md) | ✅ | v1.0 | 2026-12-02 |
-| [juice.md](Spec/01-food/juice.md) | ✅ | v1.0 |  |
+| [juice.md](Spec/01-food/juice.md) | ✅ | v1.0 | 2026-12-03 |
 | [kids-snacks.md](Spec/01-food/kids-snacks.md) | ✅ | v1.0 | 2026-12-02 |
 | [lemon-water.md](Spec/01-food/lemon-water.md) | ✅ | v1.0 | 2026-12-02 |
 | [liquor.md](Spec/01-food/liquor.md) | ✅ | v1.1 | 2026-12-02 |
