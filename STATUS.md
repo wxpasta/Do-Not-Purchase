@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **299** 页：✅ 完成 **299**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
+> 自动生成：`python3 scripts/status.py`。共 **302** 页：✅ 完成 **302**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 > 当前阶段：**E**（E1 发布闭环 → E2 证据存量分级 → E3 覆盖矩阵＋补页 → E4 月度官方 feed → E5 可读性 → E6 质量守门）；阶段 A–D 已收尾，设计见 `ROADMAP.md` v2.0。
 
@@ -9,7 +9,7 @@
 | 分类 | 总页 | ✅ 完成 | 🟡 部分 | 📄 骨架 | 完成率 |
 | ---- | ---: | ---: | ---: | ---: | ---: |
 | 食品 / 入口（`01-food`） | 44 | 44 | 0 | 0 | 100% |
-| 服装（`02-clothing`） | 16 | 16 | 0 | 0 | 100% |
+| 服装（`02-clothing`） | 19 | 19 | 0 | 0 | 100% |
 | 居家 / 家电 / 出行硬件（`03-living`） | 89 | 89 | 0 | 0 | 100% |
 | 出行（`04-travel`） | 3 | 3 | 0 | 0 | 100% |
 | 日化 / 日用（`05-daily-use`） | 53 | 53 | 0 | 0 | 100% |
@@ -17,7 +17,7 @@
 | 服务 / 预付（`07-services`） | 33 | 33 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 23 | 23 | 0 | 0 | 100% |
-| **合计** | **299** | **299** | **0** | **0** | **100%** |
+| **合计** | **302** | **302** | **0** | **0** | **100%** |
 
 ## 二、证据质量看板
 
@@ -25,19 +25,21 @@
 
 | 证据等级 | 页数 | 占比 | 含义 |
 | ---- | ---: | ---: | ---- |
-| A | 260 | 87% | 可直接引用原始文书 |
+| A | 263 | 87% | 可直接引用原始文书 |
 | B | 36 | 12% | 权威媒体转述，可作依据 |
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
-| **合计** | **299** | **100%** | — |
+| **合计** | **302** | **100%** | — |
 
-- 全库外链 **2511** 条；官方原始链接 **1543** 条；自媒体/短视频转载链接 **17** 条。
-- 仍含转载来源的页面 **9** 页，清单见 `README.md` 末尾说明；优先处理清单：
+- 全库外链 **2526** 条；官方原始链接 **1549** 条；自媒体/短视频转载链接 **21** 条。
+- 仍含转载来源的页面 **11** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/cotti.md`
   - `Spec/01-food/ham-sausage.md`
   - `Spec/01-food/lemon-water.md`
   - `Spec/01-food/luckin.md`
   - `Spec/01-food/mixue.md`
+  - `Spec/02-clothing/shirt.md`
+  - `Spec/02-clothing/trousers.md`
   - `Spec/06-kids/rain-gear.md`
   - `Spec/07-services/car-rental.md`
   - `Spec/07-services/dental.md`
@@ -161,9 +163,12 @@
 | [rainwear.md](Spec/02-clothing/rainwear.md) | ✅ | v1.0 | 2026-12-02 |
 | [school-uniform.md](Spec/02-clothing/school-uniform.md) | ✅ | v1.0 | 2026-12-02 |
 | [sevenwolves.md](Spec/02-clothing/sevenwolves.md) | ✅ | v1.0 | 2026-12-02 |
-| [socks.md](Spec/02-clothing/socks.md) | ✅ | v1.0 | 2026-12-02 |
+| [shirt.md](Spec/02-clothing/shirt.md) | ✅ | v1.0 |  |
+| [socks.md](Spec/02-clothing/socks.md) | ✅ | v1.1 | 2026-12-02 |
 | [sun-protective-clothing.md](Spec/02-clothing/sun-protective-clothing.md) | ✅ | v1.0 | 2026-12-03 |
+| [sweatshirt.md](Spec/02-clothing/sweatshirt.md) | ✅ | v1.0 |  |
 | [synthetic-fabric.md](Spec/02-clothing/synthetic-fabric.md) | ✅ | v1.0 | 2026-12-02 |
+| [trousers.md](Spec/02-clothing/trousers.md) | ✅ | v1.0 |  |
 | [underwear-pants.md](Spec/02-clothing/underwear-pants.md) | ✅ | v1.2 | 2026-12-03 |
 | [underwear.md](Spec/02-clothing/underwear.md) | ✅ | v1.0 | 2026-12-02 |
 | [uniqlo.md](Spec/02-clothing/uniqlo.md) | ✅ | v1.0 | 2026-12-02 |
