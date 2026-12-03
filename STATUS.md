@@ -30,7 +30,7 @@
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
 | **合计** | **297** | **100%** | — |
 
-- 全库外链 **2496** 条；官方原始链接 **1537** 条；自媒体/短视频转载链接 **17** 条。
+- 全库外链 **2497** 条；官方原始链接 **1538** 条；自媒体/短视频转载链接 **17** 条。
 - 仍含转载来源的页面 **9** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/cotti.md`
@@ -70,7 +70,7 @@
 | P0 | 婴儿纸尿裤 | [diapers.md](Spec/06-kids/diapers.md) | ✅ | v0.9 | 2026-12-02 |
 | P0 | 学生文具/书包/书皮 | [school-supplies.md](Spec/06-kids/school-supplies.md) | ✅ | v1.1 | 2026-12-02 |
 | P0 | 护眼台灯 | [study-lamp.md](Spec/06-kids/study-lamp.md) | ✅ | v1.0 | 2026-12-02 |
-| P0 | 充电宝/锂电池 | [power-bank.md](Spec/05-daily-use/power-bank.md) | ✅ | v1.1 | 2026-12-02 |
+| P0 | 充电宝/锂电池 | [power-bank.md](Spec/05-daily-use/power-bank.md) | ✅ | v1.1 | 2026-12-03 |
 | P0 | 燃气灶/热水器 | [gas-appliance.md](Spec/03-living/gas-appliance.md) | ✅ | v1.0 | 2026-12-02 |
 | P0 | 家用净水器 | [water-purifier.md](Spec/03-living/water-purifier.md) | ✅ | v1.1 | 2026-12-02 |
 | P0 | 保健品 | [supplements.md](Spec/01-food/supplements.md) | ✅ | v1.0 | 2026-12-02 |
@@ -195,7 +195,7 @@
 | [drain.md](Spec/03-living/drain.md) | ✅ | v1.0 | 2026-12-02 |
 | [drying-rack.md](Spec/03-living/drying-rack.md) | ✅ | v1.0 | 2026-12-02 |
 | [e-bike-charger.md](Spec/03-living/e-bike-charger.md) | ✅ | v1.0 | 2026-12-02 |
-| [e-bike.md](Spec/03-living/e-bike.md) | ✅ | v1.0 | 2026-12-02 |
+| [e-bike.md](Spec/03-living/e-bike.md) | ✅ | v1.1 | 2026-12-02 |
 | [electric-blanket.md](Spec/03-living/electric-blanket.md) | ✅ | v1.3 | 2026-12-02 |
 | [electric-fan.md](Spec/03-living/electric-fan.md) | ✅ | v1.1 | 2026-12-02 |
 | [electric-water-heater.md](Spec/03-living/electric-water-heater.md) | ✅ | v1.1 | 2026-12-02 |
@@ -312,7 +312,7 @@
 | [phone-accessory.md](Spec/05-daily-use/phone-accessory.md) | ✅ | v1.0 | 2026-12-03 |
 | [phone-case.md](Spec/05-daily-use/phone-case.md) | ✅ | v1.0 | 2026-12-03 |
 | [phone-charger.md](Spec/05-daily-use/phone-charger.md) | ✅ | v1.0 | 2026-12-03 |
-| [power-bank.md](Spec/05-daily-use/power-bank.md) | ✅ | v1.1 | 2026-12-02 |
+| [power-bank.md](Spec/05-daily-use/power-bank.md) | ✅ | v1.1 | 2026-12-03 |
 | [power-strip.md](Spec/05-daily-use/power-strip.md) | ✅ | v1.0 | 2026-12-02 |
 | [protective-gear.md](Spec/05-daily-use/protective-gear.md) | ✅ | v1.1 | 2026-12-02 |
 | [shampoo.md](Spec/05-daily-use/shampoo.md) | ✅ | v1.0 | 2026-12-02 |
