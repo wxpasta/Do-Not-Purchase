@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **295** 页：✅ 完成 **295**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
+> 自动生成：`python3 scripts/status.py`。共 **296** 页：✅ 完成 **296**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 > 当前阶段：**E**（E1 发布闭环 → E2 证据存量分级 → E3 覆盖矩阵＋补页 → E4 月度官方 feed → E5 可读性 → E6 质量守门）；阶段 A–D 已收尾，设计见 `ROADMAP.md` v2.0。
 
@@ -12,12 +12,12 @@
 | 服装（`02-clothing`） | 15 | 15 | 0 | 0 | 100% |
 | 居家 / 家电 / 出行硬件（`03-living`） | 88 | 88 | 0 | 0 | 100% |
 | 出行（`04-travel`） | 3 | 3 | 0 | 0 | 100% |
-| 日化 / 日用（`05-daily-use`） | 51 | 51 | 0 | 0 | 100% |
+| 日化 / 日用（`05-daily-use`） | 52 | 52 | 0 | 0 | 100% |
 | 儿童（`06-kids`） | 34 | 34 | 0 | 0 | 100% |
 | 服务 / 预付（`07-services`） | 33 | 33 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 23 | 23 | 0 | 0 | 100% |
-| **合计** | **295** | **295** | **0** | **0** | **100%** |
+| **合计** | **296** | **296** | **0** | **0** | **100%** |
 
 ## 二、证据质量看板
 
@@ -25,12 +25,12 @@
 
 | 证据等级 | 页数 | 占比 | 含义 |
 | ---- | ---: | ---: | ---- |
-| A | 256 | 87% | 可直接引用原始文书 |
+| A | 257 | 87% | 可直接引用原始文书 |
 | B | 36 | 12% | 权威媒体转述，可作依据 |
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
-| **合计** | **295** | **100%** | — |
+| **合计** | **296** | **100%** | — |
 
-- 全库外链 **2465** 条；官方原始链接 **1515** 条；自媒体/短视频转载链接 **17** 条。
+- 全库外链 **2478** 条；官方原始链接 **1527** 条；自媒体/短视频转载链接 **17** 条。
 - 仍含转载来源的页面 **9** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/cotti.md`
@@ -308,8 +308,9 @@
 | [oem-licensed.md](Spec/05-daily-use/oem-licensed.md) | ✅ | v1.0 | 2026-12-02 |
 | [pc-parts.md](Spec/05-daily-use/pc-parts.md) | ✅ | v1.0 | 2026-12-02 |
 | [pet-supplies.md](Spec/05-daily-use/pet-supplies.md) | ✅ | v1.0 | 2026-12-02 |
-| [phone-accessory.md](Spec/05-daily-use/phone-accessory.md) | ✅ | v1.0 | 2026-12-02 |
-| [phone-case.md](Spec/05-daily-use/phone-case.md) | ✅ | v1.0 |  |
+| [phone-accessory.md](Spec/05-daily-use/phone-accessory.md) | ✅ | v1.0 | 2026-12-03 |
+| [phone-case.md](Spec/05-daily-use/phone-case.md) | ✅ | v1.0 | 2026-12-03 |
+| [phone-charger.md](Spec/05-daily-use/phone-charger.md) | ✅ | v1.0 | 2026-12-03 |
 | [power-bank.md](Spec/05-daily-use/power-bank.md) | ✅ | v1.0 | 2026-12-02 |
 | [power-strip.md](Spec/05-daily-use/power-strip.md) | ✅ | v1.0 | 2026-12-02 |
 | [protective-gear.md](Spec/05-daily-use/protective-gear.md) | ✅ | v1.1 | 2026-12-02 |
@@ -418,7 +419,7 @@
 | [acquired-foreign-brands.md](Spec/09-reference/acquired-foreign-brands.md) | ✅ | v1.0 | 2026-12-02 |
 | [backlog.md](Spec/09-reference/backlog.md) | ✅ | v4.9 | 2026-12-02 |
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.0 | 2026-12-02 |
-| [catalog.md](Spec/09-reference/catalog.md) | ✅ | v1.0 | 2026-12-02 |
+| [catalog.md](Spec/09-reference/catalog.md) | ✅ | v1.0 | 2026-12-03 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-12-02 |
 | [coverage-matrix.md](Spec/09-reference/coverage-matrix.md) | ✅ | v1.0 | 2026-12-02 |
 | [e-platforms.md](Spec/09-reference/e-platforms.md) | ✅ | v1.0 | 2026-12-02 |
@@ -433,7 +434,7 @@
 | [muji.md](Spec/09-reference/muji.md) | ✅ | v1.0 | 2026-12-02 |
 | [official-feed.md](Spec/09-reference/official-feed.md) | ✅ | v1.0 | 2026-12-02 |
 | [official-sources.md](Spec/09-reference/official-sources.md) | ✅ | v1.0 | 2026-12-02 |
-| [quick-lookup.md](Spec/09-reference/quick-lookup.md) | ✅ | v1.2 | 2026-12-02 |
+| [quick-lookup.md](Spec/09-reference/quick-lookup.md) | ✅ | v1.2 | 2026-12-03 |
 | [shandong-notices.md](Spec/09-reference/shandong-notices.md) | ✅ | v1.0 | 2026-12-02 |
 | [standards-watch.md](Spec/09-reference/standards-watch.md) | ✅ | v1.0 | 2026-12-02 |
 | [verdict-card.md](Spec/09-reference/verdict-card.md) | ✅ | v1.1 | 2026-12-02 |
