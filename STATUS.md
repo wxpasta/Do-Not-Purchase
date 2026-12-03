@@ -30,7 +30,7 @@
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
 | **合计** | **299** | **100%** | — |
 
-- 全库外链 **2509** 条；官方原始链接 **1542** 条；自媒体/短视频转载链接 **17** 条。
+- 全库外链 **2511** 条；官方原始链接 **1543** 条；自媒体/短视频转载链接 **17** 条。
 - 仍含转载来源的页面 **9** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/cotti.md`
@@ -162,9 +162,9 @@
 | [school-uniform.md](Spec/02-clothing/school-uniform.md) | ✅ | v1.0 | 2026-12-02 |
 | [sevenwolves.md](Spec/02-clothing/sevenwolves.md) | ✅ | v1.0 | 2026-12-02 |
 | [socks.md](Spec/02-clothing/socks.md) | ✅ | v1.0 | 2026-12-02 |
-| [sun-protective-clothing.md](Spec/02-clothing/sun-protective-clothing.md) | ✅ | v1.0 |  |
+| [sun-protective-clothing.md](Spec/02-clothing/sun-protective-clothing.md) | ✅ | v1.0 | 2026-12-03 |
 | [synthetic-fabric.md](Spec/02-clothing/synthetic-fabric.md) | ✅ | v1.0 | 2026-12-02 |
-| [underwear-pants.md](Spec/02-clothing/underwear-pants.md) | ✅ | v1.0 | 2026-12-02 |
+| [underwear-pants.md](Spec/02-clothing/underwear-pants.md) | ✅ | v1.1 | 2026-12-02 |
 | [underwear.md](Spec/02-clothing/underwear.md) | ✅ | v1.0 | 2026-12-02 |
 | [uniqlo.md](Spec/02-clothing/uniqlo.md) | ✅ | v1.0 | 2026-12-02 |
 
@@ -424,7 +424,7 @@
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.0 | 2026-12-02 |
 | [catalog.md](Spec/09-reference/catalog.md) | ✅ | v1.0 | 2026-12-03 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-12-02 |
-| [coverage-matrix.md](Spec/09-reference/coverage-matrix.md) | ✅ | v1.0 | 2026-12-02 |
+| [coverage-matrix.md](Spec/09-reference/coverage-matrix.md) | ✅ | v1.0 | 2026-12-03 |
 | [e-platforms.md](Spec/09-reference/e-platforms.md) | ✅ | v1.0 | 2026-12-02 |
 | [faq.md](Spec/09-reference/faq.md) | ✅ | v1.0 | 2026-12-02 |
 | [filler-list.md](Spec/09-reference/filler-list.md) | ✅ | v1.1 | 2026-12-02 |
