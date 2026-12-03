@@ -164,7 +164,7 @@
 | [socks.md](Spec/02-clothing/socks.md) | ✅ | v1.0 | 2026-12-02 |
 | [sun-protective-clothing.md](Spec/02-clothing/sun-protective-clothing.md) | ✅ | v1.0 | 2026-12-03 |
 | [synthetic-fabric.md](Spec/02-clothing/synthetic-fabric.md) | ✅ | v1.0 | 2026-12-02 |
-| [underwear-pants.md](Spec/02-clothing/underwear-pants.md) | ✅ | v1.1 | 2026-12-02 |
+| [underwear-pants.md](Spec/02-clothing/underwear-pants.md) | ✅ | v1.2 | 2026-12-03 |
 | [underwear.md](Spec/02-clothing/underwear.md) | ✅ | v1.0 | 2026-12-02 |
 | [uniqlo.md](Spec/02-clothing/uniqlo.md) | ✅ | v1.0 | 2026-12-02 |
 
