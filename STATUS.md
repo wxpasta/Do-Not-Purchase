@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **326** 页：✅ 完成 **326**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
+> 自动生成：`python3 scripts/status.py`。共 **328** 页：✅ 完成 **328**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 > 当前阶段：**E**（E1 发布闭环 → E2 证据存量分级 → E3 覆盖矩阵＋补页 → E4 月度官方 feed → E5 可读性 → E6 质量守门）；阶段 A–D 已收尾，设计见 `ROADMAP.md` v2.0。
 
@@ -8,7 +8,7 @@
 
 | 分类 | 总页 | ✅ 完成 | 🟡 部分 | 📄 骨架 | 完成率 |
 | ---- | ---: | ---: | ---: | ---: | ---: |
-| 食品 / 入口（`01-food`） | 54 | 54 | 0 | 0 | 100% |
+| 食品 / 入口（`01-food`） | 56 | 56 | 0 | 0 | 100% |
 | 服装（`02-clothing`） | 33 | 33 | 0 | 0 | 100% |
 | 居家 / 家电 / 出行硬件（`03-living`） | 89 | 89 | 0 | 0 | 100% |
 | 出行（`04-travel`） | 3 | 3 | 0 | 0 | 100% |
@@ -17,7 +17,7 @@
 | 服务 / 预付（`07-services`） | 33 | 33 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 23 | 23 | 0 | 0 | 100% |
-| **合计** | **326** | **326** | **0** | **0** | **100%** |
+| **合计** | **328** | **328** | **0** | **0** | **100%** |
 
 ## 二、证据质量看板
 
@@ -25,14 +25,15 @@
 
 | 证据等级 | 页数 | 占比 | 含义 |
 | ---- | ---: | ---: | ---- |
-| A | 286 | 88% | 可直接引用原始文书 |
+| A | 288 | 88% | 可直接引用原始文书 |
 | B | 37 | 11% | 权威媒体转述，可作依据 |
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
-| **合计** | **326** | **100%** | — |
+| **合计** | **328** | **100%** | — |
 
-- 全库外链 **2633** 条；官方原始链接 **1636** 条；自媒体/短视频转载链接 **32** 条。
-- 仍含转载来源的页面 **18** 页，清单见 `README.md` 末尾说明；优先处理清单：
+- 全库外链 **2642** 条；官方原始链接 **1643** 条；自媒体/短视频转载链接 **33** 条。
+- 仍含转载来源的页面 **19** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
+  - `Spec/01-food/canned-food.md`
   - `Spec/01-food/cotti.md`
   - `Spec/01-food/ham-sausage.md`
   - `Spec/01-food/lemon-water.md`
@@ -44,8 +45,7 @@
   - `Spec/02-clothing/leather.md`
   - `Spec/02-clothing/outerwear-suit.md`
   - `Spec/02-clothing/outlet-vs-counter.md`
-  - `Spec/02-clothing/shirt.md`
-  - 其余 6 页见 `Spec/09-reference/backlog.md` 阶段 A 清单
+  - 其余 7 页见 `Spec/09-reference/backlog.md` 阶段 A 清单
 
 ## 三、证据存量分级
 
@@ -110,6 +110,7 @@
 | [bakery.md](Spec/01-food/bakery.md) | ✅ | v1.2 | 2026-12-02 |
 | [beef.md](Spec/01-food/beef.md) | ✅ | v1.0 | 2026-12-02 |
 | [candy.md](Spec/01-food/candy.md) | ✅ | v1.1 | 2026-12-02 |
+| [canned-food.md](Spec/01-food/canned-food.md) | ✅ | v1.0 |  |
 | [coffee.md](Spec/01-food/coffee.md) | ✅ | v2.0 | 2026-12-02 |
 | [condiment.md](Spec/01-food/condiment.md) | ✅ | v1.1 | 2026-12-02 |
 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.0 | 2026-12-02 |
@@ -119,10 +120,10 @@
 | [dried-fruit.md](Spec/01-food/dried-fruit.md) | ✅ | v1.1 | 2026-12-02 |
 | [eggs.md](Spec/01-food/eggs.md) | ✅ | v1.0 | 2026-12-03 |
 | [fish.md](Spec/01-food/fish.md) | ✅ | v1.0 | 2026-12-03 |
-| [flour-noodles.md](Spec/01-food/flour-noodles.md) | ✅ | v1.0 |  |
+| [flour-noodles.md](Spec/01-food/flour-noodles.md) | ✅ | v1.0 | 2026-12-03 |
 | [food-safety.md](Spec/01-food/food-safety.md) | ✅ | v1.1 | 2026-12-02 |
 | [frozen-food.md](Spec/01-food/frozen-food.md) | ✅ | v1.0 | 2026-12-02 |
-| [fruits.md](Spec/01-food/fruits.md) | ✅ | v1.0 |  |
+| [fruits.md](Spec/01-food/fruits.md) | ✅ | v1.0 | 2026-12-03 |
 | [ham-sausage.md](Spec/01-food/ham-sausage.md) | ✅ | v1.0 | 2026-12-02 |
 | [hema.md](Spec/01-food/hema.md) | ✅ | v1.0 | 2026-12-02 |
 | [high-calorie.md](Spec/01-food/high-calorie.md) | ✅ | v1.0 | 2026-12-02 |
@@ -132,6 +133,7 @@
 | [infant-formula.md](Spec/01-food/infant-formula.md) | ✅ | v1.0 | 2026-12-02 |
 | [instant-noodles.md](Spec/01-food/instant-noodles.md) | ✅ | v1.0 | 2026-12-02 |
 | [jelly.md](Spec/01-food/jelly.md) | ✅ | v1.0 | 2026-12-02 |
+| [juice.md](Spec/01-food/juice.md) | ✅ | v1.0 |  |
 | [kids-snacks.md](Spec/01-food/kids-snacks.md) | ✅ | v1.0 | 2026-12-02 |
 | [lemon-water.md](Spec/01-food/lemon-water.md) | ✅ | v1.0 | 2026-12-02 |
 | [liquor.md](Spec/01-food/liquor.md) | ✅ | v1.1 | 2026-12-02 |
@@ -139,7 +141,7 @@
 | [milk-tea.md](Spec/01-food/milk-tea.md) | ✅ | v1.2 | 2026-12-02 |
 | [mixue.md](Spec/01-food/mixue.md) | ✅ | v1.0 | 2026-12-02 |
 | [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | ✅ | v1.0 | 2026-12-02 |
-| [mutton.md](Spec/01-food/mutton.md) | ✅ | v1.0 |  |
+| [mutton.md](Spec/01-food/mutton.md) | ✅ | v1.0 | 2026-12-03 |
 | [nuts.md](Spec/01-food/nuts.md) | ✅ | v1.1 | 2026-12-02 |
 | [pet-food.md](Spec/01-food/pet-food.md) | ✅ | v1.1 | 2026-12-02 |
 | [pickles.md](Spec/01-food/pickles.md) | ✅ | v1.1 | 2026-12-02 |
