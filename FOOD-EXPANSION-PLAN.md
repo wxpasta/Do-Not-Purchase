@@ -1,8 +1,8 @@
 # 食品大类扩展计划（01-food）・全类别版
 
-> 版本：v1.1｜状态：📝 计划稿（**本轮只做计划，不动正文**；已加入“调料”类别）｜更新：2026-12-03
+> 版本：v1.2｜状态：🚀 A 批 5 页已完成（猪肉/禽肉/豆制品/蔬菜/调料）；B 批 3 页待开始｜更新：2026-12-03
 >
-> 当前规模：全库 **318 页**；`01-food` **46 页**（A 43 / B 3 / C 0）。最近已落 `eggs.md`、`fish.md`，本计划从**下一批**开始，不再零散单页插入。
+> 当前规模：全库 **323 页**；`01-food` **51 页**（A 48 / B 3 / C 0）。A 批 5 页（`pork`、`poultry`、`soy-products`、`vegetables`、`seasoning`）已落页。
 >
 > 口径：把食品大类拆成 **肉禽蛋水产 / 蔬果豆制品 / 主食米面 / 调味 / 饮品 / 零食烘焙 / 乳品与特殊食品 / 品牌渠道餐饮** 八组，逐项标“已覆盖 / 新页 / 合并 / 不单开”。新页只补**高频、有官方点名证据、现有页确实没覆盖**的类别；不追求“一品类一页”，凑不够 3 个具名主体就挂起，不降证据等级硬写。
 
@@ -126,7 +126,7 @@
 
 ## 三、批次执行顺序
 
-1. **A 批（P0，5 页）**：`pork` → `poultry` → `soy-products` → `vegetables` → `seasoning`。每页独立提交，不混批。
+1. **A 批（P0，5 页）**：✅ 已完成 `pork` → `poultry` → `soy-products` → `vegetables` → `seasoning`（批次 134）。
 2. **B 批（P1，3 页）**：`fruits` → `flour-noodles` → `mutton`。
 3. **C 批（P2，2 页条件）**：`canned-food`、`juice`；先做证据预检，够 3 主体才写，不够就写进“挂起”并说明理由。
 4. 每页完成后统一走：更新 `catalog.md`、`quick-lookup.md`、`coverage-matrix.md`、`backlog.md` → `status.py` → `check_links.py` → commit → `present_files`。
@@ -173,4 +173,4 @@
 
 ## 七、下一步
 
-**本计划先不动正文。** 确认后按 **A 批 5 页** 开始：`pork.md` → `poultry.md` → `soy-products.md` → `vegetables.md` → `seasoning.md`；A 批完成后再进 B 批，不跳批、不零散插页。
+**A 批已收口。** 下一步 B 批 3 页：`fruits.md` → `flour-noodles.md` → `mutton.md`；B 批完成后再做 C 批条件页，不跳批、不零散插页。

@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **318** 页：✅ 完成 **318**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
+> 自动生成：`python3 scripts/status.py`。共 **323** 页：✅ 完成 **323**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 > 当前阶段：**E**（E1 发布闭环 → E2 证据存量分级 → E3 覆盖矩阵＋补页 → E4 月度官方 feed → E5 可读性 → E6 质量守门）；阶段 A–D 已收尾，设计见 `ROADMAP.md` v2.0。
 
@@ -8,7 +8,7 @@
 
 | 分类 | 总页 | ✅ 完成 | 🟡 部分 | 📄 骨架 | 完成率 |
 | ---- | ---: | ---: | ---: | ---: | ---: |
-| 食品 / 入口（`01-food`） | 46 | 46 | 0 | 0 | 100% |
+| 食品 / 入口（`01-food`） | 51 | 51 | 0 | 0 | 100% |
 | 服装（`02-clothing`） | 33 | 33 | 0 | 0 | 100% |
 | 居家 / 家电 / 出行硬件（`03-living`） | 89 | 89 | 0 | 0 | 100% |
 | 出行（`04-travel`） | 3 | 3 | 0 | 0 | 100% |
@@ -17,7 +17,7 @@
 | 服务 / 预付（`07-services`） | 33 | 33 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 23 | 23 | 0 | 0 | 100% |
-| **合计** | **318** | **318** | **0** | **0** | **100%** |
+| **合计** | **323** | **323** | **0** | **0** | **100%** |
 
 ## 二、证据质量看板
 
@@ -25,12 +25,12 @@
 
 | 证据等级 | 页数 | 占比 | 含义 |
 | ---- | ---: | ---: | ---- |
-| A | 278 | 87% | 可直接引用原始文书 |
-| B | 37 | 12% | 权威媒体转述，可作依据 |
+| A | 283 | 88% | 可直接引用原始文书 |
+| B | 37 | 11% | 权威媒体转述，可作依据 |
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
-| **合计** | **318** | **100%** | — |
+| **合计** | **323** | **100%** | — |
 
-- 全库外链 **2598** 条；官方原始链接 **1601** 条；自媒体/短视频转载链接 **32** 条。
+- 全库外链 **2619** 条；官方原始链接 **1622** 条；自媒体/短视频转载链接 **32** 条。
 - 仍含转载来源的页面 **18** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/cotti.md`
@@ -118,7 +118,7 @@
 | [dairy-guide.md](Spec/01-food/dairy-guide.md) | ✅ | v1.0 | 2026-12-02 |
 | [dried-fruit.md](Spec/01-food/dried-fruit.md) | ✅ | v1.1 | 2026-12-02 |
 | [eggs.md](Spec/01-food/eggs.md) | ✅ | v1.0 | 2026-12-03 |
-| [fish.md](Spec/01-food/fish.md) | ✅ | v1.0 |  |
+| [fish.md](Spec/01-food/fish.md) | ✅ | v1.0 | 2026-12-03 |
 | [food-safety.md](Spec/01-food/food-safety.md) | ✅ | v1.1 | 2026-12-02 |
 | [frozen-food.md](Spec/01-food/frozen-food.md) | ✅ | v1.0 | 2026-12-02 |
 | [ham-sausage.md](Spec/01-food/ham-sausage.md) | ✅ | v1.0 | 2026-12-02 |
@@ -140,17 +140,22 @@
 | [nuts.md](Spec/01-food/nuts.md) | ✅ | v1.1 | 2026-12-02 |
 | [pet-food.md](Spec/01-food/pet-food.md) | ✅ | v1.1 | 2026-12-02 |
 | [pickles.md](Spec/01-food/pickles.md) | ✅ | v1.1 | 2026-12-02 |
+| [pork.md](Spec/01-food/pork.md) | ✅ | v1.0 |  |
+| [poultry.md](Spec/01-food/poultry.md) | ✅ | v1.0 |  |
 | [prepared-food.md](Spec/01-food/prepared-food.md) | ✅ | v1.0 | 2026-12-02 |
 | [qixian.md](Spec/01-food/qixian.md) | ✅ | v1.0 | 2026-12-02 |
 | [restaurant-food.md](Spec/01-food/restaurant-food.md) | ✅ | v1.0 | 2026-12-02 |
 | [rice.md](Spec/01-food/rice.md) | ✅ | v1.0 | 2026-12-02 |
 | [sams.md](Spec/01-food/sams.md) | ✅ | v1.1 | 2026-12-02 |
+| [seasoning.md](Spec/01-food/seasoning.md) | ✅ | v1.0 |  |
 | [shanzhai-food.md](Spec/01-food/shanzhai-food.md) | ✅ | v1.0 | 2026-12-02 |
 | [shrimp.md](Spec/01-food/shrimp.md) | ✅ | v1.0 | 2026-12-02 |
+| [soy-products.md](Spec/01-food/soy-products.md) | ✅ | v1.0 |  |
 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.1 | 2026-12-02 |
 | [spicy-strips.md](Spec/01-food/spicy-strips.md) | ✅ | v1.0 | 2026-12-02 |
 | [supplements.md](Spec/01-food/supplements.md) | ✅ | v1.0 | 2026-12-02 |
 | [tea.md](Spec/01-food/tea.md) | ✅ | v1.1 | 2026-12-02 |
+| [vegetables.md](Spec/01-food/vegetables.md) | ✅ | v1.0 |  |
 | [water.md](Spec/01-food/water.md) | ✅ | v1.2 | 2026-12-02 |
 
 ### 服装（`02-clothing`）
