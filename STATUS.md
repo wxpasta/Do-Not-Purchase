@@ -163,12 +163,12 @@
 | [rainwear.md](Spec/02-clothing/rainwear.md) | ✅ | v1.0 | 2026-12-02 |
 | [school-uniform.md](Spec/02-clothing/school-uniform.md) | ✅ | v1.0 | 2026-12-02 |
 | [sevenwolves.md](Spec/02-clothing/sevenwolves.md) | ✅ | v1.0 | 2026-12-02 |
-| [shirt.md](Spec/02-clothing/shirt.md) | ✅ | v1.0 |  |
-| [socks.md](Spec/02-clothing/socks.md) | ✅ | v1.1 | 2026-12-02 |
+| [shirt.md](Spec/02-clothing/shirt.md) | ✅ | v1.0 | 2026-12-03 |
+| [socks.md](Spec/02-clothing/socks.md) | ✅ | v1.1 | 2026-12-03 |
 | [sun-protective-clothing.md](Spec/02-clothing/sun-protective-clothing.md) | ✅ | v1.0 | 2026-12-03 |
-| [sweatshirt.md](Spec/02-clothing/sweatshirt.md) | ✅ | v1.0 |  |
+| [sweatshirt.md](Spec/02-clothing/sweatshirt.md) | ✅ | v1.0 | 2026-12-03 |
 | [synthetic-fabric.md](Spec/02-clothing/synthetic-fabric.md) | ✅ | v1.0 | 2026-12-02 |
-| [trousers.md](Spec/02-clothing/trousers.md) | ✅ | v1.0 |  |
+| [trousers.md](Spec/02-clothing/trousers.md) | ✅ | v1.0 | 2026-12-03 |
 | [underwear-pants.md](Spec/02-clothing/underwear-pants.md) | ✅ | v1.2 | 2026-12-03 |
 | [underwear.md](Spec/02-clothing/underwear.md) | ✅ | v1.0 | 2026-12-02 |
 | [uniqlo.md](Spec/02-clothing/uniqlo.md) | ✅ | v1.0 | 2026-12-02 |
