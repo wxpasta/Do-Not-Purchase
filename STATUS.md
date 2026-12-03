@@ -30,7 +30,7 @@
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
 | **合计** | **331** | **100%** | — |
 
-- 全库外链 **2656** 条；官方原始链接 **1656** 条；自媒体/短视频转载链接 **33** 条。
+- 全库外链 **2659** 条；官方原始链接 **1659** 条；自媒体/短视频转载链接 **33** 条。
 - 仍含转载来源的页面 **19** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/canned-food.md`
@@ -471,9 +471,9 @@
 | [live-commerce.md](Spec/09-reference/live-commerce.md) | ✅ | v1.0 | 2026-12-02 |
 | [mass-brands.md](Spec/09-reference/mass-brands.md) | ✅ | v1.0 | 2026-12-02 |
 | [muji.md](Spec/09-reference/muji.md) | ✅ | v1.0 | 2026-12-02 |
-| [official-feed.md](Spec/09-reference/official-feed.md) | ✅ | v1.0 | 2026-12-02 |
+| [official-feed.md](Spec/09-reference/official-feed.md) | ✅ | v1.1 | 2026-12-03 |
 | [official-sources.md](Spec/09-reference/official-sources.md) | ✅ | v1.0 | 2026-12-02 |
 | [quick-lookup.md](Spec/09-reference/quick-lookup.md) | ✅ | v1.3 | 2026-12-03 |
 | [shandong-notices.md](Spec/09-reference/shandong-notices.md) | ✅ | v1.0 | 2026-12-02 |
-| [standards-watch.md](Spec/09-reference/standards-watch.md) | ✅ | v1.0 | 2026-12-02 |
+| [standards-watch.md](Spec/09-reference/standards-watch.md) | ✅ | v1.1 | 2026-12-03 |
 | [verdict-card.md](Spec/09-reference/verdict-card.md) | ✅ | v1.1 | 2026-12-02 |

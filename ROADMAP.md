@@ -131,6 +131,8 @@ CI 在现有四检基础上**再加 3 条断言**：
 
 **完成记录（2026-12-03，批次 138，饮料二阶段）**：按 `BEVERAGE-EXPANSION-PLAN.md` 新增 `carbonated-drinks`、`energy-drinks`、`plant-protein-drinks` 3 页，均 A 级、标准置顶。全库 328→**331 页**，`01-food` 56→**59 页**；A 291 / B 37 / C 3，外链 1708、图片 3、死链 0。
 
+**完成记录（2026-12-03，批次 139，E-4 时效机制）**：`official-feed.md` 升 v1.1，补 2026-12 总局 40/44/45/47 批次与饮料 3 页记录；`standards-watch.md` 升 v1.1，追加登记饮料页引用的 GB 7101-2022、GB/T 10792-2008、QB/T 2300-2006、GB 15266-2009，未改条文。创建月度定时任务「Do-Not-Purchase 月度复核」，每月 1 日 09:00（Asia/Shanghai）本地执行，首次 2027-01-01 09:00。外链 1709、死链 0。
+
 **完成记录（2026-12-02，批次 115，E6 三项落地）**：`ci.yml` 新增「质量守门（E6：版本头 / 资料来源 / 点名表行数）」步骤，全库 294 页跑通——① 版本头 0 页缺失；② A 级页「资料来源」≥2 链且 ≥1 官方（此前 9 页不达标，已补链：`ham-sausage`/`lemon-water` 裸 URL 转 Markdown、`mite-cleaner`/`blender`/`car-fluids`/`rainwear`/`elderly-wear`/`home-repair` 补官方链、`official-feed`/`standards-watch` 增资料来源节），B/C 级至少 1 链；③ 含「点名单」章节的页表格 ≥3 行数据。索引页与主体不足 3 个的 6 页列入显式白名单。`CONTRIBUTING.md` 补「取证规范」：硬证据/线索/化名与未具名主体/链接核验两项吻合。校验：`check_links` 1434 条死链 0、`status.py` 后 STATUS 一致。A 253→255、B 37→36、C 4→3（裸 URL 转链接后重算）。
 
 ## KPI（阶段 E 结束线）

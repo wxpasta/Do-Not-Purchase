@@ -1,6 +1,6 @@
 # 月度官方通报索引（official-feed）
 
-> 版本：v1.0｜状态：✅ 完成｜更新：2026-12-02
+> 版本：v1.1｜状态：✅ 完成｜更新：2026-12-03
 
 > 用途：**每月按机关入口扫一遍新发通报**，把命中的抽检／召回／处罚记进本页月度表，再按 [standards-watch.md](standards-watch.md) 的流程回写受影响页。本页只做索引与排期，不复述条文、不下“不能买”结论。
 >
@@ -28,7 +28,7 @@
 
 | 月份 | 国内抽检／处罚命中 | 境外召回命中 | 标准／法规变更 | 处置 |
 | ---- | ---- | ---- | ---- | ---- |
-| 2026-12 | 见批次 101／102 已收条目（咖啡微生物与营养标签、植脂末复配料标签） | Bialetti（FSAI／TK Maxx）、Carrefour、Monoprix（赭曲霉毒素 A） | Codex CXS 1-1985 CAC49（2026）修订 | 已回写 [filler-list](filler-list.md) §2.4；本月无新增页 |
+| 2026-12 | 2026-12-03 补录：总局 40／44／45／47 批次饮料、罐头、水果、肉等；饮料 3 页（碳酸／功能／植物蛋白）落页 | Bialetti（FSAI／TK Maxx）、Carrefour、Monoprix（赭曲霉毒素 A） | Codex CXS 1-1985 CAC49（2026）修订 | 已回写 [filler-list](filler-list.md) §2.4；新增 3 页见 [BEVERAGE-EXPANSION-PLAN](../../BEVERAGE-EXPANSION-PLAN.md)；下次复核 2027-01-01 |
 
 ## 三、标准与法规跟踪
 
@@ -42,4 +42,7 @@
 
 - [市场监管总局](https://www.samr.gov.cn/)
 - [总局食品安全抽检监测司](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/)
+- [市场监管总局：44 批次食品抽检通报（市监食检发〔2026〕116 号，2026-09-18）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_5b7b33ce0ca74b619f6d5eb80e823fad.html)
+- [市场监管总局：45 批次食品抽检通报（市监食检发〔2026〕103 号，2026-08-21）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_b8f3aa920adf475b80391c0dbce186f5.html)
+- [市场监管总局：47 批次食品抽检通报（市监食检发〔2026〕92 号，2026-07-25）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_4471df1845994192bfbb8d14035055a3.html)
 - [市场监管总局召回中心](https://www.samrdprc.org.cn/)
