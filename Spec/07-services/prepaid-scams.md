@@ -52,8 +52,8 @@
 - [北京市市场监督管理局：《保健食品护老提升专项行动、网络食品销售虚假宣传专项整治典型案例曝光》（2026-08-24）](https://scjgj.beijing.gov.cn/zwxx/scjgdt/202608/t20260824_4833885.html)
 - [京报网（央视新闻）：《提醒爸妈！这些虚假宣传专坑老年人，九起典型案例公布》（2026-09-02）](https://xinwen.bjd.com.cn/content/s6a97d132e4b0e42f8effc1cc.html)
 - [北京日报网：《"1 元富硒蛋"为噱头引流，平谷一百货店虚假宣传被罚 12 万》（2025-10-29）](https://news.bjd.com.cn/2025/10/29/11377762.shtml)
-- [每日经济新闻：《欠薪、欠费、转卡⋯⋯消失的卡莫瑜伽陷"职业闭店人"疑云》（2026-06-18）](http://www.nbd.com.cn/rss/toutiao/articles/3431409.html)
-- [每日经济新闻：《早教机构爱乐乐享突然多处关店，一家店就涉及上千万培训费》](http://www.nbd.com.cn/rss/toutiao/articles/1379971.html)
+- [每日经济新闻：《欠薪、欠费、转卡⋯⋯消失的卡莫瑜伽陷"职业闭店人"疑云》（2026-06-18）](https://www.nbd.com.cn/rss/toutiao/articles/3431409.html)
+- [每日经济新闻：《早教机构爱乐乐享突然多处关店，一家店就涉及上千万培训费》](https://www.nbd.com.cn/rss/toutiao/articles/1379971.html)
 - [生命时报：《卷款千万，"乐融托育"跑路》](https://www.lifetimes.cn/article/4HMVOWPCQhS)
 - [新京报：《一艺术教培机构倒闭，数百名学员退费难》（2025-12-04）](https://www.bjnews.com.cn/detail/1764770540129100.html)
 - 黑猫投诉 / 消费保：木北造型、永琪、逸丝风尚、怡瑞美业预付卡退费投诉记录（线索类，未见处罚结论）

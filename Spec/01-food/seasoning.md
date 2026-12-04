@@ -70,8 +70,8 @@
 
 ## 资料来源
 
-- [台山市市场监管局：2026 年食品监督抽检信息通告（食品销售第 5 期，2026-08-19；山惠商店八角 0.231 g/kg、睿睿海味店八角 0.250 g/kg）](http://www.cnts.gov.cn/jmtssscj/gkmlpt/content/3/3540/mpost_3540605.html)
-- [台山市市场监管局：2026 年食品监督抽检信息通告（食品销售第 1 期，2026-03-24；梓霖特辣王黄辣椒干 3.79 g/kg、永祥干辣椒粉 0.722 g/kg、大盈八角 0.395 g/kg）](http://www.cnts.gov.cn/zfgzbm/scjdgljzscqj/zwgk/zfxxgkml/tzgg/content/post_3463669.html)
+- [台山市市场监管局：2026 年食品监督抽检信息通告（食品销售第 5 期，2026-08-19；山惠商店八角 0.231 g/kg、睿睿海味店八角 0.250 g/kg）](https://www.cnts.gov.cn/jmtssscj/gkmlpt/content/3/3540/mpost_3540605.html)
+- [台山市市场监管局：2026 年食品监督抽检信息通告（食品销售第 1 期，2026-03-24；梓霖特辣王黄辣椒干 3.79 g/kg、永祥干辣椒粉 0.722 g/kg、大盈八角 0.395 g/kg）](https://www.cnts.gov.cn/zfgzbm/scjdgljzscqj/zwgk/zfxxgkml/tzgg/content/post_3463669.html)
 - [东莞市市场监管局：不合格食品风险控制情况通告（2026 年第 12005 号，2026-01-09；金华印刷食堂辣椒王二氧化硫不合格）](https://www.dg.gov.cn/attachment/0/385/385649/4489068.pdf)
 - [东莞市市场监管局：不合格食品核查处置情况通告（2026 年第 12006 号，2026-01-09；金华印刷食堂履行进货查验，免予处罚）](https://www.dg.gov.cn/attachment/0/385/385650/4489074.pdf)
 

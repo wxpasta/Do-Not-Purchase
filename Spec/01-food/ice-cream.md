@@ -52,7 +52,7 @@
 
 ## 资料来源
 
-- [东方市市监局《东方八所好欢喜冰淇淋店 经营不合格一口瓜甜雪糕核查处置公告》（蛋白质 0.39 vs ≥0.8，售 600 个）](http://dongfang.hainan.gov.cn/xxgkzl/sgsj/xxgkml/202610/t20261030_4170631.html)
+- [东方市市监局《东方八所好欢喜冰淇淋店 经营不合格一口瓜甜雪糕核查处置公告》（蛋白质 0.39 vs ≥0.8，售 600 个）](https://dongfang.hainan.gov.cn/xxgkzl/sgsj/xxgkml/202610/t20261030_4170631.html)
 - [湖州市吴兴区市监局《不合格食品核查处置通告 第[2026]第 34 期》（瑞滋士 大米冰淇淋 菌落总数）](https://www.wuxing.gov.cn/xxgk/wxbmxxgk/qscjgj/fdzdgknr/zdly/spypaq/art/2026/art_8d45c5c754374187894c532139618340.html)
 - [佛山市顺德区市监局《不合格食品风险控制通告》（玉米香雪糕 大肠菌群）](https://www.shunde.gov.cn/fssdscjdj/gkmlpt/content/7/7353/post_7353459.html)
 - [微山县市监局《山东天泉食品 不合格食品核查处置公告》（佰夫乐 酸酪桑葚雪糕 大肠菌群）](http://www.weishan.gov.cn/art/2026/8/3/art_107000_2766223.html)

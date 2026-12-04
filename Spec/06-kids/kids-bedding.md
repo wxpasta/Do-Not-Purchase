@@ -50,7 +50,7 @@
 ## 资料来源
 
 - [北京市市场监督管理局：北京市消费者协会约谈 20 家儿童寝具生产企业 要求限期整改安全隐患（2026-08-17）](https://scjgj.beijing.gov.cn/zwxx/scjgdt/202608/t20260817_4825140.html)
-- [央视网：产品有害物质超标等 20 家儿童寝具生产企业被约谈（2026-08-17）](http://big5.cctv.com/gate/big5/news.cctv.com/2026/08/17/ARTIaoVH8XrMpY5vUxXx2mjs260817.shtml)
+- [央视网：产品有害物质超标等 20 家儿童寝具生产企业被约谈（2026-08-17）](https://big5.cctv.com/gate/big5/news.cctv.com/2026/08/17/ARTIaoVH8XrMpY5vUxXx2mjs260817.shtml)
 - [CPSC：Little Grape Land 召回哺乳枕（2026-06-04）](https://www.cpsc.gov/Recalls/2026/Little-Grape-Land-Recalls-Nursing-Pillows-Due-to-Risk-of-Serious-Injury-or-Death-from-Suffocation-Violate-Mandatory-Standards-for-Nursing-Pillows-and-Infant-Support-Cushions)
 - [CPSC：AMASKY 召回哺乳枕（2026-07-02）](https://www.cpsc.gov/Recalls/2026/AMASKY-Nursing-Pillows-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Suffocation-Violate-Mandatory-Standards-for-Nursing-Pillows-and-Infant-Support-Cushions-Sold-on-Amazon-by-Pretty-Life)
 - [国家市场监督管理总局：《纤维制品质量监督管理办法》（总局令第 119 号）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2026/art_b4a7473b4e39476a94f4f7f466a7ea31.html)

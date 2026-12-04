@@ -71,7 +71,7 @@
 - [HP 支持《HP Notebook Computer Battery Safety Recall and Replacement Program》（2026-05-28 更新）](https://support.hp.com/cn-zh/product/security-alerts/hp-pavilion-g6-2000-notebook-pc-series/model/5254228)
 - [CPSC《Lenovo Recalls USB-C Laptop Power Banks Due to Fire Hazard》（PBLG2W，2,850 台，2023-11-22）](https://www.cpsc.gov/Recalls/2024/Lenovo-Recalls-USB-C-Laptop-Power-Banks-Due-to-Fire-Hazard)
 - [Dell 合规页《Safety Recall Notices：Dell Recalls Hybrid Power Adapters Sold with Power Banks Due to Shock Hazard》](https://www.dell.com/tr-tr/legal/lp/regulatory-compliance)
-- [上海市监局《2026 年上海市平板电脑产品质量监督抽查结果》（25 批次未发现不合格，2026-11-03）](http://scjgj.sh.gov.cn/923/)
+- [上海市监局《2026 年上海市平板电脑产品质量监督抽查结果》（25 批次未发现不合格，2026-11-03）](https://scjgj.sh.gov.cn/923/)
 
 ## 六、2026 年国抽与召回新增（v0.9）
 

@@ -53,9 +53,9 @@
 
 ## 资料来源
 
-- [苏州市市场监管局《2020 年蚕丝被产品质量市级监督抽查情况公告（第 47 期）》（70 批合格率 90.0%，慈云两款合格）](http://scjgj.suzhou.gov.cn/szqts/zlcc/202009/541beae06cc64d7082601bfd1c19dd50.shtml)
-- [苏州市市场监管局《2021 年蚕丝被产品质量市级监督抽查情况公告（第 76 期）》（慈云可水洗凉被 400g、纯蚕丝被 500g 均合格）](http://scjgj.suzhou.gov.cn/szqts/zlcc/202111/08ed9b50f7084d35ae41d89ae2cb1788.shtml)
-- [苏州市市场监管局《2022 年蚕丝被产品质量市级监督抽查情况公告（第 107 期）》（50 批合格率 98.0%，慈云三款全合格）](http://scjgj.suzhou.gov.cn/szqts/zlcc/202301/aa52b5c6dc3840d1a96eec6acaed2c17.shtml)
+- [苏州市市场监管局《2020 年蚕丝被产品质量市级监督抽查情况公告（第 47 期）》（70 批合格率 90.0%，慈云两款合格）](https://scjgj.suzhou.gov.cn/szqts/zlcc/202009/541beae06cc64d7082601bfd1c19dd50.shtml)
+- [苏州市市场监管局《2021 年蚕丝被产品质量市级监督抽查情况公告（第 76 期）》（慈云可水洗凉被 400g、纯蚕丝被 500g 均合格）](https://scjgj.suzhou.gov.cn/szqts/zlcc/202111/08ed9b50f7084d35ae41d89ae2cb1788.shtml)
+- [苏州市市场监管局《2022 年蚕丝被产品质量市级监督抽查情况公告（第 107 期）》（50 批合格率 98.0%，慈云三款全合格）](https://scjgj.suzhou.gov.cn/szqts/zlcc/202301/aa52b5c6dc3840d1a96eec6acaed2c17.shtml)
 - [苏州市市场监管局《2025 年床上用品（蚕丝被）产品质量市级监督抽查情况公告（第 11 期）》（2 批不合格为圣宝莱、上海亿庭，无慈云）](https://scjgj.suzhou.gov.cn/szqts/zlcc/202511/75b295f1642c492291b699530531873c.shtml)
 - [江苏省市场监管局 2025 年蚕丝被等 4 种产品省级抽查通报（104 批 7 批不合格，无慈云）](https://scjgj.jiangsu.gov.cn/art/2026/1/4/art_78969_11705277.html)
 - [京东「慈云锦云提花蚕丝被」商品页产品信息（填充物 100% 桑蚕丝（绢制丝绵）、产品等级 合格品、面料 100% 聚酯纤维、GB 18401 B 类）](https://item.jd.com/product/0np1_TbJFNSj_R5Y2f-0vA.html)

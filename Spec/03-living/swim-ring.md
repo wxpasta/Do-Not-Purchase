@@ -49,6 +49,6 @@
 
 - [海南省市监局《2025 年海南省流通领域儿童游泳圈产品质量监督抽查结果》（15 批次 3 批增塑剂不合格）](https://amr.hainan.gov.cn/zw/zlcc/202602/t20260205_4024163.html)
 - [澎湃/无毒先锋《20 款热销儿童游泳圈送检：3 款邻苯超标，最高超标 323 倍》](https://m.thepaper.cn/newsDetail_forward_33574854)
-- [陵水县政府《陵水百佳汇商贸有限公司销售不合格水晶泳圈案》](http://lingshui.hainan.gov.cn/zwzt/lsxxyxxsgszl/xzcf/202602/t20260213_4029343.html)
+- [陵水县政府《陵水百佳汇商贸有限公司销售不合格水晶泳圈案》](https://lingshui.hainan.gov.cn/zwzt/lsxxyxxsgszl/xzcf/202602/t20260213_4029343.html)
 - [东莞市政府《经贸预警快报》（英国通报 Rainllon 婴儿游泳圈、奥地利通报 Intime plastics 坐圈）](https://www.dg.gov.cn/dgsmch/gkmlpt/content/4/4569/post_4569851.html)
 - [上海市市监局《2026 年上海市儿童游泳圈产品质量监督抽查结果》（19 批次全部合格）](https://scjgj.sh.gov.cn/923/20260918/2c984a72a08215f201a0b29fe1a401f2.html)

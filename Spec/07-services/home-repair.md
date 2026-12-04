@@ -43,14 +43,14 @@
 
 ## 资料来源
 
-- [中新网《民生调查局丨曝光整改一年，啄木鸟归来仍是“维修刺客”》（未查出漏点收 2000 元）](http://www.chinanews.com.cn/cj/2026/03-13/10586586.shtml)
-- [央广网《修马桶 156 元报价最终付款 1780 元，啄木鸟维修再现“乱收费”》（南昌张女士）](http://www.cnr.cn/mspd/msyx/20260525/t20260525_527635102.shtml)
-- [中国经济网《换个开关收 2800 元 维修刺客该管管了》（西安陈女士，退 2800 赔 2000）](http://finance.ce.cn/stock/gsgdbd/202609/t20260922_3230313.shtml)
-- [中国经济网《啄木鸟修马桶报价 156 元付 1780 元 称维修师傅违规操作》（5-18 全额退款＋清退）](http://finance.ce.cn/stock/gsgdbd/202605/t20260522_2983414.shtml)
+- [中新网《民生调查局丨曝光整改一年，啄木鸟归来仍是“维修刺客”》（未查出漏点收 2000 元）](https://www.chinanews.com.cn/cj/2026/03-13/10586586.shtml)
+- [央广网《修马桶 156 元报价最终付款 1780 元，啄木鸟维修再现“乱收费”》（南昌张女士）](https://www.cnr.cn/mspd/msyx/20260525/t20260525_527635102.shtml)
+- [中国经济网《换个开关收 2800 元 维修刺客该管管了》（西安陈女士，退 2800 赔 2000）](https://finance.ce.cn/stock/gsgdbd/202609/t20260922_3230313.shtml)
+- [中国经济网《啄木鸟修马桶报价 156 元付 1780 元 称维修师傅违规操作》（5-18 全额退款＋清退）](https://finance.ce.cn/stock/gsgdbd/202605/t20260522_2983414.shtml)
 - [啄木鸟家庭维修帮助中心《遇到乱收费、虚假维修怎么办？》（先行赔付 1000 元/单）](https://help.zmn.cn/tousujy/1088.html)
 - [新华网《新华视点丨高价开锁：开的不是锁，是“套路”》](https://www.news.cn/politics/20260423/f4aee8547e144621b3eab51da0e6f5bc/c.html)
 - [四川省住建厅《纠治燃气安装使用价格乱象工作执法典型案例（第一批）》](https://jst.sc.gov.cn/scjst/c101428/2026/7/9/5a1e09933a814e66b040d9a58ca94521.shtml)
-- [四川省住建厅《…典型案例（第二批）》](http://jst.sc.gov.cn/scjst/gongshitg/2026/9/14/fa1bb6dc279b473a86e179281bdafdd7.shtml)
+- [四川省住建厅《…典型案例（第二批）》](https://jst.sc.gov.cn/scjst/gongshitg/2026/9/14/fa1bb6dc279b473a86e179281bdafdd7.shtml)
 ## 五、官方行政处罚点名（v1.0 新增）
 
 | 品牌 / 主体 | 事件 | 事实（处罚、金额、日期） | 结论 |
@@ -69,5 +69,5 @@
 - [新华网《新华视点丨高价开锁：开的不是锁，是“套路”》（即刻达开锁 4170 元、罚款 9550 元并吊照）](https://www.news.cn/politics/20260423/f4aee8547e144621b3eab51da0e6f5bc/c.html)
 - [每日经济新闻《独居女生被收天价开锁费…开锁商户被罚款 9550 元并吊销营业执照》（合肥 2026-01-06 处罚）](https://www.mrjjxw.com/articles/2026-01-22/4230849.html)
 - [四川省住建厅《纠治燃气安装使用价格乱象工作执法典型案例（第一批）》（蓝烽燃气 罚 65 万）](https://jst.sc.gov.cn/scjst/c101428/2026/7/9/5a1e09933a814e66b040d9a58ca94521.shtml)
-- [四川省住建厅《…典型案例（第二批）》（圣新天然气 没收 27.09 万＋罚 1 万）](http://jst.sc.gov.cn/scjst/gongshitg/2026/9/14/fa1bb6dc279b473a86e179281bdafdd7.shtml)
-- [四川省住建厅《…典型案例（第三批）》（青川 罚 3 万）](http://jst.sc.gov.cn/scjst/gongshitg/2026/10/29/b49d1739828d4947bee0fdf168a5d61f.shtml)
+- [四川省住建厅《…典型案例（第二批）》（圣新天然气 没收 27.09 万＋罚 1 万）](https://jst.sc.gov.cn/scjst/gongshitg/2026/9/14/fa1bb6dc279b473a86e179281bdafdd7.shtml)
+- [四川省住建厅《…典型案例（第三批）》（青川 罚 3 万）](https://jst.sc.gov.cn/scjst/gongshitg/2026/10/29/b49d1739828d4947bee0fdf168a5d61f.shtml)

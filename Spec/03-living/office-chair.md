@@ -50,7 +50,7 @@
 - [安吉汇鑫家具 615 型办公椅行政处罚公示（四项力学不合格、罚没 2350 元，2026-01-13／企查查收录 2026-11-23）](https://www.qcc.com/cpartner/b51f86bb9521478e20adb0d9695fd9b6)
 - [济南市天桥区市监局《关于济南市天桥区启贺家具店销售人体工学椅 W2026 不合格的公告》（2026-11-09）](http://www.tianqiao.gov.cn/col/col45518/art/2026/art_ec604a17c98b4b4badc75eaa4dd0ff37.html)
 - [杭州市市监局《2026 年杭州市办公椅产品质量监督抽查实施细则（补充）》（检验项目与依据，2026-09-08）](https://scjg.hangzhou.gov.cn/col/col1693484/art/2026/art_ebe66427a90041f1ae0f389c4065bc9a.html)
-- [QB/T 2280-2016《办公家具 办公椅》力学性能表（座面冲击/扶手/底座/脚轮参数）](http://23408431.s21i.faiusr.com/61/ABUIABA9GAAg2-HExQYovOapyQY.pdf)
+- [QB/T 2280-2016《办公家具 办公椅》力学性能表（座面冲击/扶手/底座/脚轮参数）](https://23408431.s21i.faiusr.com/61/ABUIABA9GAAg2-HExQYovOapyQY.pdf)
 
 ## 五、2026 具名召回（v1.1 新增，椅子类四起＋一起涉甲醛铅）
 

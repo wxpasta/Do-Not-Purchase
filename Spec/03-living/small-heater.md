@@ -50,7 +50,7 @@
 
 ## 资料来源
 
-- [浏阳市市监局《行政处罚决定书 浏市监处罚〔2026〕440 号》（红太阳 XS-35A-XSL / XS-30A 不合格、无法召回，2026-08-20）](http://liuyang.gov.cn/fzlm_1/ztzl/rdtj/sfj40/scjgj4012511/xzcfjd40125113/202608/t20260820_12529656.html)
+- [浏阳市市监局《行政处罚决定书 浏市监处罚〔2026〕440 号》（红太阳 XS-35A-XSL / XS-30A 不合格、无法召回，2026-08-20）](https://liuyang.gov.cn/fzlm_1/ztzl/rdtj/sfj40/scjgj4012511/xzcfjd40125113/202608/t20260820_12529656.html)
 - [潮州市潮安区市监局 安市监东处罚〔2026〕036 号（万达通电器 多功能电煮锅无 CCC＋不合格，2026-09-10）](https://credit.chaozhou.gov.cn/XYGSXZCFDETAIL/e1d824d4a48e4015bb355ef3b2fbf4f8.html)
 - [潮州市市监局《潮州市潮安区彩塘镇东泳五金厂召回部分 18 cm 防干烧多功能电热锅》（2026-08-21）](https://www.chaozhou.gov.cn/czscjgj/gkmlpt/content/4/4002/mpost_4002495.html)
 - [广东省市监局 2025 年 46 种产品抽查通告（2026 年第 111 号，含电香炉、电热暖手（脚）器、电炒锅）](https://amr.gd.gov.cn/zwgk/tzgg/content/post_4951015.html)

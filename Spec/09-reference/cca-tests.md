@@ -125,16 +125,16 @@
 ## 资料来源
 
 - [中消协《暖衣护童行 防寒又安心——30 款儿童羽绒服类产品比较试验报告》（贝肽斯/PUMA/雅鹿 绒子含量与绒丝+羽丝未达标；Dickies 未标绒子含量）](https://www.cca.org.cn/single/11202/62820.html)
-- [新华网/中国消费者报《中消协儿童羽绒服比较试验：贝肽斯、PUMA®和雅鹿样品绒丝+羽丝检测结果未达标》](http://www3.xinhuanet.com/fashion/20260225/a511167fdb264fdba4f2d0edbef5344e/c.html)
-- [央广网/央视新闻《中消协发布儿童书包比较试验结果》（自然鱼、Uniker 优丽克、ZUONU、VNINE CITY）](http://news.cnr.cn/native/gd/kx/20261126/t20261126_527883664.shtml)
-- [央视网《产品有害物质超标等 20 家儿童寝具生产企业被约谈》（金多喜铬铅超标、禧漫屋/惠千贝结构问题、15 件标识缺失涉及品牌）](http://news.cctv.com/2026/08/17/ARTIaoVH8XrMpY5vUxXx2mjs260817.shtml)
+- [新华网/中国消费者报《中消协儿童羽绒服比较试验：贝肽斯、PUMA®和雅鹿样品绒丝+羽丝检测结果未达标》](https://www3.xinhuanet.com/fashion/20260225/a511167fdb264fdba4f2d0edbef5344e/c.html)
+- [央广网/央视新闻《中消协发布儿童书包比较试验结果》（自然鱼、Uniker 优丽克、ZUONU、VNINE CITY）](https://news.cnr.cn/native/gd/kx/20261126/t20261126_527883664.shtml)
+- [央视网《产品有害物质超标等 20 家儿童寝具生产企业被约谈》（金多喜铬铅超标、禧漫屋/惠千贝结构问题、15 件标识缺失涉及品牌）](https://news.cctv.com/2026/08/17/ARTIaoVH8XrMpY5vUxXx2mjs260817.shtml)
 - [工人日报《20 家儿童寝具生产企业被约谈》（孔缝、外角半径、脚轮锁定细节）](https://www.workercn.cn/papers/grrb/2026/08/18/4/news-8.html)
 - [中消协比较试验栏目（各期报告原文入口）](https://www.cca.org.cn/spec/11168/index.html)
 - [鄞州区人民政府《消保委进行"纯钛保温杯"测评：标识不全要引起重视》（2026-10-23，10 款全部材质合格；Kurle、SHEYU TEA 标识不全；仅对送检样品有效）](https://www.nbyz.gov.cn/col/col1229622899/art/2026/art_cce4f594ec344c7ab3e9aad60f5602c9.html)
 - [中国消费者报《宁波市消保委开展纯钛保温杯比较试验》（2026-10-23，QB/T 5612—2021、GB 3620.1—2016、GB 4806.9—2023 依据）](https://zxbwx.ccn.com.cn/article/142849)
 - [消费者网/中国消费者《10 款"纯钛保温杯"测评：2 款样品表现优秀》（2026-10-19，含 10 款评价表与钛含量）](https://web.315cc.com.cn/315cc/html/detail.thtml?id=90106)
 - [中国经济网《中国消费者协会测评 20 款防晒衣 个别样品防晒性能不理想》（2026-09-02）](http://fashion.ce.cn/yw/202609/t20260902_3186440.shtml)
-- [央广网《浙江消保委测评婴儿纸巾："抑菌"效果成宣传噱头 仅 3 款实测达标》（2026-06-22）](http://www.cnr.cn/mspd/msyx/20260622/t20260622_527671393.shtml)
+- [央广网《浙江消保委测评婴儿纸巾："抑菌"效果成宣传噱头 仅 3 款实测达标》（2026-06-22）](https://www.cnr.cn/mspd/msyx/20260622/t20260622_527671393.shtml)
 - 中国消费者杂志社《SILLY 笨笨熊等 8 款儿童早教书样品丙烯酰胺含量超过标准限值》（2026-10-26，新疆消保委 22 款）（转载摘要，无官方原文链接，仅作线索）（原因：新疆消保委儿童早教书比较试验（22 款样品），非行政机关抽检/处罚文书，无对应官方原文）
 - [中国消费网《植物染发剂不等于纯天然 广西消委会发布植物染发剂比较试验结果》（2026-11-20）](https://www.ccn.com.cn/Content/2026/11-20/1712233078.html)
 - 相关专表：[kids-down-jacket.md](../06-kids/kids-down-jacket.md)、[primary-school.md](../06-kids/primary-school.md)、[kids-thermos.md](../06-kids/kids-thermos.md)、[wipes.md](../06-kids/wipes.md)、[toxic-textbooks.md](../06-kids/toxic-textbooks.md)、[women.md](../05-daily-use/women.md)、[fashion-quality.md](../02-clothing/fashion-quality.md)

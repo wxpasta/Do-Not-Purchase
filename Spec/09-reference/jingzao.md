@@ -50,7 +50,7 @@
 
 ## 资料来源
 
-- [央广网《50 件测醛仪无一精准检测！这些"除醛神器"别迷信》（京津冀消协约谈；除醛凝胶类"山山、京东京造"仍存在问题；50 批次测醛仪无一精准）](http://www.cnr.cn/newscenter/native/gd/20260413/t20260413_527583421.shtml)
+- [央广网《50 件测醛仪无一精准检测！这些"除醛神器"别迷信》（京津冀消协约谈；除醛凝胶类"山山、京东京造"仍存在问题；50 批次测醛仪无一精准）](https://www.cnr.cn/newscenter/native/gd/20260413/t20260413_527583421.shtml)
 - [黑猫投诉（京造充电宝起火爆炸，损失 10199 元，京东仅退货款 +200 元或走保险）](https://tousu.sina.cn/complaint/union_index?keyword=%E7%88%86%E7%82%B8&sn=17385260629&type=2)
 - [黑猫投诉 劣质产品合集（京东京造净水器 TDS 超标、"6.5 年 RO"实际不到一年；充气泵一年就坏）](https://tousu.sina.cn/complaint/union_index?keyword=%E5%8A%A3%E8%B4%A8%E4%BA%A7%E5%93%81&sn=17398925091&type=2)
 - [黑猫投诉（京东京造电动沙发靠背错位，客服称"软体正常差异"拒三包）](https://tousu.sina.cn/complaint/union_index?keyword=%E6%8D%A2%E8%B4%A7&sn=17398963676&type=2)

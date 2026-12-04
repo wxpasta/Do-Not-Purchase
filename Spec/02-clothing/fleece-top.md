@@ -67,7 +67,7 @@
 
 - [重庆市市场监督管理局：渝綦江市监处罚〔2025〕377 号（佰缔菲卫衣纤维含量，2025-12-18）](https://scjgj.cq.gov.cn/zz/qjq/zwgk/fdzdgknr_146781/qzcf/xzcf/bljg/202512/t20251218_15255638.html)
 - [双清区人民政府：湖南巴布雨服饰有限公司行政处罚决定书（2026）](https://shuangqing.gov.cn/shuangqing/cfqze/202607/c88a9de61bb44fdf952a74bdd3d38eaa.shtml)
-- [重庆市武隆区人民政府：昂橙国平母婴用品店行政处罚决定书（山游记哈衣，2026-08-10）](http://cqwl.gov.cn/bmjz_sites/bm/scjgj/zwgk_98942/fdzdgknr_98944/jdjc/cpzl/jcjg/202608/t20260810_15912555.html)
+- [重庆市武隆区人民政府：昂橙国平母婴用品店行政处罚决定书（山游记哈衣，2026-08-10）](https://cqwl.gov.cn/bmjz_sites/bm/scjgj/zwgk_98942/fdzdgknr_98944/jdjc/cpzl/jcjg/202608/t20260810_15912555.html)
 - [信用中国（广东中山）：童连帽卫衣纤维含量不合格行政处罚公示](https://credit.zs.gov.cn/XYGSXZCFDETAIL/53c11f20ea8549aab71a284a7190b019.html)
-- [央广网：“自发热”是智商税？保暖内衣怎么选，科学实测帮你避坑（2026-01-21）](http://news.cnr.cn/local/dftj/20260121/t20260121_527501095.shtml)
+- [央广网：“自发热”是智商税？保暖内衣怎么选，科学实测帮你避坑（2026-01-21）](https://news.cnr.cn/local/dftj/20260121/t20260121_527501095.shtml)
 - [国家市场监督管理总局：2025 年室内加热器等 24 种产品质量国家监督抽查情况通报（含羽绒服装）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_88f0175f97ad4503914cea3b653ca934.html)

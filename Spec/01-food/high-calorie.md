@@ -74,14 +74,13 @@
 
 **中国**
 - [《中国居民膳食指南（2022）》一图读懂（准则五：添加糖 ≤50 g/天、最好 <25 g；烹调油 25–30 g/天；反式脂肪酸 ≤2 g/天）](https://www.cnsoc.org/notice/442220200.html)
-- [膳食指南官网·准则二细则（成年人能量需要量 2250 / 1800 kcal）](http://dg.cnsoc.org/article/04/k9W2iu8FT6KArU9g.html)
 - [膳食指南官网·准则七细则（“空白能量”食物、营养素密度）](http://dg.cnsoc.org/article/04/jqRp8FyyRYi2YDh3bSnLKw.html)
 - [《预包装食品营养标签通则（GB 28050-2011）》全文（4.1 强制标示能量与 NRV%；附录 C 表 C.1 低能量 / 低脂肪 / 低糖 / 无糖声称条件）](https://www.gov.cn/gzdt/att/att/site1/20120709/001e3741a4741164d66215.pdf)
 - [国家卫健委《GB 28050-2025 问答》（表 1 能量换算系数：蛋白质 17、脂肪 37、碳水 17、膳食纤维 8 kJ/g；2027-03-16 实施）](https://www.nhc.gov.cn/sps/c100087/202509/470fa4ff5de14dd38619223cce9da4e7.shtml)
 - [南宁市兴宁区市监局处罚决定书（西贡二合一速溶咖啡能量 NRV% 虚假标注，南兴市监处罚〔2023〕182号）](http://www.nnxn.gov.cn/xxgk/fdzdgknr/shgysyjs/spypan/spzlcc/t5698789.html)
 - [澳门消费者委员会《二合一与三合一即溶咖啡营养成分比较调查》（2026 年第 396 期，糖 / 脂肪实测区间）](https://consumer.dsedt.gov.mo/News/Data/PDF/CH/2026/8/08202609163628_%E4%BA%8C%E5%90%88%E4%B8%80%E8%88%87%E4%B8%89%E5%90%88%E4%B8%80%E5%8D%B3%E6%BA%B6%E5%92%96%E5%95%A1%E7%87%9F%E9%A4%8A%E6%88%90%E5%88%86%E6%AF%94%E8%BC%83%E8%AA%BF%E6%9F%A5.pdf)
 - [央广网《上海奶茶比较试验："无糖"均含糖 咖啡因含量最高的 1 杯=8 罐红牛》（上海市消保委 27 家店 51 件）](https://www.cnr.cn/shanghai/tt/20170725/t20170725_523867239.shtml)
-- [中国宁波网《平均每杯奶茶含糖量 33g》（人在茶在 62 g、卡旺卡 52 g、乐乐茶 51 g）](http://daily.cnnb.com.cn/nbwb/images/2017-10/30/A6/nbwb20171030A6.pdf)
+- [中国宁波网《平均每杯奶茶含糖量 33g》（人在茶在 62 g、卡旺卡 52 g、乐乐茶 51 g）](https://daily.cnnb.com.cn/nbwb/images/2017-10/30/A6/nbwb20171030A6.pdf)
 
 **新加坡 / 英国 / WHO**
 - [Singapore Food Regulations（第十六附表 Nutri-Grade 含糖与饱和脂肪分级；184F 广告禁令）](https://sso.agc.gov.sg/SL/SFA1973-RG1?ProvIds=sc16-)

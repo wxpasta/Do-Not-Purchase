@@ -68,7 +68,7 @@
 - [新民周刊：《那些姓"中"的洋品牌》（2018-06-15）](https://www.xinminweekly.com.cn/caifu/2018/06/15/10416.html)
 - [麦当劳官网：《麦当劳全球增持金拱门股份》（2023-11-20）](https://www.mcdonalds.com.cn/news/20231120/)
 - [证券时报：《凯雷为何要退出麦当劳中国业务？》（2023-11-21）](https://www.stcn.com/article/detail/1041887.html)
-- [人民日报海外版：《中信收购麦当劳中国股权》（2017-01-10）](http://paper.people.com.cn/rmrbhwb/html/2017-01/10/content_1742225.htm)
+- [人民日报海外版：《中信收购麦当劳中国股权》（2017-01-10）](https://paper.people.com.cn/rmrbhwb/html/2017-01/10/content_1742225.htm)
 - [星巴克中国官网：《星巴克与博裕成立合资企业》（2025-11-04）](https://www.starbucks.com.cn/about/news/establish-a-joint-venture-company/)
 - [Starbucks 官方新闻：《Starbucks and Boyu Capital Finalize Joint Venture》（2026-04-02）](https://about.starbucks.com/press/2026/starbucks-and-boyu-capital-finalize-joint-venture-to-accelerate-long-term-growth-in-china/)
 - [财新：《"洋餐饮"纷纷换了本土东家》](https://deepview.caixin.com/event/EVENT.000000598.html)

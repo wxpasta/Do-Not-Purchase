@@ -105,15 +105,10 @@ jobs:
                   problems.append(f"{p}: 缺版本头（> 版本：v…）")
 
               # 2) 「资料来源」分级校验：A ≥2 链且 ≥1 官方；B/C 至少 1 链（索引页除外）
-              lv = status.evidence(t)[3]
-              m = re.search(r"^##+ .*资料来源.*$", t, re.M)
-              seg = t[m.end():] if m else ""
-              if m:
-                  nx = re.search(r"^## ", seg, re.M)
-                  if nx:
-                      seg = seg[: nx.start()]
+              lv = status.grade_page(t)
+              seg = status.source_segment(t)
               links = re.findall(r"\]\((https?://[^)]+)\)", seg)
-              off = sum(1 for u in links if status.evidence(f"]({u})")[1] >= 1)
+              off = sum(1 for u in links if any(status._host(u).endswith(x) for x in status.OFFICIAL_HOST))
               if lv == "A" and p not in NO_SOURCE_SECTION and (len(links) < 2 or off < 1):
                   problems.append(f"{p}: A 级但资料来源仅 {len(links)} 链 / 官方 {off} 条")
               elif lv in ("B", "C") and p not in NO_SOURCE_SECTION and len(links) < 1:

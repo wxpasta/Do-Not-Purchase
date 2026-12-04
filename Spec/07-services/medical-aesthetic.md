@@ -46,8 +46,8 @@
 ## 资料来源
 
 - [巫溪县市监局《行政处罚决定书（渝巫溪市监处罚〔2026〕11-2 号）》（婕熹卡 假冒肉毒素 280 支、认定假药）](http://www.cqwx.gov.cn/bm/xscjgj/zwgk_68174/fdzdgknr_68177/cfqzz/bljg/202605/t20260509_15662661.html)
-- [长沙市市监局《湖南七和医疗美容有限公司涉嫌发布违法医疗广告案（长市监处罚〔2026〕109 号）》（罚 14.6 万元）](http://amr.changsha.gov.cn/zfxxgk/ztzl/xzcfaj/202609/t20260901_12538425.html)
+- [长沙市市监局《湖南七和医疗美容有限公司涉嫌发布违法医疗广告案（长市监处罚〔2026〕109 号）》（罚 14.6 万元）](https://amr.changsha.gov.cn/zfxxgk/ztzl/xzcfaj/202609/t20260901_12538425.html)
 - [银川市金凤区政府《关于对银川臻丽荟门诊有限公司的行政处罚》（羟基磷灰石超范围面部注射）](http://www.ycjinfeng.gov.cn/xxgk/xxgkbm/jfqwjj/xxgkml_19063/ssjygk_30642/202610/t20261009_5366937.html)
 - [榆林市市监局《榆林市医疗美容行业专项整治案件查办工作动态》（定边许某某无证注射 罚 2.2 万）](https://scjgj.yl.gov.cn/zfxxgk/fdzdgknr/tzgg/202606/t20260618_2108632.html)
 - [长沙市开福区市监局《行政处罚决定书（开市监处罚〔2026〕200 号）》（湖南曜美 处方药宣传）](http://www.kaifu.gov.cn/zfxxgk/fdzdgknr/zdmsxx/spypaqxx/wgcf/202610/P020261027381048109023.pdf)
-- [央广网《老人治牙一次被拔 12 颗种 10 颗 律师：遭遇过度医疗可这样维权》](http://www.cnr.cn/mspd/msgc/fqsf/20260706/t20260706_527694325.shtml)
+- [央广网《老人治牙一次被拔 12 颗种 10 颗 律师：遭遇过度医疗可这样维权》](https://www.cnr.cn/mspd/msgc/fqsf/20260706/t20260706_527694325.shtml)

@@ -70,6 +70,6 @@
 - [CPSC《Airova Recalls Aroeve Air Purifiers Due to Fire and Burn Hazards》（MK04，191,390 台，2026-02-09）](https://www.cpsc.gov/Recalls/2026/Airova-Recalls-Aroeve-Air-Purifiers-Due-to-Fire-and-Burn-Hazards)
 - [Intertek 产品安全通告《Aroeve MK04》（cETLus 控制号 5022030，代工广东斗和，2026 年第 121 号）](https://www.intertek.com/siteassets/resources/pn/2026/intertek-pn-2026-121-guangdong-douhe-technology.pdf)
 - [韩国消费者院《과열 및 발화 가능성 있는 공기청정기 판매차단 안내》（Aroeve MK04，2026-04-08 阻断）](https://www.ciss.go.kr/www/selectBbsNttView.do?bbsNo=81&key=70&nttNo=55565)
-- [上海市监局《上海申花云网络科技有限公司召回部分复旦申花牌除醛仪（空气净化器）》（FDO-01GP，8 件，2025-11）](http://scjgj.sh.gov.cn/1435/)
-- [上海市监局《昕诺飞（中国）投资有限公司召回部分飞利浦牌紫外线空气消毒机》（UVCA 系列，3,727 件，2024-10-30）](http://scjgj.sh.gov.cn/1435/20241030/2c984ad692d7ad3d0192dbcd45970f31.html)
+- [上海市监局《上海申花云网络科技有限公司召回部分复旦申花牌除醛仪（空气净化器）》（FDO-01GP，8 件，2025-11）](https://scjgj.sh.gov.cn/1435/)
+- [上海市监局《昕诺飞（中国）投资有限公司召回部分飞利浦牌紫外线空气消毒机》（UVCA 系列，3,727 件，2024-10-30）](https://scjgj.sh.gov.cn/1435/20241030/2c984ad692d7ad3d0192dbcd45970f31.html)
 - [市场监管总局《2025 年室内加热器等 24 种产品质量国家监督抽查情况通报》（空气净化器 4 批次异议后仍不合格，2026-04-03）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_88f0175f97ad4503914cea3b653ca934.html)

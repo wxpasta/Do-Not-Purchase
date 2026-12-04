@@ -68,8 +68,8 @@
 - [凯德投资《2025 财年财务业绩报告》（中国资产出售约 S$1B、较账面价值折让 10%–20%、剩余约 S$3B 加快退出）](https://ir.capitalandinvest.com/misc/20260211_CLI_FY2025_Financial_Results_Presentation_(Final))-CN.pdf
 - [凯德投资公告《CLI closes second onshore sub-fund under RMB Master Fund》（2025-12-11，青岛凯德 MALL·新都心作种子资产、CLI 继续管理收管理费）](https://www.capitaland.com/en/about-capitaland/newsroom/news-releases/international/2025/december/capitaland-investment-closes-second-onshore-sub-fund-under-rmb-m.html)
 - [凯德中国信托 1H 2026 业绩公告（雨花亭于 2025-10-31 完成剥离）](https://www.capitaland.com/en/about-capitaland/newsroom/news-releases/international/2026/august/capitaland-china-trust-posts-1h-2026-dpu-of-2-45-singapore-cents.html)
-- [最高人民法院《关于审理预付式消费民事纠纷案件适用法律若干问题的解释》（2025-05-01 施行；第六条商场过错责任、第十四条七日无理由退款、第二十三条三倍赔偿）](http://gongbao.court.gov.cn/Details/415add6e9c15736f2fbd871bdb1538.html)
+- [最高人民法院《关于审理预付式消费民事纠纷案件适用法律若干问题的解释》（2025-05-01 施行；第六条商场过错责任、第十四条七日无理由退款、第二十三条三倍赔偿）](https://gongbao.court.gov.cn/Details/415add6e9c15736f2fbd871bdb1538.html)
 - [北京市商务局等五部门《北京市单用途商业预付卡备案及预收资金管理实施办法》（2026-05-14，终止业务须公示不少于 30 日、余额存入专用存管账户）](https://sw.beijing.gov.cn/phone/zwxx/2024zcwjphone/2024gfxwjphone/202605/t20260514_4650730.html)
 - [上海市商务委等五部门《上海市商务领域单用途预付消费卡管理实施办法》（2026-06-22）](https://sww.sh.gov.cn/zwgkhsgwj/20260622/ac6d7cbb797249e9a09a7cca1d6b5f3f.html)
 - [最高人民法院《关于审理预付式消费民事纠纷案件适用法律若干问题的解释》第六条（商场场地出租者未审资质致无资质经营者收预付款，按过错担责；2025-05-01 施行）](https://www.gov.cn/yaowen/liebiao/202503/content_7020334.htm)
-- [最高人民法院公报《关于审理预付式消费民事纠纷案件适用法律若干问题的解释》全文（第六条资质审查义务、第七条清算义务人责任）](http://gongbao.court.gov.cn/Details/415add6e9c15736f2fbd871bdb1538.html?sw=关于审理预付式消费民事纠纷案件)
+- [最高人民法院公报《关于审理预付式消费民事纠纷案件适用法律若干问题的解释》全文（第六条资质审查义务、第七条清算义务人责任）](https://gongbao.court.gov.cn/Details/415add6e9c15736f2fbd871bdb1538.html?sw=关于审理预付式消费民事纠纷案件)

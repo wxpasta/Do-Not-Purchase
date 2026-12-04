@@ -67,5 +67,5 @@
 
 **补充来源**
 
-- [国家药监局第 19 号通告（40 批，防晒 16 批；茜妃虚假信息从重）](http://www.chongxin.gov.cn/zfxxgk/bmxzxxgk/bmxxgk/cxxscjdglj/fdzdgknr/cpzljd/xfscyxfxbg/art/2026/art_ca53ed47e8c944d09ffbe901a3951fbf.html)
+- [国家药监局第 19 号通告（40 批，防晒 16 批；茜妃虚假信息从重）](https://www.chongxin.gov.cn/zfxxgk/bmxzxxgk/bmxxgk/cxxscjdglj/fdzdgknr/cpzljd/xfscyxfxbg/art/2026/art_ca53ed47e8c944d09ffbe901a3951fbf.html)
 - [新华网《40 批次化妆品被通报不合格》（防晒为重灾区，缺失/违规添加两类问题）](https://www.news.cn/fashion/20260526/83fd6d138fba48228fce9b26fc068969/c.html)

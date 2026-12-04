@@ -49,8 +49,8 @@
 - [市场监管总局缺陷产品召回技术中心《郑州洛蒂娅环保科技有限公司召回部分洛蒂娅牌吸附式熨烫机》（LDY-YT-07，47 台；2026-06-01～2026-09-02 制造批次；输入功率和电流、结构不符 GB 4706.1-2005、GB 4706.84-2007；2026-09-24 发布；中国质量新闻网 2026-10-16 同题转载）](https://www.samrdprc.org.cn/xfpzh/art/2026/art_8a60b2bcbb414bf3b2bbc2a5364df74c.html?type=nFZcuWzfh2c41ylKrWj7k)
 - [瑞士 ESTI / 联邦消费者事务局 飞利浦压力蒸汽熨斗召回通报（2026-01-14）](https://www.konsum.admin.ch/it/newnsb/9VT04RLcJLBFJfRK7HKkj)
 - [惠东县市监局 拼豆玩具/迷你电熨斗专项排查（3C 证书暂停/撤销，立案，2026-04-20）](https://www.huidong.gov.cn/hdxwz/zwgk/zwdt/bmdt/content/post_5753104.html)
-- [慈溪市政府 行政复议决定书（挂烫机 DY-1818 无中文标识，责令改正）](http://www.cixi.gov.cn/col/col1229036710/art/2026/art_966f0fdf2cdd4f92896f90b1699a5e1c.html)
-- [慈溪市政府 行政复议决定书（便携蒸汽挂烫机 FK-618S 不属 CCC 目录，不予立案）](http://www.cixi.gov.cn/col/col1229036710/art/2026/art_173508fb89374a69aad654a5757cbd75.html)
+- [慈溪市政府 行政复议决定书（挂烫机 DY-1818 无中文标识，责令改正）](https://www.cixi.gov.cn/col/col1229036710/art/2026/art_966f0fdf2cdd4f92896f90b1699a5e1c.html)
+- [慈溪市政府 行政复议决定书（便携蒸汽挂烫机 FK-618S 不属 CCC 目录，不予立案）](https://www.cixi.gov.cn/col/col1229036710/art/2026/art_173508fb89374a69aad654a5757cbd75.html)
 - [湖北省市监局《关于烟花爆竹等 20 种产品质量监督抽查情况的通报》（电熨斗 4 批不合格，2026-03-27）](https://scjg.hubei.gov.cn/zfxxgk/zcwj/qtwj/202603/t20260331_5902734.shtml)
 
 ## 五、2026 海外官方召回/禁售（v1.1 新增，海淘与跨境平台必查）

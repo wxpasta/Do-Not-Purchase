@@ -131,12 +131,12 @@
 - [市场监管总局《食品标识监督管理办法》（总局令第 100 号，第十六条风味命名与图样限制）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2025/art_4edcff1e8d894890a012aac1e974c1ff.html)
 - [国家卫健委《GB 7718 问答》（复合配料标示、香精标示方式）](http://www.nhc.gov.cn/zwgk/zcjd/201402/544c0539b95d4d35b99ffbc105579071.shtml)
 - [上海市金山区市监局处罚决定书（阿萨姆奶茶植脂末未展开原始配料，沪市监金处〔2020〕282020000237号）](https://fw.scjgj.sh.gov.cn/notice/download/case_pen_doc?name=282020/2020/06/282020000000272/22020060415461000012.pdf)
-- [中国经济网《哈根达斯月饼冰淇淋“巧克力外皮”实为代可可脂，沪市监浦处〔2021〕152020001933号罚 1 万元》](http://finance.ce.cn/stock/gsgdbd//202108/26/t20210826_36850436.shtml)
+- [中国经济网《哈根达斯月饼冰淇淋“巧克力外皮”实为代可可脂，沪市监浦处〔2021〕152020001933号罚 1 万元》](https://finance.ce.cn/stock/gsgdbd//202108/26/t20210826_36850436.shtml)
 - [重庆市市场监管局《七夕巧克力消费提示》（代可可脂 >5% 必须命名，2021-08-13）](https://scjgj.cq.gov.cn/bkzs/xfts/202108/t20210813_9577925.html)
-- [海南东方市监局通告（“一口瓜甜 香瓜口味雪糕”蛋白质 0.39 g/100g，2026-10-30）](http://dongfang.hainan.gov.cn/xxgkzl/sgsj/xxgkml/202610/t20261030_4170631.html)
+- [海南东方市监局通告（“一口瓜甜 香瓜口味雪糕”蛋白质 0.39 g/100g，2026-10-30）](https://dongfang.hainan.gov.cn/xxgkzl/sgsj/xxgkml/202610/t20261030_4170631.html)
 - [澳门消费者委员会《二合一与三合一即溶咖啡营养成分比较调查》（2026 年第 396 期）](https://consumer.dsedt.gov.mo/News/Data/PDF/CH/2026/8/08202609163628_%E4%BA%8C%E5%90%88%E4%B8%80%E8%88%87%E4%B8%89%E5%90%88%E4%B8%80%E5%8D%B3%E6%BA%B6%E5%92%96%E5%95%A1%E7%87%9F%E9%A4%8A%E6%88%90%E5%88%86%E6%AF%94%E8%BC%83%E8%AA%BF%E6%9F%A5.pdf)
 - [人民网·生命时报（三合一速溶＝白砂糖＋植脂末＋食用香精，中国疾控中心何丽，2018-06-05）](http://health.people.com.cn/n1/2018/0605/c14739-30036758.html)
-- [人民日报《新安全》钟凯《反式脂肪酸 28 问》（氢化油化名清单，2015 年第 1 期）](http://paper.people.com.cn/xaq/html/2015-01/01/content_1543513.htm)
+- [人民日报《新安全》钟凯《反式脂肪酸 28 问》（氢化油化名清单，2015 年第 1 期）](https://paper.people.com.cn/xaq/html/2015-01/01/content_1543513.htm)
 - [央视网《标“0 反式脂肪酸”就等于不含吗？》（2026-04-19）](http://big5.cctv.com/gate/big5/news.cctv.com/2026/04/19/ARTIRrHoqIsHPRfU3q29vjio260419.shtml)
 
 **欧盟**

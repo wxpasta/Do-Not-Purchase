@@ -76,11 +76,11 @@
 ## 资料来源
 
 - [云南省市场监督管理局：云市监楚大处罚〔2026〕142 号（壳膜玩家通讯店不合格数据线，2026-10-12）](https://amr.yn.gov.cn/notice/notice/view_punish?uuid=5DAAFB5D2406FA4AE063D8FBFD0A256D)
-- [北票市人民政府：北市监处罚〔2026〕255 号（铭轩手机配件批发店假冒 vivo 数据线，2026-09-18）](http://www.bp.gov.cn/html/BPSZF/202609/0178969855980127.html)
-- [石家庄市新华区人民政府：荣厚恒长电子商行销售侵犯苹果注册商标专用权商品案（2026-03-25）](http://www.xhqsjz.gov.cn/columns/65ba42a9-4403-4e9b-9137-03745b478944/202603/25/320b5237-3530-461f-80c6-abc13981311a.html)
-- [正定县人民政府：渝睿诚嘉电子产品商行销售侵犯苹果公司注册商标专用权的手机配件案（2026-01-19）](http://www.zd.gov.cn/columns/77d8efab-b193-4452-a128-eb50f7582167/202601/19/b5ca04c0-436f-44ca-84a3-95d0c842515d.html)
-- [人民网：充电数据线，哪款更安全更耐用？——46 款充电数据线比较试验报告（2023-03-10）](http://finance.people.com.cn/n1/2023/0310/c452688-32641303.html)
-- [中国消费者报：小米、品胜等 22 款样品阻燃性能不佳（2023-01-16）](http://zxb.ccn.com.cn/html/zxb/20230116/117387.html)
+- [北票市人民政府：北市监处罚〔2026〕255 号（铭轩手机配件批发店假冒 vivo 数据线，2026-09-18）](https://www.bp.gov.cn/html/BPSZF/202609/0178969855980127.html)
+- [石家庄市新华区人民政府：荣厚恒长电子商行销售侵犯苹果注册商标专用权商品案（2026-03-25）](https://www.xhqsjz.gov.cn/columns/65ba42a9-4403-4e9b-9137-03745b478944/202603/25/320b5237-3530-461f-80c6-abc13981311a.html)
+- [正定县人民政府：渝睿诚嘉电子产品商行销售侵犯苹果公司注册商标专用权的手机配件案（2026-01-19）](https://www.zd.gov.cn/columns/77d8efab-b193-4452-a128-eb50f7582167/202601/19/b5ca04c0-436f-44ca-84a3-95d0c842515d.html)
+- [人民网：充电数据线，哪款更安全更耐用？——46 款充电数据线比较试验报告（2023-03-10）](https://finance.people.com.cn/n1/2023/0310/c452688-32641303.html)
+- [中国消费者报：小米、品胜等 22 款样品阻燃性能不佳（2023-01-16）](https://zxb.ccn.com.cn/html/zxb/20230116/117387.html)
 - [Apple 支持：识别假冒或未经认证的 Lightning 接头配件](https://support.apple.com/zh-cn/111103)
 - [UL Solutions：240W USB-C EPR 线缆安全性考量及认证（USB-IF 60W / 240W 与 e-marker 规则）](https://hongkong.ul.com/offerings/wc-240w-usb-c-epr-safety-certification/)
 - [北京市市场监督管理局：一根充电线暗藏大隐患（2026-09-29）](https://scjgj.beijing.gov.cn/zwxx/scjgdt/202609/t20260929_4884765.html)

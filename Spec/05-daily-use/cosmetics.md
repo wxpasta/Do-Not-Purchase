@@ -53,4 +53,4 @@
 - [国家药监局《关于 40 批次不符合规定化妆品的通告（2026 年第 19 号）》（茜妃隔离防晒乳，提供虚假信息从重）](https://www.nmpa.gov.cn/directory/web/nmpa/xxgk/ggtg/hzhpggtg/hzhpchjgg/hzhpcjgjj/20260522162510165.html)
 - [新华网《40 批次化妆品被通报不合格，一家广州企业隐瞒真实情况将被重罚》](https://www.news.cn/fashion/20260526/83fd6d138fba48228fce9b26fc068969/c.html)
 - [国家药监局《关于 44 批次不符合规定化妆品的通告》（2026 年第 16 号，2026-05-08；2025 年国家抽检，海南省检验检测研究院等单位检验，形象美凝润补水芦荟胶等 44 批次不符合；附件具名：富鱼玫瑰美颜海藻面膜〔菌落总数〕、COAROO 美白隔离防晒乳、卡莉莱/亮颜水感/欧美莲/名朵清透水润防晒（均为成分比对不符）、ODSE 奇焕精油多效发膜〔菌落总数〕）](https://www.nmpa.gov.cn/directory/web/nmpa/xxgk/ggtg/hzhpggtg/hzhpchjgg/hzhpcjgjj/20260509163223198.html)
-- [崇信县市监局《40 批次化妆品不合格》（自诗堂防晒、圣薇娜染发膏、卡莉莱防晒等成分比对）](http://www.chongxin.gov.cn/zfxxgk/bmxzxxgk/bmxxgk/cxxscjdglj/fdzdgknr/cpzljd/xfscyxfxbg/art/2026/art_ca53ed47e8c944d09ffbe901a3951fbf.html)
+- [崇信县市监局《40 批次化妆品不合格》（自诗堂防晒、圣薇娜染发膏、卡莉莱防晒等成分比对）](https://www.chongxin.gov.cn/zfxxgk/bmxzxxgk/bmxxgk/cxxscjdglj/fdzdgknr/cpzljd/xfscyxfxbg/art/2026/art_ca53ed47e8c944d09ffbe901a3951fbf.html)

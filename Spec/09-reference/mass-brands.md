@@ -55,7 +55,7 @@
 - 光明网《“土坑酸菜”涉事企业多次被查，为何仍铤而走险？》（康师傅、统一、五谷渔粉回应与下架）：媒体调查，无监管文书链接，仅作线索
 - [央视网《统一、康师傅回应土坑酸菜：均采取封存》](https://news.cctv.com/2022/03/16/ARTInABVNJzekKZl9kOibNHD220316.shtml)
 - [环球网《"土坑酸菜"涉事企业累计被罚近千万》（插旗 548.8 万、5 家累计超 990 万）](https://m.huanqiu.com/article/4C4cPe7n8sy)
-- [青海新闻网《优衣库两款羽绒服抽检不合格 涉嫌欺骗消费者》（充绒量少 20.4%、灰鸭绒 70%→50.3%）](http://www.qhnews.com/index/system/2013/04/09/011058495.shtml)
+- [青海新闻网《优衣库两款羽绒服抽检不合格 涉嫌欺骗消费者》（充绒量少 20.4%、灰鸭绒 70%→50.3%）](https://www.qhnews.com/index/system/2013/04/09/011058495.shtml)
 - [人民网《H&M 连续三年抽检不合格 优衣库被罚近百万元》](http://gongyi.people.com.cn/n/2015/0216/c152509-26574010.html)
 - [新浪财经《海关总署六一通报：81 批次进口儿童用品不合格 涉乐高耐克等》（无印良品、GAP、H&M、ZARA 儿童服装色牢度）](https://finance.sina.com.cn/7x24/2021-06-01/doc-ikmyaawc8721752.shtml)
 - 海报新闻报道上海 2025 童鞋抽查（80 品牌 80 批、9 批不合格 11.3%：小附件 4 批涉 fata moda、B.DUCK、MINISO 小马宝莉洞洞鞋、Melissa；邻苯 3 批涉 fata moda、fila、Anc Ananma）：市监局原文附件未检索到，仅作线索

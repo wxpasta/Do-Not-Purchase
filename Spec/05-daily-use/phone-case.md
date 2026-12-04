@@ -76,11 +76,11 @@
 
 - [迁安市人民政府：迁安市监处罚〔2026〕150 号（大奎通讯店销售假冒 vivo / iQOO 手机后壳，2026-08-25）](http://www.qianan.gov.cn/single/320/141639.html)
 - [平南县人民政府：平市监处罚〔2025〕483 号（洪富通讯店销售假冒 vivo / iQOO / 华为 / 苹果手机后壳，2025-09-16）](http://www.pnxzf.gov.cn/zfxxgk/fdzdgknr/zdlyxxgk/qtzdgk/dczl/t25992813.shtml)
-- [开封市市场监督管理局：汴顺市监处罚〔2024〕10 号（易时代手机店销售假冒 vivo / iQOO 手机壳，2024-04-29）](http://scjg.kaifeng.gov.cn/kfsscjdgljwz/scjgjxzcf/pc/content/content_1823513385078611968.html)
+- [开封市市场监督管理局：汴顺市监处罚〔2024〕10 号（易时代手机店销售假冒 vivo / iQOO 手机壳，2024-04-29）](https://scjg.kaifeng.gov.cn/kfsscjdgljwz/scjgjxzcf/pc/content/content_1823513385078611968.html)
 - [深圳新闻网：2019 年手机保护套比较试验报告出炉，跃宁牌超标 158 倍（含 20 款评级总表，2019-10-10）](https://www.sznews.com/news/content/2019-10/10/content_22526019.htm?v=pc)
-- [央广网：多款手机壳被曝有毒有害物质超标，苹果、小米产品在列（2018-04-15）](http://china.cnr.cn/yaowen/20180415/t20180415_524199073.shtml)
-- [中国经济网／中国新闻周刊：失控的 9.9 元手机壳（浙江专项监测价格带数据，2026-08-21）](http://www.ce.cn/xwzx/gnsz/gdxw/202608/t20260821_3161996.shtml)
-- [光明网：77 款手机壳检测结果出炉，主流热销款安全可控，低价三无产品仍存隐患（2026-10-13）](http://difang.gmw.cn/cq/2026-10/13/content_39044296.htm)
+- [央广网：多款手机壳被曝有毒有害物质超标，苹果、小米产品在列（2018-04-15）](https://china.cnr.cn/yaowen/20180415/t20180415_524199073.shtml)
+- [中国经济网／中国新闻周刊：失控的 9.9 元手机壳（浙江专项监测价格带数据，2026-08-21）](https://www.ce.cn/xwzx/gnsz/gdxw/202608/t20260821_3161996.shtml)
+- [光明网：77 款手机壳检测结果出炉，主流热销款安全可控，低价三无产品仍存隐患（2026-10-13）](https://difang.gmw.cn/cq/2026-10/13/content_39044296.htm)
 - [中国质量新闻网：上海质监 6 批次塑胶手机壳套检出增塑剂多环芳烃，均未超标（2014-03-19）](https://m.cqn.com.cn/ms/content/2014-03/19/content_2127756.htm)
 
 ## 相关

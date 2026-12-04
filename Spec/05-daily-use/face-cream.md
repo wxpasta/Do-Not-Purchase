@@ -48,5 +48,7 @@
 ## 资料来源
 
 - [新京报《10 款儿童面霜被曝违规添加，检出禁用激素甚至兽药成分》（仙艾 254 ppm/咪康唑 14442.13 ppm、麻哈婴乐霜恩康唑＋氯倍他索丁酸酯、御药堂注销罚 6 次）](https://view.inews.qq.com/a/20260117A033BR00)
-- [《多家“消字号”儿童面霜检出违规添加强效激素》（药监 2025 年第 13/16/46 号共 7 款儿童护肤检出特比萘芬或酮康唑；某品牌 5 年罚 4 次共 5.1 万元）](http://60.223.234.48/jzwb/page/26/2026-03/16/11/2026031611_pdf.pdf)
+- [国家药监局《关于18批次化妆品检出禁用原料的通告（2025年第13号）》（2025-04-14）](https://www.nmpa.gov.cn/directory/web/nmpa/xxgk/ggtg/hzhpggtg/hzhpchjgg/hzhpcjgjj/20250414170402168.html)
+- [国家药监局《关于10批次化妆品检出禁用原料的通告（2025年第16号）》（2025-04-27）](https://www.nmpa.gov.cn/directory/web/nmpa/xxgk/ggtg/hzhpggtg/hzhpchjgg/hzhpcjgjj/20250427162056127.html)
+- [国家药监局《关于18批次化妆品检出禁用原料的通告（2025年第46号）》（2025-12-22；据新华网梳理，三份通告共 7 款儿童护肤类检出特比萘芬 / 酮康唑等抗真菌药）](https://www.nmpa.gov.cn/directory/web/nmpa/xxgk/ggtg/hzhpggtg/hzhpchjgg/hzhpcjgjj/20251222170549182.html)
 - [国家药监局《关于 18 批次化妆品检出禁用原料的通告（2026 年第 42 号）》（2026-11-20，18 批检出禁用原料）](https://www.nmpa.gov.cn/xxgk/ggtg/hzhpggtg/hzhpchjgg/hzhpcjgjj/20261120165906159.html?type=pc)

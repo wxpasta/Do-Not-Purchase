@@ -69,7 +69,7 @@
 - [市场监管总局：32 批次食品抽检不合格通报（市监食检发〔2026〕70 号，2026-06-06；虎劲能量维生素运动饮料苯甲酸）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_903993c56d254e89b01c5a4dc341162d.html)
 - [市场监管总局：46 批次食品抽检不合格通报（市监食检发〔2026〕81 号，2026-07-02；乾生乾能量型维生素饮品霉菌）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_cb4d6fdb684f450c986d3811d2c637bc.html)
 - [市场监管总局：40 批次食品抽检不合格通报（市监食检发〔2026〕60 号，2026-05-21；大非体力能量酵母/菌落总数）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_d2739a902a3249d9a8b9300b5e3230d0.html)
-- [中新网：红牛®维生素牛磺酸饮料多地检出泛酸项目不合格，广州曜能量被罚 80 万元（2026-07-28，媒体转述）](http://www.chinanews.com.cn/cj/2026/07-28/10667914.shtml)
+- [中新网：红牛®维生素牛磺酸饮料多地检出泛酸项目不合格，广州曜能量被罚 80 万元（2026-07-28，媒体转述）](https://www.chinanews.com.cn/cj/2026/07-28/10667914.shtml)
 
 ## 相关
 

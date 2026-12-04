@@ -42,7 +42,7 @@
 
 ## 资料来源
 
-- [经济参考报《沃集鲜一款月饼抽检不合格 包装宣称 0 反式脂肪酸却被检出》](http://www.jjckb.cn/20261015/e661363599944883a3bbc92435558529/c.html)
+- [经济参考报《沃集鲜一款月饼抽检不合格 包装宣称 0 反式脂肪酸却被检出》](https://www.jjckb.cn/20261015/e661363599944883a3bbc92435558529/c.html)
 - [泸州市市监局《行政处罚决定书 泸市监罚〔2026〕4 号》（2026-01-12 公示，处罚书原文见 https://scjgj.luzhou.gov.cn/ 政务公开栏目）](https://scjgj.luzhou.gov.cn/)
 - [贵阳市观山湖区市监局《不合格食品核查处置通告 2026 年第 67 期》（客品居 柠檬黄/菌落总数）](https://www.guanshanhu.gov.cn/jgsz_0/zfbm/qscjdglj_5806615/zfxxgk_5780722/fdzdgknr/scjg/spypjg_5801820/202611/t20261109_91087470.html)
 - [市场监管总局《开展月饼专项抽检 安全状况总体稳定》（300 批次合格率 97.67%）](https://www.samr.gov.cn:8085/xw/mtjj/art/2026/art_d0ea5d5814d145b58dd012b1e38bbce2.html)

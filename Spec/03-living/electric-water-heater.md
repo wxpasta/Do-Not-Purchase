@@ -77,4 +77,4 @@
 
 - [信用中国（广东中山）双公示：泉峻电器 DSZF-B3-08-40L 储水式电热水器不合格案](https://credit.zs.gov.cn/XYGSXZCFDETAIL/a6779210f4d64404a816b1ad61dec17a.html)
 - [信用佛山：广东容声电器 顺市监处罚〔2026〕2482 号（RZB6-A1T6A 爬电距离不合格）](https://www.credit.foshan.gov.cn/creditPublic/xzcfdet.html?id=893795270)
-- [央广网转市场监管总局 41 种产品质量国家监督抽查结果（储水式电热水器 115 批 32 批不合格，2026-02-13）](http://www.cnr.cn/newscenter/native/gd/20260213/t20260213_527525960.shtml)
+- [央广网转市场监管总局 41 种产品质量国家监督抽查结果（储水式电热水器 115 批 32 批不合格，2026-02-13）](https://www.cnr.cn/newscenter/native/gd/20260213/t20260213_527525960.shtml)

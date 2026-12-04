@@ -44,7 +44,7 @@
 
 - [市场监管总局《37 批次食品抽检不合格情况通报》（朝初手工酱油 菌落总数）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_3ab008b361ed4d60a82b11da00047627.html)
 - [重庆市大足区市监局《2 批次不合格食品核查处置通告》（正雄酿造酱油 菌落总数、800kg 全售出）](https://scjgj.cq.gov.cn/zz/dzq/zfxxgkml/spypjglyjczwgkzl/jdjc/jcjg_215168/202609/t20260917_16092220.html)
-- [佛山市顺德区市监局《不合格食品核查处置通告》（惠美庄蒸鱼豉油 氨基酸态氮 0.73）](https://www.shunde.gov.cn/fdqscjdglj/gkmlpt/content/7/7354/post_7354174.html)
+- [佛山市顺德区市监局《不合格食品核查处置通告》（惠美庄蒸鱼豉油 氨基酸态氮 0.73）](https://www.shunde.gov.cn/fssdscjdj/gkmlpt/content/7/7354/post_7354174.html)
 - [福州市长乐区市监局《2026 年不合格食品风险控制及核查处置通告（第 25 期）》（万家香淡口酱油）](http://www.fzcl.gov.cn/xjwz/zwgk/zfxxgkzdgz/spypaq/spypjg/202610/t20261020_5383649.htm)
 
 

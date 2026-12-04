@@ -51,8 +51,8 @@
 
 ## 资料来源
 
-- [央视网《产品有害物质超标等 20 家儿童寝具生产企业被约谈》（金多喜 铅超 10 倍铬超 2 倍；禧漫屋/惠千贝 外角 2mm、脚轮无法锁定；哈妙 绳带勒颈）](http://big5.cctv.com/gate/big5/news.cctv.com/2026/08/17/ARTIaoVH8XrMpY5vUxXx2mjs260817.shtml)
+- [央视网《产品有害物质超标等 20 家儿童寝具生产企业被约谈》（金多喜 铅超 10 倍铬超 2 倍；禧漫屋/惠千贝 外角 2mm、脚轮无法锁定；哈妙 绳带勒颈）](https://big5.cctv.com/gate/big5/news.cctv.com/2026/08/17/ARTIaoVH8XrMpY5vUxXx2mjs260817.shtml)
 - [北京市市场监督管理局《北京市消费者协会约谈20家儿童寝具生产企业 要求限期整改安全隐患》（依 GB 28007-2024 检测 20 款婴童床，15 件标识不全、3 件双层床安全栏板/床铺面/进出通道不达标，2026-08-17）](https://scjgj.beijing.gov.cn/zwxx/scjgdt/202608/t20260817_4825140.html)
-- [央视网《产品有害物质超标等 20家儿童寝具生产企业被约谈》（北京消协 20 款婴童床比较试验，依 GB 28007-2024 检测；15 件标识缺失涉 BeBeBus、HXG、金多喜、七奢、1号起点、KARMABABY、哈妙、爱果乐（木应）、惠千贝、Boori、Likkid、松堡王国、Tutti Bambini、英氏YeeHoO、ABC；金多喜/惠千贝/ABC 双层床安全栏板等不达标；HXG/1号起点 稳定性与护栏高度不足；2026-08-17）](http://big5.cctv.com/gate/big5/news.cctv.com/2026/08/17/ARTIaoVH8XrMpY5vUxXx2mjs260817.shtml)
+- [央视网《产品有害物质超标等 20家儿童寝具生产企业被约谈》（北京消协 20 款婴童床比较试验，依 GB 28007-2024 检测；15 件标识缺失涉 BeBeBus、HXG、金多喜、七奢、1号起点、KARMABABY、哈妙、爱果乐（木应）、惠千贝、Boori、Likkid、松堡王国、Tutti Bambini、英氏YeeHoO、ABC；金多喜/惠千贝/ABC 双层床安全栏板等不达标；HXG/1号起点 稳定性与护栏高度不足；2026-08-17）](https://big5.cctv.com/gate/big5/news.cctv.com/2026/08/17/ARTIaoVH8XrMpY5vUxXx2mjs260817.shtml)
 - [全国标准信息公共服务平台 GB 28007-2024《婴幼儿及儿童家具安全技术规范》（2024-06-25 发布、2026-01-01 实施，全部代替 GB 28007-2011 与 GB 22793.1-2008，部分代替 GB 24430.1-2009）](https://std.samr.gov.cn/gb/search/gbDetailed?id=1BD5B9878E602FCEE06397BE0A0A10CC)
 - 北京市市场监管局 2026-03 通告 8 批次婴童家具不合格：快乐小米（书椅、床头柜）、贵人缘（写字椅）、木容尚品（升降桌）、七彩人生 colorlife（书椅）、挪威小镇（双抽床头柜）、爱丁堡（DZH 双色双抽床头柜）、匠心缔造（休闲椅）；不符合项为孔及间隙、边缘及尖端（转发于中国消费者报微博，市监局原文页未检索到，仅作线索）

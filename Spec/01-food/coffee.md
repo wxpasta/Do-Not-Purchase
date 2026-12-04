@@ -37,11 +37,11 @@
 
 - [南宁市西乡塘区市监局核查处置通告（霉菌，XBJ25450681635630043）](http://www.xxtq.gov.cn/xxtqsyj/tzgg/tzgggs/t6577822.html)
 - [南宁市兴宁区市监局处罚决定书（能量 NRV% 虚假，南兴市监处罚〔2023〕182号）](http://www.nnxn.gov.cn/xxgk/fdzdgknr/shgysyjs/spypan/spzlcc/t5698789.html)
-- [上海市宝山区市监局核查处置通告 2024 年第 1 期（三合一咖啡咖啡因不合格，不予处罚）](http://xxgk.shbsq.gov.cn/article.html?infoid=37f919ec-bd3a-45ae-b184-800bd51ac994)
+- [上海市宝山区市监局核查处置通告 2024 年第 1 期（三合一咖啡咖啡因不合格，不予处罚）](https://xxgk.shbsq.gov.cn/article.html?infoid=37f919ec-bd3a-45ae-b184-800bd51ac994)
 - [海关总署《2023 年 7 月未准入境的食品信息》（旧街场白咖啡 6 款、雀巢日本速溶咖啡）](http://www.customs.gov.cn/spj/fileDir/resource/cms/article/4677516/5251853/2023081817511835033.pdf)
 - [香港 CFS 违规样本公告 20241224_11363（火船爪哇拿铁营养标示不符）](https://www.cfs.gov.hk/sc_chi/unsat_samples/20241224_11363.html)
 - [安徽省市场监管局核查处置通告（202602）（超模饱饱 茉莉雪芽清咖，乳酸菌数）](https://amr.ah.gov.cn/xwdt/ztzl/spaqfxyjjl/gzdt/150404941.html)
-- [澳门消费者委员会《二合一与三合一即溶咖啡营养成分比较调查》（2026 年第 396 期）](https://consumer.dsedt.gov.mo/News/Data/PDF/CH/2026/8/08202609163628_%E4%BA%8C%E5%90%88%E4%B8%80%E8%88%87%E4%B8%89%E5%90%88%E4%B8%80%E5%8D%B3%E6%BA%B6%E5%92%96%E5%95%9E%E7%87%9F%E9%A4%8A%E6%88%90%E8%88%86%E7%AF%84%E5%9C%9A%E5%85%AC%E8%A1%A8.pdf)
+- [澳门消费者委员会《二合一与三合一即溶咖啡营养成分比较调查》（2026 年第 396 期）](https://consumer.dsedt.gov.mo/News/Data/PDF/CH/2026/8/08202609163628_%E4%BA%8C%E5%90%88%E4%B8%80%E8%88%87%E4%B8%89%E5%90%88%E4%B8%80%E5%8D%B3%E6%BA%B6%E5%92%96%E5%95%A1%E7%87%9F%E9%A4%8A%E6%88%90%E5%88%86%E6%AF%94%E8%BC%83%E8%AA%BF%E6%9F%A5.pdf)
 
 **替代买法**
 
@@ -72,7 +72,7 @@
 
 **证据**
 
-- [白山市市监局行政处罚决定书（白山市监行处〔2025〕1 号，涂抹生产日期）](http://www.cbs.gov.cn/zw/ztzl/bssbjxzfxxgs/xzzfbm/xzzfscjdglj/shgs9/202501/W020250114486767070704.pdf)
+- [白山市市监局行政处罚决定书（白山市监行处〔2025〕1 号，涂抹生产日期）](https://www.cbs.gov.cn/zw/ztzl/bssbjxzfxxgs/xzzfbm/xzzfscjdglj/shgs9/202501/W020250114486767070704.pdf)
 - [海口市市监局美兰分局处罚决定书（海市监美处罚〔2024〕117 号）](https://amr.haikou.gov.cn/xxgk/spgsxx/xzcfangsxx/202407/t1367459.shtml)
 - [濮阳市市监局处罚决定书（濮市监处罚〔2024〕466 号）](https://shichangjianguan.puyang.gov.cn/UploadFiles/2025-02-07/20250207085948446.pdf)
 - [来宾市兴宾区市监局处罚决定书（兴市监处罚〔2024〕745 号）](http://www.xingbin.gov.cn/zfxxgk_1/fdzdgknr/xzcf_qzqd/xzzfgk/t19545915.shtml)
@@ -156,7 +156,7 @@
 - [法国 Rappel Conso：PERFETTO MOKA CARAMELLO（2026-10-0126）](https://rappel.conso.gouv.fr/fiche-rappel/23797/interne)
 - [法国 Rappel Conso 咖啡类召回清单（Carrefour 2026-07-28、Monoprix 2026-04-30）](https://rappel.conso.gouv.fr/categorie/40)
 - [香港 CFS《Food Incident Post》（2026-11-24 收录 Bialetti 召回）](https://www.cfs.gov.hk/english/rc/subject/fi_list.html)
-- [食品伙伴网《风险警示：进口焦糖风味咖啡粉检出霉菌毒素超标》（RASFF 2026.8868，6.5 vs 3.0 µg/kg，销至中国，2026-11-17）](http://news.foodmate.net/2026/11/wap_757321.html)
+- [食品伙伴网《风险警示：进口焦糖风味咖啡粉检出霉菌毒素超标》（RASFF 2026.8868，6.5 vs 3.0 µg/kg，销至中国，2026-11-17）](https://news.foodmate.net/2026/11/wap_757321.html)
 
 **替代买法**
 
@@ -182,7 +182,7 @@
 
 **证据（比较试验，非处罚）**
 
-- [浙江省消保委 30 款现制咖啡比较试验（2026-08）：咖啡因 17.6–70.6 mg/100 mL；果咖糖 3.2–7.7 g/100 mL，450 mL 大杯最高 34.7 g；3 款咖啡因低于 GB/T 30767 参考值](http://www.cnr.cn/mspd/spcy/20260826/t20260826_527792913.shtml)
+- [浙江省消保委 30 款现制咖啡比较试验（2026-08）：咖啡因 17.6–70.6 mg/100 mL；果咖糖 3.2–7.7 g/100 mL，450 mL 大杯最高 34.7 g；3 款咖啡因低于 GB/T 30767 参考值](https://www.cnr.cn/mspd/spcy/20260826/t20260826_527792913.shtml)
 - [海南省消委会转载同份比较试验（30 款 / 19 品牌 / 杭州 23 店）](http://hn315.net.cn/web_newones.asp?id=21002)
 - [深圳市消委会 24 款现制冰咖啡比较试验（2024）：咖啡因 164–563 mg/kg，Manner 冰美式最高 563、肯德基冰拿铁最低 164；冰拿铁全部达“低糖”](https://m.dutenews.com/n/article/8133863)
 - [香港 CFS × 消委会第 444 期《选择》：80 款食肆咖啡 / 奶茶咖啡因 54–380 mg/杯，金门餐厅最高 380 mg/杯、Holly Brown espresso 7200 mg/L](https://www.cfs.gov.hk/tc_chi/programme/programme_rafs/programme_rafs_fci_01_04_Choice_444.html)
@@ -225,10 +225,10 @@
 - [最高人民法院、最高人民检察院《依法惩治网络食品安全犯罪典型案例》（案例四：蓝咖 / 黑咖含西布曲明，2026-09-22）](https://www.court.gov.cn/zixun/xiangqing/512551.html)
 - [市场监管总局“四个最严”专项行动典型案例（案例七：馈世瘦身咖啡，西布曲明）](https://www.samr.gov.cn/zfjcj/dxal/art/2023/art_7b176c02fe1946edb8c7a7313ab900ae.html)
 - [邹城市市监局行政处罚决定书（邹城市监处罚(2024)424 号，KOF 燃脂咖啡）](http://www.zoucheng.gov.cn/module/download/downfile.jsp?classid=0&showname=%E3%80%8A%E8%A1%8C%E6%94%BF%E5%A4%84%E7%BD%9A%E5%86%B3%E5%AE%9A%E4%B9%A6%E3%80%8B%20%E9%82%B9%E5%9F%8E%E5%B8%82%E7%9B%91%E5%A4%84%E7%BD%9A%E3%80%942024%E3%80%95424%E5%8F%B7.pdf&filename=f6e0a010d63343578b9ad8b2d7b7f774.pdf)
-- [玛纳斯县市监局行政处罚决定书（玛市监处罚〔2025〕52 号，疆域魔力 so / qfb）](http://www.mns.gov.cn/c/mnsxrmzf/xzcf/364790.jhtml)
+- [玛纳斯县市监局行政处罚决定书（玛市监处罚〔2025〕52 号，疆域魔力 so / qfb）](https://www.mns.gov.cn/c/mnsxrmzf/xzcf/364790.jhtml)
 - [文县市监局“民生领域铁拳行动典型案例（第一批）”（刘某、屈某 防弹咖啡）](https://www.lnwx.gov.cn/zfxxgk/public/32130046/147904135.html)
 - [内丘县市监局行政处罚决定书（内市监处罚〔2026〕7 号，super 减肥咖啡，终身禁业）](https://www.hbnq.gov.cn/mob/xxgk/content.jsp?contentId=80813)
-- [兰州市公安局《金城警讯》（18 种“瘦身咖啡”全部检出西布曲明，查获 13 万余袋，2025-03-16）](http://gaj.lanzhou.gov.cn/art/2025/3/16/art_3986_1475821.html)
+- [兰州市公安局《金城警讯》（18 种“瘦身咖啡”全部检出西布曲明，查获 13 万余袋，2025-03-16）](https://gaj.lanzhou.gov.cn/art/2025/3/16/art_3986_1475821.html)
 - [市场监管总局《关于 40 批次食品抽检不合格情况的通报》（市监食检发〔2026〕60 号，白芸豆左旋肉碱黑咖啡 胭脂红）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_d2739a902a3249d9a8b9300b5e3230d0.html)
 - [安徽省市场监管局核查处置通告（202605，同款白芸豆左旋肉碱黑咖啡）](https://amr.ah.gov.cn/xwdt/ztzl/spaqfxyjjl/gzdt/150441081.html)
 - [东莞市市监局通告 2026 年第 03004 号（纤巧姿左旋肉碱黑咖啡，咖啡因不符 GB/T 29602）](https://www.dg.gov.cn/attachment/0/389/389735/4496941.pdf)
@@ -306,8 +306,8 @@
 - [长沙市雨花区市监局公示（生酮咖啡，乳酸菌数不符 GB 7101-2022，履行进货查验不予处罚，2026-08-03）](http://www.yuhua.gov.cn/zwgk97/xxgkml/384213/383936/andqctxcjxx/202608/t20260817_12525786.html)
 - [南宁市兴宁区市监局《行政处罚决定书》（西贡二合一速溶咖啡能量 NRV% 虚假标注，南兴市监处罚〔2023〕182号，罚没 26082.20 元）](http://www.nnxn.gov.cn/xxgk/fdzdgknr/shgysyjs/spypan/spzlcc/t5698789.html)
 - [南宁市江南区市监局《行政处罚公示》（越南进口 3in1 咖啡无中文标签，桂南江市监处罚〔2025〕88号，2025-07-02）](http://www.nnjn.gov.cn/xxgk/xxgkml/qtzdxx/spypaq/xzcf/t6436342.html)
-- [澳门消费者委员会《二合一与三合一即溶咖啡营养成分比较调查》（2026 年第 396 期，15 款）](https://consumer.dsedt.gov.mo/News/Data/PDF/CH/2026/8/08202609163628_%E4%BA%8C%E5%90%88%E4%B8%80%E8%88%87%E4%B8%89%E5%90%88%E4%B8%80%E5%8D%B3%E6%BA%B6%E5%92%96%E5%95%9E%E7%87%9F%E9%A4%8A%E6%88%90%E8%88%86%E7%AF%84%E5%9C%9A%E5%85%AC%E8%A1%A8.pdf)
-- [上海市宝山区市监局《关于不合格食品核查处置情况的通告》2024 年第 1 期（三合一咖啡，咖啡因，2024-09-30）](http://xxgk.shbsq.gov.cn/article.html?infoid=37f919ec-bd3a-45ae-b184-800bd51ac994)
+- [澳门消费者委员会《二合一与三合一即溶咖啡营养成分比较调查》（2026 年第 396 期，15 款）](https://consumer.dsedt.gov.mo/News/Data/PDF/CH/2026/8/08202609163628_%E4%BA%8C%E5%90%88%E4%B8%80%E8%88%87%E4%B8%89%E5%90%88%E4%B8%80%E5%8D%B3%E6%BA%B6%E5%92%96%E5%95%A1%E7%87%9F%E9%A4%8A%E6%88%90%E5%88%86%E6%AF%94%E8%BC%83%E8%AA%BF%E6%9F%A5.pdf)
+- [上海市宝山区市监局《关于不合格食品核查处置情况的通告》2024 年第 1 期（三合一咖啡，咖啡因，2024-09-30）](https://xxgk.shbsq.gov.cn/article.html?infoid=37f919ec-bd3a-45ae-b184-800bd51ac994)
 - [海关总署《2023 年 7 月未准入境的食品信息》（旧街场白咖啡 6 款、雀巢日本速溶咖啡）](http://www.customs.gov.cn/spj/fileDir/resource/cms/article/4677516/5251853/2023081817511835033.pdf)
 - [海关总署《2023 年 10 月未准入境的食品信息》（三得利 BOSS、UCC 黑瓶、AGF 布兰迪）](http://www.customs.gov.cn/spj/fileDir/resource/cms/article/4677516/5514372/2023112211093186614.pdf)
 - [海关总署《2024 年 2 月未准入境的食品信息》（乔治亚咖啡饮料、三得利 BOSS 拿铁）](http://www.customs.gov.cn/spj/fileDir/resource/cms/article/4677516/5780074/2024032713572697994.pdf)
@@ -324,16 +324,16 @@
 - [最高人民法院、最高人民检察院《依法惩治网络食品安全犯罪典型案例》（案例四：蓝咖 / 黑咖，西布曲明）](https://www.court.gov.cn/zixun/xiangqing/512551.html)
 - [市场监管总局“四个最严”专项行动典型案例（案例七：馈世瘦身咖啡）](https://www.samr.gov.cn/zfjcj/dxal/art/2023/art_7b176c02fe1946edb8c7a7313ab900ae.html)
 - [邹城市市监局《行政处罚决定书》（KOF 燃脂咖啡，西布曲明，邹城市监处罚(2024)424 号）](http://www.zoucheng.gov.cn/module/download/downfile.jsp?classid=0&showname=%E3%80%8A%E8%A1%8C%E6%94%BF%E5%A4%84%E7%BD%9A%E5%86%B3%E5%AE%9A%E4%B9%A6%E3%80%8B%20%E9%82%B9%E5%9F%8E%E5%B8%82%E7%9B%91%E5%A4%84%E7%BD%9A%E3%80%942024%E3%80%95424%E5%8F%B7.pdf&filename=f6e0a010d63343578b9ad8b2d7b7f774.pdf)
-- [玛纳斯县市监局《行政处罚决定书》（疆域魔力 so / qfb，西布曲明，玛市监处罚〔2025〕52 号）](http://www.mns.gov.cn/c/mnsxrmzf/xzcf/364790.jhtml)
+- [玛纳斯县市监局《行政处罚决定书》（疆域魔力 so / qfb，西布曲明，玛市监处罚〔2025〕52 号）](https://www.mns.gov.cn/c/mnsxrmzf/xzcf/364790.jhtml)
 - [文县市监局《民生领域铁拳行动典型案例（第一批）》（防弹咖啡，西布曲明）](https://www.lnwx.gov.cn/zfxxgk/public/32130046/147904135.html)
 - [内丘县市监局《行政处罚决定书》（super 减肥咖啡，终身禁业，内市监处罚〔2026〕7 号）](https://www.hbnq.gov.cn/mob/xxgk/content.jsp?contentId=80813)
-- [兰州市公安局《金城警讯》（18 种“瘦身咖啡”全部检出西布曲明，2025-03-16）](http://gaj.lanzhou.gov.cn/art/2025/3/16/art_3986_1475821.html)
+- [兰州市公安局《金城警讯》（18 种“瘦身咖啡”全部检出西布曲明，2025-03-16）](https://gaj.lanzhou.gov.cn/art/2025/3/16/art_3986_1475821.html)
 - [市场监管总局《关于 40 批次食品抽检不合格情况的通报》（市监食检发〔2026〕60 号）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_d2739a902a3249d9a8b9300b5e3230d0.html)
 - [安徽省市场监管局核查处置通告（202605，白芸豆左旋肉碱黑咖啡）](https://amr.ah.gov.cn/xwdt/ztzl/spaqfxyjjl/gzdt/150441081.html)
 - [东莞市市监局通告 2026 年第 03004 号（纤巧姿左旋肉碱黑咖啡，咖啡因不符 GB/T 29602）](https://www.dg.gov.cn/attachment/0/389/389735/4496941.pdf)
 - [东莞市市监局风险控制通告 2026 年第 03003 号（同款）](https://www.dg.gov.cn/dgdghmz/attachment/0/389/389733/4496938.pdf)
 - [忻城县市监局《行政处罚决定书》（过期咖啡豆制售 60 杯，忻市监处罚〔2026〕86 号）](http://www.gxxc.gov.cn/zfxxgk/fdzdgknr/zdlyxxgk_1/qtzdxx1/xzzfxxgk/jieguogongshi20231/t28061105.shtml)
-- [浙江省消保委 30 款现制咖啡比较试验（2026-08，央广网转载）](http://www.cnr.cn/mspd/spcy/20260826/t20260826_527792913.shtml)
+- [浙江省消保委 30 款现制咖啡比较试验（2026-08，央广网转载）](https://www.cnr.cn/mspd/spcy/20260826/t20260826_527792913.shtml)
 - [海南省消委会转载同份比较试验](http://hn315.net.cn/web_newones.asp?id=21002)
 - [深圳市消委会 24 款现制冰咖啡比较试验（读特新闻转载）](https://m.dutenews.com/n/article/8133863)
 - [香港 CFS × 消委会第 444 期《选择》食肆咖啡 / 奶茶咖啡因测试](https://www.cfs.gov.hk/tc_chi/programme/programme_rafs/programme_rafs_fci_01_04_Choice_444.html)
@@ -343,14 +343,14 @@
 - [国家卫健委《预包装食品标签通则问答》（配料递减排列、复合配料展开、香精标示，GB 7718）](http://www.nhc.gov.cn/zwgk/zcjd/201402/544c0539b95d4d35b99ffbc105579071.shtml)
 - [市场监管总局《食品标识监督管理办法》（总局令第 100 号，第十六条：仅用香精调味的须标“某味 / 某风味”）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2025/art_4edcff1e8d894890a012aac1e974c1ff.html)
 - [上海市金山区市监局处罚决定书（阿萨姆奶茶植脂末为复合配料未展开原始配料，沪市监金处〔2020〕282020000237号，罚 5000 元）](https://fw.scjgj.sh.gov.cn/notice/download/case_pen_doc?name=282020/2020/06/282020000000272/22020060415461000012.pdf)
-- [央视网《标“0 反式脂肪酸”就等于不含吗？》（≤0.3 g/100g 可标“0”，未标反式脂肪反而说明没用氢化油，2026-04-19）](http://big5.cctv.com/gate/big5/news.cctv.com/2026/04/19/ARTIRrHoqIsHPRfU3q29vjio260419.shtml)
+- [央视网《标“0 反式脂肪酸”就等于不含吗？》（≤0.3 g/100g 可标“0”，未标反式脂肪反而说明没用氢化油，2026-04-19）](https://big5.cctv.com/gate/big5/news.cctv.com/2026/04/19/ARTIRrHoqIsHPRfU3q29vjio260419.shtml)
 - [人民网·生命时报《三合一速溶咖啡的香甜来自白砂糖、植脂末、食用香精》（中国疾控中心何丽，2018-06-05）](http://health.people.com.cn/n1/2018/0605/c14739-30036758.html)
-- [人民日报《新安全》钟凯《反式脂肪酸 28 问》（咖啡伴侣反式脂肪平均 0.03 g/100g，2015 年第 1 期）](http://paper.people.com.cn/xaq/html/2015-01/01/content_1543513.htm)
+- [人民日报《新安全》钟凯《反式脂肪酸 28 问》（咖啡伴侣反式脂肪平均 0.03 g/100g，2015 年第 1 期）](https://paper.people.com.cn/xaq/html/2015-01/01/content_1543513.htm)
 - [爱尔兰食品安全局（FSAI）《Update to recall of a batch of Bialetti Perfetto Moka coffee》（赭曲霉毒素 A 超限，追加批次 BD160B/BD161B，2026-11-23）](https://www.fsai.ie/news-and-alerts/food-alerts/update-to-recall-of-a-batch-of-bialetti-perfetto-m)
 - [法国 Rappel Conso《PERFETTO MOKA CARAMELLO BIALETTI》召回（赭曲霉毒素 A 超法定限值，2026-10-15，编号 2026-10-0126）](https://rappel.conso.gouv.fr/fiche-rappel/23797/interne)
 - [法国 Rappel Conso 咖啡类召回清单（Carrefour Sensation 2026-07-28、Monoprix Gourmet 2026-04-30）](https://rappel.conso.gouv.fr/categorie/40)
 - [香港食物安全中心《Food Incident Post》（2026-11-24 收录 FSAI 对 Bialetti 咖啡的召回通告）](https://www.cfs.gov.hk/english/rc/subject/fi_list.html)
-- [食品伙伴网《风险警示：进口焦糖风味咖啡粉检出霉菌毒素超标》（RASFF 2026.8868，6.5 µg/kg vs 3.0 µg/kg，销至中国，2026-11-17）](http://news.foodmate.net/2026/11/wap_757321.html)
+- [食品伙伴网《风险警示：进口焦糖风味咖啡粉检出霉菌毒素超标》（RASFF 2026.8868，6.5 µg/kg vs 3.0 µg/kg，销至中国，2026-11-17）](https://news.foodmate.net/2026/11/wap_757321.html)
 - [NationalWorld《TK Maxx recalls Bialetti coffee over mould toxin》（批次 LC5 BD149T，2026-10-29）](https://www.nationalworld.com/business/consumer/tk-maxx-coffee-recall-bialetti-ochratoxin-a-9318013)
 - [Commission Regulation (EU) 2019/649（CELEX 32019R0649；第 1 条非天然反式脂肪 ≤2 g/100 g 脂肪，第 4 条 2021-04-01 前可继续销售）](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R0649)
 - [Regulation (EU) No 1169/2011（FIC；附件七 Part B 第 8 点氢化油须标 fully / partly hydrogenated、植物油须列具体来源；第 7 条不得误导）](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011R1169)

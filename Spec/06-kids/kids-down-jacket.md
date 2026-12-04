@@ -55,8 +55,8 @@
 ## 资料来源
 
 - [中国消费者协会《30 款儿童羽绒服比较试验》（原始报告、品牌与价格分布、ZARA 特殊说明）](https://www.cca.org.cn/single/11202/62820.html)
-- [新华网《中国消费者协会发布 30 款儿童羽绒服比较试验结果》（绒子含量/绒丝+羽丝偏差图）](http://www.xinhuanet.com/fashion/20260213/b88672b0409247ca8920341e73ef3d44/c.html)
-- [新华网/中国消费者报《贝肽斯、PUMA® 和雅鹿样品绒丝+羽丝检测结果未达标》](http://www3.xinhuanet.com/fashion/20260225/a511167fdb264fdba4f2d0edbef5344e/c.html)
+- [新华网《中国消费者协会发布 30 款儿童羽绒服比较试验结果》（绒子含量/绒丝+羽丝偏差图）](https://www.xinhuanet.com/fashion/20260213/b88672b0409247ca8920341e73ef3d44/c.html)
+- [新华网/中国消费者报《贝肽斯、PUMA® 和雅鹿样品绒丝+羽丝检测结果未达标》](https://www3.xinhuanet.com/fashion/20260225/a511167fdb264fdba4f2d0edbef5344e/c.html)
 - [央视网《中消协发布 30 款儿童羽绒服比较试验结果 选购羽绒服记牢这四点》](https://news.cctv.com/2026/02/12/ARTIrpMm0Jcikq0wI2nXuaUa260212.shtml)
 - [央广网《每周质量报告：多个品牌儿童羽绒服不符合国家标准要求》（Dickies 老标标注、雅鹿偏差 −11.6%）](https://news.cnr.cn/native/gd/20260329/t20260329_527566409.shtml)
 - [人民网/上海发布《上海抽检儿童及婴幼儿服装，14 批次不合格》（H&M 与零到七贸易两款羽绒服数据）](http://sh.people.com.cn/n2/2025/0613/c134768-41259403.html)

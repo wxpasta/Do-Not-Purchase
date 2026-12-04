@@ -129,6 +129,21 @@ def _host(u):
     return re.sub(r"[^a-z0-9.\-]", "", h)
 
 
+def source_segment(t):
+    """提取「资料来源」章节正文（到下一个二级标题为止）；无该节则返回全文。"""
+    m = re.search(r"^##+ .*资料来源.*$", t, re.M)
+    if not m:
+        return t
+    seg = t[m.end():]
+    nx = re.search(r"^## ", seg, re.M)
+    return seg[: nx.start()] if nx else seg
+
+
+def grade_page(t):
+    """页面证据等级：只按「资料来源」节内链接判定，与 CI E6 守门口径一致。"""
+    return evidence(source_segment(t))[3]
+
+
 def evidence(s):
     """返回 (外链数, 官方数, 转载数, 等级)。A=官方≥2；B=官方1或权威媒体≥1；C=仅转载/无外链。"""
     urls = re.findall(r"\]\((https?://[^)]+)\)", s)
@@ -199,9 +214,10 @@ def main():
     ev_tot = defaultdict(int)
     rep_pages = []
     for p in pages:
-        e = evidence(open(os.path.join(ROOT, p), encoding="utf-8").read())
-        ev.append(e)
-        ev_tot[e[3]] += 1
+        whole = open(os.path.join(ROOT, p), encoding="utf-8").read()
+        e = evidence(whole)
+        ev.append((e[0], e[1], e[2], grade_page(whole)))
+        ev_tot[ev[-1][3]] += 1
         if e[2] > 0:
             rep_pages.append(p)
     clue_counts = defaultdict(int)
@@ -236,7 +252,7 @@ def main():
     L.append("")
     L.append("## 二、证据质量看板")
     L.append("")
-    L.append("> 定义：**A** = 本页含 ≥2 条官方原始文书链接（gov.cn / 总局 / 召回中心 / 海外监管）；**B** = 1 条官方或权威媒体（央视、央广、新华社、人民网、光明网）；**C** = 仅有自媒体/短视频转载或无外链。官方原文域含欧盟 EUR-Lex、美国 eCFR/Federal Register、Codex 官方文本域（codex.fao.org / codexalimentarius.org），另含国家标准全文公开系统（openstd/std.samr）。")
+    L.append("> 定义：分级只统计「资料来源」章节内链接——**A** = 来源节含 ≥2 条官方原始文书链接（gov.cn / 总局 / 召回中心 / 海外监管）；**B** = 1 条官方或权威媒体（央视、央广、新华社、人民网、光明网）；**C** = 仅有自媒体/短视频转载或无外链。官方原文域含欧盟 EUR-Lex、美国 eCFR/Federal Register、Codex 官方文本域（codex.fao.org / codexalimentarius.org），另含国家标准全文公开系统（openstd/std.samr）。")
     L.append("")
     L.append("| 证据等级 | 页数 | 占比 | 含义 |")
     L.append("| ---- | ---: | ---: | ---- |")

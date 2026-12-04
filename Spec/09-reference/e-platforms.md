@@ -52,13 +52,13 @@
 
 ## 资料来源
 
-- [央视网《市场监管总局抽查 24 种产品 700 批次不合格》（20 家平台 2384 批网售、67 家跟踪仍不合格、5 家拒检）](http://big5.cctv.com/gate/big5/news.cctv.cn/2026/04/03/ARTIDZJEXfvP3OfcG4CxP79X260403.shtml)
+- [央视网《市场监管总局抽查 24 种产品 700 批次不合格》（20 家平台 2384 批网售、67 家跟踪仍不合格、5 家拒检）](https://big5.cctv.com/gate/big5/news.cctv.cn/2026/04/03/ARTIDZJEXfvP3OfcG4CxP79X260403.shtml)
 - [市场监管总局《关于 46 批次食品抽检不合格情况的通报》（拼多多能量饮霉菌、拼多多兰州牛肉面菌落、快手道地肠菌落、京东凉皮柠檬黄）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_cb4d6fdb684f450c986d3811d2c637bc.html)
 - [市场监管总局《关于 37 批次食品抽检不合格情况的通报》（拼多多手工酱油/白醋、淘宝地道肠、快手酸辣粉、美团杏干）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_3ab008b361ed4d60a82b11da00047627.html)
 - [市场监管总局《关于 45 批次食品抽检不合格情况的通报》（拼多多腊肠小串/复合调味汁/鸡汤米线/女多维软糖）](https://www.samr.gov.cn:9999/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_b8f3aa920adf475b80391c0dbce186f5.html)
 - [市场监管总局《关于 52 批次食品抽检不合格情况的通报》（淘宝荞麦香醋、美团流心奶黄月饼反式脂肪酸、拼多多乳清蛋白粉、天猫不老莓片）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_5b7200efca0644f593c3fd6659b20a22.html)
 - [市场监管总局《发布一批网络食品销售虚假宣传典型案例（第一批）》（北京双泰元 AI 虚拟人罚 5000、无为学哥文化传媒借亲友账号虚构助农）](https://www.samr.gov.cn:9999/xw/zj/art/2026/art_7c21a79272864a4382acc083e410ff3d.html)
-- [中国新闻网《抖音电商：严打假冒伪劣食品，协同警方抓获犯罪嫌疑人 31 名》（处置达人 8087、店铺 1696、商品 7143；猪肉冒充牛肉）](http://www.chinanews.com.cn/cj/2026/04-22/10608660.shtml)
+- [中国新闻网《抖音电商：严打假冒伪劣食品，协同警方抓获犯罪嫌疑人 31 名》（处置达人 8087、店铺 1696、商品 7143；猪肉冒充牛肉）](https://www.chinanews.com.cn/cj/2026/04-22/10608660.shtml)
 - [河南省市监局《信阳：直播“剧本”卖珠宝 一案双查终受罚》（12052 单、各罚 20 万）](https://scjg.henan.gov.cn/2026/10-16/3437868.html)
 - [江苏省市监局直播电商典型案例（转载）（南京珍妮曲奇“0 香精”罚 1 万；东海假货案）](https://www.dtzlyz.com/NewsView.asp?ID=311&SortID=24)
 - [丰南区市监局《不予行政处罚决定书 丰南市监不罚〔2026〕104 号》（HYNTOOR 黑兔唇釉 非授权“品牌直供”＋虚假功效）](https://www.fengnanqu.gov.cn/tsfengnan/scjdjxingzhengchufa/20261027/1211641565.html)

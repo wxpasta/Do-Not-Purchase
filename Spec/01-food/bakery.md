@@ -59,7 +59,7 @@
 - [市场监管总局《关于 44 批次食品抽检不合格情况的通报》（瑾记糕饼 企油饼 脱氢乙酸＋菌落＋过氧化值）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_5b7b33ce0ca74b619f6d5eb80e823fad.html)
 - [市场监管总局《关于 46 批次食品抽检不合格情况的通报》（新地蛋糕房 桃酥 铝残留；胜优 绿豆糕 大肠菌群；润鹏 盐水鸭腿）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_33ca49a2462c44a99b974c154e72f163.html)
 - [市场监管总局《关于 47 批次食品抽检不合格情况的通报》（有食神 萨其马 大肠菌群）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_4471df1845994192bfbb8d14035055a3.html)
-- [龙港市市监局《不合格食品核查处置通告（2026 年第 20 期）》（苏格登 蛋皮吐司 菌落总数 1.4×10⁶）](http://www.zjlg.gov.cn/col/col1229549258/art/2026/art_89676e0131334ae0a2e1d14edab74b4a.html)
+- [龙港市市监局《不合格食品核查处置通告（2026 年第 20 期）》（苏格登 蛋皮吐司 菌落总数 1.4×10⁶）](https://www.zjlg.gov.cn/col/col1229549258/art/2026/art_89676e0131334ae0a2e1d14edab74b4a.html)
 
 
 ## 五、2026 年广东抽检新增（v1.1）：糕点、月饼、饼干的“菌与防腐剂”

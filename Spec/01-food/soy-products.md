@@ -66,9 +66,9 @@
 
 ## 资料来源
 
-- [深圳市市场监管局：2026 年第六期食品安全抽检通告（2026-09-08；乐落食客家腐竹蛋白质不合格）](https://amr.sz.gov.cn/xxgk/qt/ztlm/spaqjc/cjgg/content/post_12970321.html)
+- [深圳市市场监管局：不合格食品核查处置通告（2026 年第九期；深圳市乐落食食品有限公司销售客家腐竹蛋白质不符合 GB/T 22106-2008）](https://amr.sz.gov.cn/xxgk/qt/ztlm/spaq/syncpjg/content/post_12971339.html)
 - [集宁区市场监管局：食品安全监督抽检信息公告（2026 年第 12 期，2026-08-18；维多利石磨豆腐皮大肠菌群）](https://www.jnq.gov.cn/zwgk/zdlyxxgk/spypaq/jdjc/202608/t20260818_1285632.html)
-- [来宾市市场监管局：行政处罚决定书（来市监处罚〔2026〕46 号，2026-04-24；清裕轩豆皮二氧化硫 0.247 g/kg）](http://www.xingbin.gov.cn/zwgk/zdlyxxgk/spypaq/xzcf/202604/t20260424_1284521.html)
+- [来宾市兴宾区市场监管局：行政处罚决定书（兴市监处罚〔2026〕152 号，2026-04-24；清裕轩豆皮二氧化硫残留量不符合 GB 2760-2024）](http://www.xingbin.gov.cn/zfxxgk_1/fdzdgknr/xzcf_qzqd/xzzfgk/t27517042.shtml)
 
 ## 相关
 

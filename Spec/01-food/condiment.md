@@ -50,7 +50,7 @@
 
 - [市场监管总局《关于 37 批次食品抽检不合格情况的通报》（美味爽 白醋 总酸；地康 红薯醋 不挥发酸）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_3ab008b361ed4d60a82b11da00047627.html)
 - [临海市市监局《不合格食品核查处置通告（2026 年第 110 号）》（酱源记 调味料酒 氨基酸态氮，召回 26 箱）](https://www.linhai.gov.cn/col/col1229482630/art/2026/art_95e4a91aafd7441990af6b141adc44dc.html)
-- [昆山市政府《2026 年 5 月重点食品品种抽检监测信息公告 第四期》（两家餐馆鸡精 谷氨酸钠 4.65/4.26、呈味核苷酸、总氮）](http://www.ks.gov.cn/kss/spaq/202606/3db949f427094730acb7bad1f935692a.shtml)
+- [昆山市政府《2026 年 5 月重点食品品种抽检监测信息公告 第四期》（两家餐馆鸡精 谷氨酸钠 4.65/4.26、呈味核苷酸、总氮）](https://www.ks.gov.cn/kss/spaq/202606/3db949f427094730acb7bad1f935692a.shtml)
 - [市场监管总局《关于 52 批次食品抽检不合格情况的通报》（长青 白灼汁 苯甲酸不符标签；酱酱好 明太子酱 山梨酸）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_5b7200efca0644f593c3fd6659b20a22.html)
 - [市场监管总局《关于 46 批次食品抽检不合格情况的通报》（九大聚仙 柿子醋 不挥发酸）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_cb4d6fdb684f450c986d3811d2c637bc.html)
 - [市场监管总局《关于 40 批次食品抽检不合格情况的通报》（粟凝香 酱菜汁 苯甲酸不符标签）](https://www.samr.gov.cn:9998/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_d2739a902a3249d9a8b9300b5e3230d0.html)

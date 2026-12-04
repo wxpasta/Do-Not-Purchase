@@ -80,9 +80,9 @@
 
 ## 资料来源
 
-- [石家庄市新华区人民政府：荣厚恒长电子商行销售侵犯苹果注册商标专用权商品案（2026-03-25）](http://www.xhqsjz.gov.cn/columns/65ba42a9-4403-4e9b-9137-03745b478944/202603/25/320b5237-3530-461f-80c6-abc13981311a.html)
+- [石家庄市新华区人民政府：荣厚恒长电子商行销售侵犯苹果注册商标专用权商品案（2026-03-25）](https://www.xhqsjz.gov.cn/columns/65ba42a9-4403-4e9b-9137-03745b478944/202603/25/320b5237-3530-461f-80c6-abc13981311a.html)
 - [正定县人民政府：渝睿诚嘉电子产品商行销售侵犯苹果公司注册商标专用权的手机配件案（2026-01-19）](http://www.zd.gov.cn/columns/77d8efab-b193-4452-a128-eb50f7582167/202601/19/b5ca04c0-436f-44ca-84a3-95d0c842515d.html)
-- [北票市人民政府：北市监处罚〔2026〕255 号（铭轩手机配件批发店假冒 vivo 适配器，2026-09-18）](http://www.bp.gov.cn/html/BPSZF/202609/0178969855980127.html)
+- [北票市人民政府：北市监处罚〔2026〕255 号（铭轩手机配件批发店假冒 vivo 适配器，2026-09-18）](https://www.bp.gov.cn/html/BPSZF/202609/0178969855980127.html)
 - [太湖县人民政府：太市监处罚〔2026〕62 号（幻都 HD-906 无 CCC，2026-09-14）](https://www.thx.gov.cn/public/2000002661/2030570150.html)
 - [北海市人民政府：桂北铁市监处罚〔2026〕65 号（U-WINN 全兼容闪充套装无 CCC，2026-07-13）](http://www.beihai.gov.cn/xxgkbm/bhsscjdglj/xzcfxx/cqscjgfjxzcfxx/t27933110.shtml)
 - [陇南市人民政府：陇市监罚〔2026〕2-9 号（恋惠优品无 3C 充电器 / 充电宝，2026-10-26）](https://www.longnan.gov.cn/zfxxgk/public/4455661/148217251.html)
@@ -90,9 +90,9 @@
 - [东莞市市场监督管理局：VTTA 威拓 U27 旅行充电器召回（2026-08-31）](https://dgamr.dg.gov.cn/zdlyxxgk/cpzljgzf/zljgtzgg/content/post_4578175.html)
 - [东莞市市场监督管理局：Hongyee Yili-10USB01 充电器召回（2026-06-30）](https://dgamr.dg.gov.cn/zdlyxxgk/cpzljgzf/zljgtzgg/content/post_4554902.html)
 - [山东省人民政府：2026 年电源适配器产品质量省级监督抽查结果（2026-08-26）](http://www.shandong.gov.cn/art/2026/8/26/art_305299_10364574.html)
-- [梅县区人民政府转载市场监管总局：2025 年光伏并网逆变器等 16 种产品质量国家监督抽查情况通报（电源适配器 17/124 不合格，2026-07-10）](http://www.gdmx.gov.cn/zwgk/zdlyxxgk/cpzljgzfxxgk/ccgg/content/post_2922646.html)
+- [梅县区人民政府转载市场监管总局：2025 年光伏并网逆变器等 16 种产品质量国家监督抽查情况通报（电源适配器 17/124 不合格，2026-07-10）](https://www.gdmx.gov.cn/zwgk/zdlyxxgk/cpzljgzfxxgk/ccgg/content/post_2922646.html)
 - [海关总署：2025 年度法定检验以外进出口商品质量安全抽查检验情况通报（进口电源适配器不合格率 42.86%，2026-06-02）](http://sjs.customs.gov.cn/sjs/2026-06/02/article_2026060214192738300.html)
-- [央广网 / 央视新闻：“120W”充电头玩“文字游戏”，11 款实测仅 20–30W（2026-04-29）](http://www.cnr.cn/newscenter/native/gd/20260429/t20260429_527605590.shtml)
+- [央广网 / 央视新闻：“120W”充电头玩“文字游戏”，11 款实测仅 20–30W（2026-04-29）](https://www.cnr.cn/newscenter/native/gd/20260429/t20260429_527605590.shtml)
 
 ## 相关
 

@@ -43,7 +43,7 @@
 ## 资料来源
 - [美国 CPSC《WonderStone 婴儿学步车召回》（2026-07-09）：型号 616／616-1，2026-04 在 Walmart.com 售出约 70 台、约 80 美元/台；可穿过标准门道且在台阶边缘无法停止，违反学步车强制标准，跌落可致重伤或死亡，CPSC 要求立即停用并全额退款](https://www.cpsc.gov/Recalls/2026/WonderStone-Infant-Walkers-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard-Violate-Mandatory-Standard-for-Infant-Walkers)
 
-- [吉林省市场监督管理厅《2026年防汛产品等16类产品质量监督抽查结果信息通告》婴儿学步车段（4 批 1 批不合格：邯郸童儿乐 BBT-618，学步车脚轮；2026-10-27）](http://scjg.jl.gov.cn/jianguan/zlcc/202610/t20261027_9734150.html)
+- [吉林省市场监督管理厅《2026年防汛产品等16类产品质量监督抽查结果信息通告》婴儿学步车段（4 批 1 批不合格：邯郸童儿乐 BBT-618，学步车脚轮；2026-10-27）](https://scjg.jl.gov.cn/jianguan/zlcc/202610/t20261027_9734150.html)
 - [市场监管总局《2025年儿童及婴幼儿服装等41种产品质量国家监督抽查情况通报》：41 种共 4,972 批次、抽 660 批不合格（违法违规 52 批涉 13 种、检验不合格 608 批涉 40 种，逐款名单见总局附件1），2026-02-13](https://www.samr.gov.cn:3030/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_71f38343435e4a3e96d0910ccc16c085.html)
 - 学步带单品类不合格率（2 批全部不合格）来自地方通报转述，未在总局附件中逐条核实，仅作线索
 
@@ -64,6 +64,6 @@
 3. **学步车帮不了学步**：跳过爬→扶站→独走的发力序列，多项追踪研究显示使用学步车的孩子独立行走反而更晚。
 
 - [河南省市监局《关于儿童及婴幼儿服装等产品质量监督抽查情况的通报》（童车 40 批次、6 批不合格，2026-08-17）](https://scjg.henan.gov.cn/2026/08-17/3399833.html)
-- [吉林省市场监管厅《2026 年吉林省防汛产品等 16 类产品质量监督抽查结果信息通告》（2026-10-27：16 类 411 批次，不合格 7 批次；婴儿学步车抽 4 家 4 批次，1 批次不合格——邯郸市童儿乐车业有限公司生产，学步车脚轮项目不符；儿童三轮车、儿童推车均全合格）](http://scjg.jl.gov.cn/jianguan/zlcc/202610/t20261027_9734150.html)
+- [吉林省市场监管厅《2026 年吉林省防汛产品等 16 类产品质量监督抽查结果信息通告》（2026-10-27：16 类 411 批次，不合格 7 批次；婴儿学步车抽 4 家 4 批次，1 批次不合格——邯郸市童儿乐车业有限公司生产，学步车脚轮项目不符；儿童三轮车、儿童推车均全合格）](https://scjg.jl.gov.cn/jianguan/zlcc/202610/t20261027_9734150.html)
 - 中国消费者报《“美诺车业”等生产的 6 批次童车不合格》（美诺车业学步车、美乐童学步车、浩硕推车）：对应省局通告页未取到，仅作线索
 - [美国 CPSC《Wnttmt Baby Walkers Recalled…Violate Mandatory Standard for Infant Walkers》（1,310 台，2026-08-06）](https://www.cpsc.gov/Recalls/2026/Wnttmt-Baby-Walkers-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-Infant-Walkers-Sold-on-Amazon-by-WURUI-BABY)

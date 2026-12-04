@@ -48,5 +48,5 @@
 - [企查查（抚州恒泰密胺制品 行政处罚：W2047-3.5 碗 耐污染不合格）](https://www.qcc.com/cassets/da72d9e1832f285ffd82e0840489fa7a.html)
 - [河南省市监局《关于儿童及婴幼儿服装等产品质量监督抽查情况的通报》（密胺餐具 40 批次 1 批三聚氰胺迁移不合格）](https://scjg.henan.gov.cn/2026/08-17/3399833.html)
 - [市场监管总局《2024年密胺塑料餐具等14种食品相关产品质量国家监督抽查情况通报》密胺段（47 批：生产 25 批全合格、流通 22 批 1 批耐污染性不合格）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zljds/art/2025/art_25a8f33eb9ed42d6a84ae2b026632f6d.html)
-- [市场监管总局《2025年食品接触用纸容器等18种产品质量国家监督抽查情况通报》密胺段（53 批，1 批材质违规添加植物纤维不符合食品安全国家标准）](http://big5.cctv.com/gate/big5/news.cctv.cn/2026/01/26/ARTIQlhc2ia73Jv6FbUuVtU3260126.shtml)
+- [市场监管总局《2025年食品接触用纸容器等18种产品质量国家监督抽查情况通报》密胺段（53 批，1 批材质违规添加植物纤维不符合食品安全国家标准）](https://big5.cctv.com/gate/big5/news.cctv.cn/2026/01/26/ARTIQlhc2ia73Jv6FbUuVtU3260126.shtml)
 - [中国消费网《杭州市消保委检测 20 款密胺餐具：13 款样品表现较好》](https://www.ccn.com.cn/Content/2026/10-29/1703510452.html)

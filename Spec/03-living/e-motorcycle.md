@@ -77,8 +77,8 @@
 ## 资料来源
 
 - [工业和信息化部装备工业一司工作动态（含 2026-09-23《2025 年度摩托车产品生产一致性监督检查公开曝光一批典型案例》）](https://www.miit.gov.cn/jgsj/zbys/gzdt/)
-- [央视网：工信部曝光一批摩托车产品生产一致性问题典型案例（2026-09-23，含 DF1200DT-5、BG1200DZK、AED800DQT-13A、AMD1200DT、FY1200DT-2B 等电动车型）](http://jingji.cctv.com/2026/09/23/ARTInWmCJaQrlU9IUKptLn4k260923.shtml)
-- [新华网：摩托车产品生产一致性监督检查曝光一批典型案例（2026-09-23）](http://www.xinhuanet.com/20260923/cae10da203f64a9bb2a9e114bc01fc5e/c.html)
+- [央视网：工信部曝光一批摩托车产品生产一致性问题典型案例（2026-09-23，含 DF1200DT-5、BG1200DZK、AED800DQT-13A、AMD1200DT、FY1200DT-2B 等电动车型）](https://jingji.cctv.com/2026/09/23/ARTInWmCJaQrlU9IUKptLn4k260923.shtml)
+- [新华网：摩托车产品生产一致性监督检查曝光一批典型案例（2026-09-23）](https://www.xinhuanet.com/20260923/cae10da203f64a9bb2a9e114bc01fc5e/c.html)
 - [工业和信息化部等四部门：关于开展道路机动车辆产品生产一致性和质量提升专项行动的通知（2026-08-27）](https://www.miit.gov.cn/jgsj/zbys/wjfb/art/2026/art_e86e916e06c04443b0025b142f7ba3f5.html)
 - [工业和信息化部：关于组织开展 2025 年度道路机动车辆生产企业及产品生产一致性监督检查工作的通知（2025-06-09）](https://wap.miit.gov.cn/xwfb/gxdt/sjdt/art/2025/art_e9c5c2fa3b9b429a838cf7cd906c2d05.html)
 

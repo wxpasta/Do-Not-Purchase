@@ -69,10 +69,10 @@
 ## 资料来源
 
 - [桐城市农业农村局：农业行政处罚案件信息公开表（2026-08-17；都 X 福鸡肉/鸡蛋多西环素、氟苯尼考，罚 1000＋没收 716）](https://www.tongcheng.gov.cn/public/2000002171/2024710166.html)
-- [台山市市场监管局：2026 年食品监督抽检信息通告（食品销售第 5 期，2026-08-19；喜英家禽档三黄鸡多西环素 199 µg/kg）](http://www.cnts.gov.cn/zfgzbm/scjdgljzscqj/zwgk/zfxxgkml/tzgg/content/post_3540604.html)
+- [台山市市场监管局：2026 年食品监督抽检信息通告（食品销售第 5 期，2026-08-19；喜英家禽档三黄鸡多西环素 199 µg/kg）](https://www.cnts.gov.cn/zfgzbm/scjdgljzscqj/zwgk/zfxxgkml/tzgg/content/post_3540604.html)
 - [永宁县市场监管局：抽检不合格食品核查处置公示（2026 年第 19 期，2026-08-27；马虎牛羊肉店鸡肉多西环素）](http://www.nxyn.gov.cn/zwgk/gkbm/ynxscjgj/xxgkmn/spypaq/jdjcjg_60079/202608/t20260827_5324296.html)
 - [永康市市场监管局：监督抽检不合格食品核查处置通告（2026-09-18；丽安君鲜肉店麻鸭恩诺沙星）](https://www.yk.gov.cn/col/col1229191771/art/2026/art_1f353ae4f2284f16a816df0d31fe2eb3.html)
-- [越城区市场监管局：大灿生鲜店乌鸡核查处置公告（2026-11-05；恩诺沙星/磺胺类，罚 3000＋没收 48.9＋警告）](http://www.sxyc.gov.cn/col/col1596584/art/2026/art_0e201ef47bb74e74ad79b969469d5f49.html)
+- [越城区市场监管局：大灿生鲜店乌鸡核查处置公告（2026-11-05；恩诺沙星/磺胺类，罚 3000＋没收 48.9＋警告）](https://www.sxyc.gov.cn/col/col1596584/art/2026/art_0e201ef47bb74e74ad79b969469d5f49.html)
 - [萧山区市场监管局：食品安全监督抽检信息通告（2026 年第 5 期，2026-07-06；华标餐饮鸡肉氟苯尼考/多西环素）](https://www.xiaoshan.gov.cn/col/col1402525/art/2026/art_6b8a5d174e5142e294b7c34dda352b5e.html)
 
 ## 相关

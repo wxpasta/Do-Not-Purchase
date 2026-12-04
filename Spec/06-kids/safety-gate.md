@@ -79,8 +79,8 @@
 4. **脚轮必须能锁**：儿童寝具带储物、带轮，轮子锁不住＝床会滑，孩子被挤压。
 
 - [广东省市监局《中山市贝乐斯日用制品有限公司召回部分型号宝宝床护栏》（FP150/FP100，7,104 件）](https://amr.gd.gov.cn/zwgk/zdlyxxgk/cjjc/qtcj/content/post_2648297.html)
-- [广东省市监局《中山市湘冠儿童用品有限公司召回部分型号床护栏》（同乐堡/Numer.A，15,000 件）](http://amr.gd.gov.cn/zwgk/zdlyxxgk/cjjc/qtcj/content/post_2648300.html)
-- [广东省市监局《消费品召回公告》（中山贝欣 爱丁逊 ADX-019，4,000 件）](http://amr.gd.gov.cn/attachment/0/374/374443/2595924.pdf)
+- [广东省市监局《中山市湘冠儿童用品有限公司召回部分型号床护栏》（同乐堡/Numer.A，15,000 件）](https://amr.gd.gov.cn/zwgk/zdlyxxgk/cjjc/qtcj/content/post_2648300.html)
+- [广东省市监局《消费品召回公告》（中山贝欣 爱丁逊 ADX-019，4,000 件）](https://amr.gd.gov.cn/attachment/0/374/374443/2595924.pdf)
 - [美国 CPSC《CPSC Warns Consumers to Stop Using Yulong Tengfei Children's Bed Rails Immediately…》（BR-G-SKY，8,175 件，2026-08-06）](https://www.cpsc.gov/Warnings/2026/CPSC-Warns-Consumers-to-Stop-Using-Yulong-Tengfei-Childrens-Bed-Rails-Immediately-Due-to-Risk-of-Serious-Injury-or-Death-from-Entrapment-Hazard-Violate-Mandatory-Standard-for-Childrens-Portable-Bed-Rails)
-- [央视网《产品有害物质超标等 20 家儿童寝具生产企业被约谈》（北京消协，金多喜/禧漫屋/爱果乐/惠千贝，2026-08-17）](http://big5.cctv.com/gate/big5/news.cctv.com/2026/08/17/ARTIaoVH8XrMpY5vUxXx2mjs260817.shtml)
+- [央视网《产品有害物质超标等 20 家儿童寝具生产企业被约谈》（北京消协，金多喜/禧漫屋/爱果乐/惠千贝，2026-08-17）](https://big5.cctv.com/gate/big5/news.cctv.com/2026/08/17/ARTIaoVH8XrMpY5vUxXx2mjs260817.shtml)
 - [深圳市市监局《消费品召回管理》（含 2026-11-24 便携式成人床护栏消费警示）](https://amr.sz.gov.cn/xxgk/qt/ztlm/zlzl/zh/index.html)

@@ -36,7 +36,7 @@
 
 - [公安部：《新华社："善心汇"组织领导传销案一审宣判 张天明获刑 17 年》（2018-12-14）](https://www.mps.gov.cn/n2255079/n4242954/n4841045/n4841050/c6324819/content.html)
 - [公安部：《新华社："善心汇"涉嫌特大传销案调查》（2017-07-28）](https://www.mps.gov.cn/n2253534/n2253535/c5746318/content.html)
-- [环球网：《七件网络传销典型案件曝光："云在指尖"被查获》](https://m.huanqiu.com/article/9CaKrnJZgsH)
+- [中国新闻网：《七件网络传销典型案件曝光：“云在指尖”被查获》](http://www.chinanews.com.cn/m/gn/2016/12-20/8099080.shtml)
 - [国家市场监督管理总局：《最高法、市场监管总局联合发布依法惩治网络传销犯罪典型案例》（2024-06-28）](https://www.samr.gov.cn:3030/jjj/gfzxydjcx/art/2024/art_e649ac68ef744d518978566e03442dd3.html)
 - [广东省政府新闻办：《传销团伙别想跑！广东警方"利剑行动"刑拘 1342 人》（2018-07-12）](https://gdio.southcn.com/node_5201f00af5/aa30dad740.shtml)
 - [抖音百科：《权健传销门》](https://m.baike.com/wiki/%E6%9D%83%E5%81%A5%E4%BC%A0%E9%94%80%E9%97%A8/19525792)

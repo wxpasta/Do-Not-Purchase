@@ -62,7 +62,7 @@
 ## 资料来源
 
 - [北京市市场监督管理局《80 款内衣测评结果发布！运动、塑身、日常款怎么挑看这里》（7 款纤维成分不符、色牢度与回复率数据）](https://scjgj.beijing.gov.cn/zwxx/scjgdt/202610/t20261029_4923147.html)
-- [中国经济网《北京消协：7 款内衣样品纤维成分与标注不符》（雪茜曼、HORMOVE ACTIVE、米蕾兰、黛尔佳人、UVUR、千奈美、芬腾）](http://www.ce.cn/cysc/newmain/yc/jsxw/202611/t20261106_3285539.shtml)
+- [中国经济网《北京消协：7 款内衣样品纤维成分与标注不符》（雪茜曼、HORMOVE ACTIVE、米蕾兰、黛尔佳人、UVUR、千奈美、芬腾）](https://www.ce.cn/cysc/newmain/yc/jsxw/202611/t20261106_3285539.shtml)
 - [新华网《上海：“tutuanna”“俞兆林”功能性内衣不合格》（60 批次 2 批不合格、13 项检测）](https://www.news.cn/fashion/20260402/7fe299b2a61c4afcbc21ce6cb62d951b/c.html)
 - [山东省人民政府《2026 年内衣产品质量“你点我查”省级监督抽查结果》（3 家销售者 3 批不合格，甲醛/纤维含量）](http://www.shandong.gov.cn/art/2026/8/26/art_305299_10364715.html)
 - [中国消费者报《80 款内衣测评：7 款纤维成分与标签不符》（娜彤蜜/CAMEL 色牢度、UNDER ARMOUR 回复率）](http://www.cmrnn.com.cn/content/2026-11/04/content_298081.html)

@@ -64,7 +64,7 @@
 3. **CCC 是底线，不是加分**：儿童手表 3 批里 **2 批无 CCC、1 批假冒**——**买前在“全国认证认可信息公共服务平台”按型号核证**，商家给的证书截图不算。
 4. **健康数据没有医疗效力**：心率/血氧在胶带、桌面上也能“测出来”，**不能用于诊断**；有心脏基础病的别拿手环数据当依据。
 
-- [上海市监局《蜚比健康科技（上海）有限公司召回部分 Fitbit Ionic 智能手表》（电池过热，退款 299 美元，2022-10-25）](http://scjgj.sh.gov.cn/1435/20221025/2c984ad683fa03ae01840d5640af417f.html)
+- [上海市监局《蜚比健康科技（上海）有限公司召回部分 Fitbit Ionic 智能手表》（电池过热，退款 299 美元，2022-10-25）](https://scjgj.sh.gov.cn/1435/20221025/2c984ad683fa03ae01840d5640af417f.html)
 - [CPSC《Deale International Recalls Altafit Smartwatches》（af28，2,900 只，39 起熔化燃烧，2025-08-07）](https://www.cpsc.gov/Recall-Products/Jewelry-and-Watches)
 - [市场监管总局《召回》栏目（四川影目 INMO AIR3 智能眼镜，2026-11-06）](https://www.samr.gov.cn/zw/zh/index.html)
 - [市场监管总局《2025 年童鞋等 21 种产品质量国家监督抽查情况通报》（儿童手表 20 批 3 批不合格，2026-02-04）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zljds/art/2026/art_e64085e0ac894b6a93da430b963f3206.html)

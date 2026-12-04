@@ -68,7 +68,7 @@
 - [国家标准化管理委员会：GB 47372-2026《移动电源安全技术规范》2026-03-31 发布、2027-04-01 实施](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=8DFBEDE88D831247BF30901B1B42E8D0)
 - [央广网：民航局 2025-06-28 起禁止无 CCC / 召回批次充电宝登机](https://china.cnr.cn/yaowen/20250627/t20250627_527231400.shtml)
 - [新浪财经：安克 A110W / A110Y 3C 证书暂停，客服称外观调整（2026-12-02）](https://finance.sina.com.cn/jjxw/2026-12-02/doc-inkatrpf2587148.shtml)
-- [央广网：罗马仕、安克两企业召回超 120 万台充电宝（2025-07-06）](http://news.cnr.cn/native/gd/20250706/t20250706_527248078.shtml)
+- [央广网：罗马仕、安克两企业召回超 120 万台充电宝（2025-07-06）](https://news.cnr.cn/native/gd/20250706/t20250706_527248078.shtml)
 
 ## 相关
 

@@ -57,10 +57,10 @@
 
 ## 资料来源
 
-- [央视网/中国消费者协会《中国消费者协会发布 25 款儿童书包比较试验结果》（2026-11-26：自然鱼拉链头 68771.7 mg/kg、Uniker 145 N、ZUONU/VNINE CITY 提把开线）](http://jingji.cctv.com/2026/11/26/ARTIwdJNY17VmY88uL8Lhjpn261126.shtml)
+- [央视网/中国消费者协会《中国消费者协会发布 25 款儿童书包比较试验结果》（2026-11-26：自然鱼拉链头 68771.7 mg/kg、Uniker 145 N、ZUONU/VNINE CITY 提把开线）](https://jingji.cctv.com/2026/11/26/ARTIwdJNY17VmY88uL8Lhjpn261126.shtml)
 - [山东省市场监管局《2026 年箱包产品质量省级监督抽查结果》（2026-11-02：30 批 12 批不合格，振荡冲击/行走性能）](http://www.shandong.gov.cn/art/2026/11/2/art_305299_10369134.html)
 - [山东省市场监管局《2026 年书包产品质量省级监督抽查结果》（2026-11-02：40 批 5 批，邻苯/振荡冲击）](http://www.shandong.gov.cn/art/2026/11/2/art_305299_10369114.html?xxgkhide=1)
-- [信用中国（河北白沟新城）《河北黎朦箱包制造有限公司行政处罚信息》（保市监处罚〔2026〕28 号：双肩背包振荡冲击不合格，罚 4800 元）](http://xy.baoding.gov.cn/baigouxincheng/doublePublicity/punishContent/468959896612634624/807168707766779904)
+- [信用中国（河北白沟新城）《河北黎朦箱包制造有限公司行政处罚信息》（保市监处罚〔2026〕28 号：双肩背包振荡冲击不合格，罚 4800 元）](https://xy.baoding.gov.cn/baigouxincheng/doublePublicity/punishContent/468959896612634624/807168707766779904)
 - [市场监管总局召回中心《邵东市舒尔背箱包有限公司召回部分舒尔背牌学生书包》（2026-09-17：012，95 个，邻苯不符 GB 21027—2020）](https://www.samrdprc.org.cn/fzlm/zhgg/xfpzhgg/art/2026/art_fc1cecfa95a341228a48c4e768791804.html)
 
 ## 相关

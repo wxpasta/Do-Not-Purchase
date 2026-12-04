@@ -69,7 +69,7 @@
 - [市场监管总局：40 批次食品抽检不合格通报（市监食检发〔2026〕60 号，2026-05-21；玲华副食杨梅罐头糖精钠）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_d2739a902a3249d9a8b9300b5e3230d0.html)
 - [市场监管总局：40 批次食品抽检不合格通报（市监食检发〔2026〕2 号，2026-01-13；俊优商行铁棍山药罐头二氧化硫）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_d2b1a989751a47d488cec5703e9035d8.html)
 - [市场监管总局：44 批次食品抽检不合格通报（市监食检发〔2026〕116 号，2026-09-18；苇顺达滑子菇/蘑菇罐头山梨酸+二氧化硫）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_5b7b33ce0ca74b619f6d5eb80e823fad.html)
-- [福建省市场监管局 2021 年第 28 期抽检（媒体转述；建瓯丹阳食品烤笋商业无菌不合格）](http://m.toutiao.com/group/6988790348839387656/)
+- [福建省市场监管局 2021 年第 28 期抽检（媒体转述；建瓯丹阳食品烤笋商业无菌不合格）](https://m.toutiao.com/group/6988790348839387656/)
 
 ## 相关
 

@@ -59,7 +59,7 @@
 - [厦门市市场监管局《服装鞋帽产品质量监督抽查初检结果送达的公告》（2026-07-14：瑞安市润动加工厂 休闲鞋 F736，邻苯＋短链氯化石蜡[内垫]）](https://scjg.xm.gov.cn/xxgk/zfxxgk/zfxxgkml/12/202607/t20260714_3007136.htm)
 - [市场监管总局召回中心《扬州鑫踏鞋业有限公司召回小小逐浪者溯溪鞋》（2026-09-29：KQ25060，500 双，重金属总量超标）](https://www.samrdprc.org.cn/xfpzh/art/2026/art_c6445e496de348c1a16599f1f73ab675.html?type=nFZcuWzfh2c41ylKrWj7k)
 - [泉州市市场监管局《福建泉州黄羚贸易有限公司召回部分黄羚牌儿童运动鞋》（2026-06-12：303，18 双，邻苯不符 GB 30585—2014）](https://scjgj.quanzhou.gov.cn/xxgk/ztzl/zfjd/cpzljg/qxcpmd/202606/t20260624_3303070.htm)
-- [温州市瓯海区市场监管局《关于温州椰琪贸易有限公司……案的履行催告书公告》（2026-10-22：运动鞋 64 双甲醛不符 GB 30585—2014，罚没 8600 元）](http://www.ouhai.gov.cn/col/col1506456/art/2026/art_1f13baff23af439bb72eafec3bd888d2.html)
+- [温州市瓯海区市场监管局《关于温州椰琪贸易有限公司……案的履行催告书公告》（2026-10-22：运动鞋 64 双甲醛不符 GB 30585—2014，罚没 8600 元）](https://www.ouhai.gov.cn/col/col1506456/art/2026/art_1f13baff23af439bb72eafec3bd888d2.html)
 
 ## 相关
 
