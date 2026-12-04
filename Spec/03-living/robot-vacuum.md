@@ -74,3 +74,14 @@
 - [上海市市监局《2023 年上海市扫地机器人产品质量监督抽查结果》（2 批不合格：标志说明＋结构残余电压）](https://scjgj.sh.gov.cn/923/20231026/2c984a728b476c21018b6a4ad9cf2b46.html)
 - [塞浦路斯机电服务局《Ανακοίνωση... απόσυρση προϊόντος》（X-FORCE FLEX 15.60 电池批次，341 台，2026-05-18）](https://www.gov.cy/metafores-epikoinonies-erga/anakoinosi-tou-tmimatos-ilektromichanologikon-ypiresion-gia-aposyrsi-proiontos-apo-tin-agora-18-maiou-2026/)
 - [上海市质检院《2025 年上海市真空吸尘器产品质量监督抽查结果》（云鲸 YJCC023／YJSC003 合格）](https://www.sqi.com.cn/SQI_Web_new/SQI_Introduction_Details.aspx?ColumnGuid=sqiweb_QualityDynamics&NGUID=cc4606dddd3d4078abd1e14979fb20d5)
+
+
+## 江苏省 2025 年抽查：1 批次扫地机器人不合格
+
+> 江苏省监局 2025 年 69 种产品省级监督抽查汇总表：下列扫地机器人被判不合格，项目为**内部布线**（电气安全项）。
+
+| 标称生产企业 | 品牌 / 型号 | 不合格项目 | 结论 |
+| ---- | ---- | ---- | ---- |
+| 广东欧堡智能电器有限公司（标注） | 扫地机器人 OB8 | 内部布线 | 不能买（该批） |
+
+- [江苏省市场监管局《2025 年除湿机、电风扇、空调扇、电热水壶等 69 种产品质量省级监督抽查不合格产品汇总表》（1 批次扫地机器人不合格，2026-03-23）](https://scjgj.jiangsu.gov.cn/module/download/downfile.jsp?classid=0&filename=3a174dce4e40475184a00b573d199c58.pdf)

@@ -13,3 +13,6 @@ Thumbs.db
 .env
 .env.*
 !.env.example
+
+# 本地复核记录，不入库
+QA-REVIEW.md

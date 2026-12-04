@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **331** 页：✅ 完成 **331**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
+> 自动生成：`python3 scripts/status.py`。共 **332** 页：✅ 完成 **332**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 > 当前阶段：**E**（E1 发布闭环 → E2 证据存量分级 → E3 覆盖矩阵＋补页 → E4 月度官方 feed → E5 可读性 → E6 质量守门）；阶段 A–D 已收尾，设计见 `ROADMAP.md` v2.0。
 
@@ -12,12 +12,12 @@
 | 服装（`02-clothing`） | 33 | 33 | 0 | 0 | 100% |
 | 居家 / 家电 / 出行硬件（`03-living`） | 89 | 89 | 0 | 0 | 100% |
 | 出行（`04-travel`） | 3 | 3 | 0 | 0 | 100% |
-| 日化 / 日用（`05-daily-use`） | 53 | 53 | 0 | 0 | 100% |
+| 日化 / 日用（`05-daily-use`） | 54 | 54 | 0 | 0 | 100% |
 | 儿童（`06-kids`） | 34 | 34 | 0 | 0 | 100% |
 | 服务 / 预付（`07-services`） | 33 | 33 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 23 | 23 | 0 | 0 | 100% |
-| **合计** | **331** | **331** | **0** | **0** | **100%** |
+| **合计** | **332** | **332** | **0** | **0** | **100%** |
 
 ## 二、证据质量看板
 
@@ -26,11 +26,11 @@
 | 证据等级 | 页数 | 占比 | 含义 |
 | ---- | ---: | ---: | ---- |
 | A | 291 | 88% | 可直接引用原始文书 |
-| B | 37 | 11% | 权威媒体转述，可作依据 |
+| B | 38 | 11% | 权威媒体转述，可作依据 |
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
-| **合计** | **331** | **100%** | — |
+| **合计** | **332** | **100%** | — |
 
-- 全库外链 **2658** 条；官方原始链接 **1714** 条；自媒体/短视频转载链接 **33** 条。
+- 全库外链 **2687** 条；官方原始链接 **1743** 条；自媒体/短视频转载链接 **33** 条。
 - 仍含转载来源的页面 **19** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/canned-food.md`
@@ -324,7 +324,7 @@
 | [detergent-liquid.md](Spec/05-daily-use/detergent-liquid.md) | ✅ | v1.1 | 2026-12-04 |
 | [disposable-tableware.md](Spec/05-daily-use/disposable-tableware.md) | ✅ | v1.0 | 2026-12-04 |
 | [disposable-underwear.md](Spec/05-daily-use/disposable-underwear.md) | ✅ | v1.0 | 2026-12-02 |
-| [earphones.md](Spec/05-daily-use/earphones.md) | ✅ | v1.0 | 2026-12-02 |
+| [earphones.md](Spec/05-daily-use/earphones.md) | ✅ | v1.0 | 2026-12-04 |
 | [face-cream.md](Spec/05-daily-use/face-cream.md) | ✅ | v1.0 | 2026-12-04 |
 | [food-container.md](Spec/05-daily-use/food-container.md) | ✅ | v1.0 | 2026-12-02 |
 | [food-wrap.md](Spec/05-daily-use/food-wrap.md) | ✅ | v1.0 | 2026-12-02 |
@@ -361,6 +361,7 @@
 | [swim-gear.md](Spec/05-daily-use/swim-gear.md) | ✅ | v1.0 | 2026-12-02 |
 | [tissue.md](Spec/05-daily-use/tissue.md) | ✅ | v1.1 | 2026-12-02 |
 | [toothbrush.md](Spec/05-daily-use/toothbrush.md) | ✅ | v1.0 | 2026-12-04 |
+| [towel.md](Spec/05-daily-use/towel.md) | ✅ | v1.0 |  |
 | [wearable.md](Spec/05-daily-use/wearable.md) | ✅ | v0.8 | 2026-12-04 |
 | [women.md](Spec/05-daily-use/women.md) | ✅ | v1.0 | 2026-12-04 |
 
