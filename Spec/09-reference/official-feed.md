@@ -28,7 +28,7 @@
 
 | 月份 | 国内抽检／处罚命中 | 境外召回命中 | 标准／法规变更 | 处置 |
 | ---- | ---- | ---- | ---- | ---- |
-| 2026-12 | 2026-12-03 补录：总局 40／44／45／47 批次饮料、罐头、水果、肉等；饮料 3 页（碳酸／功能／植物蛋白）落页 | Bialetti（FSAI／TK Maxx）、Carrefour、Monoprix（赭曲霉毒素 A） | Codex CXS 1-1985 CAC49（2026）修订 | 已回写 [filler-list](filler-list.md) §2.4；新增 3 页见 [BEVERAGE-EXPANSION-PLAN](../../BEVERAGE-EXPANSION-PLAN.md)；下次复核 2027-01-01 |
+| 2026-12 | 2026-12-03 补录：总局 40／44／45／47 批次饮料、罐头、水果、肉等；饮料 3 页（碳酸／功能／植物蛋白）落页 | Bialetti（FSAI／TK Maxx）、Carrefour、Monoprix（赭曲霉毒素 A） | Codex CXS 1-1985 CAC49（2026）修订 | 已回写 [filler-list](filler-list.md) §2.4；新增 3 页见 [ROADMAP 附录：历史扩类计划归档](../../ROADMAP.md#附录历史扩类计划归档)；下次复核 2027-01-01 |
 
 ## 三、标准与法规跟踪
 

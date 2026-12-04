@@ -127,9 +127,9 @@ CI 在现有四检基础上**再加 3 条断言**：
 
 **验收**：CI **6 项全绿**；故意塞一个无版本头/两行点名表的页面能被拦红。
 
-**完成记录（2026-12-03，批次 116–136，食品扩类）**：`01-food` 按 `FOOD-EXPANSION-PLAN.md` 完成 A/B/C 三批共 10 页——鸡蛋 `2ac81c5`、鱼 `3c3d17f`、A 批 5 页（猪肉/禽肉/豆制品/蔬菜/调料）`19d73d0`、B 批 3 页（水果/面粉挂面/羊肉）`bce3692`、C 批 2 页（罐头/果汁）`777c027`。全库 294→**328 页**，`01-food` 46→**56 页**；A 288 / B 37 / C 3，外链 1687、图片 3、死链 0。C 批两页条件页均通过证据预检（各 ≥3 个具名主体）。
+**完成记录（2026-12-03，批次 116–136，食品扩类）**：`01-food` 按食品扩类计划完成 A/B/C 三批共 10 页——鸡蛋 `2ac81c5`、鱼 `3c3d17f`、A 批 5 页（猪肉/禽肉/豆制品/蔬菜/调料）`19d73d0`、B 批 3 页（水果/面粉挂面/羊肉）`bce3692`、C 批 2 页（罐头/果汁）`777c027`。全库 294→**328 页**，`01-food` 46→**56 页**；A 288 / B 37 / C 3，外链 1687、图片 3、死链 0。C 批两页条件页均通过证据预检（各 ≥3 个具名主体）。
 
-**完成记录（2026-12-03，批次 138，饮料二阶段）**：按 `BEVERAGE-EXPANSION-PLAN.md` 新增 `carbonated-drinks`、`energy-drinks`、`plant-protein-drinks` 3 页，均 A 级、标准置顶。全库 328→**331 页**，`01-food` 56→**59 页**；A 291 / B 37 / C 3，外链 1708、图片 3、死链 0。
+**完成记录（2026-12-03，批次 138，饮料二阶段）**：按饮料扩类计划新增 `carbonated-drinks`、`energy-drinks`、`plant-protein-drinks` 3 页，均 A 级、标准置顶。全库 328→**331 页**，`01-food` 56→**59 页**；A 291 / B 37 / C 3，外链 1708、图片 3、死链 0。
 
 **完成记录（2026-12-03，批次 139，E-4 时效机制）**：`official-feed.md` 升 v1.1，补 2026-12 总局 40/44/45/47 批次与饮料 3 页记录；`standards-watch.md` 升 v1.1，追加登记饮料页引用的 GB 7101-2022、GB/T 10792-2008、QB/T 2300-2006、GB 15266-2009，未改条文。创建月度定时任务「Do-Not-Purchase 月度复核」，每月 1 日 09:00（Asia/Shanghai）本地执行，首次 2027-01-01 09:00。外链 1709、死链 0。
 
@@ -185,3 +185,34 @@ CI 在现有四检基础上**再加 3 条断言**：
 ## 每轮固定收尾
 
 写页 → `python3 scripts/status.py` → `python3 scripts/check_links.py`（须 `links OK`）→ README 插行 → `git add -A && git commit` → **推送**（E-1 打通后每批都推，积压清零）。
+
+## 附录：历史扩类计划归档
+
+> 原 `FOOD-EXPANSION-PLAN.md` / `CLOTHING-EXPANSION-PLAN.md` / `BEVERAGE-EXPANSION-PLAN.md` 三份扩类计划均已收口完成，独立文件已删除；本节保留其仍有长期价值的**品类归属边界**与**挂起不单开理由**，避免后续补页时重复规划或撞页。
+
+### 食品类目归属边界
+
+- 豆制品：`soy-products.md` 管豆腐/豆干/腐竹/豆浆/豆皮；包装豆奶/椰奶/杏仁露/燕麦奶归 `plant-protein-drinks.md`，两边不重复。
+- 果汁果切：`juice.md` 管果汁/果切；碳酸饮料、功能/运动饮料不并入。
+- 饮用水：`water.md` 管包装饮用水/桶装水；苏打水标“饮料”归 `carbonated-drinks.md`，标“饮用天然苏打水”归 `water.md`。
+
+### 服装类目归属边界
+
+- 牛仔服装 → `trousers.md`；保暖内衣/德绒 → `fleece-top.md`；孕妇装/哺乳装 → `05-daily-use/maternity.md`。
+- 童装/童鞋 → `06-kids/kids-clothing.md`、`06-kids/shoes.md`；旅行箱/拉杆箱 → `05-daily-use/luggage.md`。
+- 泳衣/泳镜/泳帽 → `05-daily-use/swim-gear.md`；拖鞋/凉鞋/洞洞鞋 → `05-daily-use/slippers.md`；口罩/眼镜/墨镜 → `05-daily-use/mask.md`、`glasses.md`。
+- 防晒衣/面罩 → `sun-protective-clothing.md`；雨衣/冲锋衣/雨伞/雨鞋 → `rainwear.md`、`06-kids/rain-gear.md`；劳保鞋/安全鞋 → `shoes.md` 或 `protective-gear.md`。
+- 真丝/羊毛羊绒 → `shirt.md` / `knitwear.md` / `outerwear-suit.md`；连体裤/背带裤 → `trousers.md` / `skirts-dresses.md`；首饰/黄金 → `05-daily-use/gold.md`，珠宝玉石另页。
+
+### 挂起 / 不单开品类及理由
+
+| 品类 | 处置 | 理由 |
+| ---- | ---- | ---- |
+| 碳酸饮料 | 挂起 | 近 12 个月具名主体 ≤2，凑不到 3 个；强建拉低 A 级占比 |
+| 运动 / 电解质饮料 | 挂起 | 仅 1 起苯甲酸超标，主体不足 |
+| 即饮茶饮料 | 挂起 | 多并入“饮料”大类通报，无 ≥3 具名品牌 |
+| 巧克力 | 并入 `candy.md` | 已有糖果页，重复建页无意义 |
+| 奶酪 | 并入 `dairy-guide.md` | 已有乳制品页 |
+| 蟹 / 贝类 | 并入 `shrimp.md` | 已有虾蟹页 |
+| 薯片 / 膨化 | 并入 `kids-snacks.md`、`high-calorie.md` | 现有页已覆盖“高盐高脂”判断 |
+| 火腿 / 培根 | 并入 `ham-sausage.md`、`cured-meat.md` | 现有页已覆盖肉制品 |
