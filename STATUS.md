@@ -30,8 +30,8 @@
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
 | **合计** | **332** | **100%** | — |
 
-- 全库外链 **2687** 条；官方原始链接 **1743** 条；自媒体/短视频转载链接 **33** 条。
-- 仍含转载来源的页面 **19** 页，清单见 `README.md` 末尾说明；优先处理清单：
+- 全库外链 **2696** 条；官方原始链接 **1747** 条；自媒体/短视频转载链接 **36** 条。
+- 仍含转载来源的页面 **20** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/canned-food.md`
   - `Spec/01-food/cotti.md`
@@ -45,7 +45,7 @@
   - `Spec/02-clothing/leather.md`
   - `Spec/02-clothing/outerwear-suit.md`
   - `Spec/02-clothing/outlet-vs-counter.md`
-  - 其余 7 页见 `Spec/09-reference/backlog.md` 阶段 A 清单
+  - 其余 8 页见 `Spec/09-reference/backlog.md` 阶段 A 清单
 
 ## 三、证据存量分级
 
@@ -358,7 +358,7 @@
 | [slippers.md](Spec/05-daily-use/slippers.md) | ✅ | v1.0 | 2026-12-04 |
 | [smartphone.md](Spec/05-daily-use/smartphone.md) | ✅ | v0.8 | 2026-12-02 |
 | [sunscreen.md](Spec/05-daily-use/sunscreen.md) | ✅ | v1.1 | 2026-12-04 |
-| [swim-gear.md](Spec/05-daily-use/swim-gear.md) | ✅ | v1.0 | 2026-12-02 |
+| [swim-gear.md](Spec/05-daily-use/swim-gear.md) | ✅ | v1.1 | 2026-12-02 |
 | [tissue.md](Spec/05-daily-use/tissue.md) | ✅ | v1.1 | 2026-12-04 |
 | [toothbrush.md](Spec/05-daily-use/toothbrush.md) | ✅ | v1.0 | 2026-12-04 |
 | [towel.md](Spec/05-daily-use/towel.md) | ✅ | v1.0 | 2026-12-04 |
