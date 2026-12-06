@@ -30,7 +30,7 @@
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
 | **合计** | **332** | **100%** | — |
 
-- 全库外链 **2697** 条；官方原始链接 **1747** 条；自媒体/短视频转载链接 **36** 条。
+- 全库外链 **2701** 条；官方原始链接 **1748** 条；自媒体/短视频转载链接 **36** 条。
 - 仍含转载来源的页面 **20** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/canned-food.md`
@@ -459,7 +459,7 @@
 | [acquired-foreign-brands.md](Spec/09-reference/acquired-foreign-brands.md) | ✅ | v1.0 | 2026-12-04 |
 | [backlog.md](Spec/09-reference/backlog.md) | ✅ | v4.9 | 2026-12-04 |
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.0 | 2026-12-03 |
-| [catalog.md](Spec/09-reference/catalog.md) | ✅ | v1.0 | 2026-12-03 |
+| [catalog.md](Spec/09-reference/catalog.md) | ✅ | v1.0 | 2026-12-06 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-12-04 |
 | [coverage-matrix.md](Spec/09-reference/coverage-matrix.md) | ✅ | v1.1 | 2026-12-04 |
 | [e-platforms.md](Spec/09-reference/e-platforms.md) | ✅ | v1.0 | 2026-12-04 |
