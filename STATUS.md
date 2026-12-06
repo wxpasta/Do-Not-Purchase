@@ -358,7 +358,7 @@
 | [slippers.md](Spec/05-daily-use/slippers.md) | ✅ | v1.0 | 2026-12-04 |
 | [smartphone.md](Spec/05-daily-use/smartphone.md) | ✅ | v0.8 | 2026-12-02 |
 | [sunscreen.md](Spec/05-daily-use/sunscreen.md) | ✅ | v1.1 | 2026-12-04 |
-| [swim-gear.md](Spec/05-daily-use/swim-gear.md) | ✅ | v1.2 | 2026-12-06 |
+| [swim-gear.md](Spec/05-daily-use/swim-gear.md) | ✅ | v1.3 | 2026-12-06 |
 | [tissue.md](Spec/05-daily-use/tissue.md) | ✅ | v1.1 | 2026-12-04 |
 | [toothbrush.md](Spec/05-daily-use/toothbrush.md) | ✅ | v1.0 | 2026-12-04 |
 | [towel.md](Spec/05-daily-use/towel.md) | ✅ | v1.0 | 2026-12-04 |
