@@ -256,6 +256,7 @@
 - [取暖器 / 室内加热器：哪些不能买](../03-living/heater.md)
 - [电热垫 / 电热坐垫 / 暖脚宝：哪些不能买](../03-living/heating-pad.md)
 - [头盔（摩托车 / 电动自行车）：哪些不能买](../03-living/helmet.md)
+- [冰雪运动装备（滑雪服 / 滑雪鞋 / 滑雪手套）：哪些不能买](../03-living/winter-sports.md)
 - [恒源祥：哪些不能买](../03-living/hengyuanxiang.md)
 - [小家电 / 电热水壶 / 电饭锅 / 取暖器：哪些不能买](../03-living/home-appliance.md)
 - [少买——装修 / 家居避坑](../03-living/home-renovation.md)
