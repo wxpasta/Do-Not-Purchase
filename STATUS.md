@@ -30,7 +30,7 @@
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
 | **合计** | **333** | **100%** | — |
 
-- 全库外链 **2660** 条；官方原始链接 **1709** 条；自媒体/短视频转载链接 **40** 条。
+- 全库外链 **2659** 条；官方原始链接 **1708** 条；自媒体/短视频转载链接 **40** 条。
 - 仍含转载来源的页面 **22** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/canned-food.md`
@@ -305,7 +305,7 @@
 | ---- | ---- | ---- | ---- |
 | [car-fluids.md](Spec/04-travel/car-fluids.md) | ✅ | v1.1 | 2026-12-07 |
 | [lodging.md](Spec/04-travel/lodging.md) | ✅ | v1.0 | 2026-12-07 |
-| [travel-pitfalls.md](Spec/04-travel/travel-pitfalls.md) | ✅ | v1.0 | 2026-12-04 |
+| [travel-pitfalls.md](Spec/04-travel/travel-pitfalls.md) | ✅ | v1.0 | 2026-12-07 |
 
 ### 日化 / 日用（`05-daily-use`）
 
