@@ -86,7 +86,7 @@
 | P1 | 月饼粽子包装 | [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | ✅ | v1.0 | 2026-12-04 |
 | P1 | 空气炸锅 | [air-fryer.md](Spec/03-living/air-fryer.md) | ✅ | v1.1 | 2026-12-02 |
 | P1 | 电饭煲/压力锅 | [rice-cooker.md](Spec/03-living/rice-cooker.md) | ✅ | v1.1 | 2026-12-04 |
-| P1 | 取暖器 | [heater.md](Spec/03-living/heater.md) | ✅ | v1.1 | 2026-12-02 |
+| P1 | 取暖器 | [heater.md](Spec/03-living/heater.md) | ✅ | v1.1 | 2026-12-06 |
 | P1 | 加湿器 | [humidifier.md](Spec/03-living/humidifier.md) | ✅ | v1.3 | 2026-12-04 |
 | P1 | 洗手液/消毒液 | [hand-wash.md](Spec/05-daily-use/hand-wash.md) | ✅ | v1.0 | 2026-12-04 |
 | P1 | 防晒霜 | [sunscreen.md](Spec/05-daily-use/sunscreen.md) | ✅ | v1.1 | 2026-12-04 |
@@ -248,8 +248,8 @@
 | [gas-water-heater.md](Spec/03-living/gas-water-heater.md) | ✅ | v1.0 | 2026-12-02 |
 | [hand-dryer.md](Spec/03-living/hand-dryer.md) | ✅ | v1.1 | 2026-12-02 |
 | [hand-warmer.md](Spec/03-living/hand-warmer.md) | ✅ | v1.0 | 2026-12-02 |
-| [heater.md](Spec/03-living/heater.md) | ✅ | v1.1 | 2026-12-02 |
-| [heating-pad.md](Spec/03-living/heating-pad.md) | ✅ | v1.0 | 2026-12-04 |
+| [heater.md](Spec/03-living/heater.md) | ✅ | v1.1 | 2026-12-06 |
+| [heating-pad.md](Spec/03-living/heating-pad.md) | ✅ | v1.0 | 2026-12-06 |
 | [helmet.md](Spec/03-living/helmet.md) | ✅ | v1.0 | 2026-12-02 |
 | [hengyuanxiang.md](Spec/03-living/hengyuanxiang.md) | ✅ | v1.0 | 2026-12-04 |
 | [home-appliance.md](Spec/03-living/home-appliance.md) | ✅ | v1.1 | 2026-12-04 |
@@ -294,7 +294,7 @@
 | [washing-machine.md](Spec/03-living/washing-machine.md) | ✅ | v1.0 | 2026-12-02 |
 | [water-dispenser.md](Spec/03-living/water-dispenser.md) | ✅ | v1.0 | 2026-12-02 |
 | [water-purifier.md](Spec/03-living/water-purifier.md) | ✅ | v1.1 | 2026-12-02 |
-| [winter-sports.md](Spec/03-living/winter-sports.md) | ✅ | v1.0 |  |
+| [winter-sports.md](Spec/03-living/winter-sports.md) | ✅ | v1.0 | 2026-12-06 |
 | [xinyuan.md](Spec/03-living/xinyuan.md) | ✅ | v1.0 | 2026-12-04 |
 | [yadea.md](Spec/03-living/yadea.md) | ✅ | v1.0 | 2026-12-02 |
 | [yinsang.md](Spec/03-living/yinsang.md) | ✅ | v1.0 | 2026-12-02 |
@@ -475,7 +475,7 @@
 | [muji.md](Spec/09-reference/muji.md) | ✅ | v1.0 | 2026-12-04 |
 | [official-feed.md](Spec/09-reference/official-feed.md) | ✅ | v1.1 | 2026-12-04 |
 | [official-sources.md](Spec/09-reference/official-sources.md) | ✅ | v1.0 | 2026-12-03 |
-| [quick-lookup.md](Spec/09-reference/quick-lookup.md) | ✅ | v1.3 | 2026-12-03 |
+| [quick-lookup.md](Spec/09-reference/quick-lookup.md) | ✅ | v1.3 | 2026-12-06 |
 | [shandong-notices.md](Spec/09-reference/shandong-notices.md) | ✅ | v1.0 | 2026-12-04 |
 | [standards-watch.md](Spec/09-reference/standards-watch.md) | ✅ | v1.1 | 2026-12-03 |
 | [verdict-card.md](Spec/09-reference/verdict-card.md) | ✅ | v1.1 | 2026-12-03 |
