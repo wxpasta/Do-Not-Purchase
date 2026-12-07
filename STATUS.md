@@ -30,8 +30,8 @@
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
 | **合计** | **333** | **100%** | — |
 
-- 全库外链 **2707** 条；官方原始链接 **1750** 条；自媒体/短视频转载链接 **38** 条。
-- 仍含转载来源的页面 **20** 页，清单见 `README.md` 末尾说明；优先处理清单：
+- 全库外链 **2707** 条；官方原始链接 **1749** 条；自媒体/短视频转载链接 **39** 条。
+- 仍含转载来源的页面 **21** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/canned-food.md`
   - `Spec/01-food/cotti.md`
@@ -45,7 +45,7 @@
   - `Spec/02-clothing/leather.md`
   - `Spec/02-clothing/outerwear-suit.md`
   - `Spec/02-clothing/outlet-vs-counter.md`
-  - 其余 8 页见 `Spec/09-reference/backlog.md` 阶段 A 清单
+  - 其余 9 页见 `Spec/09-reference/backlog.md` 阶段 A 清单
 
 ## 三、证据存量分级
 
@@ -55,14 +55,14 @@
 | ---- | ---- | ---: | ---: | ---- |
 | S1 | 媒体自购送检 / 实测 | 9 | 9 | 永久保留档（无机关文书，不做点名依据） |
 | S2 | 消委会・消保委比较试验 | 10 | 9 | 永久保留档（机构比较试验，非行政文书） |
-| S3 | 官方文书未上网 / 检索不可达 | 21 | 20 | 可升级存量：进 `Spec/09-reference/evidence-backlog.md` 逐条取证 |
+| S3 | 官方文书未上网 / 检索不可达 | 20 | 19 | 可升级存量：进 `Spec/09-reference/evidence-backlog.md` 逐条取证 |
 | S5 | 企业声明 / 个案舆情 | 13 | 11 | 永久保留档（企业单方 / 消费者个案） |
 | S9 | 未分类（解读 / 科普 / 方法学） | 14 | 12 | 永久保留档（方法学与解读类） |
-| **合计** | 线索总数 | **67** | — | — |
+| **合计** | 线索总数 | **66** | — | — |
 
-- **可升级存量（S3）**：**21** 条 —— 其中**需登录态可升级 6** 条、**已封死 15** 条（KPI 线：需登录态 ≤10，当前 6）。逐条机关、文号、已试入口与结论见 `Spec/09-reference/evidence-backlog.md`。
+- **可升级存量（S3）**：**20** 条 —— 其中**需登录态可升级 6** 条、**已封死 15** 条（KPI 线：需登录态 ≤10，当前 6）。逐条机关、文号、已试入口与结论见 `Spec/09-reference/evidence-backlog.md`。
 - **永久保留量（S1＋S2＋S5＋S9）**：**46** 条（S1 9 / S2 10 / S5 13 / S9 14）——这些档位不产机关文书，永久作线索保留，不参与点名。
-- 线索总数 **67** 条 ＝ 各档之和，随页面增删自动重算。
+- 线索总数 **66** 条 ＝ 各档之和，随页面增删自动重算。
 
 ## 四、P0 / P1 任务完成情况
 
@@ -172,7 +172,7 @@
 | ---- | ---- | ---- | ---- |
 | [accessories.md](Spec/02-clothing/accessories.md) | ✅ | v1.0 | 2026-12-03 |
 | [activewear.md](Spec/02-clothing/activewear.md) | ✅ | v1.0 | 2026-12-04 |
-| [bags.md](Spec/02-clothing/bags.md) | ✅ | v1.0 | 2026-12-04 |
+| [bags.md](Spec/02-clothing/bags.md) | ✅ | v1.0 | 2026-12-07 |
 | [bosideng.md](Spec/02-clothing/bosideng.md) | ✅ | v1.0 | 2026-12-04 |
 | [chinese-style.md](Spec/02-clothing/chinese-style.md) | ✅ | v1.0 | 2026-12-03 |
 | [down-jacket.md](Spec/02-clothing/down-jacket.md) | ✅ | v1.0 | 2026-12-03 |
@@ -181,7 +181,7 @@
 | [fleece-top.md](Spec/02-clothing/fleece-top.md) | ✅ | v1.1 | 2026-12-07 |
 | [hm.md](Spec/02-clothing/hm.md) | ✅ | v1.0 | 2026-12-04 |
 | [hosiery-leggings.md](Spec/02-clothing/hosiery-leggings.md) | ✅ | v1.0 | 2026-12-04 |
-| [knitwear.md](Spec/02-clothing/knitwear.md) | ✅ | v1.0 | 2026-12-04 |
+| [knitwear.md](Spec/02-clothing/knitwear.md) | ✅ | v1.0 | 2026-12-07 |
 | [leather.md](Spec/02-clothing/leather.md) | ✅ | v1.0 | 2026-12-04 |
 | [lining.md](Spec/02-clothing/lining.md) | ✅ | v1.0 | 2026-12-04 |
 | [loungewear.md](Spec/02-clothing/loungewear.md) | ✅ | v1.0 | 2026-12-03 |
@@ -189,11 +189,11 @@
 | [outerwear-suit.md](Spec/02-clothing/outerwear-suit.md) | ✅ | v1.0 | 2026-12-03 |
 | [outlet-vs-counter.md](Spec/02-clothing/outlet-vs-counter.md) | ✅ | v1.0 | 2026-12-04 |
 | [rainwear.md](Spec/02-clothing/rainwear.md) | ✅ | v1.1 | 2026-12-07 |
-| [school-uniform.md](Spec/02-clothing/school-uniform.md) | ✅ | v1.1 | 2026-12-04 |
+| [school-uniform.md](Spec/02-clothing/school-uniform.md) | ✅ | v1.1 | 2026-12-07 |
 | [sevenwolves.md](Spec/02-clothing/sevenwolves.md) | ✅ | v1.0 | 2026-12-04 |
 | [shirt.md](Spec/02-clothing/shirt.md) | ✅ | v1.0 | 2026-12-03 |
-| [shoes.md](Spec/02-clothing/shoes.md) | ✅ | v1.0 | 2026-12-04 |
-| [skirts-dresses.md](Spec/02-clothing/skirts-dresses.md) | ✅ | v1.0 | 2026-12-04 |
+| [shoes.md](Spec/02-clothing/shoes.md) | ✅ | v1.0 | 2026-12-07 |
+| [skirts-dresses.md](Spec/02-clothing/skirts-dresses.md) | ✅ | v1.0 | 2026-12-07 |
 | [socks.md](Spec/02-clothing/socks.md) | ✅ | v1.1 | 2026-12-03 |
 | [sun-protective-clothing.md](Spec/02-clothing/sun-protective-clothing.md) | ✅ | v1.0 | 2026-12-07 |
 | [sweatshirt.md](Spec/02-clothing/sweatshirt.md) | ✅ | v1.0 | 2026-12-03 |
