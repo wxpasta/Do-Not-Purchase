@@ -471,7 +471,7 @@
 - [官方公告从哪查：来源优先级与检索模板](../09-reference/official-sources.md)
 - [山东省监局通告速查：点名到牌子的那些](../09-reference/shandong-notices.md)
 - [标准与法规跟踪（standards-watch）](../09-reference/standards-watch.md)
-- [一页纸结论卡：别买 / 慎买 / 可以买](../09-reference/verdict-card.md)
+- [一页纸结论卡：别买 / 慎买](../09-reference/verdict-card.md)
 
 ## 资料来源
 

@@ -475,7 +475,7 @@
 | [muji.md](Spec/09-reference/muji.md) | ✅ | v1.0 | 2026-12-04 |
 | [official-feed.md](Spec/09-reference/official-feed.md) | ✅ | v1.1 | 2026-12-04 |
 | [official-sources.md](Spec/09-reference/official-sources.md) | ✅ | v1.0 | 2026-12-03 |
-| [quick-lookup.md](Spec/09-reference/quick-lookup.md) | ✅ | v1.3 | 2026-12-06 |
+| [quick-lookup.md](Spec/09-reference/quick-lookup.md) | ✅ | v1.3 | 2026-12-07 |
 | [shandong-notices.md](Spec/09-reference/shandong-notices.md) | ✅ | v1.0 | 2026-12-04 |
 | [standards-watch.md](Spec/09-reference/standards-watch.md) | ✅ | v1.1 | 2026-12-03 |
-| [verdict-card.md](Spec/09-reference/verdict-card.md) | ✅ | v1.1 | 2026-12-03 |
+| [verdict-card.md](Spec/09-reference/verdict-card.md) | ✅ | v1.2 | 2026-12-03 |
