@@ -30,7 +30,7 @@
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
 | **合计** | **333** | **100%** | — |
 
-- 全库外链 **2673** 条；官方原始链接 **1715** 条；自媒体/短视频转载链接 **40** 条。
+- 全库外链 **2667** 条；官方原始链接 **1713** 条；自媒体/短视频转载链接 **40** 条。
 - 仍含转载来源的页面 **22** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/canned-food.md`
@@ -362,7 +362,7 @@
 | [swim-gear.md](Spec/05-daily-use/swim-gear.md) | ✅ | v1.3 | 2026-12-06 |
 | [tissue.md](Spec/05-daily-use/tissue.md) | ✅ | v1.1 | 2026-12-07 |
 | [toothbrush.md](Spec/05-daily-use/toothbrush.md) | ✅ | v1.0 | 2026-12-07 |
-| [towel.md](Spec/05-daily-use/towel.md) | ✅ | v1.0 | 2026-12-04 |
+| [towel.md](Spec/05-daily-use/towel.md) | ✅ | v1.0 | 2026-12-07 |
 | [wearable.md](Spec/05-daily-use/wearable.md) | ✅ | v0.8 | 2026-12-07 |
 | [women.md](Spec/05-daily-use/women.md) | ✅ | v1.0 | 2026-12-04 |
 
