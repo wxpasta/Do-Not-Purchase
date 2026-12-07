@@ -30,7 +30,7 @@
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
 | **合计** | **333** | **100%** | — |
 
-- 全库外链 **2658** 条；官方原始链接 **1708** 条；自媒体/短视频转载链接 **40** 条。
+- 全库外链 **2656** 条；官方原始链接 **1706** 条；自媒体/短视频转载链接 **40** 条。
 - 仍含转载来源的页面 **22** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/canned-food.md`
@@ -386,7 +386,7 @@
 | [kids-furniture.md](Spec/06-kids/kids-furniture.md) | ✅ | v1.0 | 2026-12-07 |
 | [kids-life.md](Spec/06-kids/kids-life.md) | ✅ | v1.0 | 2026-12-04 |
 | [kids-products.md](Spec/06-kids/kids-products.md) | ✅ | v1.0 | 2026-12-04 |
-| [kids-thermos.md](Spec/06-kids/kids-thermos.md) | ✅ | v1.0 | 2026-12-04 |
+| [kids-thermos.md](Spec/06-kids/kids-thermos.md) | ✅ | v1.0 | 2026-12-07 |
 | [play-mat.md](Spec/06-kids/play-mat.md) | ✅ | v1.0 | 2026-12-07 |
 | [primary-school.md](Spec/06-kids/primary-school.md) | ✅ | v1.0 | 2026-12-04 |
 | [rain-gear.md](Spec/06-kids/rain-gear.md) | ✅ | v1.0 | 2026-12-07 |
@@ -403,7 +403,7 @@
 | [toys.md](Spec/06-kids/toys.md) | ✅ | v1.5 | 2026-12-07 |
 | [walker.md](Spec/06-kids/walker.md) | ✅ | v1.0 | 2026-12-07 |
 | [watch.md](Spec/06-kids/watch.md) | ✅ | v0.8 | 2026-12-07 |
-| [wipes.md](Spec/06-kids/wipes.md) | ✅ | v1.0 | 2026-12-04 |
+| [wipes.md](Spec/06-kids/wipes.md) | ✅ | v1.0 | 2026-12-07 |
 
 ### 服务 / 预付（`07-services`）
 
