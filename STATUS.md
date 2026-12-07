@@ -30,7 +30,7 @@
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
 | **合计** | **333** | **100%** | — |
 
-- 全库外链 **2656** 条；官方原始链接 **1706** 条；自媒体/短视频转载链接 **40** 条。
+- 全库外链 **2655** 条；官方原始链接 **1705** 条；自媒体/短视频转载链接 **40** 条。
 - 仍含转载来源的页面 **22** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/canned-food.md`
@@ -399,7 +399,7 @@
 | [study-lamp.md](Spec/06-kids/study-lamp.md) | ✅ | v1.0 | 2026-12-07 |
 | [tableware.md](Spec/06-kids/tableware.md) | ✅ | v1.0 | 2026-12-07 |
 | [toddler-shoes.md](Spec/06-kids/toddler-shoes.md) | ✅ | v1.0 | 2026-12-07 |
-| [toxic-textbooks.md](Spec/06-kids/toxic-textbooks.md) | ✅ | v1.0 | 2026-12-04 |
+| [toxic-textbooks.md](Spec/06-kids/toxic-textbooks.md) | ✅ | v1.0 | 2026-12-07 |
 | [toys.md](Spec/06-kids/toys.md) | ✅ | v1.5 | 2026-12-07 |
 | [walker.md](Spec/06-kids/walker.md) | ✅ | v1.0 | 2026-12-07 |
 | [watch.md](Spec/06-kids/watch.md) | ✅ | v0.8 | 2026-12-07 |
