@@ -30,7 +30,7 @@
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
 | **合计** | **333** | **100%** | — |
 
-- 全库外链 **2663** 条；官方原始链接 **1711** 条；自媒体/短视频转载链接 **40** 条。
+- 全库外链 **2660** 条；官方原始链接 **1709** 条；自媒体/短视频转载链接 **40** 条。
 - 仍含转载来源的页面 **22** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/canned-food.md`
@@ -68,7 +68,7 @@
 
 | 优先级 | 专题 | 页面 | 状态 | 版本 | 更新 |
 | ---- | ---- | ---- | ---- | ---- | ---- |
-| P0 | 儿童安全座椅 | [safety-seat.md](Spec/06-kids/safety-seat.md) | ✅ | v1.0 | 2026-12-04 |
+| P0 | 儿童安全座椅 | [safety-seat.md](Spec/06-kids/safety-seat.md) | ✅ | v1.0 | 2026-12-07 |
 | P0 | 婴儿推车 | [stroller.md](Spec/06-kids/stroller.md) | ✅ | v1.1 | 2026-12-07 |
 | P0 | 儿童玩具 | [toys.md](Spec/06-kids/toys.md) | ✅ | v1.5 | 2026-12-07 |
 | P0 | 婴儿纸尿裤 | [diapers.md](Spec/06-kids/diapers.md) | ✅ | v0.9 | 2026-12-07 |
@@ -391,7 +391,7 @@
 | [primary-school.md](Spec/06-kids/primary-school.md) | ✅ | v1.0 | 2026-12-04 |
 | [rain-gear.md](Spec/06-kids/rain-gear.md) | ✅ | v1.0 | 2026-12-07 |
 | [safety-gate.md](Spec/06-kids/safety-gate.md) | ✅ | v1.0 | 2026-12-07 |
-| [safety-seat.md](Spec/06-kids/safety-seat.md) | ✅ | v1.0 | 2026-12-04 |
+| [safety-seat.md](Spec/06-kids/safety-seat.md) | ✅ | v1.0 | 2026-12-07 |
 | [school-supplies.md](Spec/06-kids/school-supplies.md) | ✅ | v1.1 | 2026-12-07 |
 | [shoes.md](Spec/06-kids/shoes.md) | ✅ | v1.0 | 2026-12-07 |
 | [stroller.md](Spec/06-kids/stroller.md) | ✅ | v1.1 | 2026-12-07 |
