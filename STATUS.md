@@ -30,7 +30,7 @@
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
 | **合计** | **333** | **100%** | — |
 
-- 全库外链 **2680** 条；官方原始链接 **1720** 条；自媒体/短视频转载链接 **41** 条。
+- 全库外链 **2687** 条；官方原始链接 **1724** 条；自媒体/短视频转载链接 **41** 条。
 - 仍含转载来源的页面 **23** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/canned-food.md`
@@ -356,7 +356,7 @@
 | [protective-gear.md](Spec/05-daily-use/protective-gear.md) | ✅ | v1.1 | 2026-12-08 |
 | [shampoo.md](Spec/05-daily-use/shampoo.md) | ✅ | v1.0 | 2026-12-08 |
 | [shaver.md](Spec/05-daily-use/shaver.md) | ✅ | v1.0 | 2026-12-08 |
-| [slippers.md](Spec/05-daily-use/slippers.md) | ✅ | v1.0 | 2026-12-08 |
+| [slippers.md](Spec/05-daily-use/slippers.md) | ✅ | v1.2 | 2026-12-08 |
 | [smartphone.md](Spec/05-daily-use/smartphone.md) | ✅ | v0.8 | 2026-12-08 |
 | [sunscreen.md](Spec/05-daily-use/sunscreen.md) | ✅ | v1.1 | 2026-12-08 |
 | [swim-gear.md](Spec/05-daily-use/swim-gear.md) | ✅ | v1.3 | 2026-12-08 |
