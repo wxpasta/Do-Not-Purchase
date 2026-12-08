@@ -137,7 +137,7 @@
 | [jelly.md](Spec/01-food/jelly.md) | ✅ | v1.0 | 2026-12-07 |
 | [juice.md](Spec/01-food/juice.md) | ✅ | v1.0 | 2026-12-03 |
 | [kids-snacks.md](Spec/01-food/kids-snacks.md) | ✅ | v1.0 | 2026-12-07 |
-| [lemon-water.md](Spec/01-food/lemon-water.md) | ✅ | v1.0 | 2026-12-04 |
+| [lemon-water.md](Spec/01-food/lemon-water.md) | ✅ | v1.0 | 2026-12-07 |
 | [liquor.md](Spec/01-food/liquor.md) | ✅ | v1.1 | 2026-12-07 |
 | [luckin.md](Spec/01-food/luckin.md) | ✅ | v2.0 | 2026-12-07 |
 | [milk-tea.md](Spec/01-food/milk-tea.md) | ✅ | v1.2 | 2026-12-04 |
@@ -315,7 +315,7 @@
 | [beauty-device.md](Spec/05-daily-use/beauty-device.md) | ✅ | v1.0 | 2026-12-07 |
 | [body-wash.md](Spec/05-daily-use/body-wash.md) | ✅ | v1.0 | 2026-12-07 |
 | [ceramics.md](Spec/05-daily-use/ceramics.md) | ✅ | v1.0 | 2026-12-07 |
-| [charging-cable.md](Spec/05-daily-use/charging-cable.md) | ✅ | v1.0 | 2026-12-04 |
+| [charging-cable.md](Spec/05-daily-use/charging-cable.md) | ✅ | v1.0 | 2026-12-07 |
 | [contact-lens.md](Spec/05-daily-use/contact-lens.md) | ✅ | v1.0 | 2026-12-07 |
 | [cookware.md](Spec/05-daily-use/cookware.md) | ✅ | v1.0 | 2026-12-07 |
 | [cosmetics.md](Spec/05-daily-use/cosmetics.md) | ✅ | v1.0 | 2026-12-07 |
@@ -350,7 +350,7 @@
 | [pet-supplies.md](Spec/05-daily-use/pet-supplies.md) | ✅ | v1.0 | 2026-12-07 |
 | [phone-accessory.md](Spec/05-daily-use/phone-accessory.md) | ✅ | v1.0 | 2026-12-07 |
 | [phone-case.md](Spec/05-daily-use/phone-case.md) | ✅ | v1.0 | 2026-12-07 |
-| [phone-charger.md](Spec/05-daily-use/phone-charger.md) | ✅ | v1.0 | 2026-12-04 |
+| [phone-charger.md](Spec/05-daily-use/phone-charger.md) | ✅ | v1.0 | 2026-12-07 |
 | [power-bank.md](Spec/05-daily-use/power-bank.md) | ✅ | v1.1 | 2026-12-07 |
 | [power-strip.md](Spec/05-daily-use/power-strip.md) | ✅ | v1.0 | 2026-12-07 |
 | [protective-gear.md](Spec/05-daily-use/protective-gear.md) | ✅ | v1.1 | 2026-12-07 |
