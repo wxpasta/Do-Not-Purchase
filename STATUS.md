@@ -478,4 +478,4 @@
 | [quick-lookup.md](Spec/09-reference/quick-lookup.md) | ✅ | v1.3 | 2026-12-08 |
 | [shandong-notices.md](Spec/09-reference/shandong-notices.md) | ✅ | v1.0 | 2026-12-08 |
 | [standards-watch.md](Spec/09-reference/standards-watch.md) | ✅ | v1.1 | 2026-12-08 |
-| [verdict-card.md](Spec/09-reference/verdict-card.md) | ✅ | v1.3 | 2026-12-08 |
+| [verdict-card.md](Spec/09-reference/verdict-card.md) | ✅ | v1.4 | 2026-12-08 |
