@@ -79,10 +79,10 @@
 | P0 | 家用净水器 | [water-purifier.md](Spec/03-living/water-purifier.md) | ✅ | v1.1 | 2026-12-08 |
 | P0 | 保健品 | [supplements.md](Spec/01-food/supplements.md) | ✅ | v1.0 | 2026-12-08 |
 | P0 | 宠物食品 | [pet-food.md](Spec/01-food/pet-food.md) | ✅ | v1.1 | 2026-12-08 |
-| P1 | 食用油 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.0 | 2026-12-08 |
+| P1 | 食用油 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.1 | 2026-12-08 |
 | P1 | 大米 | [rice.md](Spec/01-food/rice.md) | ✅ | v1.0 | 2026-12-08 |
 | P1 | 酱油 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.1 | 2026-12-08 |
-| P1 | 蜂蜜 | [honey.md](Spec/01-food/honey.md) | ✅ | v1.1 | 2026-12-08 |
+| P1 | 蜂蜜 | [honey.md](Spec/01-food/honey.md) | ✅ | v1.2 | 2026-12-08 |
 | P1 | 月饼粽子包装 | [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | ✅ | v1.0 | 2026-12-08 |
 | P1 | 空气炸锅 | [air-fryer.md](Spec/03-living/air-fryer.md) | ✅ | v1.1 | 2026-12-08 |
 | P1 | 电饭煲/压力锅 | [rice-cooker.md](Spec/03-living/rice-cooker.md) | ✅ | v1.1 | 2026-12-08 |
@@ -107,33 +107,33 @@
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
 | [additive-gap.md](Spec/01-food/additive-gap.md) | ✅ | v1.0 | 2026-12-08 |
-| [bakery.md](Spec/01-food/bakery.md) | ✅ | v1.2 | 2026-12-08 |
+| [bakery.md](Spec/01-food/bakery.md) | ✅ | v1.3 | 2026-12-08 |
 | [beef.md](Spec/01-food/beef.md) | ✅ | v1.0 | 2026-12-08 |
-| [candy.md](Spec/01-food/candy.md) | ✅ | v1.1 | 2026-12-08 |
-| [canned-food.md](Spec/01-food/canned-food.md) | ✅ | v1.0 | 2026-12-08 |
-| [carbonated-drinks.md](Spec/01-food/carbonated-drinks.md) | ✅ | v1.0 | 2026-12-08 |
-| [coffee.md](Spec/01-food/coffee.md) | ✅ | v2.0 | 2026-12-08 |
-| [condiment.md](Spec/01-food/condiment.md) | ✅ | v1.1 | 2026-12-08 |
-| [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.0 | 2026-12-08 |
+| [candy.md](Spec/01-food/candy.md) | ✅ | v1.2 | 2026-12-08 |
+| [canned-food.md](Spec/01-food/canned-food.md) | ✅ | v1.1 | 2026-12-08 |
+| [carbonated-drinks.md](Spec/01-food/carbonated-drinks.md) | ✅ | v1.1 | 2026-12-08 |
+| [coffee.md](Spec/01-food/coffee.md) | ✅ | v2.1 | 2026-12-08 |
+| [condiment.md](Spec/01-food/condiment.md) | ✅ | v1.2 | 2026-12-08 |
+| [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.1 | 2026-12-08 |
 | [cotti.md](Spec/01-food/cotti.md) | ✅ | v1.0 | 2026-12-08 |
-| [cured-meat.md](Spec/01-food/cured-meat.md) | ✅ | v1.0 | 2026-12-08 |
+| [cured-meat.md](Spec/01-food/cured-meat.md) | ✅ | v1.1 | 2026-12-08 |
 | [dairy-guide.md](Spec/01-food/dairy-guide.md) | ✅ | v1.2 | 2026-12-08 |
-| [dried-fruit.md](Spec/01-food/dried-fruit.md) | ✅ | v1.1 | 2026-12-08 |
-| [eggs.md](Spec/01-food/eggs.md) | ✅ | v1.0 | 2026-12-08 |
-| [energy-drinks.md](Spec/01-food/energy-drinks.md) | ✅ | v1.0 | 2026-12-08 |
-| [fish.md](Spec/01-food/fish.md) | ✅ | v1.0 | 2026-12-08 |
-| [flour-noodles.md](Spec/01-food/flour-noodles.md) | ✅ | v1.0 | 2026-12-08 |
+| [dried-fruit.md](Spec/01-food/dried-fruit.md) | ✅ | v1.2 | 2026-12-08 |
+| [eggs.md](Spec/01-food/eggs.md) | ✅ | v1.1 | 2026-12-08 |
+| [energy-drinks.md](Spec/01-food/energy-drinks.md) | ✅ | v1.1 | 2026-12-08 |
+| [fish.md](Spec/01-food/fish.md) | ✅ | v1.1 | 2026-12-08 |
+| [flour-noodles.md](Spec/01-food/flour-noodles.md) | ✅ | v1.1 | 2026-12-08 |
 | [food-safety.md](Spec/01-food/food-safety.md) | ✅ | v1.1 | 2026-12-08 |
-| [frozen-food.md](Spec/01-food/frozen-food.md) | ✅ | v1.0 | 2026-12-08 |
-| [fruits.md](Spec/01-food/fruits.md) | ✅ | v1.0 | 2026-12-08 |
-| [ham-sausage.md](Spec/01-food/ham-sausage.md) | ✅ | v1.0 | 2026-12-08 |
+| [frozen-food.md](Spec/01-food/frozen-food.md) | ✅ | v1.1 | 2026-12-08 |
+| [fruits.md](Spec/01-food/fruits.md) | ✅ | v1.1 | 2026-12-08 |
+| [ham-sausage.md](Spec/01-food/ham-sausage.md) | ✅ | v1.1 | 2026-12-08 |
 | [hema.md](Spec/01-food/hema.md) | ✅ | v1.0 | 2026-12-08 |
 | [high-calorie.md](Spec/01-food/high-calorie.md) | ✅ | v1.0 | 2026-12-08 |
-| [honey.md](Spec/01-food/honey.md) | ✅ | v1.1 | 2026-12-08 |
-| [ice-cream.md](Spec/01-food/ice-cream.md) | ✅ | v1.1 | 2026-12-08 |
-| [infant-food.md](Spec/01-food/infant-food.md) | ✅ | v1.0 | 2026-12-08 |
+| [honey.md](Spec/01-food/honey.md) | ✅ | v1.2 | 2026-12-08 |
+| [ice-cream.md](Spec/01-food/ice-cream.md) | ✅ | v1.2 | 2026-12-08 |
+| [infant-food.md](Spec/01-food/infant-food.md) | ✅ | v1.1 | 2026-12-08 |
 | [infant-formula.md](Spec/01-food/infant-formula.md) | ✅ | v1.0 | 2026-12-08 |
-| [instant-noodles.md](Spec/01-food/instant-noodles.md) | ✅ | v1.0 | 2026-12-08 |
+| [instant-noodles.md](Spec/01-food/instant-noodles.md) | ✅ | v1.1 | 2026-12-08 |
 | [jelly.md](Spec/01-food/jelly.md) | ✅ | v1.0 | 2026-12-08 |
 | [juice.md](Spec/01-food/juice.md) | ✅ | v1.0 | 2026-12-08 |
 | [kids-snacks.md](Spec/01-food/kids-snacks.md) | ✅ | v1.0 | 2026-12-08 |
