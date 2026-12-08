@@ -463,14 +463,14 @@
 | [catalog.md](Spec/09-reference/catalog.md) | ✅ | v1.0 | 2026-12-07 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-12-04 |
 | [coverage-matrix.md](Spec/09-reference/coverage-matrix.md) | ✅ | v1.1 | 2026-12-04 |
-| [e-platforms.md](Spec/09-reference/e-platforms.md) | ✅ | v1.0 | 2026-12-07 |
+| [e-platforms.md](Spec/09-reference/e-platforms.md) | ✅ | v1.0 | 2026-12-08 |
 | [faq.md](Spec/09-reference/faq.md) | ✅ | v1.0 | 2026-12-02 |
 | [filler-list.md](Spec/09-reference/filler-list.md) | ✅ | v1.1 | 2026-12-04 |
 | [guangdong-notices.md](Spec/09-reference/guangdong-notices.md) | ✅ | v1.2 | 2026-12-02 |
 | [hebei-notices.md](Spec/09-reference/hebei-notices.md) | ✅ | v1.0 | 2026-12-04 |
 | [jilin-notices.md](Spec/09-reference/jilin-notices.md) | ✅ | v1.0 | 2026-12-04 |
 | [jingzao.md](Spec/09-reference/jingzao.md) | ✅ | v1.0 | 2026-12-07 |
-| [live-commerce.md](Spec/09-reference/live-commerce.md) | ✅ | v1.0 | 2026-12-07 |
+| [live-commerce.md](Spec/09-reference/live-commerce.md) | ✅ | v1.0 | 2026-12-08 |
 | [mass-brands.md](Spec/09-reference/mass-brands.md) | ✅ | v1.0 | 2026-12-04 |
 | [muji.md](Spec/09-reference/muji.md) | ✅ | v1.0 | 2026-12-04 |
 | [official-feed.md](Spec/09-reference/official-feed.md) | ✅ | v1.1 | 2026-12-04 |
