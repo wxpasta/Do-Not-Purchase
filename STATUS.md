@@ -112,7 +112,7 @@
 | [candy.md](Spec/01-food/candy.md) | ✅ | v1.1 | 2026-12-08 |
 | [canned-food.md](Spec/01-food/canned-food.md) | ✅ | v1.0 | 2026-12-08 |
 | [carbonated-drinks.md](Spec/01-food/carbonated-drinks.md) | ✅ | v1.0 | 2026-12-08 |
-| [coffee.md](Spec/01-food/coffee.md) | ✅ | v2.0 | 2026-12-07 |
+| [coffee.md](Spec/01-food/coffee.md) | ✅ | v2.0 | 2026-12-08 |
 | [condiment.md](Spec/01-food/condiment.md) | ✅ | v1.1 | 2026-12-08 |
 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.0 | 2026-12-08 |
 | [cotti.md](Spec/01-food/cotti.md) | ✅ | v1.0 | 2026-12-08 |
