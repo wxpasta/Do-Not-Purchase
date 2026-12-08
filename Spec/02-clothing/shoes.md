@@ -78,6 +78,8 @@
 
 ## 相关
 
-- [slippers.md](../05-daily-use/slippers.md)：拖鞋 / 凉鞋 / 洞洞鞋
+- [slippers.md](../05-daily-use/slippers.md)：拖鞋（家居 / 浴室 / 外穿）
+- [sandals.md](../05-daily-use/sandals.md)：凉鞋 / 凉拖
+- [clogs.md](../05-daily-use/clogs.md)：洞洞鞋
 - [kids/shoes.md](../06-kids/shoes.md)：童鞋
 - [trousers.md](trousers.md)：裤子

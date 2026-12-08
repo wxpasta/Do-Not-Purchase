@@ -200,7 +200,7 @@ CI 在现有四检基础上**再加 3 条断言**：
 
 - 牛仔服装 → `trousers.md`；保暖内衣/德绒 → `fleece-top.md`；孕妇装/哺乳装 → `05-daily-use/maternity.md`。
 - 童装/童鞋 → `06-kids/kids-clothing.md`、`06-kids/shoes.md`；旅行箱/拉杆箱 → `05-daily-use/luggage.md`。
-- 泳衣/泳镜/泳帽 → `05-daily-use/swim-gear.md`；拖鞋/凉鞋/洞洞鞋 → `05-daily-use/slippers.md`；口罩/眼镜/墨镜 → `05-daily-use/mask.md`、`glasses.md`。
+- 泳衣/泳镜/泳帽 → `05-daily-use/swim-gear.md`；拖鞋 → `05-daily-use/slippers.md`；凉鞋 → `05-daily-use/sandals.md`；洞洞鞋 → `05-daily-use/clogs.md`；口罩/眼镜/墨镜 → `05-daily-use/mask.md`、`glasses.md`。
 - 防晒衣/面罩 → `sun-protective-clothing.md`；雨衣/冲锋衣/雨伞/雨鞋 → `rainwear.md`、`06-kids/rain-gear.md`；劳保鞋/安全鞋 → `shoes.md` 或 `protective-gear.md`。
 - 真丝/羊毛羊绒 → `shirt.md` / `knitwear.md` / `outerwear-suit.md`；连体裤/背带裤 → `trousers.md` / `skirts-dresses.md`；首饰/黄金 → `05-daily-use/gold.md`，珠宝玉石另页。
 
