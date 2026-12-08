@@ -139,7 +139,7 @@
 | [kids-snacks.md](Spec/01-food/kids-snacks.md) | ✅ | v1.0 | 2026-12-07 |
 | [lemon-water.md](Spec/01-food/lemon-water.md) | ✅ | v1.0 | 2026-12-08 |
 | [liquor.md](Spec/01-food/liquor.md) | ✅ | v1.1 | 2026-12-07 |
-| [luckin.md](Spec/01-food/luckin.md) | ✅ | v2.0 | 2026-12-07 |
+| [luckin.md](Spec/01-food/luckin.md) | ✅ | v2.0 | 2026-12-08 |
 | [milk-tea.md](Spec/01-food/milk-tea.md) | ✅ | v1.2 | 2026-12-04 |
 | [mixue.md](Spec/01-food/mixue.md) | ✅ | v1.0 | 2026-12-08 |
 | [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | ✅ | v1.0 | 2026-12-07 |
@@ -164,7 +164,7 @@
 | [supplements.md](Spec/01-food/supplements.md) | ✅ | v1.0 | 2026-12-07 |
 | [tea.md](Spec/01-food/tea.md) | ✅ | v1.1 | 2026-12-07 |
 | [vegetables.md](Spec/01-food/vegetables.md) | ✅ | v1.0 | 2026-12-04 |
-| [water.md](Spec/01-food/water.md) | ✅ | v1.2 | 2026-12-07 |
+| [water.md](Spec/01-food/water.md) | ✅ | v1.2 | 2026-12-08 |
 
 ### 服装（`02-clothing`）
 
@@ -364,7 +364,7 @@
 | [toothbrush.md](Spec/05-daily-use/toothbrush.md) | ✅ | v1.0 | 2026-12-07 |
 | [towel.md](Spec/05-daily-use/towel.md) | ✅ | v1.0 | 2026-12-07 |
 | [wearable.md](Spec/05-daily-use/wearable.md) | ✅ | v0.8 | 2026-12-07 |
-| [women.md](Spec/05-daily-use/women.md) | ✅ | v1.0 | 2026-12-07 |
+| [women.md](Spec/05-daily-use/women.md) | ✅ | v1.0 | 2026-12-08 |
 
 ### 儿童（`06-kids`）
 
