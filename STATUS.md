@@ -77,11 +77,11 @@
 | P0 | 充电宝/锂电池 | [power-bank.md](Spec/05-daily-use/power-bank.md) | ✅ | v1.1 | 2026-12-08 |
 | P0 | 燃气灶/热水器 | [gas-appliance.md](Spec/03-living/gas-appliance.md) | ✅ | v1.0 | 2026-12-08 |
 | P0 | 家用净水器 | [water-purifier.md](Spec/03-living/water-purifier.md) | ✅ | v1.1 | 2026-12-08 |
-| P0 | 保健品 | [supplements.md](Spec/01-food/supplements.md) | ✅ | v1.0 | 2026-12-08 |
+| P0 | 保健品 | [supplements.md](Spec/01-food/supplements.md) | ✅ | v1.1 | 2026-12-08 |
 | P0 | 宠物食品 | [pet-food.md](Spec/01-food/pet-food.md) | ✅ | v1.2 | 2026-12-08 |
 | P1 | 食用油 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.1 | 2026-12-08 |
-| P1 | 大米 | [rice.md](Spec/01-food/rice.md) | ✅ | v1.0 | 2026-12-08 |
-| P1 | 酱油 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.1 | 2026-12-08 |
+| P1 | 大米 | [rice.md](Spec/01-food/rice.md) | ✅ | v1.1 | 2026-12-08 |
+| P1 | 酱油 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.2 | 2026-12-08 |
 | P1 | 蜂蜜 | [honey.md](Spec/01-food/honey.md) | ✅ | v1.2 | 2026-12-08 |
 | P1 | 月饼粽子包装 | [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | ✅ | v1.1 | 2026-12-08 |
 | P1 | 空气炸锅 | [air-fryer.md](Spec/03-living/air-fryer.md) | ✅ | v1.1 | 2026-12-08 |
@@ -108,7 +108,7 @@
 | ---- | ---- | ---- | ---- |
 | [additive-gap.md](Spec/01-food/additive-gap.md) | ✅ | v1.1 | 2026-12-08 |
 | [bakery.md](Spec/01-food/bakery.md) | ✅ | v1.3 | 2026-12-08 |
-| [beef.md](Spec/01-food/beef.md) | ✅ | v1.0 | 2026-12-08 |
+| [beef.md](Spec/01-food/beef.md) | ✅ | v1.1 | 2026-12-08 |
 | [candy.md](Spec/01-food/candy.md) | ✅ | v1.2 | 2026-12-08 |
 | [canned-food.md](Spec/01-food/canned-food.md) | ✅ | v1.1 | 2026-12-08 |
 | [carbonated-drinks.md](Spec/01-food/carbonated-drinks.md) | ✅ | v1.1 | 2026-12-08 |
@@ -132,7 +132,7 @@
 | [honey.md](Spec/01-food/honey.md) | ✅ | v1.2 | 2026-12-08 |
 | [ice-cream.md](Spec/01-food/ice-cream.md) | ✅ | v1.2 | 2026-12-08 |
 | [infant-food.md](Spec/01-food/infant-food.md) | ✅ | v1.1 | 2026-12-08 |
-| [infant-formula.md](Spec/01-food/infant-formula.md) | ✅ | v1.0 | 2026-12-08 |
+| [infant-formula.md](Spec/01-food/infant-formula.md) | ✅ | v1.1 | 2026-12-08 |
 | [instant-noodles.md](Spec/01-food/instant-noodles.md) | ✅ | v1.1 | 2026-12-08 |
 | [jelly.md](Spec/01-food/jelly.md) | ✅ | v1.1 | 2026-12-08 |
 | [juice.md](Spec/01-food/juice.md) | ✅ | v1.1 | 2026-12-08 |
@@ -149,22 +149,22 @@
 | [pickles.md](Spec/01-food/pickles.md) | ✅ | v1.2 | 2026-12-08 |
 | [plant-protein-drinks.md](Spec/01-food/plant-protein-drinks.md) | ✅ | v1.1 | 2026-12-08 |
 | [pork.md](Spec/01-food/pork.md) | ✅ | v1.1 | 2026-12-08 |
-| [poultry.md](Spec/01-food/poultry.md) | ✅ | v1.0 | 2026-12-08 |
-| [prepared-food.md](Spec/01-food/prepared-food.md) | ✅ | v1.0 | 2026-12-08 |
-| [qixian.md](Spec/01-food/qixian.md) | ✅ | v1.0 | 2026-12-08 |
-| [restaurant-food.md](Spec/01-food/restaurant-food.md) | ✅ | v1.0 | 2026-12-08 |
-| [rice.md](Spec/01-food/rice.md) | ✅ | v1.0 | 2026-12-08 |
-| [sams.md](Spec/01-food/sams.md) | ✅ | v1.1 | 2026-12-08 |
-| [seasoning.md](Spec/01-food/seasoning.md) | ✅ | v1.0 | 2026-12-08 |
-| [shanzhai-food.md](Spec/01-food/shanzhai-food.md) | ✅ | v1.0 | 2026-12-08 |
-| [shrimp.md](Spec/01-food/shrimp.md) | ✅ | v1.0 | 2026-12-08 |
-| [soy-products.md](Spec/01-food/soy-products.md) | ✅ | v1.0 | 2026-12-08 |
-| [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.1 | 2026-12-08 |
-| [spicy-strips.md](Spec/01-food/spicy-strips.md) | ✅ | v1.0 | 2026-12-08 |
-| [supplements.md](Spec/01-food/supplements.md) | ✅ | v1.0 | 2026-12-08 |
-| [tea.md](Spec/01-food/tea.md) | ✅ | v1.1 | 2026-12-08 |
-| [vegetables.md](Spec/01-food/vegetables.md) | ✅ | v1.0 | 2026-12-08 |
-| [water.md](Spec/01-food/water.md) | ✅ | v1.2 | 2026-12-08 |
+| [poultry.md](Spec/01-food/poultry.md) | ✅ | v1.1 | 2026-12-08 |
+| [prepared-food.md](Spec/01-food/prepared-food.md) | ✅ | v1.1 | 2026-12-08 |
+| [qixian.md](Spec/01-food/qixian.md) | ✅ | v1.1 | 2026-12-08 |
+| [restaurant-food.md](Spec/01-food/restaurant-food.md) | ✅ | v1.1 | 2026-12-08 |
+| [rice.md](Spec/01-food/rice.md) | ✅ | v1.1 | 2026-12-08 |
+| [sams.md](Spec/01-food/sams.md) | ✅ | v1.2 | 2026-12-08 |
+| [seasoning.md](Spec/01-food/seasoning.md) | ✅ | v1.1 | 2026-12-08 |
+| [shanzhai-food.md](Spec/01-food/shanzhai-food.md) | ✅ | v1.1 | 2026-12-08 |
+| [shrimp.md](Spec/01-food/shrimp.md) | ✅ | v1.1 | 2026-12-08 |
+| [soy-products.md](Spec/01-food/soy-products.md) | ✅ | v1.1 | 2026-12-08 |
+| [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.2 | 2026-12-08 |
+| [spicy-strips.md](Spec/01-food/spicy-strips.md) | ✅ | v1.1 | 2026-12-08 |
+| [supplements.md](Spec/01-food/supplements.md) | ✅ | v1.1 | 2026-12-08 |
+| [tea.md](Spec/01-food/tea.md) | ✅ | v1.2 | 2026-12-08 |
+| [vegetables.md](Spec/01-food/vegetables.md) | ✅ | v1.1 | 2026-12-08 |
+| [water.md](Spec/01-food/water.md) | ✅ | v1.3 | 2026-12-08 |
 
 ### 服装（`02-clothing`）
 
