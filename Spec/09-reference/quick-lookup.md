@@ -154,6 +154,7 @@
 - [鸡蛋 / 鲜蛋：哪些不能买](../01-food/eggs.md)
 - [鱼 / 淡水鱼 / 海鱼：哪些不能买](../01-food/fish.md)
 - [烤鱼（餐厅现做 / 冷冻半成品）：哪些不能买](../01-food/grilled-fish.md)
+- [水煮鱼：哪些不能买](../01-food/boiled-fish.md)
 - [蜂蜜：哪些不能买](../01-food/honey.md)
 - [雪糕 / 冰淇淋 / 冷冻饮品：哪些不能买](../01-food/ice-cream.md)
 - [婴幼儿辅食（米粉 / 果泥 / 面条）：哪些不能买](../01-food/infant-food.md)
