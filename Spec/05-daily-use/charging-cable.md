@@ -2,12 +2,11 @@
 
 > 版本：v1.0｜状态：✅ 完成｜更新：2026-12-03
 
-> 定位：**只讲手机 / 平板用的充电数据线**（Lightning、USB-C、Micro-USB），不含充电头与充电宝（另见 [phone-charger.md](phone-charger.md)、[power-bank.md](power-bank.md)）。数据线**不在 CCC 强制目录**，不能靠“CCC 标志”判断，本页按四条硬线筛：**是否假冒原装、Lightning 是否有 MFi、C-C 线是否有 e-marker / 真实功率、阻燃与压降是否合格**。
-
-> 结论（照这个点）：**别买——9.9 元级三无线、进 5 元卖 8 元的“原装线”、无 MFi 的 Lightning 线、标 100W/240W 却无 e-marker 的 C-C 线、阻燃失效或压降过大的型号。**
-
+> 结论：**别买——9.9 元级三无线、进 5 元卖 8 元的“原装线”、无 MFi 的 Lightning 线、标 100W/240W 却无 e-marker 的 C-C 线、阻燃失效或压降过大的型号。**
 
 ## 一、先划线：数据线不在 CCC 目录，判断标准另有一套
+
+**只讲手机 / 平板用的充电数据线**（Lightning、USB-C、Micro-USB），不含充电头与充电宝（另见 [phone-charger.md](phone-charger.md)、[power-bank.md](power-bank.md)）。数据线**不在 CCC 强制目录**，不能靠“CCC 标志”判断，本页按四条硬线筛：**是否假冒原装、Lightning 是否有 MFi、C-C 线是否有 e-marker / 真实功率、阻燃与压降是否合格**。
 
 - **数据线本身不在 CCC 强制目录**：CCC 管的是充电头 / 电源适配器等；2024-08-01 新增 CCC 的是移动电源 / 锂电池。**“CCC 认证数据线”不是有效卖点**，线材要看接口认证与电气规格。
 - **Lightning 线看 MFi**：苹果官方明确，假冒或未认证 Lightning 配件可能导致设备损坏、线材易断、接头过热 / 脱落、无法充电或同步；正品 Lightning 转 USB 线在距 USB 头约 18 厘米处印有“Designed by Apple in California”及 12 位序列号，第三方认证线包装有 MFi 标志。

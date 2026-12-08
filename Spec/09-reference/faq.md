@@ -4,11 +4,10 @@
 
 > 结论：**30 个最常被问的问题，全部给一句话答案并直达对应页。** 判读口径与全库一致：只把官方文书、法院判决、消协比较试验当依据；媒体调查只能作线索，不单独支撑“不能买”。
 >
-> 一句话：30 个最常被问的问题，全部给一句话答案并直达对应页。
->
-> 同主题互链：[quick-lookup](quick-lookup.md)（场景速查）、[verdict-card](verdict-card.md)（结论卡）、[evidence-backlog](evidence-backlog.md)（证据分级）、[official-sources](official-sources.md)（官方来源检索）、[ROADMAP](../../ROADMAP.md)（阶段计划）。
 
 ## 一、判读口径（Q1–Q10）
+
+30 个最常被问的问题，全部给一句话答案并直达对应页。
 
 ### Q1. 为什么只认官方文书？
 
@@ -141,3 +140,7 @@ A＝本页有 ≥2 条官方原始文书链接；B＝1 条官方或权威媒体�
 - 官方来源与检索模板见 [official-sources](official-sources.md)；月度通报入口见 [official-feed](official-feed.md)。
 - [市场监管总局 食品安全抽检监测司（抽检通报栏目）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/)
 - [市场监管总局官网（处罚与召回入口）](https://www.samr.gov.cn/)
+
+## 相关
+
+- [quick-lookup](quick-lookup.md)（场景速查）、[verdict-card](verdict-card.md)（结论卡）、[evidence-backlog](evidence-backlog.md)（证据分级）、[official-sources](official-sources.md)（官方来源检索）、[ROADMAP](../../ROADMAP.md)（阶段计划）。
