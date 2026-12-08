@@ -264,7 +264,7 @@
 | [mattress.md](Spec/03-living/mattress.md) | ✅ | v1.0 | 2026-12-08 |
 | [microwave.md](Spec/03-living/microwave.md) | ✅ | v0.8 | 2026-12-08 |
 | [mite-cleaner.md](Spec/03-living/mite-cleaner.md) | ✅ | v0.8 | 2026-12-08 |
-| [new-energy-car.md](Spec/03-living/new-energy-car.md) | ✅ | v1.1 | 2026-12-08 |
+| [new-energy-car.md](Spec/03-living/new-energy-car.md) | ✅ | v1.2 | 2026-12-08 |
 | [ninebot.md](Spec/03-living/ninebot.md) | ✅ | v1.0 | 2026-12-08 |
 | [niu.md](Spec/03-living/niu.md) | ✅ | v1.0 | 2026-12-08 |
 | [office-chair.md](Spec/03-living/office-chair.md) | ✅ | v1.1 | 2026-12-08 |
