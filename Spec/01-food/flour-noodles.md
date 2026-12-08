@@ -90,7 +90,8 @@
 ## 相关
 
 - [rice.md](rice.md)：大米
-- [instant-noodles.md](instant-noodles.md)：方便面
+- [instant-noodles.md](instant-noodles.md)：方便面（袋装 / 桶装 / 干脆面 / 拌面）
+- [quick-rice-noodles.md](quick-rice-noodles.md)：速食粉面（螺蛳粉 / 酸辣粉 / 方便米粉）
 - [frozen-food.md](frozen-food.md)：速冻水饺/汤圆
 - [bakery.md](bakery.md)：面包/糕点
 - [food-safety.md](food-safety.md)：食品通用安全
