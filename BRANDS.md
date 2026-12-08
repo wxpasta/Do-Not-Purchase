@@ -2,7 +2,7 @@
 
 > 汇总各分类文件中的品牌 / 主体。口径同 README：**不要买** = 原则性问题；**少买** = 有已知风险，买前心里有数。
 > 每条详情、处罚结果、来源见对应分类文件；本页只做品牌速查。
-> 注：`acquired-foreign-brands.md`（被收购品牌）属认知校准，不是抵制对象；`additive-gap.md` 是添加剂、`dairy-guide.md` 是选购指南，不在本清单内。
+> 注：`acquired-foreign-brands.md`（被收购品牌）属认知校准，不是抵制对象；`additive-gap.md` 是添加剂、`dairy-guide.md` 是牛奶／奶制品专表，不在本清单内。
 
 ## 一、不要买（原则抵制）
 

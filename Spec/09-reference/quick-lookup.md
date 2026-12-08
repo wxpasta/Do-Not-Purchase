@@ -134,7 +134,7 @@
 - [食用油（花生油 / 菜籽油 / 调和油）：哪些不能买](../01-food/cooking-oil.md)
 - [库迪咖啡（Cotti Coffee）：哪些具体饮品别买 / 少买 / 可买](../01-food/cotti.md)
 - [腊肉 / 香肠 / 腌腊制品：哪些不能买](../01-food/cured-meat.md)
-- [少买——奶制品避坑](../01-food/dairy-guide.md)
+- [牛奶 / 奶制品：哪些不能买](../01-food/dairy-guide.md)
 - [蜜饯 / 果干 / 凉果：哪些不能买](../01-food/dried-fruit.md)
 - [少买——食品安全问题](../01-food/food-safety.md)
 - [速冻食品 / 丸子 / 火锅料：哪些不能买](../01-food/frozen-food.md)

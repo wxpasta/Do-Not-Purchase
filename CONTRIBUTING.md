@@ -134,7 +134,7 @@
 | 快时尚 / 服装质量 | `Spec/02-clothing/fashion-quality.md` |
 | 装修 / 家居 | `Spec/03-living/home-renovation.md` |
 | 出行 / 交通 | `Spec/04-travel/travel-pitfalls.md` |
-| 奶制品选购 | `Spec/01-food/dairy-guide.md` |
+| 牛奶 / 奶制品 | `Spec/01-food/dairy-guide.md` |
 | 日常小物件（洗护 / 卫生巾 / 数码配件 / 小家电 / 厨房用品） | `Spec/05-daily-use/daily-items.md` |
 | 预付跑路 / 会销坑老 | `Spec/07-services/prepaid-scams.md` |
 | 儿童玩具 / 童装 / 文具作业本 | `Spec/06-kids/kids-products.md` |

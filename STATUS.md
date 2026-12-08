@@ -25,16 +25,17 @@
 
 | 证据等级 | 页数 | 占比 | 含义 |
 | ---- | ---: | ---: | ---- |
-| A | 291 | 87% | 可直接引用原始文书 |
-| B | 39 | 12% | 权威媒体转述，可作依据 |
+| A | 292 | 88% | 可直接引用原始文书 |
+| B | 38 | 11% | 权威媒体转述，可作依据 |
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
 | **合计** | **333** | **100%** | — |
 
-- 全库外链 **2655** 条；官方原始链接 **1705** 条；自媒体/短视频转载链接 **40** 条。
-- 仍含转载来源的页面 **22** 页，清单见 `README.md` 末尾说明；优先处理清单：
+- 全库外链 **2670** 条；官方原始链接 **1713** 条；自媒体/短视频转载链接 **41** 条。
+- 仍含转载来源的页面 **23** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/canned-food.md`
   - `Spec/01-food/cotti.md`
+  - `Spec/01-food/dairy-guide.md`
   - `Spec/01-food/ham-sausage.md`
   - `Spec/01-food/lemon-water.md`
   - `Spec/01-food/luckin.md`
@@ -44,8 +45,7 @@
   - `Spec/02-clothing/knitwear.md`
   - `Spec/02-clothing/leather.md`
   - `Spec/02-clothing/outerwear-suit.md`
-  - `Spec/02-clothing/outlet-vs-counter.md`
-  - 其余 10 页见 `Spec/09-reference/backlog.md` 阶段 A 清单
+  - 其余 11 页见 `Spec/09-reference/backlog.md` 阶段 A 清单
 
 ## 三、证据存量分级
 
@@ -117,7 +117,7 @@
 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.0 | 2026-12-08 |
 | [cotti.md](Spec/01-food/cotti.md) | ✅ | v1.0 | 2026-12-08 |
 | [cured-meat.md](Spec/01-food/cured-meat.md) | ✅ | v1.0 | 2026-12-08 |
-| [dairy-guide.md](Spec/01-food/dairy-guide.md) | ✅ | v1.0 | 2026-12-08 |
+| [dairy-guide.md](Spec/01-food/dairy-guide.md) | ✅ | v1.1 | 2026-12-08 |
 | [dried-fruit.md](Spec/01-food/dried-fruit.md) | ✅ | v1.1 | 2026-12-08 |
 | [eggs.md](Spec/01-food/eggs.md) | ✅ | v1.0 | 2026-12-08 |
 | [energy-drinks.md](Spec/01-food/energy-drinks.md) | ✅ | v1.0 | 2026-12-08 |
