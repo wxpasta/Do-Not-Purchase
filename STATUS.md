@@ -30,7 +30,7 @@
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
 | **合计** | **335** | **100%** | — |
 
-- 全库外链 **2692** 条；官方原始链接 **1729** 条；自媒体/短视频转载链接 **41** 条。
+- 全库外链 **2693** 条；官方原始链接 **1730** 条；自媒体/短视频转载链接 **41** 条。
 - 仍含转载来源的页面 **23** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/canned-food.md`
@@ -264,7 +264,7 @@
 | [mattress.md](Spec/03-living/mattress.md) | ✅ | v1.0 | 2026-12-08 |
 | [microwave.md](Spec/03-living/microwave.md) | ✅ | v0.8 | 2026-12-08 |
 | [mite-cleaner.md](Spec/03-living/mite-cleaner.md) | ✅ | v0.8 | 2026-12-08 |
-| [new-energy-car.md](Spec/03-living/new-energy-car.md) | ✅ | v1.0 | 2026-12-08 |
+| [new-energy-car.md](Spec/03-living/new-energy-car.md) | ✅ | v1.1 | 2026-12-08 |
 | [ninebot.md](Spec/03-living/ninebot.md) | ✅ | v1.0 | 2026-12-08 |
 | [niu.md](Spec/03-living/niu.md) | ✅ | v1.0 | 2026-12-08 |
 | [office-chair.md](Spec/03-living/office-chair.md) | ✅ | v1.1 | 2026-12-08 |
@@ -316,7 +316,7 @@
 | [body-wash.md](Spec/05-daily-use/body-wash.md) | ✅ | v1.0 | 2026-12-08 |
 | [ceramics.md](Spec/05-daily-use/ceramics.md) | ✅ | v1.0 | 2026-12-08 |
 | [charging-cable.md](Spec/05-daily-use/charging-cable.md) | ✅ | v1.0 | 2026-12-08 |
-| [clogs.md](Spec/05-daily-use/clogs.md) | ✅ | v1.0 |  |
+| [clogs.md](Spec/05-daily-use/clogs.md) | ✅ | v1.0 | 2026-12-08 |
 | [contact-lens.md](Spec/05-daily-use/contact-lens.md) | ✅ | v1.0 | 2026-12-08 |
 | [cookware.md](Spec/05-daily-use/cookware.md) | ✅ | v1.0 | 2026-12-08 |
 | [cosmetics.md](Spec/05-daily-use/cosmetics.md) | ✅ | v1.0 | 2026-12-08 |
@@ -355,7 +355,7 @@
 | [power-bank.md](Spec/05-daily-use/power-bank.md) | ✅ | v1.1 | 2026-12-08 |
 | [power-strip.md](Spec/05-daily-use/power-strip.md) | ✅ | v1.0 | 2026-12-08 |
 | [protective-gear.md](Spec/05-daily-use/protective-gear.md) | ✅ | v1.1 | 2026-12-08 |
-| [sandals.md](Spec/05-daily-use/sandals.md) | ✅ | v1.0 |  |
+| [sandals.md](Spec/05-daily-use/sandals.md) | ✅ | v1.0 | 2026-12-08 |
 | [shampoo.md](Spec/05-daily-use/shampoo.md) | ✅ | v1.0 | 2026-12-08 |
 | [shaver.md](Spec/05-daily-use/shaver.md) | ✅ | v1.0 | 2026-12-08 |
 | [slippers.md](Spec/05-daily-use/slippers.md) | ✅ | v1.3 | 2026-12-08 |
