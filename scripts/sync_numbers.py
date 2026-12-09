@@ -1,0 +1,196 @@
+#!/usr/bin/env python3
+"""把 README / quick-lookup / coverage-matrix / backlog 里手写的数字，统一改写成当前真实值。
+
+背景：这批数字以前靠人记，改完正文忘了改首页，结果 README 写 331 页、实际 341 页。
+现在的口径是——**所有能算出来的数字都从仓库现状算，不手写**；CI 跑一遍本脚本，
+只要 `git diff` 不为空就说明有人手改了数字或忘了跑，直接失败。
+
+能同步的：
+  1. README 顶部「数字：…」整行（页数 / 完成数 / A·B·C / 外链 / 图片张数）
+  2. README 目录列表各「—— N 页」
+  3. README 第 2 步「N 条场景速查」
+  4. quick-lookup 开头两处「N 条高频场景（五张表）」
+  5. quick-lookup 第六节「全量页入口（N 页）」与各 `### 标题（dir，N 页）`
+  6. coverage-matrix 两处总页数
+  7. backlog 第一节标题的总页数
+
+用法：python3 scripts/sync_numbers.py [--check]
+  --check 只比对不改写，有差异返回 1（CI 用）
+"""
+import glob
+import os
+import re
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "scripts"))
+import status as st  # noqa: E402
+
+CHECK = "--check" in sys.argv
+
+DIRS = ["01-food", "02-clothing", "03-living", "04-travel",
+        "05-daily-use", "06-kids", "07-services", "08-boycott", "09-reference"]
+
+
+def read(p):
+    return open(os.path.join(ROOT, p), encoding="utf-8").read()
+
+
+def write(p, s):
+    with open(os.path.join(ROOT, p), "w", encoding="utf-8") as f:
+        f.write(s)
+
+
+def page_files():
+    out = []
+    for root, _, files in os.walk(os.path.join(ROOT, "Spec")):
+        for f in files:
+            if not f.endswith(".md"):
+                continue
+            p = os.path.relpath(os.path.join(root, f), ROOT).replace(os.sep, "/")
+            if p in st.NON_PAGE:
+                continue
+            out.append(p)
+    return sorted(out)
+
+
+def stats():
+    pages = page_files()
+    a = b = c = 0
+    links = off = rep = 0
+    for p in pages:
+        whole = read(p)
+        # 外链按全页算（与 STATUS.md 的“全库外链”同口径）；等级只看「资料来源」节
+        links += len(re.findall(r"\]\((https?://[^)]+)\)", whole))
+        n, o, r, lv = st.evidence(st.source_segment(whole))
+        off += o
+        rep += r
+        a += lv == "A"
+        b += lv == "B"
+        c += lv == "C"
+    per_dir = {d: sum(1 for p in pages if p.split("/")[1] == d) for d in DIRS}
+    cards = len(glob.glob(os.path.join(ROOT, "Spec/09-reference/assets/verdict-card-*.png")))
+    return dict(total=len(pages), a=a, b=b, cc=c, links=links, off=off, rep=rep,
+                per_dir=per_dir, cards=cards)
+
+
+def table_rows(md, section_start, section_end=None):
+    """数某个二级标题下、以 | 开头且非表头/分隔行的行数。"""
+    body = md[section_start:section_end]
+    n = 0
+    for line in body.splitlines():
+        if not line.startswith("|"):
+            continue
+        cells = [x.strip() for x in line.strip().strip("|").split("|")]
+        if not cells or cells[0] in ("",) or set(cells[0]) <= set("-: "):
+            continue
+        if cells[0] in ("场景", "品类", "入口", "表"):
+            continue
+        n += 1
+    return n
+
+
+def main():
+    s = stats()
+    changed = []
+
+    # ---- 1/3 README ----
+    rd = read("README.md")
+    old = rd
+    rd = re.sub(
+        r"> 数字：\*\*\d+ 页\*\*（✅ 完成 \d+｜🟡 \d+｜📄 \d+，\d+%）｜证据 \*\*A \d+ · B \d+ · C \d+\*\*｜外链 \*\*\d+\*\* 条，图片 \*\*\d+\*\* 张",
+        f"> 数字：**{s['total']} 页**（✅ 完成 {s['total']}｜🟡 0｜📄 0，100%）"
+        f"｜证据 **A {s['a']} · B {s['b']} · C {s['cc']}**｜外链 **{s['links']}** 条，图片 **{s['cards']}** 张",
+        rd)
+    for d, n in s["per_dir"].items():
+        rd = re.sub(rf"(\]\(Spec/{d}\) —— )\d+( 页)", rf"\g<1>{n}\g<2>", rd)
+    ql_md = read("Spec/09-reference/quick-lookup.md")
+    # 场景速查条数 = 前五节表格行数合计
+    starts = [m.start() for m in re.finditer(r"^## [一二三四五]、", ql_md, re.M)]
+    sec6 = ql_md.index("## 六、")
+    scenes = 0
+    for i, st_pos in enumerate(starts):
+        end = starts[i + 1] if i + 1 < len(starts) else sec6
+        scenes += table_rows(ql_md, st_pos, end)
+    rd = re.sub(r"—— \d+ 条场景速查", f"—— {scenes} 条场景速查", rd)
+    if rd != old:
+        changed.append("README.md")
+        if not CHECK:
+            write("README.md", rd)
+
+    # ---- 4/5 quick-lookup ----
+    ql = read("Spec/09-reference/quick-lookup.md")
+    old = ql
+    ql = re.sub(r"本页共收录 \d+ 条高频场景（五张表）", f"本页共收录 {scenes} 条高频场景（五张表）", ql)
+    # 全量入口页数 = 第六节的项目符号条数
+    tail = ql[ql.index("## 六、"):]
+    entries = len(re.findall(r"^- \[", tail, re.M))
+    ql = re.sub(r"## 六、全量页入口（\d+ (?:页|条)，按目录）",
+                f"## 六、全量页入口（{entries} 条，按目录）", ql)
+    for d, n in s["per_dir"].items():
+        ql = re.sub(rf"(（{d}，)\d+( 页）)", rf"\g<1>{n}\g<2>", ql)
+    if ql != old:
+        changed.append("Spec/09-reference/quick-lookup.md")
+        if not CHECK:
+            write("Spec/09-reference/quick-lookup.md", ql)
+
+    # ---- 6 coverage-matrix ----
+    cm = read("Spec/09-reference/coverage-matrix.md")
+    old = cm
+    cm = re.sub(r"（\d{4}-\d{2}-\d{2}，\d+ 页）", f"（{st_date()!s}，{s['total']} 页）", cm)
+    cm = re.sub(r"为准：\*\*\d+ 页\*\*", f"为准：**{s['total']} 页**", cm)
+    cm = re.sub(r"为准：A \d+ / B \d+ / C \d+", f"为准：A {s['a']} / B {s['b']} / C {s['cc']}", cm)
+    if cm != old:
+        changed.append("Spec/09-reference/coverage-matrix.md")
+        if not CHECK:
+            write("Spec/09-reference/coverage-matrix.md", cm)
+
+    # ---- 7 backlog ----
+    bl = read("Spec/09-reference/backlog.md")
+    old = bl
+    bl = re.sub(r"## 一、现状（\d+ 页", f"## 一、现状（{s['total']} 页", bl)
+    if bl != old:
+        changed.append("Spec/09-reference/backlog.md")
+        if not CHECK:
+            write("Spec/09-reference/backlog.md", bl)
+
+    # ---- 一致性：第六节入口必须覆盖每个正文页（台账页除外） ----
+    tail = read("Spec/09-reference/quick-lookup.md")
+    tail = tail[tail.index("## 六、"):]
+    linked = {p[3:] for p in re.findall(r"\]\((\.\./[^)]+\.md)\)", tail)}
+    # 台账页不登记入口；quick-lookup 自己不给自己的入口
+    need = {p.split("Spec/", 1)[1] for p in page_files()} - set(st.NON_PAGE) - {"09-reference/quick-lookup.md"}
+    lacking = sorted(need - linked)
+    if lacking:
+        print("以下正文页没有第六节入口：" + "、".join(lacking), file=sys.stderr)
+        return 1
+
+    # ---- 一致性：图层数也要对上 verdict-card.md ----
+    vc = read("Spec/09-reference/verdict-card.md")
+    m = re.search(r"(\d+) 张竖版 3:4", vc)
+    if m and int(m.group(1)) != s["cards"]:
+        print(f"verdict-card.md 写 {m.group(1)} 张图卡，assets 实际 {s['cards']} 张", file=sys.stderr)
+        return 1
+
+    if CHECK:
+        if changed:
+            print("数字与仓库现状不一致：" + "、".join(changed), file=sys.stderr)
+            return 1
+        print("numbers OK")
+        return 0
+    print("synced " + (", ".join(changed) if changed else "0 file"))
+    return 0
+
+
+def st_date():
+    """取最近一次提交日期，作为 coverage-matrix 的“数据取自”日期。"""
+    import subprocess
+    try:
+        return subprocess.check_output(["git", "log", "-1", "--format=%ad", "--date=short"],
+                                       cwd=ROOT, text=True).strip() or "—"
+    except Exception:
+        return "—"
+
+
+if __name__ == "__main__":
+    sys.exit(main())

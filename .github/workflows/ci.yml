@@ -28,6 +28,16 @@ jobs:
             exit 1
           fi
 
+      - name: 数字必须与仓库现状一致（README / quick-lookup / 覆盖矩阵 / backlog）
+        run: |
+          python3 scripts/sync_numbers.py --check || {
+            echo "::error::README 等处的页数 / A·B·C / 外链 / 速查条数是手写旧值，请本地跑 python3 scripts/sync_numbers.py 后一起提交"
+            exit 1
+          }
+
+      - name: 样式与结构守门（禁止“可买” / catalog 覆盖 / 章节序号连续 / 入口齐全）
+        run: python3 scripts/check_style.py
+
       - name: 页数覆盖断言（共 N 页 = 全 ✅，无 🟡 / 📄，完成率 100%）
         run: |
           python3 - <<'PY'

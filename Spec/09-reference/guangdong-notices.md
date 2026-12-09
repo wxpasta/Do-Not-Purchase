@@ -61,20 +61,7 @@
 5. **炸货看酸价、饼干看过氧化值**：说明油反复用或存太久。
 6. **儿童用品认召回批号**：广州备案召回的三款（连体衣 80/48、mr. baby 26–35 码、2021 批儿童皮鞋）直接别碰。
 
-## 资料来源
-
-- [广东省市场监管局《关于 17 批次食品不合格情况的通告（2026 年第 45 期）》（泡卤凤爪、恒大冰泉、观音山矿泉水、香脆仁面、九制杨桃、酸梅粉甜蜜素）](https://amr.gd.gov.cn/zwgk/zdlyxxgk/cjjc/spcj/content/post_4963818.html)
-- [广东省市场监管局《关于 18 批次食品不合格情况的通告（2026 年第 46 期）》（燕麦麦片霉菌、紫薯花生软糖、竹盐鸡粉铅、甘草黄榄肉、甘草油柑）](https://amr.gd.gov.cn/zwgk/tzgg/content/post_4967609.html)
-- [广东省市场监管局《关于 16 批次食品不合格情况的通告（2026 年第 47 期）》（牛肉粒、小黑饼干、真元酒、八珍娘米酒、五子衍宗酒）](https://amr.gd.gov.cn/zwgk/tzgg/content/post_4975211.html)
-- [广东省市场监管局《关于 21 批次食品不合格情况的通告（2026 年第 37 期）》（富贵豆花生、清远白切鸡、香菇菜脯、菜干）](https://amr.gd.gov.cn/zwgk/zdlyxxgk/ssj/content/post_4945892.html)
-- [广东省市场监管局《关于 23 批次食品不合格情况的通告（2026 年第 33 期）》（啤酒豆、小米锅巴、二曲酒、霸王鞭、甜香麻花）](https://amr.gd.gov.cn/gkmlpt/content/4/4924/mpost_4924763.html)
-- [东莞市政府《食品监督风险控制通告》（"粤澳人家"椰蓉姜汁软糕菌落总数，售 24 盒）](https://www.dg.gov.cn/attachment/0/391/391560/4501185.pdf)
-- [广州市市场监管局《广东衣酷文化发展股份有限公司召回部分藤之木工房牌连体衣-襟蛤》（7 件，附件抗拉强力不符 GB 31701）](https://scjgj.gz.gov.cn/zwgk/zdlyxxgk/xfpzh/content/post_11063048.html)
-- [广州市市场监管局《广州市优升电子商务有限公司召回部分 mr. baby 牌文艺小皮鞋》（14 件，邻苯二甲酸酯）](https://scjgj.gz.gov.cn/zwgk/zdlyxxgk/xfpzh/content/post_10629168.html)
-- [广州市市场监管局《召回部分 Mr. baby 牌儿童皮鞋》（重金属+邻苯超 GB 30585—2024）](https://scjgj.gz.gov.cn/zwgk/zdlyxxgk/xfpzh/content/post_10421769.html)
-- [南方+《发现 7 批次校服不合格！广州公布中小学校服质量抽查结果》（2.73%、实物 3 批次、四家不合格主体）](https://www.nfnews.com/content/z6L5x7NKoe.html)
-
-## 八、2026 年 11 月广东通告编号速查（本轮各页引用）
+## 五、2026 年 11 月广东通告编号速查（本轮各页引用）
 
 | 文号 / 期号 | 日期 | 内容要点 | 已落到哪一页 |
 | ---- | ---- | ---- | ---- |
@@ -91,7 +78,7 @@
 
 **入口**：广东省市监局 通知公告 https://amr.gd.gov.cn/zwgk/tzgg/ ；食品抽检栏目 https://amr.gd.gov.cn/zwgk/zdlyxxgk/cjjc/spcj/ ；不合格且逾期不改正公告 https://amr.gd.gov.cn/gkmlpt/content/4/4940/mpost_4940320.html
 
-## 九、2026 年第 119 号：57 种产品 286 款不合格（家电/小电器总账）
+## 六、2026 年第 119 号：57 种产品 286 款不合格（家电/小电器总账）
 
 广东省局 2026-09-21 发布《2025 年电冰箱等 57 种产品质量监督抽查情况的通告》，**286 款不合格，线下 56 款、线上 230 款**（线上占 80%）；**13 家生产单位连续 2 年不合格**（名单见附件 2）。
 
@@ -120,3 +107,16 @@
 **来源**
 
 - [广东省市监局《关于 2025 年电冰箱等 57 种产品质量监督抽查情况的通告》（2026 年第 119 号，2026-09-21）](https://amr.gd.gov.cn/zwgk/tzgg/content/post_4958429.html)
+
+## 资料来源
+
+- [广东省市场监管局《关于 17 批次食品不合格情况的通告（2026 年第 45 期）》（泡卤凤爪、恒大冰泉、观音山矿泉水、香脆仁面、九制杨桃、酸梅粉甜蜜素）](https://amr.gd.gov.cn/zwgk/zdlyxxgk/cjjc/spcj/content/post_4963818.html)
+- [广东省市场监管局《关于 18 批次食品不合格情况的通告（2026 年第 46 期）》（燕麦麦片霉菌、紫薯花生软糖、竹盐鸡粉铅、甘草黄榄肉、甘草油柑）](https://amr.gd.gov.cn/zwgk/tzgg/content/post_4967609.html)
+- [广东省市场监管局《关于 16 批次食品不合格情况的通告（2026 年第 47 期）》（牛肉粒、小黑饼干、真元酒、八珍娘米酒、五子衍宗酒）](https://amr.gd.gov.cn/zwgk/tzgg/content/post_4975211.html)
+- [广东省市场监管局《关于 21 批次食品不合格情况的通告（2026 年第 37 期）》（富贵豆花生、清远白切鸡、香菇菜脯、菜干）](https://amr.gd.gov.cn/zwgk/zdlyxxgk/ssj/content/post_4945892.html)
+- [广东省市场监管局《关于 23 批次食品不合格情况的通告（2026 年第 33 期）》（啤酒豆、小米锅巴、二曲酒、霸王鞭、甜香麻花）](https://amr.gd.gov.cn/gkmlpt/content/4/4924/mpost_4924763.html)
+- [东莞市政府《食品监督风险控制通告》（"粤澳人家"椰蓉姜汁软糕菌落总数，售 24 盒）](https://www.dg.gov.cn/attachment/0/391/391560/4501185.pdf)
+- [广州市市场监管局《广东衣酷文化发展股份有限公司召回部分藤之木工房牌连体衣-襟蛤》（7 件，附件抗拉强力不符 GB 31701）](https://scjgj.gz.gov.cn/zwgk/zdlyxxgk/xfpzh/content/post_11063048.html)
+- [广州市市场监管局《广州市优升电子商务有限公司召回部分 mr. baby 牌文艺小皮鞋》（14 件，邻苯二甲酸酯）](https://scjgj.gz.gov.cn/zwgk/zdlyxxgk/xfpzh/content/post_10629168.html)
+- [广州市市场监管局《召回部分 Mr. baby 牌儿童皮鞋》（重金属+邻苯超 GB 30585—2024）](https://scjgj.gz.gov.cn/zwgk/zdlyxxgk/xfpzh/content/post_10421769.html)
+- [南方+《发现 7 批次校服不合格！广州公布中小学校服质量抽查结果》（2.73%、实物 3 批次、四家不合格主体）](https://www.nfnews.com/content/z6L5x7NKoe.html)

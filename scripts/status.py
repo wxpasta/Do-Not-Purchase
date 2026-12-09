@@ -59,6 +59,10 @@ OFFICIAL_HOST = ("gov.cn", "samrdprc.org.cn", "cpsc.gov", "justice.gov", "europa
                 # 批次 140：逐条核实后的境外监管 / 政府公共机构 / 国家级公益事业单位
                 "gov.hk", "gov.uk", "gov.mo", "gov.sg", "oag.ca.gov", "nhtsa.gov", "elsakerhetsverket.se", "ccpc.ie",
                 "meti.go.jp", "economie.gouv.fr", "cfsa.net.cn", "cdr-adr.org.cn", "who.int", "ciss.go.kr")
+# 批次 283：商业数据库（企业信息 / 招投标 / 工商聚合）只能当线索，不能当证据——
+# 它们是对官方文书的二次汇编，页面引用了也只能算 B 级上限。
+COMMERCIAL_HOST = ("tianyancha.com", "qcc.com", "shuidi.cn", "aiqicha.baidu.com", "qixin.com", "qimai.cn", "iprdb.com")
+
 REPOST_HOST = ("iesdouyin.com", "douyin.com", "toutiao.com", "weibo.cn", "weibo.com", "baijiahao.baidu.com", "xiaohongshu.com")
 MEDIA_HOST = ("cctv.com", "cnr.cn", "gmw.cn", "news.cn", "xinhuanet.com", "people.com.cn", "thepaper.cn", "sina.com.cn", "caixin.com", "jiemian.com",
               # 批次 140：核实为主管单位直属 / 中央主流新闻网站
@@ -147,18 +151,22 @@ def grade_page(t):
 def evidence(s):
     """返回 (外链数, 官方数, 转载数, 等级)。A=官方≥2；B=官方1或权威媒体≥1；C=仅转载/无外链。"""
     urls = re.findall(r"\]\((https?://[^)]+)\)", s)
-    off = rep = med = 0
+    off = rep = med = com = 0
     for u in urls:
         h = _host(u)
+        if any(h.endswith(x) for x in COMMERCIAL_HOST):
+            com += 1
+            continue
         if any(h.endswith(x) for x in OFFICIAL_HOST):
             off += 1
         elif any(h.endswith(x) for x in REPOST_HOST):
             rep += 1
         elif any(h.endswith(x) for x in MEDIA_HOST):
             med += 1
-    if off >= 2:
+    # 商业数据库不能单独把页面撑到 A：只要引用过，最高 B
+    if off >= 2 and com == 0:
         lv = "A"
-    elif off >= 1 or med >= 1:
+    elif off >= 1 or med >= 1 or com >= 1:
         lv = "B"
     else:
         lv = "C"
