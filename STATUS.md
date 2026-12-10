@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **389** 页：✅ 完成 **389**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
+> 自动生成：`python3 scripts/status.py`。共 **390** 页：✅ 完成 **390**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 > 当前阶段：**E**（E1 发布闭环 → E2 证据存量分级 → E3 覆盖矩阵＋补页 → E4 月度官方 feed → E5 可读性 → E6 质量守门）；阶段 A–D 已收尾，设计见 `ROADMAP.md` v2.0。
 
@@ -12,12 +12,12 @@
 | 服装（`02-clothing`） | 33 | 33 | 0 | 0 | 100% |
 | 居家 / 家电 / 出行硬件（`03-living`） | 90 | 90 | 0 | 0 | 100% |
 | 出行（`04-travel`） | 3 | 3 | 0 | 0 | 100% |
-| 日化 / 日用（`05-daily-use`） | 57 | 57 | 0 | 0 | 100% |
+| 日化 / 日用（`05-daily-use`） | 58 | 58 | 0 | 0 | 100% |
 | 儿童（`06-kids`） | 34 | 34 | 0 | 0 | 100% |
 | 服务 / 预付（`07-services`） | 33 | 33 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 39 | 39 | 0 | 0 | 100% |
-| **合计** | **389** | **389** | **0** | **0** | **100%** |
+| **合计** | **390** | **390** | **0** | **0** | **100%** |
 
 ## 二、证据质量看板
 
@@ -25,12 +25,12 @@
 
 | 证据等级 | 页数 | 占比 | 含义 |
 | ---- | ---: | ---: | ---- |
-| A | 337 | 87% | 可直接引用原始文书 |
+| A | 338 | 87% | 可直接引用原始文书 |
 | B | 49 | 13% | 权威媒体转述，可作依据 |
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
-| **合计** | **389** | **100%** | — |
+| **合计** | **390** | **100%** | — |
 
-- 全库外链 **3104** 条；官方原始链接 **2105** 条；自媒体/短视频转载链接 **41** 条。
+- 全库外链 **3119** 条；官方原始链接 **2114** 条；自媒体/短视频转载链接 **41** 条。
 - 仍含转载来源的页面 **23** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/canned-food.md`
@@ -119,7 +119,7 @@
 | [chicken-essence.md](Spec/01-food/chicken-essence.md) | ✅ | v1.0 | 2026-12-10 |
 | [coffee.md](Spec/01-food/coffee.md) | ✅ | v2.1 | 2026-12-09 |
 | [cold-noodles.md](Spec/01-food/cold-noodles.md) | ✅ | v1.0 | 2026-12-10 |
-| [condiment.md](Spec/01-food/condiment.md) | ✅ | v1.3 | 2026-12-10 |
+| [condiment.md](Spec/01-food/condiment.md) | ✅ | v1.4 | 2026-12-10 |
 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.1 | 2026-12-10 |
 | [cooking-wine.md](Spec/01-food/cooking-wine.md) | ✅ | v1.0 | 2026-12-10 |
 | [cotti.md](Spec/01-food/cotti.md) | ✅ | v1.1 | 2026-12-08 |
@@ -160,7 +160,7 @@
 | [milk-tea.md](Spec/01-food/milk-tea.md) | ✅ | v1.3 | 2026-12-10 |
 | [mixue.md](Spec/01-food/mixue.md) | ✅ | v1.2 | 2026-12-10 |
 | [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | ✅ | v1.1 | 2026-12-08 |
-| [msg.md](Spec/01-food/msg.md) | ✅ | v1.0 | 2026-12-10 |
+| [msg.md](Spec/01-food/msg.md) | ✅ | v1.1 | 2026-12-10 |
 | [mutton.md](Spec/01-food/mutton.md) | ✅ | v1.1 | 2026-12-08 |
 | [nuts.md](Spec/01-food/nuts.md) | ✅ | v1.2 | 2026-12-10 |
 | [oyster-sauce.md](Spec/01-food/oyster-sauce.md) | ✅ | v1.0 | 2026-12-10 |
@@ -185,7 +185,7 @@
 | [seaweed.md](Spec/01-food/seaweed.md) | ✅ | v1.0 | 2026-12-10 |
 | [shanzhai-food.md](Spec/01-food/shanzhai-food.md) | ✅ | v1.1 | 2026-12-08 |
 | [shrimp.md](Spec/01-food/shrimp.md) | ✅ | v1.1 | 2026-12-08 |
-| [solid-beverage.md](Spec/01-food/solid-beverage.md) | ✅ | v1.0 |  |
+| [solid-beverage.md](Spec/01-food/solid-beverage.md) | ✅ | v1.0 | 2026-12-10 |
 | [soy-products.md](Spec/01-food/soy-products.md) | ✅ | v1.1 | 2026-12-10 |
 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.2 | 2026-12-10 |
 | [spice.md](Spec/01-food/spice.md) | ✅ | v1.0 | 2026-12-10 |
@@ -383,6 +383,7 @@
 | [luggage.md](Spec/05-daily-use/luggage.md) | ✅ | v1.1 | 2026-12-08 |
 | [mask.md](Spec/05-daily-use/mask.md) | ✅ | v1.1 | 2026-12-10 |
 | [maternity.md](Spec/05-daily-use/maternity.md) | ✅ | v1.0 | 2026-12-08 |
+| [medicated-patch.md](Spec/05-daily-use/medicated-patch.md) | ✅ | v1.0 | 2026-12-10 |
 | [mosquito.md](Spec/05-daily-use/mosquito.md) | ✅ | v1.1 | 2026-12-10 |
 | [oem-licensed.md](Spec/05-daily-use/oem-licensed.md) | ✅ | v1.1 | 2026-12-10 |
 | [pc-parts.md](Spec/05-daily-use/pc-parts.md) | ✅ | v1.0 | 2026-12-08 |
