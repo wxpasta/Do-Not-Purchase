@@ -169,6 +169,20 @@ def main():
             if abs(calc - stated) > 0.005:
                 problems.append(f"索引 {c[1]}：不合格率写 {stated}%，实算 {n}/{b}＝{calc}%")
 
+    # 5) 总局期号引用有没有写条号（只认「市监食检发〔2026〕N 号」，地方局文号如「柳南市监处罚〔2026〕20 号」不算）
+    missing = 0
+    for f in sorted(glob.glob(os.path.join(ROOT, "Spec", "01-food", "*.md"))):
+        for line in open(f, encoding="utf-8"):
+            if not line.startswith("|"):
+                continue
+            if not re.search(r"市监食检发〔2026〕\s*\d+\s*号", line):
+                continue
+            if re.search(r"第\s*[（(]?\s*[一二三四五六七八九十百\d]{1,3}\s*[）)]?\s*(?:项|条)", line):
+                continue
+            missing += 1
+    if missing:
+        print(f"warn: 品类页还有 {missing} 行引了总局期号但没写条号（读者无法回溯到条，不阻塞提交）")
+
     for n in notes:
         print(f"note: {n}")
     if problems:
