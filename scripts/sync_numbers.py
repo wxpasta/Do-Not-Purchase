@@ -154,6 +154,65 @@ def main():
         if not CHECK:
             write("Spec/09-reference/backlog.md", bl)
 
+    # ---- 8 standard-audit（标准号覆盖审计页，数字全由扫描回写） ----
+    sa = read("Spec/09-reference/standard-audit.md")
+    old = sa
+    STD = re.compile(
+        r"(GB(?:/T)?\s?\d{3,5}(?:\.\d+)?(?:-\d{4})?|QB/T\s?\d{3,5}(?:-\d{4})?"
+        r"|FZ/T\s?\d{3,5}(?:-\d{4})?|NY/T\s?\d{3,5}(?:-\d{4})?"
+        r"|T/[A-Z0-9]+\s?\d{3,5}(?:-\d{4})?|Q/[A-Z0-9]{2,10}\s?\d{2,6}(?:-\d{4})?)")
+    cnt, miss = {}, {}
+    freq = {"GB": 0, "GB/T": 0, "QB/T": 0, "FZ/T": 0, "Q/": 0, "NY/T": 0, "T/": 0}
+    for p in page_files():
+        d = p.split("/")[1]
+        cnt[d] = cnt.get(d, 0) + 1
+        hits = STD.findall(read(p))
+        if not hits:
+            miss[d] = miss.get(d, 0) + 1
+        for h in hits:
+            if h.startswith("GB/T"):
+                freq["GB/T"] += 1
+            elif h.startswith("GB "):
+                freq["GB"] += 1
+            elif h.startswith("QB/T"):
+                freq["QB/T"] += 1
+            elif h.startswith("FZ/T"):
+                freq["FZ/T"] += 1
+            elif h.startswith("NY/T"):
+                freq["NY/T"] += 1
+            elif h.startswith("Q/"):
+                freq["Q/"] += 1
+            elif h.startswith("T/"):
+                freq["T/"] += 1
+    total_sa = sum(cnt.values())
+    zero_sa = sum(miss.values())
+    has_sa = total_sa - zero_sa
+    pct_sa = round(zero_sa * 100 / total_sa) if total_sa else 0
+    sa = re.sub(r"全库 \d+ 页里，\d+ 页至少引了一个标准号，\d+ 页一个都没有",
+                f"全库 {total_sa} 页里，{has_sa} 页至少引了一个标准号，{zero_sa} 页一个都没有", sa)
+    LAB = {"01 食品": "01-food", "02 穿": "02-clothing", "03 家电／家居": "03-living",
+           "04 出行": "04-travel", "05 日用": "05-daily-use", "06 儿童": "06-kids",
+           "07 服务": "07-services", "08 抵制": "08-boycott", "09 索引": "09-reference"}
+    for lab, d in LAB.items():
+        c, n = cnt.get(d, 0), miss.get(d, 0)
+        pct_row = round(n * 100 / c) if c else 0
+        nb = f"**{n}**" if n == 0 else str(n)
+        sa = re.sub(
+            r"(\| " + re.escape(lab) + r" \| )\d+( \| )\*{0,2}\d+\*{0,2}( \| )\d+%( \|)",
+            lambda m, c=c, nb=nb, pct_row=pct_row: f"{m.group(1)}{c}{m.group(2)}{nb}{m.group(3)}{pct_row}%{m.group(4)}",
+            sa)
+    sa = re.sub(r"\| \*\*合计\*\* \| \*\*\d+\*\* \| \*\*\d+\*\* \| \*\*\d+%\*\* \|",
+                f"| **合计** | **{total_sa}** | **{zero_sa}** | **{pct_sa}%** |", sa)
+    sa = re.sub(
+        r"GB \d+ 处、GB/T \d+ 处、QB/T \d+ 处、FZ/T \d+ 处、Q/ \d+ 处、NY/T \d+ 处、T/ \d+ 处",
+        f"GB {freq['GB']} 处、GB/T {freq['GB/T']} 处、QB/T {freq['QB/T']} 处、"
+        f"FZ/T {freq['FZ/T']} 处、Q/ {freq['Q/']} 处、NY/T {freq['NY/T']} 处、T/ {freq['T/']} 处", sa)
+    sa = re.sub(r"`Spec/\*\*/\*\.md` 全部 \d+ 页", f"`Spec/**/*.md` 全部 {total_sa} 页", sa)
+    if sa != old:
+        changed.append("Spec/09-reference/standard-audit.md")
+        if not CHECK:
+            write("Spec/09-reference/standard-audit.md", sa)
+
     # ---- 一致性：第六节入口必须覆盖每个正文页（台账页除外） ----
     tail = read("Spec/09-reference/quick-lookup.md")
     tail = tail[tail.index("## 六、"):]
