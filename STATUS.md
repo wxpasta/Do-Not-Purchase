@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **341** 页：✅ 完成 **341**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
+> 自动生成：`python3 scripts/status.py`。共 **342** 页：✅ 完成 **342**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 > 当前阶段：**E**（E1 发布闭环 → E2 证据存量分级 → E3 覆盖矩阵＋补页 → E4 月度官方 feed → E5 可读性 → E6 质量守门）；阶段 A–D 已收尾，设计见 `ROADMAP.md` v2.0。
 
@@ -16,8 +16,8 @@
 | 儿童（`06-kids`） | 34 | 34 | 0 | 0 | 100% |
 | 服务 / 预付（`07-services`） | 33 | 33 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
-| 方法与索引（`09-reference`） | 23 | 23 | 0 | 0 | 100% |
-| **合计** | **341** | **341** | **0** | **0** | **100%** |
+| 方法与索引（`09-reference`） | 24 | 24 | 0 | 0 | 100% |
+| **合计** | **342** | **342** | **0** | **0** | **100%** |
 
 ## 二、证据质量看板
 
@@ -25,12 +25,12 @@
 
 | 证据等级 | 页数 | 占比 | 含义 |
 | ---- | ---: | ---: | ---- |
-| A | 289 | 85% | 可直接引用原始文书 |
+| A | 290 | 85% | 可直接引用原始文书 |
 | B | 49 | 14% | 权威媒体转述，可作依据 |
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
-| **合计** | **341** | **100%** | — |
+| **合计** | **342** | **100%** | — |
 
-- 全库外链 **2736** 条；官方原始链接 **1760** 条；自媒体/短视频转载链接 **41** 条。
+- 全库外链 **2740** 条；官方原始链接 **1764** 条；自媒体/短视频转载链接 **41** 条。
 - 仍含转载来源的页面 **23** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/canned-food.md`
@@ -319,7 +319,7 @@
 | ---- | ---- | ---- | ---- |
 | [apple-accessory.md](Spec/05-daily-use/apple-accessory.md) | ✅ | v1.0 | 2026-12-08 |
 | [beauty-device.md](Spec/05-daily-use/beauty-device.md) | ✅ | v1.0 | 2026-12-08 |
-| [body-wash.md](Spec/05-daily-use/body-wash.md) | ✅ | v1.0 | 2026-12-08 |
+| [body-wash.md](Spec/05-daily-use/body-wash.md) | ✅ | v1.0 | 2026-12-10 |
 | [ceramics.md](Spec/05-daily-use/ceramics.md) | ✅ | v1.0 | 2026-12-08 |
 | [charging-cable.md](Spec/05-daily-use/charging-cable.md) | ✅ | v1.0 | 2026-12-08 |
 | [clogs.md](Spec/05-daily-use/clogs.md) | ✅ | v1.0 | 2026-12-08 |
@@ -362,7 +362,7 @@
 | [power-strip.md](Spec/05-daily-use/power-strip.md) | ✅ | v1.0 | 2026-12-08 |
 | [protective-gear.md](Spec/05-daily-use/protective-gear.md) | ✅ | v1.1 | 2026-12-08 |
 | [sandals.md](Spec/05-daily-use/sandals.md) | ✅ | v1.0 | 2026-12-08 |
-| [shampoo.md](Spec/05-daily-use/shampoo.md) | ✅ | v1.0 | 2026-12-08 |
+| [shampoo.md](Spec/05-daily-use/shampoo.md) | ✅ | v1.0 | 2026-12-10 |
 | [shaver.md](Spec/05-daily-use/shaver.md) | ✅ | v1.0 | 2026-12-08 |
 | [slippers.md](Spec/05-daily-use/slippers.md) | ✅ | v1.3 | 2026-12-08 |
 | [smartphone.md](Spec/05-daily-use/smartphone.md) | ✅ | v0.8 | 2026-12-08 |
@@ -470,7 +470,7 @@
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.0 | 2026-12-08 |
 | [catalog.md](Spec/09-reference/catalog.md) | ✅ | v1.0 | 2026-12-10 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-12-09 |
-| [coverage-matrix.md](Spec/09-reference/coverage-matrix.md) | ✅ | v1.1 | 2026-12-09 |
+| [coverage-matrix.md](Spec/09-reference/coverage-matrix.md) | ✅ | v1.1 | 2026-12-10 |
 | [e-platforms.md](Spec/09-reference/e-platforms.md) | ✅ | v1.0 | 2026-12-09 |
 | [faq.md](Spec/09-reference/faq.md) | ✅ | v1.0 | 2026-12-08 |
 | [filler-list.md](Spec/09-reference/filler-list.md) | ✅ | v1.1 | 2026-12-08 |
@@ -481,9 +481,10 @@
 | [live-commerce.md](Spec/09-reference/live-commerce.md) | ✅ | v1.0 | 2026-12-09 |
 | [mass-brands.md](Spec/09-reference/mass-brands.md) | ✅ | v1.0 | 2026-12-08 |
 | [muji.md](Spec/09-reference/muji.md) | ✅ | v1.0 | 2026-12-08 |
+| [notice-digest-2026-12.md](Spec/09-reference/notice-digest-2026-12.md) | ✅ | v1.0 |  |
 | [official-feed.md](Spec/09-reference/official-feed.md) | ✅ | v1.1 | 2026-12-08 |
 | [official-sources.md](Spec/09-reference/official-sources.md) | ✅ | v1.0 | 2026-12-08 |
-| [quick-lookup.md](Spec/09-reference/quick-lookup.md) | ✅ | v1.3 | 2026-12-09 |
+| [quick-lookup.md](Spec/09-reference/quick-lookup.md) | ✅ | v1.3 | 2026-12-10 |
 | [shandong-notices.md](Spec/09-reference/shandong-notices.md) | ✅ | v1.0 | 2026-12-08 |
 | [standards-watch.md](Spec/09-reference/standards-watch.md) | ✅ | v1.1 | 2026-12-08 |
-| [verdict-card.md](Spec/09-reference/verdict-card.md) | ✅ | v1.5 | 2026-12-08 |
+| [verdict-card.md](Spec/09-reference/verdict-card.md) | ✅ | v1.5 | 2026-12-10 |

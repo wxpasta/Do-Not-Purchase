@@ -334,6 +334,7 @@
 | [acquired-foreign-brands.md](../../Spec/09-reference/acquired-foreign-brands.md) | 认知校准 | 原外国品牌现被中资收购 / 运营：品牌所有权转移 vs 仅运营权在中资，非抵制对象 |
 | [standards-watch.md](../../Spec/09-reference/standards-watch.md) | 方法 | **标准与法规跟踪（多法域复核排期）**：14 份在用文书（GB 7718／28050／2760／15196／9678.2、QB/T 4791＋GB/T 19343、EU 2019/649、EU 1169/2011、美国 PHOs 裁定与 21 CFR 101.9／101.4、Codex CXS 1／192 与 CXG 23／66）逐条给“最近复核日｜下次复核日｜变更会打到哪些页”；含月度复核记录与变更处置流程（先条文→再品类页→最后索引）；条文细节不在此页，指向 filler-list 第二节 |
 | [official-feed.md](../../Spec/09-reference/official-feed.md) | 方法 | **月度官方通报索引**：12 个机关／域入口（总局、CFSA、召回中心、政府网、openstd、EUR-Lex、eCFR/Federal Register、Codex、香港食安中心、FSAI、Rappel Conso、CPSC）＋月度命中表＋“标准与法规”栏目（指向 standards-watch） |
+| [notice-digest-2026-12.md](../../Spec/09-reference/notice-digest-2026-12.md) | ✅ 完成 | 2026 年 12 月通报与提示汇总：抽检高频问题 10 类（总局 141 号等）、促销直播陷阱 10 条、谨慎购买 10 类、召回 3 项（斯巴鲁 196,494 辆 / 丰田 86 3,085 辆 / 假水玩具 5,100 件） |
 | [mass-brands.md](../../Spec/09-reference/mass-brands.md) | 不能买 / 少买 | 平价大众品牌速查：康师傅/统一老坛酸菜（土坑酸菜、插旗罚 548.8 万）、优衣库两款羽绒（充绒量少 20.4%、罚近百万）、无印良品等儿童服装色牢度（海关通报）、名创优品童鞋小附件与指甲油三氯甲烷超标 1470 倍 |
 | [beijing-notices.md](../../Spec/09-reference/beijing-notices.md) | 不能买 / 少买 | 北京市监局通告速查：6 批次童鞋点名（皇室童缘、jeepkids、贝比哆、诺诗兰、牧童、buyeru:us）；欧育/年衣/威尔通召回；无 3C 拼豆与 220V 电熨斗；美惠万家农残、黄鳝恩诺沙星、猪腰五氯酚酸钠、豆腐丝苯甲酸 |
 | [shandong-notices.md](../../Spec/09-reference/shandong-notices.md) | 不能买 / 少买 | 山东省监局通告速查：黄贺城蜂蜜蔗糖超标、盛之源山楂条霉菌、轻元素维 C 未检出；童鞋 16 批次（塑化剂/重金属/甲醛）、童装 459 批次（pH/色牢度/绳带）、书包邻苯；可比小鹿裤召回 |
