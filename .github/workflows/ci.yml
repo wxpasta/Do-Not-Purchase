@@ -38,6 +38,9 @@ jobs:
       - name: 样式与结构守门（禁止“可买” / catalog 覆盖 / 章节序号连续 / 入口齐全）
         run: python3 scripts/check_style.py
 
+      - name: 期页条目覆盖（编号不重复、不跳号、条数对得上批次）
+        run: python3 scripts/check_item_coverage.py
+
       - name: 页数覆盖断言（共 N 页 = 全 ✅，无 🟡 / 📄，完成率 100%）
         run: |
           python3 - <<'PY'
