@@ -107,7 +107,8 @@
 - [标准与法规跟踪（standards-watch）](standards-watch.md)：在用的 14 份文书、下次复核日期、变更会打到哪些页
 - [一页纸结论卡：别买 / 慎买](verdict-card.md)：六大品类的压缩结论
 - [境外已禁、境内仍允许的添加剂](additives-abroad-banned.md)：E171、E127 等少买清单
-- [限量对照：境内比欧盟宽在哪](limit-gap-eu.md)：唯一可直比的数值差（葡萄酒二氧化硫）与三类不可比口径
+- [限量对照：境内比欧盟宽在哪](limit-gap-eu.md)：可直比的数值差（葡萄酒、果干反向）与三类不可比口径
+- [添加剂限量台账](additive-ledger.md)：按物质查境内全表，第 1 批山梨酸、脱氢乙酸
 - [常见问题 FAQ](faq.md)：口径、证据等级、怎么核文书
 - [官方公告从哪查](official-sources.md)：来源优先级与检索模板
 
