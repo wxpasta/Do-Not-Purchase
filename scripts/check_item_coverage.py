@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""第 5 道门禁：21 期通报页的条目编号与不合格率。
+"""第 5 道门禁：21 期通报页的条目编号、不合格率，以及品类页引期是否写到条。
 
 期页（`Spec/09-reference/samr-2026-NN.md`）的「分簇」表有一列「条目编号」，
 它把每一条不合格产品按项目归类。这一列最容易出错，而且错了没人看得出来：
@@ -175,9 +175,9 @@ def main():
         m = re.search(r"samr-2026-(\d+)\.md", line)
         if m:
             tracked.add(int(m.group(1)))
-    missing = 0
+    missing = []
     for f in sorted(glob.glob(os.path.join(ROOT, "Spec", "01-food", "*.md"))):
-        for line in open(f, encoding="utf-8"):
+        for lineno, line in enumerate(open(f, encoding="utf-8"), 1):
             if not line.startswith("|"):
                 continue
             m = re.search(r"市监食检发〔2026〕\s*(\d+)\s*号", line)
@@ -185,9 +185,10 @@ def main():
                 continue
             if re.search(r"第\s*[（(]?\s*[一二三四五六七八九十百\d]{1,3}\s*[）)]?\s*(?:项|条)", line):
                 continue
-            missing += 1
+            missing.append(f"{os.path.basename(f)[:-3]}:{lineno}")
     if missing:
-        print(f"warn: 品类页还有 {missing} 行引了总局期号但没写条号（读者无法回溯到条，不阻塞提交）")
+        print(f"FAIL: 品类页有 {len(missing)} 行引了总局期号却没写第（N）项：{', '.join(missing[:8])}")
+        raise SystemExit(1)
 
     for n in notes:
         print(f"note: {n}")
