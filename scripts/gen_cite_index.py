@@ -7,11 +7,13 @@
 
 幂等：期页里已有「## 六、被哪些品类页引用」一节时整节替换。
 
-用法：python3 scripts/gen_cite_index.py
+用法：python3 scripts/gen_cite_index.py          生成/刷新
+      python3 scripts/gen_cite_index.py --check  只校验，过期则退出 1（门禁用）
 """
 import glob
 import os
 import re
+import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SPEC = os.path.join(ROOT, "Spec")
@@ -67,12 +69,12 @@ def section(no, data, num):
 """
 
 
-def main():
+def build():
+    """算出每篇期页应得的正文，返回 {路径: 新正文}，不写盘。"""
     data = citations()
+    out = {}
     for no, path in sorted(period_pages().items()):
         text = open(path, encoding="utf-8").read()
-        nums = [CN.index(m) + 1 for m in re.findall(r"^## ([一二三四五六七八九十])、", text, re.M)]
-        sec = section(no, data, (max(nums) + 1) if nums else 1)
         # 幂等：按正文签名（gen_cite_index.py）整节摘除，标题或序号变了也能重跑
         lines = text.split("\n")
         kept, i = [], 0
@@ -93,8 +95,29 @@ def main():
             text = text.replace("\n## 资料来源", "\n" + sec + "\n## 资料来源", 1)
         else:
             text = text.rstrip("\n") + "\n\n" + sec
-        open(path, "w", encoding="utf-8").write(text)
-        print(f"samr-2026-{no:02d}.md: {len([1 for (p, n) in data if n == no])} 页")
+        out[path] = text
+    return out, data
+
+
+def main():
+    check = "--check" in sys.argv[1:]
+    built, data = build()
+    stale = []
+    for path, text in built.items():
+        if open(path, encoding="utf-8").read() == text:
+            continue
+        if check:
+            stale.append(os.path.basename(path))
+        else:
+            open(path, "w", encoding="utf-8").write(text)
+    if check:
+        if stale:
+            print(f"落点节过期：{len(stale)} 篇（{', '.join(stale[:5])}{'…' if len(stale) > 5 else ''}）")
+            raise SystemExit(1)
+        print(f"落点 OK：{len(built)} 期与品类页引用一致")
+    else:
+        for no in sorted(period_pages()):
+            print(f"samr-2026-{no:02d}.md: {len([1 for (p, n) in data if n == no])} 页")
 
 
 if __name__ == "__main__":
