@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **351** 页：✅ 完成 **351**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
+> 自动生成：`python3 scripts/status.py`。共 **353** 页：✅ 完成 **353**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 > 当前阶段：**E**（E1 发布闭环 → E2 证据存量分级 → E3 覆盖矩阵＋补页 → E4 月度官方 feed → E5 可读性 → E6 质量守门）；阶段 A–D 已收尾，设计见 `ROADMAP.md` v2.0。
 
@@ -8,16 +8,16 @@
 
 | 分类 | 总页 | ✅ 完成 | 🟡 部分 | 📄 骨架 | 完成率 |
 | ---- | ---: | ---: | ---: | ---: | ---: |
-| 食品 / 入口（`01-food`） | 73 | 73 | 0 | 0 | 100% |
+| 食品 / 入口（`01-food`） | 74 | 74 | 0 | 0 | 100% |
 | 服装（`02-clothing`） | 33 | 33 | 0 | 0 | 100% |
 | 居家 / 家电 / 出行硬件（`03-living`） | 90 | 90 | 0 | 0 | 100% |
 | 出行（`04-travel`） | 3 | 3 | 0 | 0 | 100% |
-| 日化 / 日用（`05-daily-use`） | 56 | 56 | 0 | 0 | 100% |
+| 日化 / 日用（`05-daily-use`） | 57 | 57 | 0 | 0 | 100% |
 | 儿童（`06-kids`） | 34 | 34 | 0 | 0 | 100% |
 | 服务 / 预付（`07-services`） | 33 | 33 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 25 | 25 | 0 | 0 | 100% |
-| **合计** | **351** | **351** | **0** | **0** | **100%** |
+| **合计** | **353** | **353** | **0** | **0** | **100%** |
 
 ## 二、证据质量看板
 
@@ -25,12 +25,12 @@
 
 | 证据等级 | 页数 | 占比 | 含义 |
 | ---- | ---: | ---: | ---- |
-| A | 299 | 85% | 可直接引用原始文书 |
+| A | 301 | 85% | 可直接引用原始文书 |
 | B | 49 | 14% | 权威媒体转述，可作依据 |
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
-| **合计** | **351** | **100%** | — |
+| **合计** | **353** | **100%** | — |
 
-- 全库外链 **2777** 条；官方原始链接 **1797** 条；自媒体/短视频转载链接 **41** 条。
+- 全库外链 **2788** 条；官方原始链接 **1805** 条；自媒体/短视频转载链接 **41** 条。
 - 仍含转载来源的页面 **23** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/canned-food.md`
@@ -151,6 +151,7 @@
 | [milk-tea.md](Spec/01-food/milk-tea.md) | ✅ | v1.3 | 2026-12-10 |
 | [mixue.md](Spec/01-food/mixue.md) | ✅ | v1.1 | 2026-12-08 |
 | [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | ✅ | v1.1 | 2026-12-08 |
+| [msg.md](Spec/01-food/msg.md) | ✅ | v1.0 |  |
 | [mutton.md](Spec/01-food/mutton.md) | ✅ | v1.1 | 2026-12-08 |
 | [nuts.md](Spec/01-food/nuts.md) | ✅ | v1.2 | 2026-12-10 |
 | [oyster-sauce.md](Spec/01-food/oyster-sauce.md) | ✅ | v1.0 | 2026-12-10 |
@@ -164,7 +165,7 @@
 | [quick-rice-noodles.md](Spec/01-food/quick-rice-noodles.md) | ✅ | v1.0 | 2026-12-08 |
 | [restaurant-food.md](Spec/01-food/restaurant-food.md) | ✅ | v1.1 | 2026-12-08 |
 | [rice.md](Spec/01-food/rice.md) | ✅ | v1.1 | 2026-12-10 |
-| [salt.md](Spec/01-food/salt.md) | ✅ | v1.0 |  |
+| [salt.md](Spec/01-food/salt.md) | ✅ | v1.0 | 2026-12-10 |
 | [sams.md](Spec/01-food/sams.md) | ✅ | v1.2 | 2026-12-08 |
 | [seasoning.md](Spec/01-food/seasoning.md) | ✅ | v1.1 | 2026-12-08 |
 | [shanzhai-food.md](Spec/01-food/shanzhai-food.md) | ✅ | v1.1 | 2026-12-08 |
@@ -172,7 +173,7 @@
 | [soy-products.md](Spec/01-food/soy-products.md) | ✅ | v1.1 | 2026-12-10 |
 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.2 | 2026-12-10 |
 | [spicy-strips.md](Spec/01-food/spicy-strips.md) | ✅ | v1.1 | 2026-12-08 |
-| [sugar.md](Spec/01-food/sugar.md) | ✅ | v1.0 |  |
+| [sugar.md](Spec/01-food/sugar.md) | ✅ | v1.0 | 2026-12-10 |
 | [supplements.md](Spec/01-food/supplements.md) | ✅ | v1.1 | 2026-12-10 |
 | [tea.md](Spec/01-food/tea.md) | ✅ | v1.2 | 2026-12-08 |
 | [vegetables.md](Spec/01-food/vegetables.md) | ✅ | v1.1 | 2026-12-10 |
@@ -338,6 +339,7 @@
 | [daily-chemical.md](Spec/05-daily-use/daily-chemical.md) | ✅ | v1.0 | 2026-12-08 |
 | [daily-items.md](Spec/05-daily-use/daily-items.md) | ✅ | v1.0 | 2026-12-08 |
 | [detergent-liquid.md](Spec/05-daily-use/detergent-liquid.md) | ✅ | v1.1 | 2026-12-10 |
+| [dish-soap.md](Spec/05-daily-use/dish-soap.md) | ✅ | v1.0 |  |
 | [disposable-tableware.md](Spec/05-daily-use/disposable-tableware.md) | ✅ | v1.0 | 2026-12-08 |
 | [disposable-underwear.md](Spec/05-daily-use/disposable-underwear.md) | ✅ | v1.0 | 2026-12-08 |
 | [earphones.md](Spec/05-daily-use/earphones.md) | ✅ | v1.0 | 2026-12-08 |
