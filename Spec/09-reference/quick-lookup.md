@@ -161,7 +161,7 @@
 | 宠物医院 | 不能买（人药用于动物） | 鹤壁市农业农村局 鹤农〔诊疗〕罚〔2026〕1 号（2026-08）：康淇宠物医院将人用药品用于动物等，罚 4.31 万元 | [服务 / 宠物医院](./../07-services/pet-hospital.md) |
 | 研学组团 | 不能买（无证经营旅行社业务） | 文旅部 2026 年第四批典型案例：广西正步研学，2025-08 隆林县文旅局没收违法所得并罚 3.1 万元 | [服务 / 研学](./../07-services/study-tour.md) |
 
-## 六、全量页入口（366 条，按目录）
+## 六、全量页入口（367 条，按目录）
 
 > 每个正文页一条直达链接；场景表里没有的，按目录往下翻。页码不含台账页 `evidence-backlog.md`。
 
@@ -524,7 +524,7 @@
 - [不要买——传销 / 已被司法定性](../08-boycott/pyramid-scheme.md)
 - [少买——塌房艺人 / 代言风险品牌](../08-boycott/toxic-celebrities.md)
 
-### 方法与索引（09-reference，30 页）
+### 方法与索引（09-reference，31 页）
 
 - [少买——央视 3·15 晚会曝光](../09-reference/315-exposed.md)
 - [认知校准——原外国品牌，现被中资收购 / 运营](../09-reference/acquired-foreign-brands.md)
@@ -552,6 +552,7 @@
 - [官方公告从哪查：来源优先级与检索模板](../09-reference/official-sources.md)
 - [山东省监局通告速查：点名到牌子的那些](../09-reference/shandong-notices.md)
 - [标准档位：认 GB，其他标准少买](../09-reference/standard-tiers.md)
+- [标准号覆盖审计：哪 101 页其实没有标准可认](../09-reference/standard-audit.md)
 - [标准与法规跟踪（standards-watch）](../09-reference/standards-watch.md)
 - [一页纸结论卡：别买 / 慎买](../09-reference/verdict-card.md)
 - [常见问题 FAQ：口径、等级、怎么核文书](../09-reference/faq.md)
