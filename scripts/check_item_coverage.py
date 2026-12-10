@@ -78,10 +78,11 @@ def audit(path):
             inside = False
             continue
         cells = [c.strip().replace("*", "") for c in line.strip("|").split("|")]
-        if len(cells) < 3 or not re.fullmatch(r"\d+", cells[1]):
+        m = re.match(r"(\d+)", cells[1]) if len(cells) >= 3 else None
+        if not m:  # 「条数」写成「6（含 2 条比例之和）」「2 条 / 3 批次」也算，取开头的数
             continue
         ids += tokens(cells[2])
-        declared += int(cells[1])
+        declared += int(m.group(1))
 
     return batches, ids, declared, has_table, text
 
