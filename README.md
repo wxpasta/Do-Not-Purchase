@@ -7,7 +7,7 @@
 ## 三步上手
 
 1. **先看结论**：[verdict-card.md](Spec/09-reference/verdict-card.md) —— 一页纸结论卡，按“别买 / 慎买”两档；顶部竖版图卡一屏扫完。本仓库不出“可以买”推荐，挑款只写判别标准与验货步骤，不点名品牌 / 型号。
-2. **按场景查**：[quick-lookup.md](Spec/09-reference/quick-lookup.md) —— 94 条场景速查（食品 / 服装童装 / 家电数码 / 化妆品日用 / 服务预付），每行一条最硬证据。
+2. **按场景查**：[quick-lookup.md](Spec/09-reference/quick-lookup.md) —— 95 条场景速查（食品 / 服装童装 / 家电数码 / 化妆品日用 / 服务预付），每行一条最硬证据。
 3. **要证据进具体页**：[catalog.md](Spec/09-reference/catalog.md) —— 全库逐页目录；每页给点名主体＋机关文号，能点开核。
 
 ## 目录（9 个编号目录；覆盖矩阵按 10 个消费域归集）
