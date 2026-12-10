@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **391** 页：✅ 完成 **391**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
+> 自动生成：`python3 scripts/status.py`。共 **400** 页：✅ 完成 **400**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 > 当前阶段：**E**（E1 发布闭环 → E2 证据存量分级 → E3 覆盖矩阵＋补页 → E4 月度官方 feed → E5 可读性 → E6 质量守门）；阶段 A–D 已收尾，设计见 `ROADMAP.md` v2.0。
 
@@ -16,8 +16,8 @@
 | 儿童（`06-kids`） | 34 | 34 | 0 | 0 | 100% |
 | 服务 / 预付（`07-services`） | 33 | 33 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
-| 方法与索引（`09-reference`） | 40 | 40 | 0 | 0 | 100% |
-| **合计** | **391** | **391** | **0** | **0** | **100%** |
+| 方法与索引（`09-reference`） | 49 | 49 | 0 | 0 | 100% |
+| **合计** | **400** | **400** | **0** | **0** | **100%** |
 
 ## 二、证据质量看板
 
@@ -25,12 +25,12 @@
 
 | 证据等级 | 页数 | 占比 | 含义 |
 | ---- | ---: | ---: | ---- |
-| A | 339 | 87% | 可直接引用原始文书 |
-| B | 49 | 13% | 权威媒体转述，可作依据 |
+| A | 348 | 87% | 可直接引用原始文书 |
+| B | 49 | 12% | 权威媒体转述，可作依据 |
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
-| **合计** | **391** | **100%** | — |
+| **合计** | **400** | **100%** | — |
 
-- 全库外链 **3148** 条；官方原始链接 **2141** 条；自媒体/短视频转载链接 **41** 条。
+- 全库外链 **3166** 条；官方原始链接 **2159** 条；自媒体/短视频转载链接 **41** 条。
 - 仍含转载来源的页面 **23** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/canned-food.md`
@@ -524,14 +524,23 @@
 | [quick-lookup.md](Spec/09-reference/quick-lookup.md) | ✅ | v1.3 | 2026-12-10 |
 | [samr-2026-05.md](Spec/09-reference/samr-2026-05.md) | ✅ | v1.0 | 2026-12-10 |
 | [samr-2026-103.md](Spec/09-reference/samr-2026-103.md) | ✅ | v1.0 | 2026-12-10 |
+| [samr-2026-111.md](Spec/09-reference/samr-2026-111.md) | ✅ | v1.0 |  |
+| [samr-2026-116.md](Spec/09-reference/samr-2026-116.md) | ✅ | v1.0 |  |
 | [samr-2026-124.md](Spec/09-reference/samr-2026-124.md) | ✅ | v1.0 | 2026-12-10 |
-| [samr-2026-136.md](Spec/09-reference/samr-2026-136.md) | ✅ | v1.0 |  |
+| [samr-2026-136.md](Spec/09-reference/samr-2026-136.md) | ✅ | v1.0 | 2026-12-10 |
 | [samr-2026-141.md](Spec/09-reference/samr-2026-141.md) | ✅ | v1.0 | 2026-12-10 |
 | [samr-2026-30.md](Spec/09-reference/samr-2026-30.md) | ✅ | v1.0 | 2026-12-10 |
 | [samr-2026-32.md](Spec/09-reference/samr-2026-32.md) | ✅ | v1.0 | 2026-12-10 |
+| [samr-2026-40.md](Spec/09-reference/samr-2026-40.md) | ✅ | v1.0 |  |
+| [samr-2026-41.md](Spec/09-reference/samr-2026-41.md) | ✅ | v1.0 |  |
+| [samr-2026-49.md](Spec/09-reference/samr-2026-49.md) | ✅ | v1.0 |  |
+| [samr-2026-60.md](Spec/09-reference/samr-2026-60.md) | ✅ | v1.0 |  |
+| [samr-2026-70.md](Spec/09-reference/samr-2026-70.md) | ✅ | v1.0 |  |
+| [samr-2026-73.md](Spec/09-reference/samr-2026-73.md) | ✅ | v1.0 |  |
 | [samr-2026-81.md](Spec/09-reference/samr-2026-81.md) | ✅ | v1.0 | 2026-12-10 |
+| [samr-2026-84.md](Spec/09-reference/samr-2026-84.md) | ✅ | v1.0 |  |
 | [samr-2026-92.md](Spec/09-reference/samr-2026-92.md) | ✅ | v1.0 | 2026-12-10 |
-| [samr-2026-index.md](Spec/09-reference/samr-2026-index.md) | ✅ | v2.0 | 2026-12-10 |
+| [samr-2026-index.md](Spec/09-reference/samr-2026-index.md) | ✅ | v3.0 | 2026-12-10 |
 | [shandong-notices.md](Spec/09-reference/shandong-notices.md) | ✅ | v1.0 | 2026-12-08 |
 | [standard-audit.md](Spec/09-reference/standard-audit.md) | ✅ | v1.3 | 2026-12-10 |
 | [standard-tiers.md](Spec/09-reference/standard-tiers.md) | ✅ | v1.1 | 2026-12-10 |
