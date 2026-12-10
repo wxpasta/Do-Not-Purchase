@@ -150,7 +150,7 @@
 | 宠物医院 | 不能买（人药用于动物） | 鹤壁市农业农村局 鹤农〔诊疗〕罚〔2026〕1 号（2026-08）：康淇宠物医院将人用药品用于动物等，罚 4.31 万元 | [服务 / 宠物医院](./../07-services/pet-hospital.md) |
 | 研学组团 | 不能买（无证经营旅行社业务） | 文旅部 2026 年第四批典型案例：广西正步研学，2025-08 隆林县文旅局没收违法所得并罚 3.1 万元 | [服务 / 研学](./../07-services/study-tour.md) |
 
-## 六、全量页入口（358 条，按目录）
+## 六、全量页入口（359 条，按目录）
 
 > 每个正文页一条直达链接；场景表里没有的，按目录往下翻。页码不含台账页 `evidence-backlog.md`。
 
@@ -506,7 +506,7 @@
 - [不要买——传销 / 已被司法定性](../08-boycott/pyramid-scheme.md)
 - [少买——塌房艺人 / 代言风险品牌](../08-boycott/toxic-celebrities.md)
 
-### 方法与索引（09-reference，29 页）
+### 方法与索引（09-reference，30 页）
 
 - [少买——央视 3·15 晚会曝光](../09-reference/315-exposed.md)
 - [认知校准——原外国品牌，现被中资收购 / 运营](../09-reference/acquired-foreign-brands.md)
@@ -514,6 +514,7 @@
 - [限量对照：境内比欧盟宽在哪](../09-reference/limit-gap-eu.md)
 - [添加剂限量台账：境内全表＋欧盟对照（分批）](../09-reference/additive-ledger.md)
 - [境内外限量差异汇总：6 条境内更宽、2 条更严](../09-reference/gap-summary.md)
+- [2026 下半年总局通报落表（141 号 67 批次）](../09-reference/samr-2026-141.md)
 - [覆盖地图与待办（无方向时按此自跑）](../09-reference/backlog.md)
 - [北京市监局通告速查：点名到牌子的那些](../09-reference/beijing-notices.md)
 - [目录（catalog）](../09-reference/catalog.md)
