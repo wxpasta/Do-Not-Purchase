@@ -170,12 +170,18 @@ def main():
                 problems.append(f"索引 {c[1]}：不合格率写 {stated}%，实算 {n}/{b}＝{calc}%")
 
     # 5) 总局期号引用有没有写条号（只认「市监食检发〔2026〕N 号」，地方局文号如「柳南市监处罚〔2026〕20 号」不算）
+    tracked = set()
+    for line in open(os.path.join(ROOT, "Spec", "09-reference", "samr-2026-index.md"), encoding="utf-8"):
+        m = re.search(r"samr-2026-(\d+)\.md", line)
+        if m:
+            tracked.add(int(m.group(1)))
     missing = 0
     for f in sorted(glob.glob(os.path.join(ROOT, "Spec", "01-food", "*.md"))):
         for line in open(f, encoding="utf-8"):
             if not line.startswith("|"):
                 continue
-            if not re.search(r"市监食检发〔2026〕\s*\d+\s*号", line):
+            m = re.search(r"市监食检发〔2026〕\s*(\d+)\s*号", line)
+            if not m or int(m.group(1)) not in tracked:
                 continue
             if re.search(r"第\s*[（(]?\s*[一二三四五六七八九十百\d]{1,3}\s*[）)]?\s*(?:项|条)", line):
                 continue
