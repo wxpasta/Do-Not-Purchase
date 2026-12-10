@@ -437,3 +437,24 @@
 | [stroller.md](../../Spec/06-kids/stroller.md) | ✅ 完成 | 婴儿推车 / 童车：只买带 CCC、能查到证书、有明确适用年龄与组别的推车；学步车、无 CCC 网店货、来路不明的“外贸款”不买。|
 | [study-lamp.md](../../Spec/06-kids/study-lamp.md) | ✅ 完成 | 护眼台灯 / 读写台灯：“护眼”是营销词，能查的只有照度等级（A/AA）、显色指数、频闪这几项检测。抽检不合格集中在照度/照度均匀度、显色指数、骚扰电压与谐波电流——不是“护眼”不够，是基本性能不达标。|
 | [toys.md](../../Spec/06-kids/toys.md) | ✅ 完成 | 儿童玩具（水晶泥 / 捏捏乐 / 磁力珠）：玩具的“不能买”分两条主线——化学（邻苯、硼、甲醛、铅）和机械物理（小零件、绳带、弹射动能、电池）。泥类/捏捏乐是化学重灾区（上海 2026 抽查 30 批 1 批不合格、河北 35 批 4 批小零件… |
+
+## 跨目录索引（容易找错位置的品类）
+
+本页按**目录归属**分组，不按“品牌所属行业”分组——同一个品牌的不同业务可能落在不同目录，同一个品类也可能拆在几个目录。下面几组是最容易找不到的，先看这里再去对应目录。
+
+**鞋类拆在三处，按“谁穿、在哪买”分：**
+
+- 成人鞋（运动鞋 / 休闲鞋 / 皮鞋 / 靴）→ [02-clothing/shoes.md](../../Spec/02-clothing/shoes.md)
+- 拖鞋 / 凉鞋 / 洞洞鞋 → [05-daily-use/slippers.md](../../Spec/05-daily-use/slippers.md)、[sandals.md](../../Spec/05-daily-use/sandals.md)、[clogs.md](../../Spec/05-daily-use/clogs.md)（卖的场所在超市日用区，国标也是 GB 30585 童鞋以外的日用口径）
+- 童鞋 / 学步鞋 → [06-kids/shoes.md](../../Spec/06-kids/shoes.md)、[toddler-shoes.md](../../Spec/06-kids/toddler-shoes.md)
+
+**品牌页跟着“品类的目录”走，不跟着品牌名气走：**
+
+- 咖啡 / 茶饮 / 生鲜 / 堂食品牌 → `01-food`：[瑞幸](../../Spec/01-food/luckin.md)、[库迪](../../Spec/01-food/cotti.md)、[蜜雪冰城](../../Spec/01-food/mixue.md)、[盒马](../../Spec/01-food/hema.md)、[七鲜](../../Spec/01-food/qixian.md)、[聚宝源](../../Spec/01-food/jubaoyuan.md)
+- 商业场所 / 场馆 / 预付型服务主体 → `07-services`：[万达系](../../Spec/07-services/wanda.md)、[凯德 MALL / 来福士](../../Spec/07-services/capitaland.md)、[儿童乐园 / 亲子场馆](../../Spec/07-services/blue-planet.md)
+
+**同一风险跨多个目录时，以“出事的主体”定位：**
+
+- 贴牌 / 卖吊牌 → [05-daily-use/oem-licensed.md](../../Spec/05-daily-use/oem-licensed.md)，服装、家电、食品被授权方都能套，别去各品类页里找
+- 平台责任（直播、电商）→ [09-reference/live-commerce.md](./live-commerce.md)、[09-reference/e-platforms.md](./e-platforms.md)
+- 地方通告（北京 / 山东 / 河北 / 吉林 / 广东）→ `09-reference/*-notices.md`，按**抽查地**归集，不按品牌属地

@@ -1,0 +1,60 @@
+name: link-audit
+
+# 外链可达性体检：只做定时巡检，不参与 PR 门禁。
+# 官方文书站改版、链接失效是慢性的，靠人发现太晚；但它又受反爬 / 网络波动影响，
+# 放进 ci.yml 会把正常提交染红。所以单独一个工作流：每周一跑一次，失败只体现在
+# 这次运行结果里（GitHub 会给仓库所有者发失败邮件），合并照旧不受影响。
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"   # 每周一 06:00 UTC＝14:00 北京时间
+  workflow_dispatch:
+    inputs:
+      sample:
+        description: "随机抽样条数，0 = 全量"
+        required: false
+        default: "0"
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 探测外链
+        id: probe
+        run: |
+          SAMPLE="${{ github.event.inputs.sample || '0' }}"
+          set -o pipefail
+          python3 scripts/check_external.py \
+            --sample "$SAMPLE" --timeout 10 --concurrency 16 --strict 2>&1 | tee audit.log
+
+      - name: 结果写进运行摘要
+        if: always()
+        run: |
+          {
+            echo "## 外链体检（$(date -u '+%Y-%m-%d %H:%M UTC')）"
+            echo ""
+            echo '```'
+            cat audit.log 2>/dev/null || echo "没有产出日志"
+            echo '```'
+            echo ""
+            echo "口径：只探可达性，不校验文书内容；404/410、证书异常、DNS 不可达才算失败。"
+            echo "403/429 是站点反爬，不计入失败，但出现多的话说明这些站以后可能抓不到。"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 保留完整日志
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: link-audit-${{ github.run_number }}
+          path: audit.log
+          retention-days: 30
+          if-no-files-found: ignore
