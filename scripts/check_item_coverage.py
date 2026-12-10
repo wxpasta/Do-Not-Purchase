@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""第 5 道门禁：21 期通报页的「条目编号」不能重复、不能跳号。
+"""第 5 道门禁：21 期通报页的条目编号与不合格率。
 
 期页（`Spec/09-reference/samr-2026-NN.md`）的「分簇」表有一列「条目编号」，
 它把每一条不合格产品按项目归类。这一列最容易出错，而且错了没人看得出来：
@@ -11,7 +11,9 @@
 3. **对账**：「条数」列加总应等于编号个数；与「不合格批次」的差额必须能在页内
    找到「含 2 批」这类说明（一条编号对应多个批次是允许的，但要写明）。
 
-没有「条目编号」列的三期（05／81／92）只提示，不报错——那是待补结构，不是错误。
+4. **不合格率**：期页结论句与索引表里的「不合格率 X%」必须等于 不合格批次 ÷ 抽检批次（四舍五入两位），写错一个数字读者就算不出同一结果。索引表 21 行全查；期页结论句 17 期能按固定句式解析，另 4 期（84／103／124／141）措辞各异，只由索引行兜住。
+
+05／81／92 三期已于批次 358 补齐编号列；若将来新增期页没写编号列，只提示不报错。
 
 用法：python3 scripts/check_item_coverage.py
 """
@@ -138,6 +140,34 @@ def main():
             if gap and not re.search(r"含 ?\d+ ?批", text):
                 problems.append(
                     f"{no} 号：批次 {batches} ＞ 条数 {declared}，但页内未见「含 N 批」说明")
+
+    # 4) 不合格率：期页结论句 + 索引表
+    for f in files:
+        no = re.search(r"-(\d+)\.md$", f).group(1)
+        text = open(f, encoding="utf-8").read()
+        m = re.search(r"抽检 ([\d,]+) 批次、不合格 (\d+) 批次，不合格率 ([\d.]+)%", text)
+        if not m:
+            continue
+        b, n, stated = int(m.group(1).replace(",", "")), int(m.group(2)), float(m.group(3))
+        calc = round(n / b * 100, 2)
+        if abs(calc - stated) > 0.005:
+            problems.append(f"{no} 号：不合格率写 {stated}%，实算 {n}/{b}＝{calc}%")
+
+    idx = os.path.join(ROOT, "Spec/09-reference/samr-2026-index.md")
+    if os.path.exists(idx):
+        for line in open(idx, encoding="utf-8"):
+            c = [x.strip().replace("*", "") for x in line.strip().strip("|").split("|")]
+            if len(c) < 5 or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", c[0]):
+                continue
+            if not (c[2].isdigit() and c[3].isdigit()):
+                continue
+            mm = re.search(r"([\d.]+)%", c[4])
+            if not mm:
+                continue
+            b, n, stated = int(c[2]), int(c[3]), float(mm.group(1))
+            calc = round(n / b * 100, 2)
+            if abs(calc - stated) > 0.005:
+                problems.append(f"索引 {c[1]}：不合格率写 {stated}%，实算 {n}/{b}＝{calc}%")
 
     for n in notes:
         print(f"note: {n}")
