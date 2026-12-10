@@ -97,7 +97,8 @@ def main():
         for x in problems:
             print(f"::error::{x}")
         return 1
-    print(f"style OK: {len(pages)} 页 / 无“可买” / catalog 全覆盖 / 序号连续")
+    n_page = len([x for x in pages if x not in st.NON_PAGE])  # 与 status.py 同口径，台账不计页
+    print(f"style OK: {n_page} 页（另台账 {len(pages) - n_page} 个，已检未计入）/ 无“可买” / catalog 全覆盖 / 序号连续")
     return 0
 
 
