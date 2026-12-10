@@ -38,7 +38,12 @@ def citations():
     for f in sorted(glob.glob(os.path.join(SPEC, "01-food", "*.md"))):
         page = os.path.basename(f)[:-3]
         text = open(f, encoding="utf-8").read()
+        # 〔2026〕N 号 会被地方文书撞号（浏农（农产品）罚〔2026〕2 号、深市监通告〔2026〕103 号…），
+        # 判据：文号前 12 字内出现「罚」「通告」「公告」「公示」的，不算总局通报。
         for m in re.finditer(r"〔2026〕\s*(\d+)\s*号([^|｜\n]{0,24})", text):
+            look = text[max(0, m.start() - 12):m.start()]
+            if any(k in look for k in ("罚", "通告", "公告", "公示")):
+                continue
             no = int(m.group(1))
             if no not in valid:
                 continue
