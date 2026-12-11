@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **412** 页：✅ 完成 **412**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
+> 自动生成：`python3 scripts/status.py`。共 **413** 页：✅ 完成 **413**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 > 当前阶段：**E**（E1 发布闭环 → E2 证据存量分级 → E3 覆盖矩阵＋补页 → E4 月度官方 feed → E5 可读性 → E6 质量守门）；阶段 A–D 已收尾，设计见 `ROADMAP.md` v2.0。
 
@@ -12,12 +12,12 @@
 | 服装（`02-clothing`） | 33 | 33 | 0 | 0 | 100% |
 | 居家 / 家电 / 出行硬件（`03-living`） | 90 | 90 | 0 | 0 | 100% |
 | 出行（`04-travel`） | 4 | 4 | 0 | 0 | 100% |
-| 日化 / 日用（`05-daily-use`） | 59 | 59 | 0 | 0 | 100% |
+| 日化 / 日用（`05-daily-use`） | 60 | 60 | 0 | 0 | 100% |
 | 儿童（`06-kids`） | 34 | 34 | 0 | 0 | 100% |
 | 服务 / 预付（`07-services`） | 33 | 33 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 53 | 53 | 0 | 0 | 100% |
-| **合计** | **412** | **412** | **0** | **0** | **100%** |
+| **合计** | **413** | **413** | **0** | **0** | **100%** |
 
 ## 二、证据质量看板
 
@@ -25,13 +25,13 @@
 
 | 证据等级 | 页数 | 占比 | 含义 |
 | ---- | ---: | ---: | ---- |
-| A | 361 | 88% | 可直接引用原始文书 |
+| A | 362 | 88% | 可直接引用原始文书 |
 | B | 48 | 12% | 权威媒体转述，可作依据 |
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
-| **合计** | **412** | **100%** | — |
+| **合计** | **413** | **100%** | — |
 
-- 全库外链 **3248** 条；官方原始链接 **2236** 条；自媒体/短视频转载链接 **43** 条。
-- 仍含转载来源的页面 **25** 页，清单见 `README.md` 末尾说明；优先处理清单：
+- 全库外链 **3247** 条；官方原始链接 **2235** 条；自媒体/短视频转载链接 **43** 条。
+- 仍含转载来源的页面 **27** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/biscuit.md`
   - `Spec/01-food/canned-food.md`
@@ -45,7 +45,7 @@
   - `Spec/02-clothing/chinese-style.md`
   - `Spec/02-clothing/hosiery-leggings.md`
   - `Spec/02-clothing/knitwear.md`
-  - 其余 13 页见 `Spec/09-reference/backlog.md` 阶段 A 清单
+  - 其余 15 页见 `Spec/09-reference/backlog.md` 阶段 A 清单
 
 ## 三、证据存量分级
 
@@ -93,7 +93,7 @@
 | P1 | 面膜 | [mask.md](Spec/05-daily-use/mask.md) | ✅ | v1.1 | 2026-12-10 |
 | P1 | 儿童牙膏 | [kids-toothpaste.md](Spec/05-daily-use/kids-toothpaste.md) | ✅ | v1.0 | 2026-12-08 |
 | P1 | 头盔 | [helmet.md](Spec/03-living/helmet.md) | ✅ | v1.0 | 2026-12-08 |
-| P1 | 儿童泳圈 | [swim-ring.md](Spec/03-living/swim-ring.md) | ✅ | v1.0 | 2026-12-08 |
+| P1 | 儿童泳圈 | [swim-ring.md](Spec/03-living/swim-ring.md) | ✅ | v1.1 | 2026-12-08 |
 | P1 | 滑板车/平衡车 | [scooter.md](Spec/03-living/scooter.md) | ✅ | v1.0 | 2026-12-08 |
 | P1 | 板材/涂料 | [board-paint.md](Spec/03-living/board-paint.md) | ✅ | v1.0 | 2026-12-08 |
 | P1 | 床垫 | [mattress.md](Spec/03-living/mattress.md) | ✅ | v1.1 | 2026-12-10 |
@@ -329,7 +329,7 @@
 | [small-heater.md](Spec/03-living/small-heater.md) | ✅ | v1.0 | 2026-12-08 |
 | [smart-lock.md](Spec/03-living/smart-lock.md) | ✅ | v1.1 | 2026-12-08 |
 | [sofa.md](Spec/03-living/sofa.md) | ✅ | v1.0 | 2026-12-08 |
-| [swim-ring.md](Spec/03-living/swim-ring.md) | ✅ | v1.0 | 2026-12-08 |
+| [swim-ring.md](Spec/03-living/swim-ring.md) | ✅ | v1.1 | 2026-12-08 |
 | [taihuxue.md](Spec/03-living/taihuxue.md) | ✅ | v1.0 | 2026-12-08 |
 | [tile.md](Spec/03-living/tile.md) | ✅ | v1.0 | 2026-12-08 |
 | [toilet.md](Spec/03-living/toilet.md) | ✅ | v1.2 | 2026-12-10 |
@@ -356,7 +356,7 @@
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
 | [apple-accessory.md](Spec/05-daily-use/apple-accessory.md) | ✅ | v1.1 | 2026-12-10 |
-| [bath-towel.md](Spec/05-daily-use/bath-towel.md) | ✅ | v1.0 |  |
+| [bath-towel.md](Spec/05-daily-use/bath-towel.md) | ✅ | v1.0 | 2026-12-11 |
 | [beauty-device.md](Spec/05-daily-use/beauty-device.md) | ✅ | v1.1 | 2026-12-10 |
 | [body-wash.md](Spec/05-daily-use/body-wash.md) | ✅ | v1.1 | 2026-12-10 |
 | [ceramics.md](Spec/05-daily-use/ceramics.md) | ✅ | v1.0 | 2026-12-08 |
@@ -408,7 +408,8 @@
 | [slippers.md](Spec/05-daily-use/slippers.md) | ✅ | v1.3 | 2026-12-08 |
 | [smartphone.md](Spec/05-daily-use/smartphone.md) | ✅ | v0.8 | 2026-12-08 |
 | [sunscreen.md](Spec/05-daily-use/sunscreen.md) | ✅ | v1.2 | 2026-12-10 |
-| [swim-gear.md](Spec/05-daily-use/swim-gear.md) | ✅ | v1.3 | 2026-12-08 |
+| [swim-gear.md](Spec/05-daily-use/swim-gear.md) | ✅ | v2.0 | 2026-12-08 |
+| [swimwear.md](Spec/05-daily-use/swimwear.md) | ✅ | v1.0 |  |
 | [tissue.md](Spec/05-daily-use/tissue.md) | ✅ | v1.1 | 2026-12-10 |
 | [toothbrush.md](Spec/05-daily-use/toothbrush.md) | ✅ | v1.1 | 2026-12-10 |
 | [towel.md](Spec/05-daily-use/towel.md) | ✅ | v2.0 | 2026-12-11 |
