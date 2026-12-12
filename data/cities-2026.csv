@@ -1,0 +1,334 @@
+province,province_slug,city_no,city,issue_raw,date_iso,batches,fails,status,stale90,source_url
+安徽,anhui,95,合肥,2026 年第 41 期 12-09,2026-12-09,185,1,已核·数齐,,https://amr.hefei.gov.cn/sj/spcjtg/15660647.html
+安徽,anhui,96,芜湖,2026 年第 6 期 07-20,2026-07-20,,,已核·仅期号,1,https://amr.wuhu.gov.cn/openness/public/6596721/41394004.html
+安徽,anhui,97,蚌埠,2026 年第 14 期 12-10,2026-12-10,,,已核·仅期号,,https://scj.bengbu.gov.cn/zfxxgk/public/22241/53432680.html
+安徽,anhui,98,淮南,2026 年第 33 期 12-11,2026-12-11,,,已核·仅期号,,https://scjgj.huainan.gov.cn/public/118319860/1261156190.html
+安徽,anhui,99,马鞍山,2026 年第 16 期 12-10,2026-12-10,,,已核·仅期号,,https://amr.ah.gov.cn/public/5248926/150760041.html
+安徽,anhui,100,淮北,2026 年第 36 期 12-08,2026-12-08,,,已核·仅期号,,https://amr.huaibei.gov.cn/gszx/spcj/58065721.html
+安徽,anhui,101,铜陵,2026 年第 38 期 12-11,2026-12-11,,,已核·仅期号,,https://scjgj.tl.gov.cn/tlsscjdglj/c00048/pc/content/content_2131196310146592768.html
+安徽,anhui,102,安庆,2026 年第 39 期 12-11,2026-12-11,,,已核·仅期号,,https://amr.anqing.gov.cn/tzgg/spaqjdcjxxtg/2004242474.html
+安徽,anhui,103,黄山,2026 年第 16 期 11-30,2026-11-30,,,部分,,
+安徽,anhui,104,滁州,2026 年第 8 期 10-08,2026-10-08,,,已核·仅期号,,https://scjgj.chuzhou.gov.cn/ztzl/spaqpy/kxpy/1104477994.html
+安徽,anhui,105,阜阳,—,,,,未核,,
+安徽,anhui,106,宿州,2026 年第 10 期 11-06,2026-11-06,,,已核·仅期号,,https://amr.ahsz.gov.cn/tpzl/cyjczl/196586501.html
+安徽,anhui,107,六安,2026 年第 24 期 12-10,2026-12-10,,,已核·仅期号,,https://scjgj.luan.gov.cn/public/6608411/10805105.html
+安徽,anhui,108,亳州,2026 年第 43 期 09-18,2026-09-18,,,已核·仅期号,,https://scjg.bozhou.gov.cn/Content/show/733089.html
+安徽,anhui,109,池州,—,,,,未核,,
+安徽,anhui,110,宣城,2026 年第 9 期 09-29,2026-09-29,,,已核·仅期号,,https://amr.xuancheng.gov.cn/Content/show/1731459.html
+福建,fujian,111,福州,第 18 期 12-11,2026-12-11,510,17,部分,,
+福建,fujian,112,厦门,2026 年第 18 期 11-09,2026-11-09,,,已核·仅期号,,https://scjg.xm.gov.cn/xxgk/zfxxgk/zfxxgkml/40/02/202611/t20261109_3025104.htm
+福建,fujian,113,莆田,2026 年食品安全监督抽检信息公告（第十二期） 12-01,2026-12-01,,,已核·仅期号,,https://scjgj.putian.gov.cn/ztzl/spypaqjg/sycj/202612/t20261201_2247144.htm
+福建,fujian,114,三明,2026 年食品监督抽检信息（第 4 期） 09-24,2026-09-24,,,已核·仅期号,,http://gsj.sm.gov.cn/xxgk/tzgg/202609/t20260924_2323325.htm
+福建,fujian,115,泉州,2026 年食品安全监督抽检信息通告（第 10 期） 09-28,2026-09-28,,,已核·仅期号,,https://scjgj.quanzhou.gov.cn/xxgk/ztzl/spypaq/spypjdcjxx/202609/t20260928_3332027.htm
+福建,fujian,116,漳州,2026 年食品安全监督抽检信息通告（第 3 期） 09-22,2026-09-22,,,已核·仅期号,,https://www.zhangzhou.gov.cn/cms/html/zzsrmzf/2026-09-22/1507305418.html
+福建,fujian,117,南平,2026 年第 15 期 11-30,2026-11-30,,,已核·仅期号,,https://np.gov.cn/cms/html/npszf/2026-11-30/760294376.html
+福建,fujian,118,龙岩,2026 年第 3 期 09-22,2026-09-22,,,已核·仅期号,,http://scjgj.longyan.gov.cn/zwgk/gggs/202609/t20260922_2314529.htm
+福建,fujian,119,宁德,2026 年第 13 期 12-08,2026-12-08,,,已核·仅期号,,https://www.ningde.gov.cn/zwgk/zdxxgk/spypjdjc/aqjgxx/202612/t20261208_2515285.htm
+甘肃,gansu,293,兰州,兰市监通告〔2026〕7 号 11-19,2026-11-19,2457,101,已核·数齐,,http://scjgj.lanzhou.gov.cn/art/2026/11/19/art_10145_1753341.html
+甘肃,gansu,294,嘉峪关,2026 年第三期 08-10,2026-08-10,304,0,已核·数齐,1,https://www.jyg.gov.cn/scjgj/zwxxgk/fdzdgknr/spcj/art/2026/art_edb3fcb57d7c40f09eb1fd2cf6bc1fb7.html
+甘肃,gansu,295,金昌,2026 年三季度市本级公示 10-09（落款 10-08）,2026-10-09,391,3,已核·数齐,,http://jcjjjc.gov.cn/zfxxgk/fdzdgknr/zdmsxx/spyp/spaq/art/2026/art_64feaf7f6968408b9b201f0fc72b46d4.html
+甘肃,gansu,296,白银,2026 年第二季度分类公示第 4–7 期 09-14（餐饮食品第 4 期｜普通食品第 5 期｜食用农产品第 6 期｜餐饮具第 7 期）,2026-09-14,,,已核·仅期号,,https://www.baiyin.gov.cn/sscjdglj/zfxxgk/fdzdgknr/zljg/art/2026/art_1ec78ceebfe94828b4ce898c82534655.html
+甘肃,gansu,297,天水,无编号（端午节节令食品专项） 06-18,2026-06-18,,,部分,,https://www.tianshui.gov.cn/scjg/info/1452/86462.htm
+甘肃,gansu,298,武威,2026 年第 3 号（第三季度） 11-27,2026-11-27,,,已核·仅期号,,https://www.gswuwei.gov.cn/art/2026/11/27/art_895_1705571.html
+甘肃,gansu,299,张掖,—,,,,未核,,
+甘肃,gansu,300,平凉,2026 年第 1 期 05-07,2026-05-07,322,2,已核·数齐,1,http://scjg.pingliang.gov.cn/zfxxgk/fdzdgknr/cjcyxx/art/2026/art_468bc1e690594ad5bce1ef2b8c8633bc.html
+甘肃,gansu,301,酒泉,无编号（2026 年元旦春节食品"你点我检"专项） 02-13,2026-02-13,60,0,已核·数齐,1,https://scjg.jiuquan.gov.cn/scjg/c107053/202602/9cef2e04ded4415ab0001569985f53ec.shtml
+甘肃,gansu,302,庆阳,2026 年第 3 期 10-14,2026-10-14,341,8,已核·数齐,,https://scjg.zgqingyang.gov.cn/zwgk/zfxxgkml/jgxx30gsj/ssjccjghccqk30gsj/content_60746
+甘肃,gansu,303,定西,2026 年第 08 号 11-10,2026-11-10,199,12,已核·数齐,,http://www.dingxi.gov.cn/art/2026/11/10/art_16224_1923877.html
+甘肃,gansu,304,陇南,2026 年第 4 期 12-10（落款 12-09）,2026-12-10,110,1,已核·数齐,,https://www.longnan.gov.cn/zfxxgk/public/4455661/148231717.html
+甘肃,gansu,305,临夏州,2026 年第 7 期 12-02,2026-12-02,70,6,已核·数齐,,https://scjg.linxia.gov.cn/scjg/zfxxgk/fdzdgknr/TZGG/art/2026/art_87664edc335a419c97569f3c0a8ed268.html
+甘肃,gansu,306,甘南州,2026 年第 3 期 11-25,2026-11-25,,,已核·仅期号,,http://www.gnzrmzf.gov.cn/info/2462/82781.htm
+广东,guangdong,191,广州,第 9 期 12-01,2026-12-01,8172,80,已核·数齐,,https://www.gz.gov.cn/zwgk/zdly/spypaq/zlxx/spzlxx/content/post_11129181.html
+广东,guangdong,192,韶关,2026 年第 23 期 12-07,2026-12-07,,,已核·仅期号,,https://www.sg.gov.cn/sgjdglj/gkmlpt/content/2/2901/mpost_2901674.html
+广东,guangdong,193,深圳,第 11 期 12-10,2026-12-10,,,已核·仅期号,,https://amr.sz.gov.cn/xxgk/qt/ztlm/spaqjg1/spaqcj/cyjytg/content/post_13099172.html
+广东,guangdong,194,珠海,2026 年第 8 期 11-05,2026-11-05,,,已核·仅期号,,https://www.zhuhai.gov.cn/scjgj/gkmlpt/content/3/3956/post_3956964.html
+广东,guangdong,195,汕头,2026 年第十二期 12-04（同日另发第十一期）,2026-12-04,,,已核·仅期号,,https://www.shantou.gov.cn/cnst/zdly/spypaqxxgk/content/post_2589970.html
+广东,guangdong,196,佛山,2026 年第 14 期 12-01（成文 11-30）,2026-12-01,,,已核·仅期号,,https://fsamr.foshan.gov.cn/gkmlpt/content/7/7364/mpost_7364044.html
+广东,guangdong,197,江门,2026 年第 17 号 12-04（成文 12-02）,2026-12-04,,,已核·仅期号,,https://www.jiangmen.gov.cn/bmpd/jmsscjdglj/zwgk/zdlyxxgk/spypaqxxgk/aqjggzxx/content/post_3597351.html
+广东,guangdong,198,湛江,2026 年第 5 号 12-01,2026-12-01,,,已核·仅期号,,https://zjamr.zhanjiang.gov.cn/gkmlpt/content/2/2252/mpost_2252541.html
+广东,guangdong,199,茂名,你点我检第一期 10-19；常规不合格通告最新为 2026 年第 3 期 06-30,2026-10-19,,,部分,,http://www.maoming.gov.cn/zwgk/zwzl/zdlyxxgkzl/spypaqxxgk/zlxx/content/post_1623761.html
+广东,guangdong,200,肇庆,第四期 09-30,2026-09-30,,,已核·仅期号,,https://www.zhaoqing.gov.cn/zqscjgj/gkmlpt/content/3/3287/mpost_3287351.html
+广东,guangdong,201,惠州,2026 年第 12 期 11-03（成文 10-23）,2026-11-03,,,已核·仅期号,,https://hzamr.huizhou.gov.cn/gkmlpt/content/5/5885/mpost_5885627.html
+广东,guangdong,202,梅州,第三期 11-27,2026-11-27,,,已核·仅期号,,https://www.meizhou.gov.cn/zwgk/zdlyxxgkzl/spypaq/zlxx/content/post_2970792.html
+广东,guangdong,203,汕尾,第八期 12-09,2026-12-09,,,已核·仅期号,,http://www.shanwei.gov.cn/swscjdglj/ztzl/zdly/spypaq/spjlxx/content/post_1318045.html
+广东,guangdong,204,河源,第 14 期 11-30,2026-11-30,,,已核·仅期号,,http://www.heyuan.gov.cn/hysscjdj/gkmlpt/content/0/726/mpost_726821.html
+广东,guangdong,205,阳江,2026 年第 1 期餐饮环节 10-23（成文 10-22；12-04 另有“你点我检”新闻稿 40 批全合格、无期号且非通告，流通环节 2…,2026-10-23,,,已核·仅期号,,http://www.yangjiang.gov.cn/yjscjd/gkmlpt/content/0/988/mpost_988529.html
+广东,guangdong,206,清远,2026 年第 21 期（省转移任务） 12-11,2026-12-11,,,部分,,https://www.gdqy.gov.cn/xxgk/zzjg/zfjg/qysscjdglj/gzdt/qyscjggg/content/post_2217517.html
+广东,guangdong,207,东莞,2026 年第 10 号 11-26,2026-11-26,,,已核·仅期号,,https://dgamr.dg.gov.cn/zdlyxxgk/spypaq/zhijianxx/bjspzlxx/content/post_4609675.html
+广东,guangdong,208,中山,20261211 12-11（标题无“第N期”，照抄日期编号）,2026-12-11,,,已核·仅期号,,https://www.zs.gov.cn/zjj/spypaqxxgk/zlxx/spzlxx/content/post_2669492.html
+广东,guangdong,209,潮州,2026 年第三期（流通环节食品安全专项；文号“2026 年第 20 号”）12-09（成文 12-08）,2026-12-09,,,已核·仅期号,,https://www.chaozhou.gov.cn/czscjgj/gkmlpt/content/4/4015/post_4015388.html
+广东,guangdong,210,揭阳,无定期期号；元旦春节专项（标题无期号）01-20；另有不合格信息公布 04-10,2026-01-20,,,部分,,http://www.jieyang.gov.cn/jyamr/zwgk/gsgg/content/post_1015683.html
+广东,guangdong,211,云浮,2026 年第 6 期 12-09,2026-12-09,,,已核·仅期号,,https://www.yunfu.gov.cn/scjgj/xxgk/cjxx/content/post_2061553.html
+广西,guangxi,212,南宁,2026 年第 34 期 11-17,2026-11-17,,,已核·仅期号,,https://scjgj.nanning.gov.cn/xxgk/zdly/spyp/spcj/t6769408.html
+广西,guangxi,213,柳州,2026 年食品安全监督抽检信息通告（第 2 期） 10-21,2026-10-21,,,已核·仅期号,,http://scjgj.liuzhou.gov.cn/zwgk/fdzdgknr/zlaqjdxx/cjxxgk/202610/t20261022_3806866.shtml
+广西,guangxi,214,桂林,2026 年第 16 号（总第 169 号） 12-10,2026-12-10,,,已核·仅期号,,https://scjdglj.guilin.gov.cn/zfxxgk/jdjc/spaqjdcjjg/t28433828.shtml
+广西,guangxi,215,梧州,2026 年第 7 期 11-13,2026-11-13,,,已核·仅期号,,http://scjgj.wuzhou.gov.cn/ztzl_11993/cjxx_12002/t28390497.shtml
+广西,guangxi,216,北海,2026 年第 6 期 10-19,2026-10-19,,,已核·仅期号,,http://www.beihai.gov.cn/xxgkbm/bhsscjdglj/ztzl_27/scjgxx/shipinzhiliang/t28372379.shtml
+广西,guangxi,217,防城港,2026 年第 4 期 12-11,2026-12-11,,,已核·仅期号,,http://www.fcgs.gov.cn/zfxxgk/zdlyxxgk/spypaq/spzlcjxx/t28437370.shtml
+广西,guangxi,218,钦州,【食检 2026 年第 15 期】 12-04,2026-12-04,,,已核·仅期号,,http://scjdglj.qinzhou.gov.cn/jdcjxx/t28414780.shtml
+广西,guangxi,219,贵港,2026 年第 1 期 09-30,2026-09-30,,,已核·仅期号,,http://scjg.gxgg.gov.cn/cjxxgk/t28414846.shtml
+广西,guangxi,220,玉林,2026 年第 22 期 11-26,2026-11-26,,,已核·仅期号,,http://scjdglj.yulin.gov.cn/xxgk/fdzdggnr/spaq/t28386951.shtml
+广西,guangxi,221,百色,2026 年 11 期 11-27,2026-11-27,,,已核·仅期号,,http://scjgj.baise.gov.cn/xxgk/zdxxgk/zlaqjdxx/t28388327.shtml
+广西,guangxi,222,贺州,2026 年第 8 期（总第 188 期） 12-08,2026-12-08,,,已核·仅期号,,http://scjgj.gxhz.gov.cn/zwgk/fdgkzdnr/cjxxgg/t28425463.shtml
+广西,guangxi,223,河池,2026 年第 06 期 11-24,2026-11-24,,,已核·仅期号,,http://scjgj.hechi.gov.cn/zwgk/fdzdgknr/jdcjzl/t28373092.shtml
+广西,guangxi,224,来宾,2026 年第 1 期 05-11,2026-05-11,,,已核·仅期号,1,http://scjdglj.laibin.gov.cn/xxgk/ztzl_8955/spaqcjxxgk/t27721169.shtml
+广西,guangxi,225,崇左,2026 年第 6 期 11-26,2026-11-26,,,已核·仅期号,,http://scjdglj.chongzuo.gov.cn/ztzl/jdcjxxgg/t28382820.shtml
+贵州,guizhou,251,贵阳,2026 年第 10 期市级食品安全监督抽检公告 11-05,2026-11-05,1506,24,已核·数齐,,https://amr.guiyang.gov.cn/xwdt/tzgg/202611/t20261105_91076896.html
+贵州,guizhou,252,六盘水,2026 年第 13 期市级食品安全监督抽检公告 12-09（落款 12-03）,2026-12-09,,,已核·仅期号,,http://scjg.gzlps.gov.cn/bmxxgk/zfxxgk_5712049/fdzdgknr/zdly/spaq/202612/t20261209_91192080.html
+贵州,guizhou,253,遵义,2026 年第 10 期市级食品及食用农产品安全监督抽检信息的通告 12-04,2026-12-04,,,已核·仅期号,,https://scjgj.zunyi.gov.cn/gsgg/cjxx/202612/t20261204_91176118.html
+贵州,guizhou,254,安顺,2026 年市级食品安全监督抽检结果通告（第三期） 12-07,2026-12-07,,,已核·仅期号,,http://scjd.anshun.gov.cn/gzdt/tzgg/202612/t20261207_91184113.html
+贵州,guizhou,255,毕节,2026 年第 11 期 11-17,2026-11-17,475,8,已核·数齐,,https://www.bijie.gov.cn/zwgk/zdlyxxgk/scjg/cjgg/202611/t20261117_91112436.html
+贵州,guizhou,256,铜仁,第 5 期（2026 年第四季度市级食用农产品食品安全监督抽检信息） 11-23,2026-11-23,,,已核·仅期号,,https://www.trs.gov.cn/zwgk/zdlyxxgk/scjg_5943123/ypjg/202611/t20261123_91129972.html
+贵州,guizhou,257,黔西南州,2026 年第 11 期（县级食用农产品，同时作为秋季校园食品安全专项） 12-02,2026-12-02,,,已核·仅期号,,https://www.qxn.gov.cn/zwgk/zfjg/zscjgj_5135302/bmxxgkml_5135305/spyp_5135314/202612/t20261202_91160980.html
+贵州,guizhou,258,黔东南州,2026 年第 8 期 12-08,2026-12-08,,,已核·仅期号,,http://scjgj.qdn.gov.cn/xwzx_500412/gsgg_5821214/202612/t20261208_91186977.html
+贵州,guizhou,259,黔南州,2026 年食品安全监督抽检结果信息公示（第十期） 12-02,2026-12-02,,,已核·仅期号,,https://www.qiannan.gov.cn/zwgk/zdlygk/scjg/cjgs/202612/t20261202_91160108.html
+海南,hainan,226,海口,—,,,,未核,,
+海南,hainan,227,三亚,—,,,,未核,,
+海南,hainan,228,三沙,无编号（关于 15 批次食用农产品抽样检验结果的通告） 08-27,2026-08-27,15,0,已核·数齐,1,http://www.sansha.gov.cn/sansha/zwfwxxgs/202608/e3ec720b5dda456b92ea83e92b5399d8.shtml
+海南,hainan,229,儋州,2026 年第 2 期 12-08,2026-12-08,192,2,已核·数齐,,https://www.danzhou.gov.cn/danzhou/xxgk/tzgg/202612/t20261209_4193889.html
+河北,hebei,1,石家庄,第 6 号 12-11,2026-12-11,,,已核·仅期号,,https://scjg.sjz.gov.cn/columns/f2eedc84-24d7-431e-9d0b-3cc1df772c02/index.html
+河北,hebei,2,唐山,2026 第 2 期 06-30,2026-06-30,,,已核·仅期号,1,https://scjdglj.tangshan.gov.cn/gongshangju/zw_gongshangjuzfgk/20260630/1650732.html
+河北,hebei,3,秦皇岛,2026 年第 3 号食品公告 10-12,2026-10-12,,,已核·仅期号,,http://scj.qhd.gov.cn/home/details?code=NDA3&id=16529
+河北,hebei,4,邯郸,2026 年第 3 期 09-11,2026-09-11,709,3,已核·数齐,1,https://scjg.hd.gov.cn/gongkai/spcj/6289.html
+河北,hebei,5,邢台,—,,,,未核,,
+河北,hebei,6,保定,—,,,,未核,,
+河北,hebei,7,张家口,2026 第 8 批 11-18,2026-11-18,30,0,已核·数齐,,http://scjg.zjk.gov.cn/content/scjg_jgxx/257940.html
+河北,hebei,8,承德,2026 第 6 期（正文称"第 6 号"） 12-07,2026-12-07,,,已核·仅期号,,http://www.chengde.gov.cn/art/2026/12/7/art_9956_1132499.html
+河北,hebei,9,沧州,第 6 期 11-30,2026-11-30,2039,18,已核·数齐,,https://www.cangzhou.gov.cn/cangzhou/spypaq/202611/23ea5806e3724e049ded4d11a9ca7780.shtml
+河北,hebei,10,廊坊,2026 年第 4 期 11-30,2026-11-30,,,部分,,https://zfxxgk.lf.gov.cn/GKNR/Detail?infoId=65730F65-D244-4338-8799-3B9247F8FC3B
+河北,hebei,11,衡水,2026 年第 8 号 11-25,2026-11-25,,,已核·仅期号,,http://scjgj.hengshui.gov.cn/art/2026/11/25/art_3241_645370.html
+黑龙江,heilongjiang,58,哈尔滨,2026 年第 6 期 12-09,2026-12-09,5104,97,已核·数齐,,https://www.harbin.gov.cn/haerbin/c108125/202612/c01_1161907.shtml
+黑龙江,heilongjiang,59,齐齐哈尔,2026 年第 2 期 11-17,2026-11-17,90,1,已核·数齐,,http://www.qqhr.gov.cn/qqhe/c100128/202611/c02_653847.shtml
+黑龙江,heilongjiang,60,鸡西,2026 年第 6 期 10-10,2026-10-10,137,0,已核·数齐,,https://jixi.gov.cn/jixi/c100066/202610/c06_377852.shtml
+黑龙江,heilongjiang,61,鹤岗,无编号 11-25,2026-11-25,860,0,已核·数齐,,https://www.hegang.gov.cn/hegang/spaq/202611/96898.shtml
+黑龙江,heilongjiang,62,双鸭山,2026 年第 3 期 07-10,2026-07-10,,,已核·仅期号,1,http://www.shuangyashan.gov.cn/sys/fd6e7dd5460b4167a53c88d83cd248f8/202609/c07_254364.shtml
+黑龙江,heilongjiang,63,大庆,2026 年第 1 期 09-16,2026-09-16,1067,25,已核·数齐,,https://www.daqing.gov.cn/daqing/shipinanquan/202609/c05_420959.shtml
+黑龙江,heilongjiang,64,伊春,无编号 11-12,2026-11-12,694,17,已核·数齐,,https://www.yc.gov.cn/ycsrmzf/c101987/202611/437906.shtml
+黑龙江,heilongjiang,65,佳木斯,2026 年第 2 期 11-06,2026-11-06,,,已核·仅期号,,https://www.jms.gov.cn/jms/c100186/202611/c04_315618.shtml
+黑龙江,heilongjiang,66,七台河,—,,,,未核,,
+黑龙江,heilongjiang,67,牡丹江,无编号（公示编号 2026026、2026027） 11-09,2026-11-09,,,已核·仅期号,,https://www.mdj.gov.cn/mdjsrmzf/c100046/202611/c03_1067285.shtml
+黑龙江,heilongjiang,68,黑河,—,,,,未核,,
+黑龙江,heilongjiang,69,绥化,2026 年第 3 期 11-10,2026-11-10,137,0,已核·数齐,,https://www.suihua.gov.cn/sh/bmdt/202611/c12_247103.shtml
+黑龙江,heilongjiang,70,大兴安岭地区,2026 年第 4 期 09-30,2026-09-30,21,1,已核·数齐,,http://www.dxal.gov.cn/dxal/c100094/202609/c13_346586.shtml
+河南,henan,147,郑州,第 22 期 12-08,2026-12-08,,,部分,,
+河南,henan,148,开封,2026 年第 5 号（中秋节月饼专项） 09-24,2026-09-24,,,已核·仅期号,,https://scjg.kaifeng.gov.cn/kfsscjdgljwz/scjgjspypa/pc/content/content_2103043816651681792.html
+河南,henan,149,洛阳,无编号（下半年食品安全"你点我检"专项） 11-18,2026-11-18,,,已核·仅期号,,https://amr.ly.gov.cn/2026/11-18/1099281.html
+河南,henan,150,平顶山,2026 年第 4 期 09-11,2026-09-11,238,5,已核·数齐,1,https://scjgj.pds.gov.cn/contents/27006/471235.html
+河南,henan,151,安阳,2026 年第 4 期 09-11,2026-09-11,152,3,已核·数齐,1,https://wap.anyang.gov.cn/2026/09-11/2519789.html
+河南,henan,152,鹤壁,2026 年第 10 期 12-09,2026-12-09,180,0,已核·数齐,,https://scjgj.hebi.gov.cn/zfxxgk/fdnrzdgk/tzgg/art/2026/art_95dd9e64068845fea9aeefea4951a780.html
+河南,henan,153,新乡,2026 年 4 号 12-03,2026-12-03,,,已核·仅期号,,https://scjg.xinxiang.gov.cn/zwgk/public/6638753/9712064.html
+河南,henan,154,焦作,2026 年第 27 期 12-07,2026-12-07,73,3,已核·数齐,,https://scjg.jiaozuo.gov.cn/2026/12-07/625077.html
+河南,henan,155,濮阳,—,,,,未核,,
+河南,henan,156,许昌,2026 年食品安全抽检信息发布第 11 期 07-27,2026-07-27,,,部分,,https://scjg.xuchang.gov.cn/zwgk/002008/20260728/f40ca951-0a88-4817-9001-d86224ce1eb7.html
+河南,henan,157,漯河,—,,,,未核,,
+河南,henan,158,三门峡,2026 年第 14 期 12-02,2026-12-02,83,0,已核·数齐,,http://scjg.smx.gov.cn/706/2026/12/2339696.html
+河南,henan,159,南阳,2026 年第 4 期 12-08,2026-12-08,,,已核·仅期号,,https://amr.nanyang.gov.cn/2026/12-08/1462699.html
+河南,henan,160,商丘,2026 年第 09 期 07-06,2026-07-06,148,0,已核·数齐,1,https://www.shangqiu.gov.cn/zwgk/fdzdgknr/zdlygk/spypjg__zwgk/fdzdgknr/zdlygk12sqsscjdglj/spaqxx12sqsscjdglj/spypjdcjxx12sqsscjdglj/content_251830
+河南,henan,161,信阳,2026 年第八期 11-19,2026-11-19,155,4,已核·数齐,,https://scjgj.xinyang.gov.cn/2026/11-19/814108.html
+河南,henan,162,周口,2026 年第 5 期 09-30,2026-09-30,585,3,已核·数齐,,https://scjg.zhoukou.gov.cn/sitesources/scjdglj/page_pc/zwgk/zwzdgkml/zdlygk/spypaq/articled0a0bfd88edc498bbd5534bb7d67b655.html
+河南,henan,163,驻马店,2026 年第 6 期 11-27,2026-11-27,112,4,已核·数齐,,https://www.zhumadian.gov.cn/zwgk/zfxxgk/fdzdgknr/spypaq/202611/P020261127316659184169.pdf
+湖北,hubei,164,武汉,—,,,,未核,,
+湖北,hubei,165,黄石,2026 年第 7 期 10-12（列表与正文落款均为 10-12；URL 目录 202611 为站点迁移路径）,2026-10-12,,,已核·仅期号,,http://www.huangshi.gov.cn/xxxgk/fdzdgknr/zdmsxx/wsjg/spypaqjd/202611/t20261130_1377577.html
+湖北,hubei,166,十堰,2026 年第 3 期 09-22,2026-09-22,,,已核·仅期号,,http://www.shiyan.gov.cn/xxgk/xxgk_fdgk/xxgk_zdmsxx/wsjk/spypaqjdjc/202609/t20260928_5008352.shtml
+湖北,hubei,167,宜昌,—,,,,未核,,
+湖北,hubei,168,襄阳,无编号《2026 年 8-10 月食品安全监督抽检结果通报》 10-22,2026-08-10,,,已核·仅期号,1,http://scjg.xiangyang.gov.cn/jg/cjgg/202610/t20261022_4075166.shtml
+湖北,hubei,169,鄂州,2026 年第 8 期 12-02,2026-12-02,,,已核·仅期号,,https://scjg.ezhou.gov.cn/xxgk/xxgkml/zdlyxxgk/spjg/JHZJ2_14107/202612/t20261202_798444.html
+湖北,hubei,170,荆门,2026 年第 9 期 12-07,2026-12-07,,,已核·仅期号,,http://scjdglj.jingmen.gov.cn/art/2026/12/7/art_11456_1252295.html
+湖北,hubei,171,孝感,2026 年第 1 期 04-13,2026-04-13,,,已核·仅期号,1,https://scjg.xiaogan.gov.cn/ztzl/spaqndwj/202604/t20260413_570906.shtml
+湖北,hubei,172,荆州,2026 年第 9 期 09-08,2026-09-08,,,已核·仅期号,1,http://scjgj.zwgk.jingzhou.gov.cn/34982/109220263/t108220263094/728111.shtml
+湖北,hubei,173,黄冈,2026 年第 03 期 11-23（期号原文零填充，照抄）,2026-11-23,,,已核·仅期号,,https://scjg.hg.gov.cn/zwgk/public/6636246/1826731.html
+湖北,hubei,174,咸宁,2026 年 4 期（原文标题无「第」字，照抄） 11-19,2026-11-19,,,已核·仅期号,,http://www.xianning.gov.cn/xxgk/xxgkml/ggsyjs/spyp/syjd/202611/t20261119_9216764.shtml
+湖北,hubei,175,随州,第七期 11-20（中文数字照抄）,2026-11-20,,,已核·仅期号,,http://www.suizhou.gov.cn/zwgk/xxgk/shgysyjs/ypaq/spcc/202611/t20261120_1468244.shtml
+湖北,hubei,176,恩施州,2026 年第 11 期 12-09,2026-12-09,,,已核·仅期号,,http://www.enshi.gov.cn/zc/xxgkml/shgysyj_17289/spjgty/202612/t20261209_1859309.shtml
+湖南,hunan,177,长沙,无编号（《关于 431 批次食品安全监督抽检情况的公示》） 12-07,2026-12-07,,,已核·仅期号,,http://amr.changsha.gov.cn/zfxxgk/fdzdgknr/zdlyxxgk/spypaqjc/202612/t20261208_12641819.html
+湖南,hunan,178,株洲,2026 年第 6 期 12-09,2026-12-09,393,13,已核·数齐,,https://scjgj.zhuzhou.gov.cn/c13741/20261209/i2550056.html
+湖南,hunan,179,湘潭,2026 年第 4 期 09-24,2026-09-24,,,已核·仅期号,,https://amr.xiangtan.gov.cn/14744/14766/content_1455968.html
+湖南,hunan,180,衡阳,2026 年第四期 09-28,2026-09-28,72,3,已核·数齐,,https://www.hengyang.gov.cn/xxgk/zdlyxxgk/zdmsxx/spypaq/20260930/i3967181.html
+湖南,hunan,181,邵阳,2026 年第 3 期 11-24,2026-11-24,1539,52,已核·数齐,,https://amr.shaoyang.gov.cn/syscjdglj/cjgs/202611/a4eab109f8b3488ca746048eb4e71bd0.shtml
+湖南,hunan,182,岳阳,无编号（《关于 476 批次食品安全监督抽检情况的公示》） 12-07,2026-12-07,476,5,已核·数齐,,http://www.yueyang.gov.cn/mobile/23184/23189/content_2453759.html
+湖南,hunan,183,常德,2026 年第 10 期 12-09,2026-12-09,426,13,已核·数齐,,https://scjg.changde.gov.cn/zwgk/public/6617367/4369280991.html
+湖南,hunan,184,张家界,2026 年食品安全监督抽检信息（第二期） 10-16,2026-10-16,278,3,已核·数齐,,http://fda.zjj.gov.cn/c6817/20261105/i1190700.html
+湖南,hunan,185,益阳,2026 年第 07 次 09-11,2026-09-11,,,已核·仅期号,1,https://www.yiyang.gov.cn/yysscjgj/13836/14151/content_2197410.html
+湖南,hunan,186,郴州,2026 年第 9 期 12-07,2026-12-07,136,1,已核·数齐,,http://amr.czs.gov.cn/13020/52272/content_4063827.html
+湖南,hunan,187,永州,2026 年第四期 09-03,2026-09-03,134,5,已核·数齐,1,http://amr.yzcity.gov.cn/amr/sjgk/202609/0e280908f31947cb8741651b366258e3.shtml
+湖南,hunan,188,怀化,无编号（《关于 84 批次食品安全抽样检验情况的通告》） 11-09,2026-11-09,84,1,已核·数齐,,https://www.huaihua.gov.cn/amr/c115072/202611/dfe362c42e7f439bb6d88de9812538b9.shtml
+湖南,hunan,189,娄底,2026 年第 7 期 09-24,2026-09-24,169,1,已核·数齐,,https://www.hnloudi.gov.cn/ldscj/spaqcj1/202609/02640ca8123f43bfad3ae61c2c0b2865.shtml
+湖南,hunan,190,湘西州,2026 年第 5 期 10-19,2026-10-19,,,部分,,
+江苏,jiangsu,71,南京,第 9 期 11-30,2026-11-30,2787,19,已核·数齐,,https://amr.nanjing.gov.cn/gkml/202611/t20261130_6051470.html
+江苏,jiangsu,72,无锡,2026 年第 36 期 12-09,2026-12-09,305,8,已核·数齐,,http://scjgj.wuxi.gov.cn/doc/2026/12/09/4868856.shtml
+江苏,jiangsu,73,徐州,—,,,,未核,,
+江苏,jiangsu,74,常州,—,,,,未核,,
+江苏,jiangsu,75,苏州,2026 年第 15 期 12-09,2026-12-09,558,7,已核·数齐,,https://scjgj.suzhou.gov.cn/szqts/spjg/202612/22d96c89ed6e4cf8a9938c8cb2a0ee6f.shtml
+江苏,jiangsu,76,南通,第七期 11-16,2026-11-16,1166,28,已核·数齐,,https://scjgj.nantong.gov.cn/ntsgsj/sjspaqcjjg/content/c9e8e833-180d-490f-97ca-b0805f6a133b.html
+江苏,jiangsu,77,连云港,2026 年第 13 期 12-09,2026-12-09,,,已核·仅期号,,http://scjgj.lyg.gov.cn/sscjdglj/jdcc/content/28ad7ee1-726e-477e-8110-6f44ce6a53f2.html
+江苏,jiangsu,78,淮安,2026 年第 11 期 11-30,2026-11-30,402,5,已核·数齐,,http://scjgj.huaian.gov.cn/col/17524_781241/art/17960544/1796266782849PIsqDj4F.html
+江苏,jiangsu,79,盐城,2026 年第 4 期 12-10,2026-12-10,2100,37,已核·数齐,,https://www.yancheng.gov.cn/art/2026/12/10/art_3249_4474717.html
+江苏,jiangsu,80,扬州,2026 年第 26 期 11-17,2026-11-17,585,4,已核·数齐,,https://scjgj.yangzhou.gov.cn/zfxxgk/fdzdgk/ywgz/sycj/art/2026/art_ee9add39747c444ca1e4225f627a21bd.html
+江苏,jiangsu,81,镇江,2026 年市级第三批 12-11,2026-12-11,1131,46,已核·数齐,,https://scjgj.zhenjiang.gov.cn/scjgj/gkgg/202612/33054b8c14374e94842df5fffc4b7059.shtml
+江苏,jiangsu,82,泰州,2026 年第 7 期 11-13,2026-11-13,1861,18,已核·数齐,,https://scjgj.taizhou.gov.cn/xwzx/tzgg/art/2026/art_ededb54210d04a9494f8fc4ccd264758.html
+江苏,jiangsu,83,宿迁,2026 年第 15 期 12-03,2026-12-03,141,2,已核·数齐,,http://scjgj.suqian.gov.cn/sgsglj/spaqcj/202612/ef32c9c7e2a54fe3912fecbc02827ed1.shtml
+江西,jiangxi,120,南昌,2026 年第 12 号 10-08,2026-10-08,,,已核·仅期号,,https://sgj.nc.gov.cn/ncsgj/gsgg/202610/a167717c8fa9458e9cca7fa11accf4fa.shtml
+江西,jiangxi,121,景德镇,2026 年第 4 期省本抽 11-18,2026-11-18,246,1,已核·数齐,,https://scjgj.jdz.gov.cn/xfzzc/ccgg/t1113330.shtml
+江西,jiangxi,122,萍乡,—,,,,未核,,
+江西,jiangxi,123,九江,2026 年第 12 期 12-03,2026-12-03,756,27,已核·数齐,,https://amr.jiujiang.gov.cn/zwzx_200/gggs/202612/t20261203_7377872.html
+江西,jiangxi,124,新余,2026 年第 23 期 12-08,2026-12-08,49,2,已核·数齐,,https://scjg.xinyu.gov.cn/scj/c101439/pc/content/2130119437699039232/content_2130119437699039232.html
+江西,jiangxi,125,鹰潭,2026 年第 6 期 12-08,2026-12-08,196,1,已核·数齐,,http://scjgj.yingtan.gov.cn/news-show-520869766278242304.html
+江西,jiangxi,126,赣州,2026 年第 28 期 12-01,2026-12-01,,,已核·仅期号,,http://sjj.ganzhou.gov.cn/gzszljsjdj/c101876/202612/ac8c506404fd402698f037912cc25da1.shtml
+江西,jiangxi,127,吉安,2026 年第 13 期 11-19,2026-11-19,320,4,已核·数齐,,http://scjd.jian.gov.cn/xxgk-show-10180876.html
+江西,jiangxi,128,宜春,2026 年第十三期 12-01,2026-12-01,,,已核·仅期号,,https://www.yichun.gov.cn/ycsrmzf/spjdcj/pc/content/2127664828725956608/content_2127664828725956608.html
+江西,jiangxi,129,抚州,2026 年第 17 期 12-09,2026-12-09,,,已核·仅期号,,http://fzscj.jxfz.gov.cn/art/2026/12/9/art_5632_4500033.html
+江西,jiangxi,130,上饶,官网最新为无编号《2026 年食品监督抽检信息通告》09-08；第 8 期（10-21）、…,2026-09-08,,,部分,,http://www.zgsr.gov.cn/amr/ypaq/202609/bd867e0c648c45089dd0ade9c64775a0.shtml
+吉林,jilin,49,长春,2026 年第 22 期／12-09／1661 批／不合格未载明（不合格信息仅附件）,2026-12-09,,,已核·仅期号,,http://scjg.changchun.gov.cn/jgsy/spcjxx/202612/t20261208_3531144.html
+吉林,jilin,50,吉林,2026 年第 14 期／11-18／471 批／3,2026-11-18,,,已核·仅期号,,http://www.jlcity.gov.cn/bmwz/scjg/gsgg/202611/t20261118_1344735.html
+吉林,jilin,51,四平,—,,,,未核,,http://scjd.siping.gov.cn/zwxx/gsgg/index.html
+吉林,jilin,52,辽源,2026 年第 1 期／06-09（落款 06-08）／219 批／4,2026-06-09,,,已核·仅期号,1,http://scjg.liaoyuan.gov.cn/xxgk1121/gsgg/zhxx/202606/t20260609_741556.html
+吉林,jilin,53,通化,—,,,,未核,,http://www.tonghua.gov.cn/scjg/gsgg/index.html
+吉林,jilin,54,白山,2026 年第一期／03-10／39 批／2（合格 37）,2026-03-10,,,已核·仅期号,1,https://scjg.cbs.gov.cn/jgd/spjg/202603/t20260310_868703.html
+吉林,jilin,55,松原,无编号（最新抽检结果页：22 批次合格（农产品）松原（1））／12-04／22 批（合格）／不合格未载明（该页仅合格名单xls）,2026-12-04,,,已核·仅期号,,http://scjg.jlsy.gov.cn/zzbjsczl/spcjxx/202612/t20261204_584223.html
+吉林,jilin,56,白城,无编号（标题：白城市市场监督管理局 2026 年普通食品抽检结果公示）／12-07／858 批／16（合格 842；不合格名单见附件）,2026-12-07,,,已核·仅期号,,http://xxgk.jlbc.gov.cn/zcbm/fgw_6388/xxgkml/202612/t20261207_1047512.html
+吉林,jilin,57,延边州,2026 年第 5 期／10-20（州政府门户 10-28 报道）／96 批／4,2026-10-20,,,已核·仅期号,,http://www.yanbian.gov.cn/zw/ybyw/202610/t20261028_588649.html
+辽宁,liaoning,35,沈阳,无编号（标题：辽宁省沈阳市市场监督管理局食品安全抽检信息通告（2026 年 12 月 11 日））／12-11／282 批／10（合格 272）,2026-12-11,,,已核·仅期号,,https://scj.shenyang.gov.cn/zwgk/fdzdgknr/spypaq/202612/t20261211_5132132.html
+辽宁,liaoning,36,大连,无编号（标题：关于发布 297 批次食品安全抽检结果的通告）／12-11／297 批／不合格未载明（不合格名单仅附件xls）,2026-12-11,,,已核·仅期号,,https://scjg.dl.gov.cn/art/2026/12/11/art_4797_2547163.html
+辽宁,liaoning,37,鞍山,2026 年第 4 期／06-11／114 批／4（合格 110）,2026-06-11,,,已核·仅期号,1,http://scj.anshan.gov.cn/html/SCJDG/202606/0178116860583263.html
+辽宁,liaoning,38,抚顺,2026 年第 13 期／12-08／59 批／0（全部合格）,2026-12-08,,,已核·仅期号,,https://scjdglj.fushun.gov.cn/zcxx/006004/20261208/48132286-fc00-4ad4-8086-1ea8e3d53d6d.html
+辽宁,liaoning,39,本溪,2026 年第 02 期／06-17／10 批／0（全部合格）,2026-06-17,,,已核·仅期号,1,https://scjgj.benxi.gov.cn/zwgk/tzgg/content_663633
+辽宁,liaoning,40,丹东,2026 年第 2 期／09-30／502 批／5,2026-09-30,,,已核·仅期号,,https://aic.dandong.gov.cn/html/DDJGJ/202609/0179066867930880.html
+辽宁,liaoning,41,锦州,2026 年第 2 期 06-25,2026-06-25,,,部分,,https://scjg.jz.gov.cn/info/1121/18239.htm
+辽宁,liaoning,42,营口,2026 年第 2 期／09-24／34 批／0（月饼专项，全部合格）,2026-09-24,,,已核·仅期号,,http://www.yingkou.gov.cn/govxxgk/ykszf/2026-09-24/ec7c6546-5db1-4b11-976a-9d678466f413.html
+辽宁,liaoning,43,阜新,—,,,,未核,,https://scjg.fuxin.gov.cn/channel/list/20674.html
+辽宁,liaoning,44,辽阳,2026 年第 21 期／12-10／23 批／不合格未载明（不合格信息仅附件xls）,2026-12-10,,,已核·仅期号,,http://scjg.liaoyang.gov.cn/govxxgk/LYZJJ/2026-12-10/5ed7ff48-ef99-471a-b2f6-bc0a3aa8d728.html
+辽宁,liaoning,45,盘锦,2026 年第 7 期／09-28／本期公示 19 批（该网络抽检专项共 45 批，第 6 期已公示 25 批）／1（另有 1 批不合格，待核…,2026-09-28,,,已核·仅期号,,https://scjgj.panjin.gov.cn/2026_09/28_17/content-577552.html
+辽宁,liaoning,46,铁岭,2026 年第 27 期／10-19／140 批／0（全部合格）,2026-10-19,,,已核·仅期号,,https://scjg.tieling.gov.cn/tlgsj/zfxxgk55/fdzdgknr57/1649927/glgk/spaqjdcj/2026101915151671516/index.html
+辽宁,liaoning,47,朝阳,—,,,,未核,,https://scjgj.chaoyang.gov.cn/cysscjdglj/xyjs/cjxxgs/glist.html
+辽宁,liaoning,48,葫芦岛,2026 年第 1 期／12-02（列表发布日期；PDF落款"2026 年 12 月"具体日OCR不清）／31 批／0（全部合格）,2026-12-02,,,已核·仅期号,,https://scjg.hld.gov.cn/zx/tzgg/202612/P020261202545901428642.pdf
+内蒙古,neimenggu,23,呼和浩特,2026 年第 7 期 12-07,2026-12-07,932,22,已核·数齐,,http://scjgj.huhhot.gov.cn/gsgg/cjxxgg/202612/t20261207_2054939.html
+内蒙古,neimenggu,24,包头,包市监食抽通告〔2026〕6 号 10-11,2026-10-11,90,0,已核·数齐,,https://baotou.gov.cn/zfxxgk/fdzdgknr/fd_zdlyxxgk/ly_spypaq/spypaq_spcj/202611/t20261105_986067.html
+内蒙古,neimenggu,25,乌海,无编号 12-11,2026-12-11,6,0,已核·数齐,,http://scjgj.wuhai.gov.cn/scjdglj/631384/tzgg536/2516308/index.html
+内蒙古,neimenggu,26,赤峰,〔2026〕22 号 12-08,2026-12-08,100,3,已核·数齐,,http://scjgj.chifeng.gov.cn/xxgk/fdzdgknr/qt/zfjd/ccgg/202612/t20261208_2859229.html
+内蒙古,neimenggu,27,通辽,无编号（合格/不合格信息公示） 12-09,2026-12-09,,,已核·仅期号,,https://amr.tongliao.gov.cn/zwgk/cjxx/202612/t20261209_1086609.html
+内蒙古,neimenggu,28,鄂尔多斯,无编号 10-13,2026-10-13,611,2,已核·数齐,,https://scjdglj.ordos.gov.cn/zwgk_140666/fdzdgknr/tzgg_140671/202610/t20261013_2040294.html
+内蒙古,neimenggu,29,呼伦贝尔,2026 年第一期 05-26,2026-05-26,550,20,已核·数齐,1,https://scjdglj.hlbe.gov.cn/News/show/1452955.html
+内蒙古,neimenggu,30,巴彦淖尔,无编号 12-07,2026-12-07,45,3,已核·数齐,,https://scjgj.bynr.gov.cn/tzgg/202612/t20261207_623355.html
+内蒙古,neimenggu,31,乌兰察布,—,,,,未核,,
+内蒙古,neimenggu,32,兴安盟,—,,,,未核,,
+内蒙古,neimenggu,33,锡林郭勒盟,2026 年第 5 期 11-30,2026-11-30,76,0,已核·数齐,,https://scjgj.xlgl.gov.cn/scjgj/zwgk/ggtz/2026120111182162952/index.html
+内蒙古,neimenggu,34,阿拉善盟,—,,,,未核,,
+宁夏,ningxia,315,银川,第三期 07-10,2026-07-10,461,12,已核·数齐,1,https://www.yinchuan.gov.cn/xxgk/bmxxgkml/sscjgj/xxgkml_2413/spypaq/spypcj_17983/202607/t20260710_5286994.html
+宁夏,ningxia,316,石嘴山,第四批 11-16,2026-11-16,121,6,已核·数齐,,https://www.shizuishan.gov.cn/zwgk/bmxxgk/szssscjdglj_61173/Ssjl555_5233/spypjg/202611/t20261116_5400745.html
+宁夏,ningxia,317,吴忠,第十一批 12-07,2026-12-07,,,已核·仅期号,,https://wuzhong.gov.cn/xxgk/zfxxgkml/scjg/jdjcjg/202612/t20261207_5427919.html
+宁夏,ningxia,318,固原,—,,,,未核,,
+宁夏,ningxia,319,中卫,无编号（中秋国庆"双节"节令食品专项，标题原文见来源） 09-29,2026-09-29,24,0,已核·数齐,,https://www.nxzw.gov.cn/zwgk/bmxxgkml/sscjdglj/fdzdgknr_50048/zljd/202609/t20260929_5361308.html
+青海,qinghai,307,西宁,2026 年第 5 期 11-18,2026-11-18,795,1,已核·数齐,,https://scjgj.xining.gov.cn/sy/tzgg/202611/t20261118_266066.html
+青海,qinghai,308,海东,—,,,,未核,,
+青海,qinghai,309,海北州,无编号（2026 年食品安全监督抽检等结果公示，标题含 954 批次） 11-19,2026-11-19,,,已核·仅期号,,https://scjdglj.haibei.gov.cn/ztzl/spcjxx/9410271.html
+青海,qinghai,310,黄南州,—,,,,未核,,
+青海,qinghai,311,海南州,—,,,,未核,,
+青海,qinghai,312,果洛州,—,,,,未核,,
+青海,qinghai,313,玉树州,—,,,,未核,,
+青海,qinghai,314,海西州,公示（三） 12-04,2026-12-04,808,20,已核·数齐,,https://www.haixi.gov.cn/info/4606/298734.htm
+陕西,shaanxi,283,西安,第 35 号 11-26,2026-11-26,,,已核·仅期号,,https://scjg.xa.gov.cn/zwgk/xzgg/spaqcjgg/2127265118031015937.html
+陕西,shaanxi,284,铜川,铜市监通告〔2026〕19 号 12-02,2026-12-02,59,0,已核·数齐,,http://www.tongchuan.gov.cn/resources/site/558/html/sscjgjdt/gsgg/202612/930531.html
+陕西,shaanxi,285,宝鸡,2026 年第 17 号 11-25,2026-11-25,102,5,已核·数齐,,http://amr.baoji.gov.cn/col1109/col19609/spaqcjzl/spaqcjjhcczxx/202611/t20261125_1319137.html
+陕西,shaanxi,286,咸阳,〔2026〕第 13 号 12-07,2026-12-07,176,0,已核·数齐,,https://xyamr.xianyang.gov.cn/yw/ztzl/spcj/sjcj/202612/t20261207_2144733.html
+陕西,shaanxi,287,渭南,2026 年第 9 期 12-01,2026-12-01,1246,12,已核·数齐,,https://scjgj.weinan.gov.cn/ztzl/spzl/sjcjgg/2127683291656974338.html
+陕西,shaanxi,288,延安,2026 年第 14 号 12-11,2026-12-11,220,0,已核·数齐,,https://scjg.yanan.gov.cn/ztzl/spcj/2131209814269759489.html
+陕西,shaanxi,289,汉中,2026 年第 4 期 03-26,2026-03-26,65,1,部分,,http://amr.hanzhong.gov.cn/hzsjgj/spxx/202606/3ac156d640bf4c53bd16e31273aca74f.shtml
+陕西,shaanxi,290,榆林,2026 年第 23 号 12-08,2026-12-08,215,6,已核·数齐,,https://scjgj.yl.gov.cn/spaqcj/sjcjgg/202612/t20261208_2147783.html
+陕西,shaanxi,291,安康,2026 年第十二期（正文文号：2026 年第 15 号） 12-02,2026-12-02,191,1,已核·数齐,,https://gsj.ankang.gov.cn/Content-2964536.html
+陕西,shaanxi,292,商洛,2026 年第 12 期 10-30,2026-10-30,205,15,已核·数齐,,https://www.shangluo.gov.cn/scjg/info/1033/14450.htm
+山东,shandong,131,济南,第 5 期（总第 126 期）09-04,2026-09-04,,,已核·仅期号,1,http://amr.jinan.gov.cn/col/col44347/art/2026/art_668a2fd0ae458868684b04595b97fa0f.html
+山东,shandong,132,青岛,2026 年第 4 期（总第 124 期） 12-10,2026-12-10,,,已核·仅期号,,https://amr.qingdao.gov.cn/zwgk/gggs/jgjcgs/202612/t20261210_10796830.shtml
+山东,shandong,133,淄博,2026 年第 4 号（正文：2026 年第 4 期·总第 196 期） 12-10,2026-12-10,588,4,已核·数齐,,https://msa.zibo.gov.cn/art/2026/12/10/art_9717_3034898.html
+山东,shandong,134,枣庄,2026 年第 7 期 07-28,2026-07-28,392,13,已核·数齐,1,http://scjg.zaozhuang.gov.cn/zfjg/spcj/202607/t20260728_2310858.html
+山东,shandong,135,东营,2026 年第 5 期 11-23,2026-11-23,238,9,已核·数齐,,http://scjg.dongying.gov.cn/art/2026/11/23/art_38503_10317666.html
+山东,shandong,136,烟台,2026 年第 8 期 11-30,2026-11-30,,,已核·仅期号,,https://scjgj.yantai.gov.cn/col/col30849/art/2026/art_6b28019fa9534ab58082f650a9bd0dd5.html
+山东,shandong,137,潍坊,2026 年第 3 期 10-22,2026-10-22,3274,62,已核·数齐,,https://scjgj.weifang.gov.cn/55359/2113549701138747392.html
+山东,shandong,138,济宁,2026 年第 5 号 11-26,2026-11-26,,,已核·仅期号,,http://amr.jining.gov.cn/art/2026/11/26/art_32593_2708674.html
+山东,shandong,139,泰安,2026 年第 6 期 12-11,2026-12-11,773,21,已核·数齐,,https://scjgj.taian.gov.cn/art/2026/12/11/art_357719_10317935.html
+山东,shandong,140,威海,2026 年第 11 期 12-01,2026-12-01,,,已核·仅期号,,https://www.weihai.gov.cn/art/2026/12/1/art_63745_6780786.html
+山东,shandong,141,日照,2026 年第 7 期 12-08,2026-12-08,,,已核·仅期号,,http://amr.rizhao.gov.cn/art/2026/12/8/art_169695_10330737.html
+山东,shandong,142,临沂,2026 年第 6 期 12-03,2026-12-03,1496,29,已核·数齐,,https://scjg.linyi.gov.cn/info/1591/37495.htm
+山东,shandong,143,德州,2026 年第 3 期（总第 269 期） 11-16,2026-11-16,1200,29,已核·数齐,,http://dzscjg.dezhou.gov.cn/n47758756/n47758827/n47758841/n52327993/c102499368/content.html
+山东,shandong,144,聊城,2026 年第 12 期 07-28,2026-07-28,,,已核·仅期号,1,http://scjdglj.liaocheng.gov.cn/channel_lc_lcsscjdgljchannel201911221748512750286701/doc_6ad5d4f4aed4cc4a95689bd7.html
+山东,shandong,145,滨州,滨市食抽 202602 号（专项） 12-08,2026-12-08,30,0,已核·数齐,,http://amr1.binzhou.gov.cn/art/2026/12/8/art_164870_10322558.html
+山东,shandong,146,菏泽,2026 年第 14 期 11-09,2026-11-09,344,14,已核·数齐,,http://www.heze.gov.cn/0530/2c908088819842f701819a2210be0019/2120323478384156672.html
+山西,shanxi,12,太原,2026 年第 10 期 12-03,2026-12-03,162,8,已核·数齐,,https://scjgj.taiyuan.gov.cn/gggs/20261203/30333913.html
+山西,shanxi,13,大同,2026 年第 5 期 11-10,2026-11-10,,,已核·仅期号,,http://www.dt.gov.cn/dtszf/spaqcj/202611/c8cb5a14411149ad8681eaef39667818.shtml
+山西,shanxi,14,阳泉,2026 年第 6 期（通告编号 202606） 10-28,2026-10-28,,,已核·仅期号,,https://xxgk.yq.gov.cn/gsj/fdzdgknr/gzdt/202611/t20261125_2260829.shtml
+山西,shanxi,15,长治,2026 年第 8 期 12-08,2026-12-08,275,19,已核·数齐,,http://www.changzhi.gov.cn/xxgkml/zfxxgkml/szfgzbm/czsscjdglj/czsrmzf/spjdcjxx/202612/t20261208_3279177.shtml
+山西,shanxi,16,晋城,2026 年第 7 期 11-23（另 12-11 发校园专项第 2 期，见来源）,2026-11-23,,,部分,,https://xxgk.jcgov.gov.cn/szfgzbm/jcsscjdglj/fdzdgknr_31503/spypjgly/202611/t20261123_2415158.shtml
+山西,shanxi,17,朔州,2026 年第 2 期 11-26,2026-11-26,133,6,已核·数齐,,http://szxxgk.shuozhou.gov.cn/szfgzbm/szsgsxzglj/zfxxgkml_11410/gzdt/202611/t20261126_815803.shtml
+山西,shanxi,18,晋中,2026 年第 6 期 12-09,2026-12-09,,,已核·仅期号,,https://scj.sxjz.gov.cn/ztzl1/sgs2/sjbj/content_587937
+山西,shanxi,19,运城,2026 年第七期 12-08,2026-12-08,,,已核·仅期号,,https://scjgj.yuncheng.gov.cn/doc/2026/12/08/649376.shtml
+山西,shanxi,20,忻州,2026 年第 8 期（公告编号 2026 年第 8 号） 12-03,2026-12-03,648,32,已核·数齐,,https://zwgk.sxxz.gov.cn/szfgzbm/sspypjdglj/cjgg/202612/t20261203_4220820.shtml
+山西,shanxi,21,临汾,—,,,,未核,,http://scjgj.linfen.gov.cn/channels/18065.html
+山西,shanxi,22,吕梁,2026 年食品及农产品专项监督抽检第三期（通告 2026 年第 4 号） 09-21,2026-09-21,,,已核·仅期号,,http://www.lvliang.gov.cn/llxxgk/zfxxgk/xxgkml/ggjgxx/szjg/202609/t20260922_2062409.html
+四川,sichuan,230,成都,第 3 号 05-08,2026-05-08,,,部分,,
+四川,sichuan,231,自贡,2026 年第 5 号 09-22,2026-09-22,181,2,已核·数齐,,http://www.zg.gov.cn/zgsrmzf/c00206/pc/content/content_2102282911208128512.html
+四川,sichuan,232,攀枝花,2026 年第 16 号 12-07,2026-12-07,97,3,已核·数齐,,http://www.panzhihua.gov.cn/zwgk/zfjd/spaq/10332713.shtml
+四川,sichuan,233,泸州,2026 年第九期 12-07,2026-12-07,528,18,已核·数齐,,https://scjgj.luzhou.gov.cn/hzzfgs/cjjcxxgspt/content_1164746
+四川,sichuan,234,德阳,2026 年第 9 号 09-24（中秋“你点我检”专项，仅见第三方转载）,2026-09-24,,,部分,,https://wap.deyang.gov.cn/gk/fjbm/ffcjgj/fadingnarong/gqgg/1969575.htm
+四川,sichuan,235,绵阳,2026 年第 7 期 11-26,2026-11-26,2718,83,已核·数齐,,https://scjg.my.gov.cn/mysscjgj/c101668/202611/cf9af9e685d74b6ea627a5eed8f2bd02.shtml
+四川,sichuan,236,广元,2026 年第 11 号 12-11,2026-12-11,,,已核·仅期号,,https://gysj.cngy.gov.cn/New/show/00f022d0aa934f27a34e03b05f4ad585.html
+四川,sichuan,237,遂宁,2026 年第 4 号 12-01,2026-12-01,884,22,已核·数齐,,https://scjgj.suining.gov.cn/zwgk/show/f372ee8c1775f9974882a2be9f3351d0.html
+四川,sichuan,238,内江,2026-1126 号 11-27,2026-26-11,,,已核·仅期号,,https://www.neijiang.gov.cn/scjgj/xxgk/fdgk/zdmsxx/spyp/202611/49606eddfdc64615acb2c300d423c6df.shtml
+四川,sichuan,239,乐山,2026 年第 006 号 12-09,2026-12-09,,,已核·仅期号,,https://www.leshan.gov.cn/lsswszf/spcjxx/92337834/879246970548357.html
+四川,sichuan,240,南充,2026 年第 8 号 12-04,2026-12-04,201,11,已核·数齐,,https://www.nanchong.gov.cn/scjdglj/zwxx/zfxxgkzl/fdzdgknr/gsgg/202612/t20261204_2380434.html
+四川,sichuan,241,眉山,2026 年第 9 号 12-07,2026-12-07,286,10,已核·数齐,,https://www.ms.gov.cn/info/5567/1204777.htm
+四川,sichuan,242,宜宾,2026 年第 13 号 12-10,2026-12-10,,,已核·仅期号,,http://scjgj.yibin.gov.cn/xbsy/xxfb/spypjgxx/jcqk/202612/t20261210_2291572.html
+四川,sichuan,243,广安,2026 年第 12 号 12-04,2026-12-04,411,20,已核·数齐,,https://www.guang-an.gov.cn/gasrmzfw/c00838/pc/content/content_2130190369544376320.html
+四川,sichuan,244,达州,2026 年第 32 号 12-04,2026-12-04,154,1,已核·数齐,,https://scjgj.dazhou.gov.cn/news-show-10797.html
+四川,sichuan,245,雅安,2026 年第 6 号 11-26,2026-11-26,109,1,已核·数齐,,https://scjgj.yaan.gov.cn/yasscjdglj/zfxxg/gggs/pc/content/2125862961452154880/content_2125862961452154880.html
+四川,sichuan,246,巴中,2026 年第 19 号 12-04,2026-12-04,,,已核·仅期号,,https://samr.cnbz.gov.cn/ztzl/syaq/24031636.html
+四川,sichuan,247,资阳,2026 年第 10 号 12-08,2026-12-08,708,8,已核·数齐,,http://www.ziyang.gov.cn/zysrmzf/bmspyp/pc/content/content_2130209855834406912.html
+四川,sichuan,248,阿坝州,2026 年第 4 号 12-07,2026-12-07,202,13,已核·数齐,,https://www.abazhou.gov.cn/abazhou/c107067/202612/67fa3375538443ed81a8e9431f99453c.shtml
+四川,sichuan,249,甘孜州,2026 年第 2 号 12-10（页面发布日期；成文 12-04）,2026-12-10,800,36,已核·数齐,,http://scjgj.gzz.gov.cn/gzczzzzscjdgljzfxxgkzctzgs/article/747521
+四川,sichuan,250,凉山州,2026 年第 10 号 12-08,2026-12-08,,,已核·仅期号,,https://scjg.lsz.gov.cn/zfxxgk/fdzdgknr/tzgg_31786/202612/t20261208_3046682.html
+新疆,xinjiang,320,乌鲁木齐,2026 年第 15 号 11-26（"你点我检"专项，同栏目连续编号最新一期）,2026-11-26,10,0,已核·数齐,,https://www.wlmq.gov.cn/wlmqs/c119346/202611/7ba09143a36243cabc6c8da4d87ff81b.shtml
+新疆,xinjiang,321,克拉玛依,2026 年第 8 号（第 8 期） 11-23,2026-11-23,34,1,已核·数齐,,https://www.klmy.gov.cn/klmys/scjggzbz/202611/cd63e08e76b64fa3b8f2ca719d76be79.shtml
+新疆,xinjiang,322,吐鲁番,2026 年第 16 号 11-23（"你点我检"中秋专题专项，同栏目连续编号最新一期）,2026-11-23,5,0,已核·数齐,,https://www.tlf.gov.cn/tlfs/c106313/202611/a1f68b5524d64bffb7551523ce65e67a.shtml
+新疆,xinjiang,323,哈密,第 9 期 11-24,2026-11-24,208,2,已核·数齐,,http://www.hami.gov.cn/hami/c120101/202611/467121cefd82485aab86f25a69285fed.shtml?dept=hmsscjgj
+新疆,xinjiang,324,昌吉州,—,,,,未核,,
+新疆,xinjiang,325,博尔塔拉州,第 10 期 11-16（落款 11-13）,2026-11-16,27,0,已核·数齐,,https://www.xjboz.gov.cn/xjboz/c126027/202611/e804d20e35504038a10b0dd27b27c6b5.shtml
+新疆,xinjiang,326,巴音郭楞州,第 8 期 11-14,2026-11-14,170,6,已核·数齐,,http://www.xjbz.gov.cn/xjbz/c101596/202611/667a9f216d39449bae1cd88f6ce24b50.shtml
+新疆,xinjiang,327,阿克苏地区,第 8 期 12-07,2026-12-07,,,已核·仅期号,,https://www.aks.gov.cn/zwgk/zfxxgkzl/fdzdgknr/zdlyxxgk/spypjg/20261207/i180454.html
+新疆,xinjiang,328,克孜勒苏州,第 9 期 12-04（落款 11-30）,2026-12-04,28,1,已核·数齐,,https://www.xjkz.gov.cn/xjkz/c101992/202612/428ca750c96541308c2423b678256adf.shtml
+新疆,xinjiang,329,喀什地区,第六期 12-04,2026-12-04,412,15,已核·数齐,,https://www.kashi.gov.cn/ksdqxzgs/c112186/202612/4e284b53a1db468cb827268b50996d2d.shtml
+新疆,xinjiang,330,和田地区,2026 年第三期（2026 年第 3 号） 04-28,2026-04-28,,,部分,,https://www.xjht.gov.cn/xjht/c128317/zfxxgk_list.shtml
+新疆,xinjiang,331,伊犁州,第 8 期 11-19,2026-11-19,194,16,已核·数齐,,https://www.xjyl.gov.cn/xjylz/c112840/202611/4312b27564654cb18e8a4f7999ecb925.shtml
+新疆,xinjiang,332,塔城地区,第 10 期 11-24,2026-11-24,78,0,已核·数齐,,https://www.xjtc.gov.cn/zfxxgk/xxgkzl/tcdqhsjg/tcdqhzgszzjg1/scjdglj/gksx24/spypaq2/content_6618
+新疆,xinjiang,333,阿勒泰地区,—,,,,未核,,
+西藏,xizang,276,拉萨,无编号（中秋节、国庆节食品专项监督抽检项目结果公示表） 09-24,2026-09-24,,,已核·仅期号,,https://scjg.lasa.gov.cn/scjgj/tggs/202609/21b562c0a0004142bf47b6d1f5b4b03c.shtml
+西藏,xizang,277,日喀则,—,,,,未核,,
+西藏,xizang,278,昌都,无编号（2026 年食品安全监督抽检情况通告） 11-16,2026-11-16,,,部分,,
+西藏,xizang,279,林芝,—,,,,未核,,
+西藏,xizang,280,山南,—,,,,未核,,
+西藏,xizang,281,那曲,—,,,,未核,,
+西藏,xizang,282,阿里地区,—,,,,未核,,
+云南,yunnan,260,昆明,2026 年第 12 期 07-06,2026-07-06,,,已核·仅期号,1,https://scjgj.km.gov.cn/c/2026-07-06/5094979.shtml
+云南,yunnan,261,曲靖,2026 年市级中秋节月饼专项食品安全监督抽检信息通告（无编号） 09-22,2026-09-22,,,已核·仅期号,,https://qeda.qj.gov.cn/html/2026/shipinanq_0922/18862.html
+云南,yunnan,262,玉溪,2026 年第 66 期 11-23（落款 11-13）,2026-11-23,,,已核·仅期号,,http://m.yuxi.gov.cn/yxszfxxgk/spaq/20261123/1690498.html
+云南,yunnan,263,保山,2026 年中秋月饼抽检结果公示（无编号） 09-18,2026-09-18,,,已核·仅期号,,https://www.baoshan.gov.cn/info/25696/10404324.htm
+云南,yunnan,264,昭通,2026 年第 7 期 09-17,2026-09-17,,,已核·仅期号,,https://www.zt.gov.cn/contents/4199/254475.html
+云南,yunnan,265,丽江,2026 年第 3 期 07-03（落款 07-01）,2026-07-03,,,已核·仅期号,1,https://www.lijiang.gov.cn/ljsrmzf/c102309/202607/5b46762121724555b3626097ede861b3.shtml
+云南,yunnan,266,普洱,2026 年第 29 期 10-16,2026-10-16,,,已核·仅期号,,https://www.puershi.gov.cn/info/16731/2042552.htm
+云南,yunnan,267,临沧,关于 2026 年度节令性食品安全抽检结果公示的通告（月饼，无编号） 09-21,2026-09-21,,,已核·仅期号,,https://www.lincang.gov.cn/zfxxgk_lcs_scjlj/artview/1391/360578.html
+云南,yunnan,268,楚雄州,2026 年第 12 期 09-08,2026-09-08,135,2,已核·数齐,1,https://scjg.cxz.gov.cn/info/1607/66097.htm
+云南,yunnan,269,红河州,2026 年第 110 期 12-10（12-09/10 批量发布第 92–110 期）,2026-12-10,,,已核·仅期号,,https://www.hh.gov.cn/info/70261/1304052.htm
+云南,yunnan,270,文山州,2026 年第 11 期 12-11,2026-12-11,325,2,已核·数齐,,https://www.ynws.gov.cn/wszzf/spypj/pc/content/content_2131228274495623168.html
+云南,yunnan,271,西双版纳州,2026 年月饼抽样情况公布（无编号） 09-21,2026-09-21,,,已核·仅期号,,https://www.xsbn.gov.cn/xsbnscjdglj/xxgk/cjxx/13009611.html
+云南,yunnan,272,大理州,2026 年第 14 期 09-09,2026-09-09,,,已核·仅期号,1,https://www.dali.gov.cn/dlzrmzf/xxgkml/c105957/pc/content/2097628496438280192/content_2097628496438280192.html
+云南,yunnan,273,德宏州,2026 年第 3 期 06-18,2026-06-18,,,已核·仅期号,1,http://www.dh.gov.cn/gsj/Web/_F0_0_6MNF1MLMB1CEEDBF859B4CF38D.htm
+云南,yunnan,274,怒江州,—,,,,未核,,https://www.nujiang.gov.cn/scjdglj/
+云南,yunnan,275,迪庆州,2026 年第 24 期至第 43 期（合并公告，最新为第 43 期） 12-11,2026-12-11,,,已核·仅期号,,http://www.diqing.gov.cn/zfxxgk_dqzzf_zscjdj/artview/282/114879.html
+浙江,zhejiang,84,杭州,第 11 期 11-24,2026-11-24,997,16,已核·数齐,,https://www.hangzhou.gov.cn/col/col1228974801/art/2026/art_baaab68aa7cb43089398f70af93d4497.html
+浙江,zhejiang,85,宁波,2026 年第 12 期 12-09,2026-12-09,134,2,已核·数齐,,http://scjgj.ningbo.gov.cn/col/col1229135571/art/2026/art_8136dc33347e4cb480cb4f430b1f6931.html
+浙江,zhejiang,86,温州,2026 年第九期 11-25,2026-11-25,363,4,已核·数齐,,https://wzmsa.wenzhou.gov.cn/col/col1366267/art/2026/art_f7a2f571201e4dc2aa6b17b57e64a46c.html
+浙江,zhejiang,87,嘉兴,2026 年第 15 期 12-09,2026-12-09,419,2,已核·数齐,,https://scjgj.jiaxing.gov.cn/col/col1229798960/art/2026/art_5c8bc151214b48f0a3e4829c9fd7d32f.html
+浙江,zhejiang,88,湖州,2026 年第 24 期 11-27,2026-11-27,240,17,已核·数齐,,http://scjgj.huzhou.gov.cn/col/col1229209814/art/2026/art_f203610c0ec549dab77a2f3f3dafbe6b.html
+浙江,zhejiang,89,绍兴,2026 年第 2 期 06-29,2026-06-29,214,3,部分,,https://scjg.sx.gov.cn/col/col1484765/art/2026/art_4ed8c4a3c4fb4acfaa14f86f102402e8.html
+浙江,zhejiang,90,金华,20260924（日期编号，无"第N期"） 10-01,2026-10-01,430,10,已核·数齐,,http://scjgj.jinhua.gov.cn/col/col1229169586/art/2026/art_32590765d7074d1b9ec2a75bcaf95222.html
+浙江,zhejiang,91,衢州,2026 年第 5 期 12-09,2026-12-09,,,已核·仅期号,,https://www.qz.gov.cn/col/col1229041024/art/2026/art_1cec9556b5754b7480c5503f4b7daaa5.html
+浙江,zhejiang,92,舟山,2026 年第 8 期 11-23,2026-11-23,653,6,已核·数齐,,http://zsscjg.zhoushan.gov.cn/col/col1558744/dtaqfb/art/2026/art_371a07dd05df4e7785a5baf106c5ef9c.html
+浙江,zhejiang,93,台州,2026 年第 22 期（"你点我检 服务惠民生"专项） 11-05,2026-11-05,349,12,已核·数齐,,https://scjgj.zjtz.gov.cn/col/col1229051482/art/2026/art_edca7c76960d457ebb0eec907545c37a.html
+浙江,zhejiang,94,丽水,2026 年第 13 期 12-09,2026-12-09,152,6,已核·数齐,,https://gsj.lishui.gov.cn/col/col1229216223/art/2026/art_10bbdc89a5a74532b38fb6414b39680d.html

@@ -44,6 +44,13 @@ jobs:
       - name: 期页条目覆盖（编号不重复、不跳号、条数对得上批次）
         run: python3 scripts/check_item_coverage.py
 
+      - name: 地级市底册必须与 data/cities-2026.csv 一致（333 行单一数据源）
+        run: |
+          python3 scripts/gen_cities.py --check || {
+            echo "::error::27 个省级文件或总览的统计与 data/cities-2026.csv 不符，请本地跑 python3 scripts/gen_cities.py 后一起提交"
+            exit 1
+          }
+
       - name: 期页「品类页里的落点」必须与品类页引用一致
         run: python3 scripts/gen_cite_index.py --check
 
