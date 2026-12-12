@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **412** 页：✅ 完成 **412**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
+> 自动生成：`python3 scripts/status.py`。共 **413** 页：✅ 完成 **413**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 > 当前阶段：**E**（E1 发布闭环 → E2 证据存量分级 → E3 覆盖矩阵＋补页 → E4 月度官方 feed → E5 可读性 → E6 质量守门）；阶段 A–D 已收尾，设计见 `ROADMAP.md` v2.0。
 
@@ -16,8 +16,8 @@
 | 儿童（`06-kids`） | 33 | 33 | 0 | 0 | 100% |
 | 服务 / 预付（`07-services`） | 33 | 33 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
-| 方法与索引（`09-reference`） | 53 | 53 | 0 | 0 | 100% |
-| **合计** | **412** | **412** | **0** | **0** | **100%** |
+| 方法与索引（`09-reference`） | 54 | 54 | 0 | 0 | 100% |
+| **合计** | **413** | **413** | **0** | **0** | **100%** |
 
 ## 二、证据质量看板
 
@@ -25,12 +25,12 @@
 
 | 证据等级 | 页数 | 占比 | 含义 |
 | ---- | ---: | ---: | ---- |
-| A | 362 | 88% | 可直接引用原始文书 |
+| A | 363 | 88% | 可直接引用原始文书 |
 | B | 47 | 11% | 权威媒体转述，可作依据 |
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
-| **合计** | **412** | **100%** | — |
+| **合计** | **413** | **100%** | — |
 
-- 全库外链 **3220** 条；官方原始链接 **2226** 条；自媒体/短视频转载链接 **43** 条。
+- 全库外链 **3222** 条；官方原始链接 **2228** 条；自媒体/短视频转载链接 **43** 条。
 - 仍含转载来源的页面 **27** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/biscuit.md`
@@ -91,7 +91,7 @@
 | P1 | 洗手液/消毒液 | [hand-wash.md](Spec/05-daily-use/hand-wash.md) | ✅ | v1.1 | 2026-12-10 |
 | P1 | 防晒霜 | [sunscreen.md](Spec/05-daily-use/sunscreen.md) | ✅ | v1.2 | 2026-12-10 |
 | P1 | 面膜 | [mask.md](Spec/05-daily-use/mask.md) | ✅ | v1.1 | 2026-12-10 |
-| P1 | 儿童牙膏 | [kids-toothpaste.md](Spec/05-daily-use/kids-toothpaste.md) | ✅ | v1.1 | 2026-12-08 |
+| P1 | 儿童牙膏 | [kids-toothpaste.md](Spec/05-daily-use/kids-toothpaste.md) | ✅ | v1.1 | 2026-12-11 |
 | P1 | 头盔 | [helmet.md](Spec/03-living/helmet.md) | ✅ | v1.0 | 2026-12-08 |
 | P1 | 儿童泳圈 | [swim-ring.md](Spec/03-living/swim-ring.md) | ✅ | v1.1 | 2026-12-11 |
 | P1 | 滑板车/平衡车 | [scooter.md](Spec/03-living/scooter.md) | ✅ | v1.0 | 2026-12-08 |
@@ -373,7 +373,7 @@
 | [disposable-tableware.md](Spec/05-daily-use/disposable-tableware.md) | ✅ | v1.0 | 2026-12-08 |
 | [disposable-underwear.md](Spec/05-daily-use/disposable-underwear.md) | ✅ | v1.0 | 2026-12-08 |
 | [earphones.md](Spec/05-daily-use/earphones.md) | ✅ | v1.1 | 2026-12-10 |
-| [face-cream.md](Spec/05-daily-use/face-cream.md) | ✅ | v1.2 | 2026-12-10 |
+| [face-cream.md](Spec/05-daily-use/face-cream.md) | ✅ | v1.2 | 2026-12-11 |
 | [food-container.md](Spec/05-daily-use/food-container.md) | ✅ | v1.0 | 2026-12-08 |
 | [food-wrap.md](Spec/05-daily-use/food-wrap.md) | ✅ | v1.0 | 2026-12-08 |
 | [foot-bath.md](Spec/05-daily-use/foot-bath.md) | ✅ | v1.1 | 2026-12-10 |
@@ -384,7 +384,7 @@
 | [hand-wash.md](Spec/05-daily-use/hand-wash.md) | ✅ | v1.1 | 2026-12-10 |
 | [huawei.md](Spec/05-daily-use/huawei.md) | ✅ | v1.1 | 2026-12-10 |
 | [kao.md](Spec/05-daily-use/kao.md) | ✅ | v1.0 | 2026-12-08 |
-| [kids-toothpaste.md](Spec/05-daily-use/kids-toothpaste.md) | ✅ | v1.1 | 2026-12-08 |
+| [kids-toothpaste.md](Spec/05-daily-use/kids-toothpaste.md) | ✅ | v1.1 | 2026-12-11 |
 | [laptop.md](Spec/05-daily-use/laptop.md) | ✅ | v0.9 | 2026-12-08 |
 | [laundry-powder.md](Spec/05-daily-use/laundry-powder.md) | ✅ | v1.1 | 2026-12-08 |
 | [lion.md](Spec/05-daily-use/lion.md) | ✅ | v1.1 | 2026-12-10 |
@@ -411,7 +411,7 @@
 | [swim-gear.md](Spec/05-daily-use/swim-gear.md) | ✅ | v2.0 | 2026-12-11 |
 | [swimwear.md](Spec/05-daily-use/swimwear.md) | ✅ | v1.0 | 2026-12-11 |
 | [tissue.md](Spec/05-daily-use/tissue.md) | ✅ | v1.1 | 2026-12-10 |
-| [toothbrush.md](Spec/05-daily-use/toothbrush.md) | ✅ | v1.2 | 2026-12-10 |
+| [toothbrush.md](Spec/05-daily-use/toothbrush.md) | ✅ | v1.2 | 2026-12-11 |
 | [towel.md](Spec/05-daily-use/towel.md) | ✅ | v2.0 | 2026-12-11 |
 | [wearable.md](Spec/05-daily-use/wearable.md) | ✅ | v0.8 | 2026-12-08 |
 | [women.md](Spec/05-daily-use/women.md) | ✅ | v1.0 | 2026-12-08 |
@@ -428,13 +428,13 @@
 | [diapers.md](Spec/06-kids/diapers.md) | ✅ | v0.9 | 2026-12-08 |
 | [hair-clipper.md](Spec/06-kids/hair-clipper.md) | ✅ | v1.1 | 2026-12-10 |
 | [high-chair.md](Spec/06-kids/high-chair.md) | ✅ | v1.0 | 2026-12-08 |
-| [kids-bath.md](Spec/06-kids/kids-bath.md) | ✅ | v1.2 | 2026-12-10 |
+| [kids-bath.md](Spec/06-kids/kids-bath.md) | ✅ | v1.2 | 2026-12-11 |
 | [kids-bedding.md](Spec/06-kids/kids-bedding.md) | ✅ | v1.0 | 2026-12-08 |
-| [kids-clothing.md](Spec/06-kids/kids-clothing.md) | ✅ | v1.2 | 2026-12-08 |
+| [kids-clothing.md](Spec/06-kids/kids-clothing.md) | ✅ | v1.2 | 2026-12-11 |
 | [kids-cup.md](Spec/06-kids/kids-cup.md) | ✅ | v0.8 | 2026-12-08 |
 | [kids-down-jacket.md](Spec/06-kids/kids-down-jacket.md) | ✅ | v1.1 | 2026-12-08 |
 | [kids-furniture.md](Spec/06-kids/kids-furniture.md) | ✅ | v1.0 | 2026-12-08 |
-| [kids-products.md](Spec/06-kids/kids-products.md) | ✅ | v1.0 | 2026-12-08 |
+| [kids-products.md](Spec/06-kids/kids-products.md) | ✅ | v1.0 | 2026-12-11 |
 | [kids-thermos.md](Spec/06-kids/kids-thermos.md) | ✅ | v1.0 | 2026-12-08 |
 | [play-mat.md](Spec/06-kids/play-mat.md) | ✅ | v1.0 | 2026-12-08 |
 | [primary-school.md](Spec/06-kids/primary-school.md) | ✅ | v1.0 | 2026-12-08 |
@@ -442,7 +442,7 @@
 | [safety-gate.md](Spec/06-kids/safety-gate.md) | ✅ | v1.0 | 2026-12-08 |
 | [safety-seat.md](Spec/06-kids/safety-seat.md) | ✅ | v1.0 | 2026-12-08 |
 | [school-supplies.md](Spec/06-kids/school-supplies.md) | ✅ | v1.1 | 2026-12-08 |
-| [shoes.md](Spec/06-kids/shoes.md) | ✅ | v1.2 | 2026-12-08 |
+| [shoes.md](Spec/06-kids/shoes.md) | ✅ | v1.2 | 2026-12-11 |
 | [stroller.md](Spec/06-kids/stroller.md) | ✅ | v1.1 | 2026-12-08 |
 | [study-desk.md](Spec/06-kids/study-desk.md) | ✅ | v1.0 | 2026-12-08 |
 | [study-lamp.md](Spec/06-kids/study-lamp.md) | ✅ | v1.1 | 2026-12-10 |
@@ -531,6 +531,7 @@
 | [official-sources.md](Spec/09-reference/official-sources.md) | ✅ | v1.0 | 2026-12-08 |
 | [quick-lookup.md](Spec/09-reference/quick-lookup.md) | ✅ | v1.3 | 2026-12-11 |
 | [samr-2026-02.md](Spec/09-reference/samr-2026-02.md) | ✅ | v1.0 | 2026-12-10 |
+| [samr-2026-04.md](Spec/09-reference/samr-2026-04.md) | ✅ | v1.0 |  |
 | [samr-2026-05.md](Spec/09-reference/samr-2026-05.md) | ✅ | v1.2 | 2026-12-10 |
 | [samr-2026-08.md](Spec/09-reference/samr-2026-08.md) | ✅ | v1.1 | 2026-12-10 |
 | [samr-2026-103.md](Spec/09-reference/samr-2026-103.md) | ✅ | v1.2 | 2026-12-10 |
@@ -552,7 +553,7 @@
 | [samr-2026-81.md](Spec/09-reference/samr-2026-81.md) | ✅ | v1.4 | 2026-12-10 |
 | [samr-2026-84.md](Spec/09-reference/samr-2026-84.md) | ✅ | v1.2 | 2026-12-10 |
 | [samr-2026-92.md](Spec/09-reference/samr-2026-92.md) | ✅ | v1.3 | 2026-12-10 |
-| [samr-2026-index.md](Spec/09-reference/samr-2026-index.md) | ✅ | v4.1 | 2026-12-10 |
+| [samr-2026-index.md](Spec/09-reference/samr-2026-index.md) | ✅ | v4.2 | 2026-12-10 |
 | [shandong-notices.md](Spec/09-reference/shandong-notices.md) | ✅ | v1.0 | 2026-12-08 |
 | [standard-audit.md](Spec/09-reference/standard-audit.md) | ✅ | v1.3 | 2026-12-11 |
 | [standard-tiers.md](Spec/09-reference/standard-tiers.md) | ✅ | v1.1 | 2026-12-10 |
