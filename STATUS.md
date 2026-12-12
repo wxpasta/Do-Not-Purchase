@@ -30,7 +30,7 @@
 | C | 4 | 1% | 需补官方文书（下一阶段 P0） |
 | **合计** | **443** | **100%** | — |
 
-- 全库外链 **3628** 条；官方原始链接 **2593** 条；自媒体/短视频转载链接 **44** 条。
+- 全库外链 **3632** 条；官方原始链接 **2593** 条；自媒体/短视频转载链接 **44** 条。
 - 仍含转载来源的页面 **28** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/biscuit.md`
@@ -222,7 +222,7 @@
 | [elderly-wear.md](Spec/02-clothing/elderly-wear.md) | ✅ | v1.1 | 2026-12-08 |
 | [fashion-quality.md](Spec/02-clothing/fashion-quality.md) | ✅ | v1.1 | 2026-12-08 |
 | [fleece-top.md](Spec/02-clothing/fleece-top.md) | ✅ | v1.2 | 2026-12-08 |
-| [hm.md](Spec/02-clothing/hm.md) | ✅ | v1.1 | 2026-12-08 |
+| [hm.md](Spec/02-clothing/hm.md) | ✅ | v1.2 | 2026-12-08 |
 | [hosiery-leggings.md](Spec/02-clothing/hosiery-leggings.md) | ✅ | v1.1 | 2026-12-08 |
 | [knitwear.md](Spec/02-clothing/knitwear.md) | ✅ | v1.1 | 2026-12-08 |
 | [leather.md](Spec/02-clothing/leather.md) | ✅ | v1.1 | 2026-12-08 |
