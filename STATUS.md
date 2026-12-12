@@ -30,8 +30,8 @@
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
 | **合计** | **413** | **100%** | — |
 
-- 全库外链 **3222** 条；官方原始链接 **2228** 条；自媒体/短视频转载链接 **43** 条。
-- 仍含转载来源的页面 **27** 页，清单见 `README.md` 末尾说明；优先处理清单：
+- 全库外链 **3233** 条；官方原始链接 **2235** 条；自媒体/短视频转载链接 **44** 条。
+- 仍含转载来源的页面 **28** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/biscuit.md`
   - `Spec/01-food/canned-food.md`
@@ -45,7 +45,7 @@
   - `Spec/02-clothing/chinese-style.md`
   - `Spec/02-clothing/hosiery-leggings.md`
   - `Spec/02-clothing/knitwear.md`
-  - 其余 15 页见 `Spec/09-reference/backlog.md` 阶段 A 清单
+  - 其余 16 页见 `Spec/09-reference/backlog.md` 阶段 A 清单
 
 ## 三、证据存量分级
 
@@ -509,11 +509,11 @@
 | [acquired-foreign-brands.md](Spec/09-reference/acquired-foreign-brands.md) | ✅ | v1.0 | 2026-12-08 |
 | [additive-ledger.md](Spec/09-reference/additive-ledger.md) | ✅ | v1.4 | 2026-12-10 |
 | [additives-abroad-banned.md](Spec/09-reference/additives-abroad-banned.md) | ✅ | v1.0 | 2026-12-10 |
-| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v5.1 | 2026-12-11 |
+| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v5.1 | 2026-12-12 |
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.0 | 2026-12-08 |
-| [catalog.md](Spec/09-reference/catalog.md) | ✅ | v1.0 | 2026-12-11 |
+| [catalog.md](Spec/09-reference/catalog.md) | ✅ | v1.0 | 2026-12-12 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-12-09 |
-| [coverage-matrix.md](Spec/09-reference/coverage-matrix.md) | ✅ | v1.1 | 2026-12-11 |
+| [coverage-matrix.md](Spec/09-reference/coverage-matrix.md) | ✅ | v1.1 | 2026-12-12 |
 | [e-platforms.md](Spec/09-reference/e-platforms.md) | ✅ | v1.0 | 2026-12-10 |
 | [faq.md](Spec/09-reference/faq.md) | ✅ | v1.0 | 2026-12-08 |
 | [filler-list.md](Spec/09-reference/filler-list.md) | ✅ | v1.1 | 2026-12-08 |
@@ -526,12 +526,12 @@
 | [live-commerce.md](Spec/09-reference/live-commerce.md) | ✅ | v1.0 | 2026-12-10 |
 | [mass-brands.md](Spec/09-reference/mass-brands.md) | ✅ | v1.0 | 2026-12-08 |
 | [muji.md](Spec/09-reference/muji.md) | ✅ | v1.0 | 2026-12-08 |
-| [notice-digest-2026-12.md](Spec/09-reference/notice-digest-2026-12.md) | ✅ | v1.0 | 2026-12-10 |
+| [notice-digest-2026-12.md](Spec/09-reference/notice-digest-2026-12.md) | ✅ | v1.1 | 2026-12-10 |
 | [official-feed.md](Spec/09-reference/official-feed.md) | ✅ | v1.1 | 2026-12-08 |
 | [official-sources.md](Spec/09-reference/official-sources.md) | ✅ | v1.0 | 2026-12-08 |
-| [quick-lookup.md](Spec/09-reference/quick-lookup.md) | ✅ | v1.3 | 2026-12-11 |
+| [quick-lookup.md](Spec/09-reference/quick-lookup.md) | ✅ | v1.3 | 2026-12-12 |
 | [samr-2026-02.md](Spec/09-reference/samr-2026-02.md) | ✅ | v1.0 | 2026-12-10 |
-| [samr-2026-04.md](Spec/09-reference/samr-2026-04.md) | ✅ | v1.0 |  |
+| [samr-2026-04.md](Spec/09-reference/samr-2026-04.md) | ✅ | v1.0 | 2026-12-12 |
 | [samr-2026-05.md](Spec/09-reference/samr-2026-05.md) | ✅ | v1.2 | 2026-12-10 |
 | [samr-2026-08.md](Spec/09-reference/samr-2026-08.md) | ✅ | v1.1 | 2026-12-10 |
 | [samr-2026-103.md](Spec/09-reference/samr-2026-103.md) | ✅ | v1.2 | 2026-12-10 |
@@ -553,9 +553,9 @@
 | [samr-2026-81.md](Spec/09-reference/samr-2026-81.md) | ✅ | v1.4 | 2026-12-10 |
 | [samr-2026-84.md](Spec/09-reference/samr-2026-84.md) | ✅ | v1.2 | 2026-12-10 |
 | [samr-2026-92.md](Spec/09-reference/samr-2026-92.md) | ✅ | v1.3 | 2026-12-10 |
-| [samr-2026-index.md](Spec/09-reference/samr-2026-index.md) | ✅ | v4.2 | 2026-12-10 |
+| [samr-2026-index.md](Spec/09-reference/samr-2026-index.md) | ✅ | v4.2 | 2026-12-12 |
 | [shandong-notices.md](Spec/09-reference/shandong-notices.md) | ✅ | v1.0 | 2026-12-08 |
-| [standard-audit.md](Spec/09-reference/standard-audit.md) | ✅ | v1.3 | 2026-12-11 |
+| [standard-audit.md](Spec/09-reference/standard-audit.md) | ✅ | v1.3 | 2026-12-12 |
 | [standard-tiers.md](Spec/09-reference/standard-tiers.md) | ✅ | v1.1 | 2026-12-10 |
 | [standards-watch.md](Spec/09-reference/standards-watch.md) | ✅ | v1.1 | 2026-12-08 |
 | [verdict-card.md](Spec/09-reference/verdict-card.md) | ✅ | v1.5 | 2026-12-10 |
