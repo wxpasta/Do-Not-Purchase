@@ -529,7 +529,7 @@
 | [notice-digest-2026-12.md](Spec/09-reference/notice-digest-2026-12.md) | ✅ | v1.2 | 2026-12-12 |
 | [official-feed.md](Spec/09-reference/official-feed.md) | ✅ | v1.1 | 2026-12-08 |
 | [official-sources.md](Spec/09-reference/official-sources.md) | ✅ | v1.0 | 2026-12-08 |
-| [provincial-2026.md](Spec/09-reference/provincial-2026.md) | ✅ | v3.1 | 2026-12-12 |
+| [provincial-2026.md](Spec/09-reference/provincial-2026.md) | ✅ | v3.2 | 2026-12-12 |
 | [quick-lookup.md](Spec/09-reference/quick-lookup.md) | ✅ | v1.3 | 2026-12-12 |
 | [samr-2026-02.md](Spec/09-reference/samr-2026-02.md) | ✅ | v1.0 | 2026-12-10 |
 | [samr-2026-04.md](Spec/09-reference/samr-2026-04.md) | ✅ | v1.0 | 2026-12-12 |
