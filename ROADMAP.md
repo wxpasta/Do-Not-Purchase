@@ -1,19 +1,20 @@
 # 项目路线图（下一阶段设计）
 
-> 版本：v2.0｜制定：2026-12-01｜阶段 A–D 已收尾（A：C 21→4 且剩余全为索引页；B：07-services 19→33；C：速查 49 条＋结论卡 29 条＋3 张图卡；D：CI 已落地）｜依据：`STATUS.md` 看板（**282 页 / ✅282 / 100%**；外链 2122、官方 1303＝**61.4%**；证据 A 242 · B 36 · C 4）
+> 版本：v2.1｜制定：2026-12-01｜更新：2026-12-12｜阶段 A–D 已收尾（A：C 21→4 且剩余全为索引页；B：07-services 19→33；C：速查 49 条＋结论卡 50 条＋5 张图卡；D：CI 已落地）
 
-## 现状基线（2026-12-01）
+## 现状基线（2026-12-12 复核）
 
-| 指标 | 数值 |
-| ---- | ---- |
-| 页面总数 | **282**（01-food 38 / 02-clothing 15 / 03-living 88 / 04-travel 3 / 05-daily-use 50 / 06-kids 34 / 07-services 33 / 08-boycott 4 / 09-reference 17） |
-| 完成状态 | ✅ 282 / 🟡 0 / 📄 0（100%） |
-| 外链总数 | 2,122 条，其中官方 1,303 条（**61.4%**） |
-| 证据等级 | A 242 ｜B 36 ｜C 4（C 全为索引页：quick-lookup / verdict-card / official-sources / backlog） |
-| 仍含短视频/自媒体转载 | 4 条（均为指甲盖级线索，已判永久保留） |
-| 链接校验 | `links checked 885｜images checked 3｜dead 0`（`links OK`） |
-| CI | `.github/workflows/ci.yml` 四检全绿（死链 0 / STATUS 一致 / 页数覆盖 / 无密钥） |
-| **推送积压** | **5 个 commit 未 push**（`22859df`、`05f4d8f`、`9574066`、`661b8a0`、`b17d870`）；本机 git 无凭证、GitHub connector 在本运行时不提供推 commit 能力 |
+**本节不再手写数字**，一律以 `STATUS.md`（`scripts/status.py` 生成）与 `Spec/09-reference/backlog.md` 第 9 行为准，避免再次出现与本页对不上的过期基线。
+
+| 指标 | 当前值 | 查哪里 |
+| ---- | ---- | ---- |
+| 页面总数／完成状态 | **413 页，✅ 413 / 🟡 0 / 📄 0**（01-food 102 / 02-clothing 33 / 03-living 90 / 04-travel 4 / 05-daily-use 60 / 06-kids 33 / 07-services 33 / 08-boycott 4 / 09-reference 54） | `STATUS.md` 一、看板；`backlog.md` 一、现状表 |
+| 总局通报口径 | **2026 年 23 期全年全量**：50,420 批／1,029 条不合格／2.04% | `09-reference/samr-2026-index.md` |
+| 链接校验 | `links OK（2,856 链接、5 图、死链 0）` | `scripts/check_links.py` |
+| CI | `.github/workflows/ci.yml` 四检全绿 | 仓库 Actions |
+| **推送积压** | 本机 git 无凭证（HTTPS 无 PAT、SSH 无密钥），`batch 372` 起的提交仍在本地，需用户侧 `git push` 或提供凭据 | `git log origin/main..HEAD` |
+
+> 历史基线（2026-12-01，阶段 A–D 验收时）：282 页 / ✅282 / 外链 2,122（官方 1,303＝61.4%）/ 证据 A 242 · B 36 · C 4。该组数字仅作历史对照，不要当现状引用。
 
 ---
 
@@ -23,7 +24,7 @@
 
 ## E1 发布闭环（P0）
 
-**阻塞点**：5 个 commit（`22859df`、`05f4d8f`、`9574066`、`661b8a0`、`b17d870`）压在本地，`origin/main` 停在 `896c6dc`。
+**阻塞点**：`origin/main` 停在 `8f4fa9f`（批次 371），其后 **`2bad614`（372）、`d6b9344`（373）、批次 374** 共 3 个提交压在本地。2026-12-12 复核：本机 HTTPS 无凭据（`Device not configured`）、SSH 无密钥（`Permission denied (publickey)`），两条路都得用户先动一次。
 
 | 路径 | 做法 | 需要谁动 |
 | ---- | ---- | ---- |

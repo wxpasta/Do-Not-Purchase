@@ -30,7 +30,7 @@
 | C | 3 | 1% | 需补官方文书（下一阶段 P0） |
 | **合计** | **413** | **100%** | — |
 
-- 全库外链 **3233** 条；官方原始链接 **2235** 条；自媒体/短视频转载链接 **44** 条。
+- 全库外链 **3242** 条；官方原始链接 **2244** 条；自媒体/短视频转载链接 **44** 条。
 - 仍含转载来源的页面 **28** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/biscuit.md`
@@ -509,7 +509,7 @@
 | [acquired-foreign-brands.md](Spec/09-reference/acquired-foreign-brands.md) | ✅ | v1.0 | 2026-12-08 |
 | [additive-ledger.md](Spec/09-reference/additive-ledger.md) | ✅ | v1.4 | 2026-12-10 |
 | [additives-abroad-banned.md](Spec/09-reference/additives-abroad-banned.md) | ✅ | v1.0 | 2026-12-10 |
-| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v5.1 | 2026-12-12 |
+| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v5.17 | 2026-12-12 |
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.0 | 2026-12-08 |
 | [catalog.md](Spec/09-reference/catalog.md) | ✅ | v1.0 | 2026-12-12 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-12-09 |
@@ -526,7 +526,7 @@
 | [live-commerce.md](Spec/09-reference/live-commerce.md) | ✅ | v1.0 | 2026-12-10 |
 | [mass-brands.md](Spec/09-reference/mass-brands.md) | ✅ | v1.0 | 2026-12-08 |
 | [muji.md](Spec/09-reference/muji.md) | ✅ | v1.0 | 2026-12-08 |
-| [notice-digest-2026-12.md](Spec/09-reference/notice-digest-2026-12.md) | ✅ | v1.1 | 2026-12-10 |
+| [notice-digest-2026-12.md](Spec/09-reference/notice-digest-2026-12.md) | ✅ | v1.2 | 2026-12-12 |
 | [official-feed.md](Spec/09-reference/official-feed.md) | ✅ | v1.1 | 2026-12-08 |
 | [official-sources.md](Spec/09-reference/official-sources.md) | ✅ | v1.0 | 2026-12-08 |
 | [quick-lookup.md](Spec/09-reference/quick-lookup.md) | ✅ | v1.3 | 2026-12-12 |
