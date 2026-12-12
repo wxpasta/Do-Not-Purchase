@@ -222,7 +222,7 @@
 | [elderly-wear.md](Spec/02-clothing/elderly-wear.md) | ✅ | v1.1 | 2026-12-08 |
 | [fashion-quality.md](Spec/02-clothing/fashion-quality.md) | ✅ | v1.1 | 2026-12-08 |
 | [fleece-top.md](Spec/02-clothing/fleece-top.md) | ✅ | v1.2 | 2026-12-08 |
-| [hm.md](Spec/02-clothing/hm.md) | ✅ | v1.2 | 2026-12-12 |
+| [hm.md](Spec/02-clothing/hm.md) | ✅ | v1.3 | 2026-12-12 |
 | [hosiery-leggings.md](Spec/02-clothing/hosiery-leggings.md) | ✅ | v1.1 | 2026-12-08 |
 | [knitwear.md](Spec/02-clothing/knitwear.md) | ✅ | v1.1 | 2026-12-08 |
 | [leather.md](Spec/02-clothing/leather.md) | ✅ | v1.1 | 2026-12-08 |
