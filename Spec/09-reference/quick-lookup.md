@@ -214,7 +214,7 @@
 | 宠物医院 | 不能买（人药用于动物） | 鹤壁市农业农村局 鹤农〔诊疗〕罚〔2026〕1 号（2026-08）：康淇宠物医院将人用药品用于动物等，罚 4.31 万元 | [服务 / 宠物医院](./../07-services/pet-hospital.md) |
 | 研学组团 | 不能买（无证经营旅行社业务） | 文旅部 2026 年第四批典型案例：广西正步研学，2025-08 隆林县文旅局没收违法所得并罚 3.1 万元 | [服务 / 研学](./../07-services/study-tour.md) |
 
-## 六、全量页入口（417 条，按目录）
+## 六、全量页入口（445 条，按目录）
 
 > 每个正文页一条直达链接；场景表里没有的，按目录往下翻。页码不含台账页 `evidence-backlog.md`。
 
@@ -602,7 +602,7 @@
 - [不要买——传销 / 已被司法定性](../08-boycott/pyramid-scheme.md)
 - [少买——塌房艺人 / 代言风险品牌](../08-boycott/toxic-celebrities.md)
 
-### 方法与索引（09-reference，56 页）
+### 方法与索引（09-reference，84 页）
 
 - [少买——央视 3·15 晚会曝光](../09-reference/315-exposed.md)
 - [认知校准——原外国品牌，现被中资收购 / 运营](../09-reference/acquired-foreign-brands.md)
@@ -652,6 +652,34 @@
 - [2026 年 12 月通报与提示汇总：这个月哪些不能买](../09-reference/notice-digest-2026-12.md)
 - [2026 年全国 31 省抽检全年版：各省出到第几期、多少批不合格](../09-reference/provincial-2026.md)
 - [2026 年全国 333 个地级市抽检底册：哪个市今年发到第几期、多少批不合格](../09-reference/city-2026.md)
+- [河北 地级市 2026 年抽检：11 个市发到第几期、多少批不合格](../09-reference/cities/hebei-cities-2026.md)
+- [山西 地级市 2026 年抽检：11 个市发到第几期、多少批不合格](../09-reference/cities/shanxi-cities-2026.md)
+- [内蒙古 地级市 2026 年抽检：12 个市发到第几期、多少批不合格](../09-reference/cities/neimenggu-cities-2026.md)
+- [辽宁 地级市 2026 年抽检：14 个市发到第几期、多少批不合格](../09-reference/cities/liaoning-cities-2026.md)
+- [吉林 地级市 2026 年抽检：9 个市发到第几期、多少批不合格](../09-reference/cities/jilin-cities-2026.md)
+- [黑龙江 地级市 2026 年抽检：13 个市发到第几期、多少批不合格](../09-reference/cities/heilongjiang-cities-2026.md)
+- [江苏 地级市 2026 年抽检：13 个市发到第几期、多少批不合格](../09-reference/cities/jiangsu-cities-2026.md)
+- [浙江 地级市 2026 年抽检：11 个市发到第几期、多少批不合格](../09-reference/cities/zhejiang-cities-2026.md)
+- [安徽 地级市 2026 年抽检：16 个市发到第几期、多少批不合格](../09-reference/cities/anhui-cities-2026.md)
+- [福建 地级市 2026 年抽检：9 个市发到第几期、多少批不合格](../09-reference/cities/fujian-cities-2026.md)
+- [江西 地级市 2026 年抽检：11 个市发到第几期、多少批不合格](../09-reference/cities/jiangxi-cities-2026.md)
+- [山东 地级市 2026 年抽检：16 个市发到第几期、多少批不合格](../09-reference/cities/shandong-cities-2026.md)
+- [河南 地级市 2026 年抽检：17 个市发到第几期、多少批不合格](../09-reference/cities/henan-cities-2026.md)
+- [湖北 地级市 2026 年抽检：13 个市发到第几期、多少批不合格](../09-reference/cities/hubei-cities-2026.md)
+- [湖南 地级市 2026 年抽检：14 个市发到第几期、多少批不合格](../09-reference/cities/hunan-cities-2026.md)
+- [广东 地级市 2026 年抽检：21 个市发到第几期、多少批不合格](../09-reference/cities/guangdong-cities-2026.md)
+- [广西 地级市 2026 年抽检：14 个市发到第几期、多少批不合格](../09-reference/cities/guangxi-cities-2026.md)
+- [海南 地级市 2026 年抽检：4 个市发到第几期、多少批不合格](../09-reference/cities/hainan-cities-2026.md)
+- [四川 地级市 2026 年抽检：21 个市发到第几期、多少批不合格](../09-reference/cities/sichuan-cities-2026.md)
+- [贵州 地级市 2026 年抽检：9 个市发到第几期、多少批不合格](../09-reference/cities/guizhou-cities-2026.md)
+- [云南 地级市 2026 年抽检：16 个市发到第几期、多少批不合格](../09-reference/cities/yunnan-cities-2026.md)
+- [西藏 地级市 2026 年抽检：7 个市发到第几期、多少批不合格](../09-reference/cities/xizang-cities-2026.md)
+- [陕西 地级市 2026 年抽检：10 个市发到第几期、多少批不合格](../09-reference/cities/shaanxi-cities-2026.md)
+- [甘肃 地级市 2026 年抽检：14 个市发到第几期、多少批不合格](../09-reference/cities/gansu-cities-2026.md)
+- [青海 地级市 2026 年抽检：8 个市发到第几期、多少批不合格](../09-reference/cities/qinghai-cities-2026.md)
+- [宁夏 地级市 2026 年抽检：5 个市发到第几期、多少批不合格](../09-reference/cities/ningxia-cities-2026.md)
+- [新疆 地级市 2026 年抽检：14 个市发到第几期、多少批不合格](../09-reference/cities/xinjiang-cities-2026.md)
+- [333 城分批核查的检索记录：每市查了哪个栏目、为什么没查到](../09-reference/city-2026-audit.md)
 - [官方公告从哪查：来源优先级与检索模板](../09-reference/official-sources.md)
 - [山东省监局通告速查：点名到牌子的那些](../09-reference/shandong-notices.md)
 - [标准档位：认 GB，其他标准少买](../09-reference/standard-tiers.md)

@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **415** 页：✅ 完成 **414**｜🟡 部分点名 **1**｜📄 骨架 **0**，完成率 **100%**。
+> 自动生成：`python3 scripts/status.py`。共 **443** 页：✅ 完成 **443**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 > 当前阶段：**E**（E1 发布闭环 → E2 证据存量分级 → E3 覆盖矩阵＋补页 → E4 月度官方 feed → E5 可读性 → E6 质量守门）；阶段 A–D 已收尾，设计见 `ROADMAP.md` v2.0。
 
@@ -16,8 +16,8 @@
 | 儿童（`06-kids`） | 33 | 33 | 0 | 0 | 100% |
 | 服务 / 预付（`07-services`） | 33 | 33 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
-| 方法与索引（`09-reference`） | 56 | 55 | 1 | 0 | 98% |
-| **合计** | **415** | **414** | **1** | **0** | **100%** |
+| 方法与索引（`09-reference`） | 84 | 84 | 0 | 0 | 100% |
+| **合计** | **443** | **443** | **0** | **0** | **100%** |
 
 ## 二、证据质量看板
 
@@ -25,12 +25,12 @@
 
 | 证据等级 | 页数 | 占比 | 含义 |
 | ---- | ---: | ---: | ---- |
-| A | 365 | 88% | 可直接引用原始文书 |
+| A | 364 | 82% | 可直接引用原始文书 |
 | B | 47 | 11% | 权威媒体转述，可作依据 |
-| C | 3 | 1% | 需补官方文书（下一阶段 P0） |
-| **合计** | **415** | **100%** | — |
+| C | 32 | 7% | 需补官方文书（下一阶段 P0） |
+| **合计** | **443** | **100%** | — |
 
-- 全库外链 **3320** 条；官方原始链接 **2309** 条；自媒体/短视频转载链接 **44** 条。
+- 全库外链 **3331** 条；官方原始链接 **2297** 条；自媒体/短视频转载链接 **44** 条。
 - 仍含转载来源的页面 **28** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/biscuit.md`
@@ -513,7 +513,35 @@
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.0 | 2026-12-08 |
 | [catalog.md](Spec/09-reference/catalog.md) | ✅ | v1.0 | 2026-12-12 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-12-09 |
-| [city-2026.md](Spec/09-reference/city-2026.md) | 🟡 | v1.0 |  |
+| [anhui-cities-2026.md](Spec/09-reference/cities/anhui-cities-2026.md) | ✅ | v1.0 |  |
+| [fujian-cities-2026.md](Spec/09-reference/cities/fujian-cities-2026.md) | ✅ | v1.0 |  |
+| [gansu-cities-2026.md](Spec/09-reference/cities/gansu-cities-2026.md) | ✅ | v1.0 |  |
+| [guangdong-cities-2026.md](Spec/09-reference/cities/guangdong-cities-2026.md) | ✅ | v1.0 |  |
+| [guangxi-cities-2026.md](Spec/09-reference/cities/guangxi-cities-2026.md) | ✅ | v1.0 |  |
+| [guizhou-cities-2026.md](Spec/09-reference/cities/guizhou-cities-2026.md) | ✅ | v1.0 |  |
+| [hainan-cities-2026.md](Spec/09-reference/cities/hainan-cities-2026.md) | ✅ | v1.0 |  |
+| [hebei-cities-2026.md](Spec/09-reference/cities/hebei-cities-2026.md) | ✅ | v1.0 |  |
+| [heilongjiang-cities-2026.md](Spec/09-reference/cities/heilongjiang-cities-2026.md) | ✅ | v1.0 |  |
+| [henan-cities-2026.md](Spec/09-reference/cities/henan-cities-2026.md) | ✅ | v1.0 |  |
+| [hubei-cities-2026.md](Spec/09-reference/cities/hubei-cities-2026.md) | ✅ | v1.0 |  |
+| [hunan-cities-2026.md](Spec/09-reference/cities/hunan-cities-2026.md) | ✅ | v1.0 |  |
+| [jiangsu-cities-2026.md](Spec/09-reference/cities/jiangsu-cities-2026.md) | ✅ | v1.0 |  |
+| [jiangxi-cities-2026.md](Spec/09-reference/cities/jiangxi-cities-2026.md) | ✅ | v1.0 |  |
+| [jilin-cities-2026.md](Spec/09-reference/cities/jilin-cities-2026.md) | ✅ | v1.0 |  |
+| [liaoning-cities-2026.md](Spec/09-reference/cities/liaoning-cities-2026.md) | ✅ | v1.0 |  |
+| [neimenggu-cities-2026.md](Spec/09-reference/cities/neimenggu-cities-2026.md) | ✅ | v1.0 |  |
+| [ningxia-cities-2026.md](Spec/09-reference/cities/ningxia-cities-2026.md) | ✅ | v1.0 |  |
+| [qinghai-cities-2026.md](Spec/09-reference/cities/qinghai-cities-2026.md) | ✅ | v1.0 |  |
+| [shaanxi-cities-2026.md](Spec/09-reference/cities/shaanxi-cities-2026.md) | ✅ | v1.0 |  |
+| [shandong-cities-2026.md](Spec/09-reference/cities/shandong-cities-2026.md) | ✅ | v1.0 |  |
+| [shanxi-cities-2026.md](Spec/09-reference/cities/shanxi-cities-2026.md) | ✅ | v1.0 |  |
+| [sichuan-cities-2026.md](Spec/09-reference/cities/sichuan-cities-2026.md) | ✅ | v1.0 |  |
+| [xinjiang-cities-2026.md](Spec/09-reference/cities/xinjiang-cities-2026.md) | ✅ | v1.0 |  |
+| [xizang-cities-2026.md](Spec/09-reference/cities/xizang-cities-2026.md) | ✅ | v1.0 |  |
+| [yunnan-cities-2026.md](Spec/09-reference/cities/yunnan-cities-2026.md) | ✅ | v1.0 |  |
+| [zhejiang-cities-2026.md](Spec/09-reference/cities/zhejiang-cities-2026.md) | ✅ | v1.0 |  |
+| [city-2026-audit.md](Spec/09-reference/city-2026-audit.md) | ✅ | v1.0 | 2026-12-12 |
+| [city-2026.md](Spec/09-reference/city-2026.md) | ✅ | v2.1 | 2026-12-12 |
 | [coverage-matrix.md](Spec/09-reference/coverage-matrix.md) | ✅ | v1.1 | 2026-12-12 |
 | [e-platforms.md](Spec/09-reference/e-platforms.md) | ✅ | v1.0 | 2026-12-10 |
 | [faq.md](Spec/09-reference/faq.md) | ✅ | v1.0 | 2026-12-08 |

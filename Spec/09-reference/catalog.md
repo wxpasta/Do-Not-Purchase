@@ -393,7 +393,35 @@
 | [standard-tiers.md](../../Spec/09-reference/standard-tiers.md) | 不能买 / 少买 | **标准档位判定口径**：GB（强制）是硬门槛、GB/T 是加分、行业标准次优、T/ 与 Q/ 查不到指标即少买；15 个品类的采标对照（纺织 GB 18401、童装 GB 31701、羽绒 GB/T 14272、防晒 GB/T 18830、食品接触 GB 4806、家电 GB 4706、插排 GB 2099、消毒柜 GB 17988、玩具 GB 6675、洗衣液 QB/T 1224 等）＋六种"只挂企标"写法＋30 秒判定流程 |
 | [official-feed.md](../../Spec/09-reference/official-feed.md) | 方法 | **月度官方通报索引**：12 个机关／域入口（总局、CFSA、召回中心、政府网、openstd、EUR-Lex、eCFR/Federal Register、Codex、香港食安中心、FSAI、Rappel Conso、CPSC）＋月度命中表＋“标准与法规”栏目（指向 standards-watch） |
 | [notice-digest-2026-12.md](../../Spec/09-reference/notice-digest-2026-12.md) | ✅ 完成 | 2026 年 12 月通报与提示汇总：抽检高频问题 10 类（总局 141 号等）＋12 月地方增量 8 条、促销直播陷阱 10 条、谨慎购买 10 类、召回 9 项（斯巴鲁 196,494 / 奇瑞 53,882 / 奔驰 S 级 24,832 / 保时捷 18,274 / 丰田 86 3,085 / 奔驰 E 级 763 / 福特 F-150 54 / 路虎 17＋1，另有假水玩具 5,100 件）、冒充召回短信骗局 |
-| [city-2026.md](../../Spec/09-reference/city-2026.md) | 🟡 底册全量 | 2026 年全国 333 个地级行政区食品抽检底册：293 地级市＋7 地区＋30 自治州＋3 盟逐行在册、已实核 11 市最新一期（广州第 9 期 8,172／80、深圳第 11 期 3,242 批、南京第 9 期 2,787／19、郑州第 22 期 866／33、杭州第 11 期 997／16、西安第 35 号 145／3、石家庄第 6 号 2,085 批、沧州第 6 期 2,039／18、福州第 18 期 510／17、济南第 5 期、张家口第 1 批 315／5）、320 城未核按省分 7 批推进 |
+| [city-2026.md](../../Spec/09-reference/city-2026.md) | ✅ 完成 | 2026 年全国 333 个地级行政区抽检**总览**：已核 278／部分 17／未核 38，逐省索引指向 27 个明细文件，含市级口径三条与 14 批并行记录 |
+| [cities/hebei-cities-2026.md](../../Spec/09-reference/cities/hebei-cities-2026.md) | ✅ 完成 | 河北 11 个地级市 2026 年抽检：已核 8／部分 1／未核 2；石家庄第 6 号 2,085 批、沧州第 6 期 2,039／18、张家口第 8 批 11-18（335 全合格） |
+| [cities/shanxi-cities-2026.md](../../Spec/09-reference/cities/shanxi-cities-2026.md) | ✅ 完成 | 山西 11 个地级市 2026 年抽检：已核 9／部分 1／未核 1；太原第 10 期 12-03、大同第 5 期 11-10 |
+| [cities/neimenggu-cities-2026.md](../../Spec/09-reference/cities/neimenggu-cities-2026.md) | ✅ 完成 | 内蒙古 12 个地级市 2026 年抽检：已核 9／部分 0／未核 3；呼和浩特第 7 期 12-07（932／22） |
+| [cities/liaoning-cities-2026.md](../../Spec/09-reference/cities/liaoning-cities-2026.md) | ✅ 完成 | 辽宁 14 个地级市 2026 年抽检：已核 11／部分 1／未核 2；沈阳、大连等 11 市已核 |
+| [cities/jilin-cities-2026.md](../../Spec/09-reference/cities/jilin-cities-2026.md) | ✅ 完成 | 吉林 9 个地级市 2026 年抽检：已核 7／部分 0／未核 2；长春等 7 市已核；四平、通化 2026 无汇总 |
+| [cities/heilongjiang-cities-2026.md](../../Spec/09-reference/cities/heilongjiang-cities-2026.md) | ✅ 完成 | 黑龙江 13 个地级市 2026 年抽检：已核 11／部分 0／未核 2；哈尔滨第 6 期 12-09（5,104／97） |
+| [cities/jiangsu-cities-2026.md](../../Spec/09-reference/cities/jiangsu-cities-2026.md) | ✅ 完成 | 江苏 13 个地级市 2026 年抽检：已核 11／部分 0／未核 2；南京第 9 期 2,787／19；徐州、常州官网取数不通 |
+| [cities/zhejiang-cities-2026.md](../../Spec/09-reference/cities/zhejiang-cities-2026.md) | ✅ 完成 | 浙江 11 个地级市 2026 年抽检：已核 10／部分 1／未核 0；杭州第 11 期 997／16；绍兴为部分 |
+| [cities/anhui-cities-2026.md](../../Spec/09-reference/cities/anhui-cities-2026.md) | ✅ 完成 | 安徽 16 个地级市 2026 年抽检：已核 13／部分 1／未核 2；合肥第 41 期 12-09（185／1） |
+| [cities/fujian-cities-2026.md](../../Spec/09-reference/cities/fujian-cities-2026.md) | ✅ 完成 | 福建 9 个地级市 2026 年抽检：已核 9／部分 0／未核 0；9 市全部实核，含福州第 18 期 510／17 |
+| [cities/jiangxi-cities-2026.md](../../Spec/09-reference/cities/jiangxi-cities-2026.md) | ✅ 完成 | 江西 11 个地级市 2026 年抽检：已核 9／部分 1／未核 1；南昌等 9 市已核；上饶只见转载 |
+| [cities/shandong-cities-2026.md](../../Spec/09-reference/cities/shandong-cities-2026.md) | ✅ 完成 | 山东 16 个地级市 2026 年抽检：已核 16／部分 0／未核 0；16 市全部实核，含济南第 5 期（总 126） |
+| [cities/henan-cities-2026.md](../../Spec/09-reference/cities/henan-cities-2026.md) | ✅ 完成 | 河南 17 个地级市 2026 年抽检：已核 14／部分 1／未核 2；郑州第 22 期 12-08（866／33） |
+| [cities/hubei-cities-2026.md](../../Spec/09-reference/cities/hubei-cities-2026.md) | ✅ 完成 | 湖北 13 个地级市 2026 年抽检：已核 11／部分 0／未核 2；武汉、宜昌为未核（区级逐条发） |
+| [cities/hunan-cities-2026.md](../../Spec/09-reference/cities/hunan-cities-2026.md) | ✅ 完成 | 湖南 14 个地级市 2026 年抽检：已核 13／部分 1／未核 0；长沙等 13 市已核；湘西州为部分 |
+| [cities/guangdong-cities-2026.md](../../Spec/09-reference/cities/guangdong-cities-2026.md) | ✅ 完成 | 广东 21 个地级市 2026 年抽检：已核 18／部分 3／未核 0；广州第 9 期 8,172／80、深圳第 11 期 3,242 批；茂名、清远、揭阳为部分 |
+| [cities/guangxi-cities-2026.md](../../Spec/09-reference/cities/guangxi-cities-2026.md) | ✅ 完成 | 广西 14 个地级市 2026 年抽检：已核 14／部分 0／未核 0；14 市全部实核 |
+| [cities/hainan-cities-2026.md](../../Spec/09-reference/cities/hainan-cities-2026.md) | ✅ 完成 | 海南 4 个地级市 2026 年抽检：已核 2／部分 0／未核 2；海口、三亚只发区级核查处置 |
+| [cities/sichuan-cities-2026.md](../../Spec/09-reference/cities/sichuan-cities-2026.md) | ✅ 完成 | 四川 21 个地级市 2026 年抽检：已核 19／部分 2／未核 0；成都、德阳为部分 |
+| [cities/guizhou-cities-2026.md](../../Spec/09-reference/cities/guizhou-cities-2026.md) | ✅ 完成 | 贵州 9 个地级市 2026 年抽检：已核 9／部分 0／未核 0；9 市全部实核 |
+| [cities/yunnan-cities-2026.md](../../Spec/09-reference/cities/yunnan-cities-2026.md) | ✅ 完成 | 云南 16 个地级市 2026 年抽检：已核 15／部分 0／未核 1；怒江州 2026 无汇总 |
+| [cities/xizang-cities-2026.md](../../Spec/09-reference/cities/xizang-cities-2026.md) | ✅ 完成 | 西藏 7 个地级市 2026 年抽检：已核 1／部分 1／未核 5；仅拉萨实核；昌都为部分，其余 5 地未核 |
+| [cities/shaanxi-cities-2026.md](../../Spec/09-reference/cities/shaanxi-cities-2026.md) | ✅ 完成 | 陕西 10 个地级市 2026 年抽检：已核 9／部分 1／未核 0；西安第 35 号 145／3；汉中为部分 |
+| [cities/gansu-cities-2026.md](../../Spec/09-reference/cities/gansu-cities-2026.md) | ✅ 完成 | 甘肃 14 个地级市 2026 年抽检：已核 12／部分 1／未核 1；兰州等 12 市已核；张掖未核 |
+| [cities/qinghai-cities-2026.md](../../Spec/09-reference/cities/qinghai-cities-2026.md) | ✅ 完成 | 青海 8 个地级市 2026 年抽检：已核 3／部分 0／未核 5；仅西宁等 3 市实核 |
+| [cities/ningxia-cities-2026.md](../../Spec/09-reference/cities/ningxia-cities-2026.md) | ✅ 完成 | 宁夏 5 个地级市 2026 年抽检：已核 4／部分 0／未核 1；银川第 3 期 07-10（461／12）；固原未核 |
+| [cities/xinjiang-cities-2026.md](../../Spec/09-reference/cities/xinjiang-cities-2026.md) | ✅ 完成 | 新疆 14 个地级市 2026 年抽检：已核 11／部分 1／未核 2；乌鲁木齐、喀什第 6 期 412／15 |
+| [city-2026-audit.md](../../Spec/09-reference/city-2026-audit.md) | ✅ 完成 | 333 城逐市检索记录：每市栏目名、检索词、看到的是旧期还是无通告，未核 38 城的失败类型可复现 |
 | [provincial-2026.md](../../Spec/09-reference/provincial-2026.md) | ✅ 完成 | 2026 年全国 31 省食品抽检全年版：全国上半年 229.06 万批／2.22%、总局本级 23 期 50,420 批／2.04%、各省年内期次（北京第 6 期→广西第 160 期）、最新一期批次与不合格、广东 Q2–Q3 季度累计（473,034／9,776）、12 月 26 条明细节；第六节逐省排期清单（12 省全年期次日期可读全、19 省已核部分）＋层级口径（省 31／地级 333／县级 2847）＋零命中标注（河北 0 期、8 省 12 月 0 期、浙江 31／广东 51／河南 14 缺号） |
 | [mass-brands.md](../../Spec/09-reference/mass-brands.md) | 不能买 / 少买 | 平价大众品牌速查：康师傅/统一老坛酸菜（土坑酸菜、插旗罚 548.8 万）、优衣库两款羽绒（充绒量少 20.4%、罚近百万）、无印良品等儿童服装色牢度（海关通报）、名创优品童鞋小附件与指甲油三氯甲烷超标 1470 倍 |
 | [beijing-notices.md](../../Spec/09-reference/beijing-notices.md) | 不能买 / 少买 | 北京市监局通告速查：6 批次童鞋点名（皇室童缘、jeepkids、贝比哆、诺诗兰、牧童、buyeru:us）；欧育/年衣/威尔通召回；无 3C 拼豆与 220V 电熨斗；美惠万家农残、黄鳝恩诺沙星、猪腰五氯酚酸钠、豆腐丝苯甲酸 |
