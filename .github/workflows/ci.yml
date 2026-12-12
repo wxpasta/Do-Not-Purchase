@@ -35,6 +35,9 @@ jobs:
             exit 1
           }
 
+      - name: 外链可达性抽样（非阻断，仅记录 blocked/unreachable）
+        run: python3 scripts/check_external.py --sample 100 || true
+
       - name: 样式与结构守门（禁止“可买” / catalog 覆盖 / 章节序号连续 / 入口齐全）
         run: python3 scripts/check_style.py
 

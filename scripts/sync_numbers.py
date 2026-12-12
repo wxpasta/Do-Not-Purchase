@@ -61,7 +61,7 @@ def stats():
     for p in pages:
         whole = read(p)
         # 外链按全页算（与 STATUS.md 的“全库外链”同口径）；等级只看「资料来源」节
-        links += len(re.findall(r"\]\((https?://[^)]+)\)", whole))
+        links += len(re.findall(r"\]\((https?://[^)]+)\)", whole)) + len(re.findall(r"<(https?://[^>]+)>", whole))
         n, o, r, lv = st.evidence(st.source_segment(whole))
         off += o
         rep += r

@@ -150,7 +150,7 @@ def grade_page(t):
 
 def evidence(s):
     """返回 (外链数, 官方数, 转载数, 等级)。A=官方≥2；B=官方1或权威媒体≥1；C=仅转载/无外链。"""
-    urls = re.findall(r"\]\((https?://[^)]+)\)", s)
+    urls = re.findall(r"\]\((https?://[^)]+)\)", s) + re.findall(r"<(https?://[^>]+)>", s)
     off = rep = med = com = 0
     for u in urls:
         h = _host(u)
