@@ -650,7 +650,7 @@
 - [无印良品（MUJI）：哪些不能买](../09-reference/muji.md)
 - [月度官方通报索引（official-feed）](../09-reference/official-feed.md)
 - [2026 年 12 月通报与提示汇总：这个月哪些不能买](../09-reference/notice-digest-2026-12.md)
-- [2026 年 12 月全国 31 省抽检覆盖表：各省出了哪一期](../09-reference/provincial-2026-12.md)
+- [2026 年全国 31 省抽检全年版：各省出到第几期、多少批不合格](../09-reference/provincial-2026.md)
 - [官方公告从哪查：来源优先级与检索模板](../09-reference/official-sources.md)
 - [山东省监局通告速查：点名到牌子的那些](../09-reference/shandong-notices.md)
 - [标准档位：认 GB，其他标准少买](../09-reference/standard-tiers.md)
