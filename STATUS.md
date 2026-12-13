@@ -272,7 +272,7 @@
 | [curtain-rug.md](Spec/03-living/curtain-rug.md) | ✅ | v0.8 | 2026-12-08 |
 | [dehumidifier.md](Spec/03-living/dehumidifier.md) | ✅ | v0.8 | 2026-12-08 |
 | [dishwasher.md](Spec/03-living/dishwasher.md) | ✅ | v1.1 | 2026-12-08 |
-| [dji.md](Spec/03-living/dji.md) | ✅ | v1.0 |  |
+| [dji.md](Spec/03-living/dji.md) | ✅ | v1.0 | 2026-12-13 |
 | [drain.md](Spec/03-living/drain.md) | ✅ | v1.1 | 2026-12-10 |
 | [drying-rack.md](Spec/03-living/drying-rack.md) | ✅ | v1.1 | 2026-12-10 |
 | [e-bike-charger.md](Spec/03-living/e-bike-charger.md) | ✅ | v1.0 | 2026-12-08 |
