@@ -28,6 +28,26 @@ jobs:
             exit 1
           fi
 
+
+      - name: STATUS 不允许空日期 / 空版本行
+        run: |
+          python3 - <<'PY'
+          import re, sys
+          bad = []
+          for i, line in enumerate(open("STATUS.md", encoding="utf-8"), 1):
+              m = re.match(r"^\| \[[^\]]+\]\([^)]+\) \| (✅|🟡|📄) \| v([\d.]+) \| ([^|]*)\|", line)
+              if not m:
+                  continue
+              date = m.group(3).strip()
+              if not date or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", date):
+                  bad.append((i, line.strip()[:80]))
+          if bad:
+              for i, l in bad[:10]:
+                  print(f"L{i}: {l}")
+              sys.exit(f"STATUS.md 有 {len(bad)} 行缺日期（通常是页面未提交就生成看板）")
+          print("STATUS 日期列 OK")
+          PY
+
       - name: 数字必须与仓库现状一致（README / quick-lookup / 覆盖矩阵 / backlog）
         run: |
           python3 scripts/sync_numbers.py --check || {
