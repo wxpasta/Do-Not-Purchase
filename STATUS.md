@@ -30,7 +30,7 @@
 | C | 4 | 1% | 需补官方文书（下一阶段 P0） |
 | **合计** | **446** | **100%** | — |
 
-- 全库外链 **3700** 条；官方原始链接 **2644** 条；自媒体/短视频转载链接 **44** 条。
+- 全库外链 **3711** 条；官方原始链接 **2655** 条；自媒体/短视频转载链接 **44** 条。
 - 仍含转载来源的页面 **28** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/biscuit.md`
@@ -129,7 +129,7 @@
 | [dried-fruit.md](Spec/01-food/dried-fruit.md) | ✅ | v1.5 | 2026-12-10 |
 | [dried-noodles.md](Spec/01-food/dried-noodles.md) | ✅ | v1.1 | 2026-12-13 |
 | [dried-seafood.md](Spec/01-food/dried-seafood.md) | ✅ | v1.0 | 2026-12-10 |
-| [dried-vegetables.md](Spec/01-food/dried-vegetables.md) | ✅ | v1.1 | 2026-12-10 |
+| [dried-vegetables.md](Spec/01-food/dried-vegetables.md) | ✅ | v1.2 | 2026-12-10 |
 | [eggs.md](Spec/01-food/eggs.md) | ✅ | v1.1 | 2026-12-08 |
 | [energy-drinks.md](Spec/01-food/energy-drinks.md) | ✅ | v1.3 | 2026-12-10 |
 | [fish.md](Spec/01-food/fish.md) | ✅ | v1.2 | 2026-12-10 |
@@ -199,7 +199,7 @@
 | [sugar.md](Spec/01-food/sugar.md) | ✅ | v1.2 | 2026-12-10 |
 | [supplements.md](Spec/01-food/supplements.md) | ✅ | v1.6 | 2026-12-10 |
 | [tea.md](Spec/01-food/tea.md) | ✅ | v1.5 | 2026-12-10 |
-| [vegetables.md](Spec/01-food/vegetables.md) | ✅ | v1.4 | 2026-12-10 |
+| [vegetables.md](Spec/01-food/vegetables.md) | ✅ | v1.5 | 2026-12-10 |
 | [vermicelli.md](Spec/01-food/vermicelli.md) | ✅ | v1.1 | 2026-12-13 |
 | [vinegar.md](Spec/01-food/vinegar.md) | ✅ | v1.5 | 2026-12-10 |
 | [vitamin-c.md](Spec/01-food/vitamin-c.md) | ✅ | v1.0 | 2026-12-10 |
@@ -560,8 +560,8 @@
 | [official-sources.md](Spec/09-reference/official-sources.md) | ✅ | v1.0 | 2026-12-08 |
 | [provincial-2026.md](Spec/09-reference/provincial-2026.md) | ✅ | v3.4 | 2026-12-13 |
 | [quick-lookup.md](Spec/09-reference/quick-lookup.md) | ✅ | v1.3 | 2026-12-13 |
-| [samr-2024-index.md](Spec/09-reference/samr/samr-2024-index.md) | ✅ | v1.0 |  |
-| [samr-2025-index.md](Spec/09-reference/samr/samr-2025-index.md) | ✅ | v1.0 |  |
+| [samr-2024-index.md](Spec/09-reference/samr/samr-2024-index.md) | ✅ | v1.0 | 2026-12-13 |
+| [samr-2025-index.md](Spec/09-reference/samr/samr-2025-index.md) | ✅ | v1.0 | 2026-12-13 |
 | [samr-2026-02.md](Spec/09-reference/samr/samr-2026-02.md) | ✅ | v1.0 | 2026-12-13 |
 | [samr-2026-04.md](Spec/09-reference/samr/samr-2026-04.md) | ✅ | v1.0 | 2026-12-13 |
 | [samr-2026-05.md](Spec/09-reference/samr/samr-2026-05.md) | ✅ | v1.2 | 2026-12-13 |
@@ -587,7 +587,7 @@
 | [samr-2026-92.md](Spec/09-reference/samr/samr-2026-92.md) | ✅ | v1.3 | 2026-12-13 |
 | [samr-2026-index.md](Spec/09-reference/samr/samr-2026-index.md) | ✅ | v4.2 | 2026-12-13 |
 | [shandong-notices.md](Spec/09-reference/shandong-notices.md) | ✅ | v1.0 | 2026-12-08 |
-| [standard-audit.md](Spec/09-reference/standard-audit.md) | ✅ | v1.3 | 2026-12-12 |
+| [standard-audit.md](Spec/09-reference/standard-audit.md) | ✅ | v1.3 | 2026-12-13 |
 | [standard-tiers.md](Spec/09-reference/standard-tiers.md) | ✅ | v1.1 | 2026-12-10 |
 | [standards-watch.md](Spec/09-reference/standards-watch.md) | ✅ | v1.1 | 2026-12-08 |
 | [strict-compare.md](Spec/09-reference/strict-compare.md) | ✅ | v1.0 | 2026-12-13 |
