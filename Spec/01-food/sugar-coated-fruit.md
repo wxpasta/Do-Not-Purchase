@@ -76,4 +76,4 @@
 - [乌鲁木齐高新区（新市区）市监局《行政处罚决定书》乌高（新）市监处罚〔2026〕20 号（菌落总数 5 次检出值、n=5 c=2 m=10³ M=10⁴、工艺流程）](http://www.uhdz.gov.cn/upload/main/infopublicity/publicinformation/file/2026/02/09/%E4%B9%8C%E9%AB%98%EF%BC%88%E6%96%B0%EF%BC%89%E5%B8%82%E7%9B%91%E5%A4%84%E7%BD%9A%E3%80%942026%E3%80%9520%E5%8F%B7-%E5%85%AC%E7%A4%BA.pdf)
 - [市场监管总局办公厅《关于 52 批次食品抽检不合格情况的通报》（市监食检发〔2026〕124 号，第 29 条奶皮子山楂糖葫芦）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_5b7200efca0644f593c3fd6659b20a22.html)
 - [聊城市东昌府区市监局《关于不合格食品风险控制情况的通告》（山楂条霉菌不合格）](http://www.dongchangfu.gov.cn/site_dcfqscjgjt/channel_65f94efeff5aa51c908163d7/doc_6a855fa3cf2cad5e9e537d57.html)
-- [124 号 52 批次落表（同库对照）](../09-reference/samr-2026-124.md)
+- [124 号 52 批次落表（同库对照）](../09-reference/samr/samr-2026-124.md)

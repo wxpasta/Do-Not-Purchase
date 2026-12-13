@@ -104,4 +104,4 @@
 - 美国 21 CFR 182.3089 / 182.3640 条文（GRAS 按 GMP）：<https://www.govinfo.gov/content/pkg/CFR-2024-title21-vol3/pdf/CFR-2024-title21-vol3-sec182-3640.pdf>
 - JECFA ADI 0–25 mg/kg 体重（以山梨酸计；60 kg 成人折 1.5 g/日）：<https://pmc.ncbi.nlm.nih.gov/articles/PMC13050859/>
 - 江西省居民膳食暴露评估（均值占暂定 ADI 1.03%、12 岁以下儿童最高 61.9%）：<https://zgspws.com/html/zgspwszzen/2019/3/20190315.pdf>
-- 2026 年总局通报总索引（23 期 / 50,420 批 / 1,029 条 / 2.04%）：[samr-2026-index.md](./samr-2026-index.md)
+- 2026 年总局通报总索引（23 期 / 50,420 批 / 1,029 条 / 2.04%）：[samr-2026-index.md](./samr/samr-2026-index.md)

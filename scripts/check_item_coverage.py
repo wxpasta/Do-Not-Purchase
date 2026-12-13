@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """第 5 道门禁：21 期通报页的条目编号、不合格率，以及品类页引期是否写到条。
 
-期页（`Spec/09-reference/samr-2026-NN.md`）的「分簇」表有一列「条目编号」，
+期页（`Spec/09-reference/samr/samr-2026-NN.md`）的「分簇」表有一列「条目编号」，
 它把每一条不合格产品按项目归类。这一列最容易出错，而且错了没人看得出来：
 同一条被写进两个簇（重复），或者某条压根没进任何簇（缺口）——总数照样能凑对。
 
@@ -106,7 +106,7 @@ def seq_rows(text):
 
 def main():
     problems, notes = [], []
-    files = [f for f in sorted(glob.glob(os.path.join(ROOT, "Spec/09-reference/samr-2026-*.md")))
+    files = [f for f in sorted(glob.glob(os.path.join(ROOT, "Spec/09-reference/samr/samr-2026-*.md")))
              if "index" not in os.path.basename(f)]
     for f in files:
         no = re.search(r"-(\d+)\.md$", f).group(1)
@@ -153,7 +153,7 @@ def main():
         if abs(calc - stated) > 0.005:
             problems.append(f"{no} 号：不合格率写 {stated}%，实算 {n}/{b}＝{calc}%")
 
-    idx = os.path.join(ROOT, "Spec/09-reference/samr-2026-index.md")
+    idx = os.path.join(ROOT, "Spec/09-reference/samr/samr-2026-index.md")
     if os.path.exists(idx):
         for line in open(idx, encoding="utf-8"):
             c = [x.strip().replace("*", "") for x in line.strip().strip("|").split("|")]
@@ -171,7 +171,7 @@ def main():
 
     # 5) 总局期号引用有没有写条号（只认「市监食检发〔2026〕N 号」，地方局文号如「柳南市监处罚〔2026〕20 号」不算）
     tracked = set()
-    for line in open(os.path.join(ROOT, "Spec", "09-reference", "samr-2026-index.md"), encoding="utf-8"):
+    for line in open(os.path.join(ROOT, "Spec", "09-reference", "samr", "samr-2026-index.md"), encoding="utf-8"):
         m = re.search(r"samr-2026-(\d+)\.md", line)
         if m:
             tracked.add(int(m.group(1)))

@@ -9,7 +9,7 @@
 | 指标 | 当前值 | 查哪里 |
 | ---- | ---- | ---- |
 | 页面总数／完成状态 | **413 页，✅ 413 / 🟡 0 / 📄 0**（01-food 102 / 02-clothing 33 / 03-living 90 / 04-travel 4 / 05-daily-use 60 / 06-kids 33 / 07-services 33 / 08-boycott 4 / 09-reference 54） | `STATUS.md` 一、看板；`backlog.md` 一、现状表 |
-| 总局通报口径 | **2026 年 23 期全年全量**：50,420 批／1,029 条不合格／2.04% | `09-reference/samr-2026-index.md` |
+| 总局通报口径 | **2026 年 23 期全年全量**：50,420 批／1,029 条不合格／2.04% | `09-reference/samr/samr-2026-index.md` |
 | 链接校验 | `links OK（2,856 链接、5 图、死链 0）` | `scripts/check_links.py` |
 | CI | `.github/workflows/ci.yml` 四检全绿 | 仓库 Actions |
 | **推送积压** | 本机 git 无凭证（HTTPS 无 PAT、SSH 无密钥），`batch 372` 起的提交仍在本地，需用户侧 `git push` 或提供凭据 | `git log origin/main..HEAD` |

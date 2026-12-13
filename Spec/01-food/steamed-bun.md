@@ -92,4 +92,4 @@
 - [重庆市长寿区市监局《关于对抽检不合格（问题）食品核查处置的信息公告》（陶记包子店手工白面馒头甜蜜素）](https://scjgj.cq.gov.cn/zz/zsq/zfxxgkml/spypjglyjczwgkzl/jdjc/jcjg_215168/202612/t20261204_16527372.html)
 - [慈溪市市监局《餐饮环节不合格食品核查处置情况的通告（2026 年第 3 期）》（馒头甜蜜素，罚 3000 元）](http://scjgj.ningbo.gov.cn/col/col1229135617/art/2026/art_a4704ba9d3584fe4aa6ff65b701d6318.html)
 - [温州市市监局《2026 年第八期食品"你点我检"抽检情况的通告》（馒头 5 条：脱氢乙酸 3、甜蜜素 1、安赛蜜 1）](https://wzmsa.wenzhou.gov.cn/col/col1366267/art/2026/art_545c43a909d84de7831f2c73dbe07997.html)
-- [103 号 45 批次落表（第 13 小麻花、第 14 水煮玉米、第 18 馒头）](../09-reference/samr-2026-103.md)
+- [103 号 45 批次落表（第 13 小麻花、第 14 水煮玉米、第 18 馒头）](../09-reference/samr/samr-2026-103.md)

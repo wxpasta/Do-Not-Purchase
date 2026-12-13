@@ -23,7 +23,7 @@ CN = ["一", "二", "三", "四", "五", "六", "七", "八", "九", "十"]
 
 def period_pages():
     out = {}
-    for f in glob.glob(os.path.join(SPEC, "09-reference", "samr-2026-*.md")):
+    for f in glob.glob(os.path.join(SPEC, "09-reference", "samr", "samr-2026-*.md")):
         base = os.path.basename(f)
         if "index" in base:
             continue
@@ -62,7 +62,7 @@ def section(no, data, num):
         lines = []
         for p, ids in hits:
             tag = f"{len(ids)} 条" if ids else "未标条号"
-            lines.append(f"- [{p}](../01-food/{p}.md)（{tag}）")
+            lines.append(f"- [{p}](../../01-food/{p}.md)（{tag}）")
         body = "\n".join(lines)
     return f"""## {CN[num - 1]}、{TITLE}
 

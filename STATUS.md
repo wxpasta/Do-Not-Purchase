@@ -112,7 +112,7 @@
 | [beef.md](Spec/01-food/beef.md) | ✅ | v1.1 | 2026-12-08 |
 | [biscuit.md](Spec/01-food/biscuit.md) | ✅ | v1.3 | 2026-12-10 |
 | [boiled-fish.md](Spec/01-food/boiled-fish.md) | ✅ | v1.0 | 2026-12-08 |
-| [braised-deli.md](Spec/01-food/braised-deli.md) | ✅ | v1.1 | 2026-12-10 |
+| [braised-deli.md](Spec/01-food/braised-deli.md) | ✅ | v1.1 | 2026-12-13 |
 | [candy.md](Spec/01-food/candy.md) | ✅ | v1.3 | 2026-12-10 |
 | [canned-food.md](Spec/01-food/canned-food.md) | ✅ | v1.4 | 2026-12-10 |
 | [carbonated-drinks.md](Spec/01-food/carbonated-drinks.md) | ✅ | v1.5 | 2026-12-10 |
@@ -124,7 +124,7 @@
 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.2 | 2026-12-10 |
 | [cooking-wine.md](Spec/01-food/cooking-wine.md) | ✅ | v1.2 | 2026-12-10 |
 | [cotti.md](Spec/01-food/cotti.md) | ✅ | v1.1 | 2026-12-08 |
-| [cured-meat.md](Spec/01-food/cured-meat.md) | ✅ | v1.5 | 2026-12-10 |
+| [cured-meat.md](Spec/01-food/cured-meat.md) | ✅ | v1.5 | 2026-12-13 |
 | [dairy-guide.md](Spec/01-food/dairy-guide.md) | ✅ | v1.5 | 2026-12-10 |
 | [dried-fruit.md](Spec/01-food/dried-fruit.md) | ✅ | v1.5 | 2026-12-10 |
 | [dried-noodles.md](Spec/01-food/dried-noodles.md) | ✅ | v1.1 | 2026-12-10 |
@@ -139,7 +139,7 @@
 | [fruits.md](Spec/01-food/fruits.md) | ✅ | v1.1 | 2026-12-08 |
 | [fsmp.md](Spec/01-food/fsmp.md) | ✅ | v1.1 | 2026-12-10 |
 | [grilled-fish.md](Spec/01-food/grilled-fish.md) | ✅ | v1.0 | 2026-12-08 |
-| [ham-sausage.md](Spec/01-food/ham-sausage.md) | ✅ | v1.5 | 2026-12-10 |
+| [ham-sausage.md](Spec/01-food/ham-sausage.md) | ✅ | v1.5 | 2026-12-13 |
 | [hema.md](Spec/01-food/hema.md) | ✅ | v1.1 | 2026-12-08 |
 | [herbal-tea.md](Spec/01-food/herbal-tea.md) | ✅ | v1.1 | 2026-12-10 |
 | [high-calorie.md](Spec/01-food/high-calorie.md) | ✅ | v1.1 | 2026-12-08 |
@@ -172,7 +172,7 @@
 | [pet-food.md](Spec/01-food/pet-food.md) | ✅ | v1.2 | 2026-12-08 |
 | [pickles.md](Spec/01-food/pickles.md) | ✅ | v1.4 | 2026-12-10 |
 | [plant-protein-drinks.md](Spec/01-food/plant-protein-drinks.md) | ✅ | v1.2 | 2026-12-10 |
-| [pork.md](Spec/01-food/pork.md) | ✅ | v1.2 | 2026-12-08 |
+| [pork.md](Spec/01-food/pork.md) | ✅ | v1.2 | 2026-12-13 |
 | [poultry.md](Spec/01-food/poultry.md) | ✅ | v1.1 | 2026-12-08 |
 | [prepared-food.md](Spec/01-food/prepared-food.md) | ✅ | v1.3 | 2026-12-10 |
 | [puffed-food.md](Spec/01-food/puffed-food.md) | ✅ | v1.0 | 2026-12-10 |
@@ -542,7 +542,7 @@
 | [zhejiang-cities-2026.md](Spec/09-reference/cities/zhejiang-cities-2026.md) | ✅ | v1.1 | 2026-12-12 |
 | [city-2026-audit.md](Spec/09-reference/city-2026-audit.md) | ✅ | v1.0 | 2026-12-12 |
 | [city-2026.md](Spec/09-reference/city-2026.md) | ✅ | v2.3 | 2026-12-12 |
-| [coverage-matrix.md](Spec/09-reference/coverage-matrix.md) | ✅ | v1.1 | 2026-12-12 |
+| [coverage-matrix.md](Spec/09-reference/coverage-matrix.md) | ✅ | v1.1 | 2026-12-13 |
 | [e-platforms.md](Spec/09-reference/e-platforms.md) | ✅ | v1.0 | 2026-12-10 |
 | [faq.md](Spec/09-reference/faq.md) | ✅ | v1.0 | 2026-12-08 |
 | [filler-list.md](Spec/09-reference/filler-list.md) | ✅ | v1.1 | 2026-12-08 |
@@ -555,35 +555,35 @@
 | [live-commerce.md](Spec/09-reference/live-commerce.md) | ✅ | v1.0 | 2026-12-10 |
 | [mass-brands.md](Spec/09-reference/mass-brands.md) | ✅ | v1.0 | 2026-12-08 |
 | [muji.md](Spec/09-reference/muji.md) | ✅ | v1.0 | 2026-12-08 |
-| [notice-digest-2026-12.md](Spec/09-reference/notice-digest-2026-12.md) | ✅ | v1.3 | 2026-12-12 |
+| [notice-digest-2026-12.md](Spec/09-reference/notice-digest-2026-12.md) | ✅ | v1.3 | 2026-12-13 |
 | [official-feed.md](Spec/09-reference/official-feed.md) | ✅ | v1.1 | 2026-12-08 |
 | [official-sources.md](Spec/09-reference/official-sources.md) | ✅ | v1.0 | 2026-12-08 |
 | [provincial-2026.md](Spec/09-reference/provincial-2026.md) | ✅ | v3.4 | 2026-12-12 |
 | [quick-lookup.md](Spec/09-reference/quick-lookup.md) | ✅ | v1.3 | 2026-12-12 |
-| [samr-2026-02.md](Spec/09-reference/samr-2026-02.md) | ✅ | v1.0 | 2026-12-10 |
-| [samr-2026-04.md](Spec/09-reference/samr-2026-04.md) | ✅ | v1.0 | 2026-12-12 |
-| [samr-2026-05.md](Spec/09-reference/samr-2026-05.md) | ✅ | v1.2 | 2026-12-10 |
-| [samr-2026-08.md](Spec/09-reference/samr-2026-08.md) | ✅ | v1.1 | 2026-12-10 |
-| [samr-2026-103.md](Spec/09-reference/samr-2026-103.md) | ✅ | v1.2 | 2026-12-10 |
-| [samr-2026-111.md](Spec/09-reference/samr-2026-111.md) | ✅ | v1.3 | 2026-12-10 |
-| [samr-2026-116.md](Spec/09-reference/samr-2026-116.md) | ✅ | v1.2 | 2026-12-10 |
-| [samr-2026-124.md](Spec/09-reference/samr-2026-124.md) | ✅ | v1.2 | 2026-12-10 |
-| [samr-2026-136.md](Spec/09-reference/samr-2026-136.md) | ✅ | v1.1 | 2026-12-10 |
-| [samr-2026-141.md](Spec/09-reference/samr-2026-141.md) | ✅ | v1.2 | 2026-12-10 |
-| [samr-2026-20.md](Spec/09-reference/samr-2026-20.md) | ✅ | v1.1 | 2026-12-10 |
-| [samr-2026-26.md](Spec/09-reference/samr-2026-26.md) | ✅ | v1.2 | 2026-12-10 |
-| [samr-2026-30.md](Spec/09-reference/samr-2026-30.md) | ✅ | v1.2 | 2026-12-10 |
-| [samr-2026-32.md](Spec/09-reference/samr-2026-32.md) | ✅ | v1.2 | 2026-12-10 |
-| [samr-2026-40.md](Spec/09-reference/samr-2026-40.md) | ✅ | v1.2 | 2026-12-10 |
-| [samr-2026-41.md](Spec/09-reference/samr-2026-41.md) | ✅ | v1.1 | 2026-12-10 |
-| [samr-2026-49.md](Spec/09-reference/samr-2026-49.md) | ✅ | v1.1 | 2026-12-10 |
-| [samr-2026-60.md](Spec/09-reference/samr-2026-60.md) | ✅ | v1.2 | 2026-12-10 |
-| [samr-2026-70.md](Spec/09-reference/samr-2026-70.md) | ✅ | v1.2 | 2026-12-10 |
-| [samr-2026-73.md](Spec/09-reference/samr-2026-73.md) | ✅ | v1.2 | 2026-12-10 |
-| [samr-2026-81.md](Spec/09-reference/samr-2026-81.md) | ✅ | v1.4 | 2026-12-10 |
-| [samr-2026-84.md](Spec/09-reference/samr-2026-84.md) | ✅ | v1.2 | 2026-12-10 |
-| [samr-2026-92.md](Spec/09-reference/samr-2026-92.md) | ✅ | v1.3 | 2026-12-10 |
-| [samr-2026-index.md](Spec/09-reference/samr-2026-index.md) | ✅ | v4.2 | 2026-12-12 |
+| [samr-2026-02.md](Spec/09-reference/samr/samr-2026-02.md) | ✅ | v1.0 |  |
+| [samr-2026-04.md](Spec/09-reference/samr/samr-2026-04.md) | ✅ | v1.0 |  |
+| [samr-2026-05.md](Spec/09-reference/samr/samr-2026-05.md) | ✅ | v1.2 |  |
+| [samr-2026-08.md](Spec/09-reference/samr/samr-2026-08.md) | ✅ | v1.1 |  |
+| [samr-2026-103.md](Spec/09-reference/samr/samr-2026-103.md) | ✅ | v1.2 |  |
+| [samr-2026-111.md](Spec/09-reference/samr/samr-2026-111.md) | ✅ | v1.3 |  |
+| [samr-2026-116.md](Spec/09-reference/samr/samr-2026-116.md) | ✅ | v1.2 |  |
+| [samr-2026-124.md](Spec/09-reference/samr/samr-2026-124.md) | ✅ | v1.2 |  |
+| [samr-2026-136.md](Spec/09-reference/samr/samr-2026-136.md) | ✅ | v1.1 |  |
+| [samr-2026-141.md](Spec/09-reference/samr/samr-2026-141.md) | ✅ | v1.2 |  |
+| [samr-2026-20.md](Spec/09-reference/samr/samr-2026-20.md) | ✅ | v1.1 |  |
+| [samr-2026-26.md](Spec/09-reference/samr/samr-2026-26.md) | ✅ | v1.2 |  |
+| [samr-2026-30.md](Spec/09-reference/samr/samr-2026-30.md) | ✅ | v1.2 |  |
+| [samr-2026-32.md](Spec/09-reference/samr/samr-2026-32.md) | ✅ | v1.2 |  |
+| [samr-2026-40.md](Spec/09-reference/samr/samr-2026-40.md) | ✅ | v1.2 |  |
+| [samr-2026-41.md](Spec/09-reference/samr/samr-2026-41.md) | ✅ | v1.1 |  |
+| [samr-2026-49.md](Spec/09-reference/samr/samr-2026-49.md) | ✅ | v1.1 |  |
+| [samr-2026-60.md](Spec/09-reference/samr/samr-2026-60.md) | ✅ | v1.2 |  |
+| [samr-2026-70.md](Spec/09-reference/samr/samr-2026-70.md) | ✅ | v1.2 |  |
+| [samr-2026-73.md](Spec/09-reference/samr/samr-2026-73.md) | ✅ | v1.2 |  |
+| [samr-2026-81.md](Spec/09-reference/samr/samr-2026-81.md) | ✅ | v1.4 |  |
+| [samr-2026-84.md](Spec/09-reference/samr/samr-2026-84.md) | ✅ | v1.2 |  |
+| [samr-2026-92.md](Spec/09-reference/samr/samr-2026-92.md) | ✅ | v1.3 |  |
+| [samr-2026-index.md](Spec/09-reference/samr/samr-2026-index.md) | ✅ | v4.2 |  |
 | [shandong-notices.md](Spec/09-reference/shandong-notices.md) | ✅ | v1.0 | 2026-12-08 |
 | [standard-audit.md](Spec/09-reference/standard-audit.md) | ✅ | v1.3 | 2026-12-12 |
 | [standard-tiers.md](Spec/09-reference/standard-tiers.md) | ✅ | v1.1 | 2026-12-10 |

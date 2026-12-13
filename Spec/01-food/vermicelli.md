@@ -90,5 +90,5 @@
 - [无极县市监局《关于不合格食品核查处置结果的通告（2026 年第 22 号）》（红薯淀粉铝，罚 200 元）](http://www.wuji.gov.cn/columns/bc90a3ec-cd0e-48b5-8943-a65cb4e3ff06/202610/23/7fee4ca0-69c6-46a0-af9a-bc699796e482.html)
 - [怀远县市监局《行政处罚决定书》怀市监处罚〔2026〕399 号（粉条超限量用添加剂，罚没 1100 元）](https://www.ahhy.gov.cn/zfxxgk/public/24701/53344219.html)
 - [龙泉驿区市监局《不合格项目解读》（粉条铝、酱腌菜二氧化硫 0.1 g/kg 成因说明）](https://www.longquanyi.gov.cn/lqyqzfmhwz_gb/c126942/2026-10/19/2b007d5388ca4767a008288b10e4c54b/files/f9e3ae9732d64b74bfcd9e354f873941.pdf)
-- [124 号 52 批次落表（第 20、21 条红薯粉条铝）](../09-reference/samr-2026-124.md)
-- [141 号 67 批次落表（红薯粉条铝）](../09-reference/samr-2026-141.md)
+- [124 号 52 批次落表（第 20、21 条红薯粉条铝）](../09-reference/samr/samr-2026-124.md)
+- [141 号 67 批次落表（红薯粉条铝）](../09-reference/samr/samr-2026-141.md)

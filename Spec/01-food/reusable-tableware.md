@@ -96,5 +96,5 @@
 - [天长市《消毒餐饮具 11 月处罚公示》（益洁未逐批检验、郁金香拒不改正，各罚 6000 元）](https://www.tianchang.gov.cn/public/161054597/1113094605.html)
 - [公主岭市卫健局《行政处罚信息公示》公卫医罚字〔2026〕-YY-001 号（未逐批检验，罚 5000 元）](http://zwgk.changchun.gov.cn/gzl/zcbm/wsjsj/zdlyjczwgk/202607/t20260721_3501898.html)
 - [万宁市《行政处罚决定书》万卫医罚〔2026〕9 号（未逐批检验且拒不改正，罚 5000 元）](https://wanning.hainan.gov.cn/wanning/zfxxgk/sgbmgk/wsjhsy/gkml/202611/t20261110_4176142.html)
-- [124 号 52 批次落表（第 35 条自行消毒筷子阴离子合成洗涤剂）](../09-reference/samr-2026-124.md)
-- [103 号 45 批次落表（第 27 条菜盘大肠菌群）](../09-reference/samr-2026-103.md)
+- [124 号 52 批次落表（第 35 条自行消毒筷子阴离子合成洗涤剂）](../09-reference/samr/samr-2026-124.md)
+- [103 号 45 批次落表（第 27 条菜盘大肠菌群）](../09-reference/samr/samr-2026-103.md)
