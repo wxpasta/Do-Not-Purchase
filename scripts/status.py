@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 # 生成全局进度看板 STATUS.md。用法：python3 scripts/status.py
-import os, re, subprocess
+import os
+import re
+import subprocess
+from datetime import datetime
 from collections import defaultdict, OrderedDict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -173,12 +176,19 @@ def evidence(s):
     return len(urls), off, rep, lv
 
 def last_commit_date(path):
+    """取该页最后一次提交日期；取不到（浅克隆 / 未提交）时退回文件 mtime，避免看板出现空日期。"""
     try:
-        return subprocess.check_output(
+        d = subprocess.check_output(
             ["git", "log", "-1", "--format=%ad", "--date=short", "--", path],
             cwd=ROOT, text=True).strip()
     except Exception:
-        return "—"
+        d = ""
+    if not d:
+        try:
+            d = datetime.fromtimestamp(os.path.getmtime(path)).strftime("%Y-%m-%d")
+        except Exception:
+            d = "—"
+    return d
 
 def _ver_tuple(v):
     return tuple(int(x) for x in v.split("."))

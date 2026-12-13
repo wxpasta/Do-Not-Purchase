@@ -541,7 +541,7 @@
 | [xizang-cities-2026.md](Spec/09-reference/cities/xizang-cities-2026.md) | ✅ | v1.1 | 2026-12-12 |
 | [yunnan-cities-2026.md](Spec/09-reference/cities/yunnan-cities-2026.md) | ✅ | v1.1 | 2026-12-12 |
 | [zhejiang-cities-2026.md](Spec/09-reference/cities/zhejiang-cities-2026.md) | ✅ | v1.1 | 2026-12-12 |
-| [city-2026-audit.md](Spec/09-reference/city-2026-audit.md) | ✅ | v1.0 | 2026-12-12 |
+| [city-2026-audit.md](Spec/09-reference/city-2026-audit.md) | ✅ | v1.0 | 2026-12-13 |
 | [city-2026.md](Spec/09-reference/city-2026.md) | ✅ | v2.3 | 2026-12-12 |
 | [coverage-matrix.md](Spec/09-reference/coverage-matrix.md) | ✅ | v1.1 | 2026-12-13 |
 | [e-platforms.md](Spec/09-reference/e-platforms.md) | ✅ | v1.0 | 2026-12-10 |
