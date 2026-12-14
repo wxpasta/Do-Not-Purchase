@@ -54,7 +54,7 @@
 
 | 目录 | 点名行 | 强锚点 | 至少含文书用语 |
 | ---- | ---: | ---: | ---: |
-| `01-food` | 962 | 540（56%） | 431（45%） |
+| `01-food` | 962 | 586（61%） | 426（44%） |
 | `02-clothing` | 207 | 7（3%） | 56（27%） |
 | `03-living` | 590 | 38（6%） | 217（37%） |
 | `04-travel` | 28 | 1（4%） | 7（25%） |
@@ -62,9 +62,9 @@
 | `06-kids` | 346 | 5（1%） | 123（36%） |
 | `07-services` | 150 | 50（33%） | 75（50%） |
 | `09-reference` | 120 | 1（1%） | 18（15%） |
-| **合计** | **2915** | **692（24%）** | **1148（39%）** |
+| **合计** | **2915** | **738（25%）** | **1143（39%）** |
 
-- 全库点名行 **2915** 条：行内带强锚点 **692** 条、带文书用语 **1148** 条；其余行靠本页来源节回溯。
+- 全库点名行 **2915** 条：行内带强锚点 **738** 条、带文书用语 **1143** 条；其余行靠本页来源节回溯。
 - 行内引用缺口最大的 6 页（≥6 行、不含索引目录，按无锚点行数降序），补文号优先从这里挑：
 
   - `Spec/06-kids/toys.md`（57 行，其中 57 行无强锚点）
@@ -538,7 +538,7 @@
 | [acquired-foreign-brands.md](Spec/09-reference/acquired-foreign-brands.md) | ✅ | v1.0 | 2026-11-30 |
 | [additive-ledger.md](Spec/09-reference/additive-ledger.md) | ✅ | v1.4 | 2026-12-10 |
 | [additives-abroad-banned.md](Spec/09-reference/additives-abroad-banned.md) | ✅ | v1.0 | 2026-12-10 |
-| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v5.33 | 2026-12-14 |
+| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v5.34 | 2026-12-14 |
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.1 | 2026-12-13 |
 | [catalog.md](Spec/09-reference/catalog.md) | ✅ | v1.0 | 2026-12-02 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-11-30 |

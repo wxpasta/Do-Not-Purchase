@@ -94,4 +94,4 @@
 - [封丘县人民法院《凉皮里加硼砂 不良商贩获刑》（有期徒刑二年三个月、罚金 5 万元）](https://fqxfy.hncourt.gov.cn/public/detail.php?id=5292)
 - [淮北市杜集区人民法院《淮北女子售卖含硼砂面皮被判刑》（网购硼砂 1.5 kg，销售 6000 元）](http://djqfy.ahcourt.gov.cn/article/detail/2026/01/id/9181405.shtml)
 - [叶城县市监局《行政处罚决定书》喀叶市监处罚〔2026〕108 号（凉皮，罚 2000 元＋没收 327 元）](http://www.xjyc.gov.cn/ycx/c118358/202608/b7abe4ff49504f6d8a2ef7d95b60545a.shtml)
-- [市场监管总局 103 号 45 批次落表（第 6、16 条凉皮）](../09-reference/samr/samr-2026-103.md)
+- [市场监管市监食检发〔2026〕103 号 45 批次落表（第 6、16 条凉皮）](../09-reference/samr/samr-2026-103.md)
