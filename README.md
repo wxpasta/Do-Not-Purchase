@@ -34,16 +34,18 @@
 
 ## CI（自动校验）
 
-推送和 PR 都会跑 [`.github/workflows/ci.yml`](.github/workflows/ci.yml)，Python 3.11，检查八项，任一失败即红：
+推送和 PR 都会跑 [`.github/workflows/ci.yml`](.github/workflows/ci.yml)，Python 3.11，共 **13 个校验步骤**（下面按类归成 10 条，第 10 条不阻断），任一失败即红：
 
 1. `scripts/check_links.py`：全库 `.md` 的相对内链与相对图片必须指向真实文件，死链 0；
 2. `scripts/status.py` 重算 `STATUS.md`，提交里的 `STATUS.md` 必须与重算结果一字不差（防止看板过期）；
 3. 页数覆盖断言：`STATUS.md` 的总页数等于 `Spec/**/*.md` 实际文件数，且全部 ✅ 完成、🟡/📄 为 0、完成率 100%；
-4. 仓库内不得出现 `.pem / .key / .p12 / id_rsa / .env / secrets.*` 等疑似密钥文件；
-5. 每页必须有版本头（`> 版本：v…｜状态：…`）；
-6. A 级页「资料来源」≥2 条链且 ≥1 条官方域；含「点名单」章节的页表格 ≥3 行数据；
-7. `scripts/check_item_coverage.py`：21 期通报页的**条目编号不重复、不跳号**，「条数」加总与编号个数对得上，「不合格批次」多于条数时页内必须写明「含 N 批」——防止同一条被写进两个簇、或某条压根没进任何簇而总数照样凑对。（05／81／92 三期仍是纯簇级结构、无编号列，脚本只提示不报错。）
-8. `scripts/gen_cite_index.py --check`：每篇期页的「品类页里的落点」必须与品类页当下的引用一致。品类页加一行、改一处期号，这节就过期，CI 会红——防止反向索引变成摆设。
+4. `scripts/sync_numbers.py --check`：`README` / `ROADMAP` / `quick-lookup` / `coverage-matrix` / `backlog` 里的页数、A·B·C、外链、速查条数必须等于仓库现状，手改即红；
+5. `scripts/check_style.py` ＋ 质量守门（E6）：每页必须有版本头（`> 版本：v…｜状态：…`）；A 级页「资料来源」≥2 条链且 ≥1 条官方域；含「点名单」章节的页表格 ≥3 行数据；全库不得出现正面推荐字样；`catalog.md` 必须覆盖全部页面、章节序号连续；
+6. `scripts/check_item_coverage.py`：23 期通报页的**条目编号不重复、不跳号**，「条数」加总与编号个数对得上，「不合格批次」多于条数时页内必须写明「含 N 批」——防止同一条被写进两个簇、或某条压根没进任何簇而总数照样凑对。（05／81／92 三期仍是纯簇级结构、无编号列，脚本只提示不报错。）
+7. `scripts/gen_cities.py --check`：27 个省级页与总览的统计必须与 `data/cities-2026.csv`（333 行单一数据源）一致；
+8. `scripts/gen_cite_index.py --check`：每篇期页的「品类页里的落点」必须与品类页当下的引用一致。品类页加一行、改一处期号，这节就过期，CI 会红——防止反向索引变成摆设；
+9. 仓库内不得出现 `.pem / .key / .p12 / id_rsa / .env / secrets.*` 等疑似密钥文件；`STATUS.md` 不得有空的日期列；
+10. `scripts/check_external.py --sample 100`：外链可达性抽样，**只记录不阻断**（公网波动不该染红提交），真死链由每周一的 `link-audit.yml` 兜底。
 
 本地复跑同一套校验（一条命令，在仓库根目录）：
 

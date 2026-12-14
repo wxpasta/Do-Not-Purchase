@@ -129,6 +129,8 @@ def table_rows(md, section_start, section_end=None):
 def main():
     s = stats()
     changed = []
+    # 总局期页数 = samr-2026-*.md 减去索引页（期数不再手写）
+    periods = len(glob.glob(os.path.join(ROOT, "Spec/09-reference/samr/samr-2026-*.md"))) - 1
 
     # ---- 1/3 README ----
     rd = read("README.md")
@@ -149,6 +151,8 @@ def main():
         end = starts[i + 1] if i + 1 < len(starts) else sec6
         scenes += table_rows(ql_md, st_pos, end)
     rd = re.sub(r"—— \d+ 条场景速查", f"—— {scenes} 条场景速查", rd)
+    if periods > 0:
+        rd = re.sub(r"\d+ 期通报页的", f"{periods} 期通报页的", rd)
     if rd != old:
         changed.append("README.md")
         if not CHECK:
@@ -199,6 +203,8 @@ def main():
                 f"| 页面总数／完成状态 | **{s['total']} 页，✅ {s['total']} / 🟡 0 / 📄 0**（{per}）", rm)
     rm = re.sub(r"\| 链接校验 \| `links OK（[\d,]+ 链接、\d+ 图、死链 \d+）`",
                 f"| 链接校验 | `links OK（{ls['links']:,} 链接、{ls['images']} 图、死链 0）`", rm)
+    if periods > 0:
+        rm = re.sub(r"2026 年 \d+ 期全年全量", f"2026 年 {periods} 期全年全量", rm)
     if rm != old:
         changed.append("ROADMAP.md")
         if not CHECK:
@@ -219,6 +225,8 @@ def main():
     qa = re.sub(r"\| 站内互链 \| \*\*\d+\*\* 条，死链 \*\*0\*\*",
                 f"| 站内互链 | **{ls['links']}** 条，死链 **0**", qa)
     qa = re.sub(r"\| 配图 \| \*\*\d+\*\* 张", f"| 配图 | **{ls['images']}** 张", qa)
+    if periods > 0:
+        qa = re.sub(r"\| 总局期页 \| \*\*\d+\*\* 期", f"| 总局期页 | **{periods}** 期", qa)
     qa = re.sub(r"只数前者会少 \d+ 条（\d+ → \d+）",
                 f"只数前者会少 {s['links'] - s['md_links']} 条（{s['md_links']} → {s['links']}）", qa)
     cs = cities_stats()
