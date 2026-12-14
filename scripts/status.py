@@ -183,19 +183,33 @@ ROW_DOC = re.compile(r"通报|通告|公告|公示|召回|处罚|责令|立案|�
 
 
 def named_rows(t):
-    """取每个「点名」小节下表格的数据行：跳过表头、分隔行与已知表头首列。"""
+    """取每个「点名」小节下表格的数据行。
+
+    表头判定改为按结构：**紧挨分隔行（|---|）上面那一行就是表头**，不再靠首列白名单。
+    批次 407 用例：`kids-clothing.md` 2.1 把表头首列从「产品」改成「标称生产单位」后，
+    白名单认不出表头，表头被当成数据行，全库点名行凭空 +1；结构性判定可避免这类漂移。
+    """
     rows = []
     for m in re.finditer(r"^##+ .*点名.*$", t, re.M):
         seg = t[m.end():]
         nx = re.search(r"^## ", seg, re.M)
         seg = seg[: nx.start()] if nx else seg
-        for line in seg.split("\n"):
+        lines = seg.split("\n")
+        header = set()
+        for i, line in enumerate(lines):
             if not line.startswith("|"):
                 continue
             cells = [c.strip() for c in line.strip().strip("|").split("|")]
-            if not cells or set("".join(cells)) <= set("-: "):
+            if cells and set("".join(cells)) <= set("-: "):
+                for j in range(i - 1, -1, -1):
+                    if lines[j].startswith("|"):
+                        header.add(j)
+                        break
+        for i, line in enumerate(lines):
+            if i in header or not line.startswith("|"):
                 continue
-            if cells[0] in ("产品", "品牌", "品类", "什么", "项目", "渠道", "入口", "序号"):
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            if not cells or set("".join(cells)) <= set("-: "):
                 continue
             rows.append(line)
     return rows

@@ -54,25 +54,25 @@
 
 | 目录 | 点名行 | 强锚点 | 至少含文书用语 |
 | ---- | ---: | ---: | ---: |
-| `01-food` | 980 | 541（55%） | 432（44%） |
-| `02-clothing` | 208 | 7（3%） | 56（27%） |
-| `03-living` | 600 | 37（6%） | 219（36%） |
+| `01-food` | 962 | 540（56%） | 431（45%） |
+| `02-clothing` | 207 | 7（3%） | 56（27%） |
+| `03-living` | 590 | 38（6%） | 217（37%） |
 | `04-travel` | 28 | 1（4%） | 7（25%） |
-| `05-daily-use` | 522 | 50（10%） | 222（43%） |
-| `06-kids` | 354 | 5（1%） | 124（35%） |
-| `07-services` | 152 | 50（33%） | 75（49%） |
-| `09-reference` | 124 | 1（1%） | 18（15%） |
-| **合计** | **2968** | **692（23%）** | **1153（39%）** |
+| `05-daily-use` | 512 | 50（10%） | 221（43%） |
+| `06-kids` | 346 | 5（1%） | 123（36%） |
+| `07-services` | 150 | 50（33%） | 75（50%） |
+| `09-reference` | 120 | 1（1%） | 18（15%） |
+| **合计** | **2915** | **692（24%）** | **1148（39%）** |
 
-- 全库点名行 **2968** 条：行内带强锚点 **692** 条、带文书用语 **1153** 条；其余行靠本页来源节回溯。
+- 全库点名行 **2915** 条：行内带强锚点 **692** 条、带文书用语 **1148** 条；其余行靠本页来源节回溯。
 - 行内引用缺口最大的 6 页（≥6 行、不含索引目录，按无锚点行数降序），补文号优先从这里挑：
 
-  - `Spec/06-kids/toys.md`（61 行，其中 61 行无强锚点）
-  - `Spec/06-kids/kids-clothing.md`（55 行，其中 55 行无强锚点）
+  - `Spec/06-kids/toys.md`（57 行，其中 57 行无强锚点）
+  - `Spec/06-kids/kids-clothing.md`（51 行，其中 51 行无强锚点）
   - `Spec/02-clothing/rainwear.md`（32 行，其中 32 行无强锚点）
-  - `Spec/05-daily-use/swimwear.md`（30 行，其中 30 行无强锚点）
   - `Spec/05-daily-use/toothbrush.md`（25 行，其中 25 行无强锚点）
-  - `Spec/03-living/lighting.md`（25 行，其中 24 行无强锚点）
+  - `Spec/05-daily-use/swimwear.md`（25 行，其中 25 行无强锚点）
+  - `Spec/03-living/lighting.md`（25 行，其中 23 行无强锚点）
 
 ## 三、证据存量分级
 
@@ -330,7 +330,7 @@
 | [induction-cooker.md](Spec/03-living/induction-cooker.md) | ✅ | v1.0 | 2026-11-30 |
 | [iron.md](Spec/03-living/iron.md) | ✅ | v1.1 | 2026-11-30 |
 | [kettle.md](Spec/03-living/kettle.md) | ✅ | v1.3 | 2026-11-30 |
-| [lighting.md](Spec/03-living/lighting.md) | ✅ | v1.0 | 2026-11-30 |
+| [lighting.md](Spec/03-living/lighting.md) | ✅ | v1.1 | 2026-12-14 |
 | [luolai.md](Spec/03-living/luolai.md) | ✅ | v1.0 | 2026-11-30 |
 | [major-appliance.md](Spec/03-living/major-appliance.md) | ✅ | v1.1 | 2026-12-10 |
 | [mattress.md](Spec/03-living/mattress.md) | ✅ | v1.1 | 2026-12-10 |
@@ -459,7 +459,7 @@
 | [high-chair.md](Spec/06-kids/high-chair.md) | ✅ | v1.0 | 2026-11-30 |
 | [kids-bath.md](Spec/06-kids/kids-bath.md) | ✅ | v1.2 | 2026-12-11 |
 | [kids-bedding.md](Spec/06-kids/kids-bedding.md) | ✅ | v1.0 | 2026-11-30 |
-| [kids-clothing.md](Spec/06-kids/kids-clothing.md) | ✅ | v1.2 | 2026-12-11 |
+| [kids-clothing.md](Spec/06-kids/kids-clothing.md) | ✅ | v1.3 | 2026-12-14 |
 | [kids-cup.md](Spec/06-kids/kids-cup.md) | ✅ | v0.8 | 2026-11-30 |
 | [kids-down-jacket.md](Spec/06-kids/kids-down-jacket.md) | ✅ | v1.1 | 2026-12-08 |
 | [kids-furniture.md](Spec/06-kids/kids-furniture.md) | ✅ | v1.0 | 2026-11-30 |
@@ -538,7 +538,7 @@
 | [acquired-foreign-brands.md](Spec/09-reference/acquired-foreign-brands.md) | ✅ | v1.0 | 2026-11-30 |
 | [additive-ledger.md](Spec/09-reference/additive-ledger.md) | ✅ | v1.4 | 2026-12-10 |
 | [additives-abroad-banned.md](Spec/09-reference/additives-abroad-banned.md) | ✅ | v1.0 | 2026-12-10 |
-| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v5.32 | 2026-12-14 |
+| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v5.33 | 2026-12-14 |
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.1 | 2026-12-13 |
 | [catalog.md](Spec/09-reference/catalog.md) | ✅ | v1.0 | 2026-12-02 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-11-30 |
