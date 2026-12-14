@@ -175,8 +175,25 @@ def evidence(s):
         lv = "C"
     return len(urls), off, rep, lv
 
+def page_date(path):
+    """看板日期＝页内版本头声明的「更新：YYYY-MM-DD」。
+
+    批次 402：原实现取该页最后一次 git 提交日期，但本地是“改页 → 跑 status.py → 提交”，
+    生成看板时新版还没进库，CI 里同一页却能取到新提交日，于是每个改页的提交都会把 CI 染红
+    （2026-12-14 批次 401 实测失败）。改为以页内版本头为主口径：本地与 CI 读到同一份文件，
+    结果必然一致；老页没写「更新」时再退回 git 提交日期、最后退回 mtime。
+    """
+    try:
+        head = open(path, encoding="utf-8").read(1200)
+    except Exception:
+        head = ""
+    m = re.search(r"更新：(\d{4}-\d{2}-\d{2})", head)
+    if m:
+        return m.group(1)
+    return last_commit_date(path)
+
 def last_commit_date(path):
-    """取该页最后一次提交日期；取不到（浅克隆 / 未提交）时退回文件 mtime，避免看板出现空日期。"""
+    """兜底：取该页最后一次提交日期；取不到（浅克隆 / 未提交）时退回文件 mtime，避免看板出现空日期。"""
     try:
         d = subprocess.check_output(
             ["git", "log", "-1", "--format=%ad", "--date=short", "--", path],
@@ -226,7 +243,7 @@ def main():
         d = p.split(os.sep)[1] if os.sep in p else "Spec"
         cat[d]["total"] += 1
         cat[d][icon] += 1
-        detail.setdefault(d, []).append((p, icon, ver, last_commit_date(p)))
+        detail.setdefault(d, []).append((p, icon, ver, page_date(p)))
 
     ev = []
     ev_tot = defaultdict(int)
@@ -318,7 +335,7 @@ def main():
             L.append(f"| {pri} | {name} | `{p}` | ❌ 未建 | — | — |")
             continue
         icon, ver = parse(full)
-        L.append(f"| {pri} | {name} | [{os.path.basename(p)}]({p}) | {icon} | {ver} | {last_commit_date(p)} |")
+        L.append(f"| {pri} | {name} | [{os.path.basename(p)}]({p}) | {icon} | {ver} | {page_date(p)} |")
     L.append("")
     L.append("## 五、全部页面明细")
     L.append("")
