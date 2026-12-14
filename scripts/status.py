@@ -175,6 +175,60 @@ def evidence(s):
         lv = "C"
     return len(urls), off, rep, lv
 
+# ---- 行级引用覆盖率（启发式，只用来定位“行内没复述文号”的页，不参与 A/B/C 分级）----
+ROW_STRICT = re.compile(
+    r"〔\d{4}〕|第\s*\d+\s*期|决定书|判决|裁定"
+    r"|https?://[^)\s]*(gov\.cn|samr|europa\.eu|ecfr\.gov|fda\.gov|canada\.ca|gov\.uk|who\.int)")
+ROW_DOC = re.compile(r"通报|通告|公告|公示|召回|处罚|责令|立案|核查处置|风险监测|抽检|检验|约谈")
+
+
+def named_rows(t):
+    """取每个「点名」小节下表格的数据行：跳过表头、分隔行与已知表头首列。"""
+    rows = []
+    for m in re.finditer(r"^##+ .*点名.*$", t, re.M):
+        seg = t[m.end():]
+        nx = re.search(r"^## ", seg, re.M)
+        seg = seg[: nx.start()] if nx else seg
+        for line in seg.split("\n"):
+            if not line.startswith("|"):
+                continue
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            if not cells or set("".join(cells)) <= set("-: "):
+                continue
+            if cells[0] in ("产品", "品牌", "品类", "什么", "项目", "渠道", "入口", "序号"):
+                continue
+            rows.append(line)
+    return rows
+
+
+def row_stats(pages):
+    """按目录汇总点名行的行内引用情况。"""
+    tot = strict = doc = 0
+    per = defaultdict(lambda: [0, 0, 0])
+    thin = []
+    for p in pages:
+        try:
+            t = open(os.path.join(ROOT, p), encoding="utf-8").read()
+        except Exception:
+            continue
+        rows = named_rows(t)
+        if not rows:
+            continue
+        a = sum(1 for r in rows if ROW_STRICT.search(r))
+        b = sum(1 for r in rows if ROW_DOC.search(r))
+        tot += len(rows)
+        strict += a
+        doc += b
+        d = p.split(os.sep)[1] if os.sep in p else "Spec"
+        per[d][0] += len(rows)
+        per[d][1] += a
+        per[d][2] += b
+        if len(rows) >= 6:
+            thin.append((len(rows) - a, len(rows), a, p))
+    thin.sort(reverse=True)
+    return tot, strict, doc, per, thin
+
+
 def page_date(path):
     """看板日期＝页内版本头声明的「更新：YYYY-MM-DD」。
 
@@ -209,7 +263,6 @@ def last_commit_date(path):
 
 def _ver_tuple(v):
     return tuple(int(x) for x in v.split("."))
-
 
 def parse(path):
     """读取页内版本头；没有头的旧页按 ✅ v1.0 处理。"""
@@ -304,6 +357,30 @@ def main():
         L.append(f"  - `{p}`")
     if len(rep_pages) > 12:
         L.append(f"  - 其余 {len(rep_pages)-12} 页见 `Spec/09-reference/backlog.md` 阶段 A 清单")
+    L.append("")
+    rt, rs, rd_, rper, thin = row_stats(pages)
+    L.append("### 行级引用覆盖率（启发式，不参与分级）")
+    L.append("")
+    L.append("> 口径：以「点名」小节表格的**数据行**为单位，看行内有没有写清出处——**强锚点**＝文号（`〔2026〕N 号`）/ 期号 / 决定书・判决・裁定 / 官方域链接；**文书用语**＝通报、通告、公告、公示、召回、处罚、责令、立案、核查处置、风险监测、抽检、检验。两者都不带的行走「只写了事实、出处留在本页资料来源节」，引用前须回来源节核对。**本节只用来定位行内引用最薄的页，不改变 A/B/C 分级**（分级仍只看「资料来源」节）。")
+    L.append("")
+    L.append("| 目录 | 点名行 | 强锚点 | 至少含文书用语 |")
+    L.append("| ---- | ---: | ---: | ---: |")
+    for d in sorted(rper):
+        n, a, b = rper[d]
+        L.append(f"| `{d}` | {n} | {a}（{a*100/n:.0f}%） | {b}（{b*100/n:.0f}%） |")
+    L.append(f"| **合计** | **{rt}** | **{rs}（{rs*100/rt:.0f}%）** | **{rd_}（{rd_*100/rt:.0f}%）** |")
+    L.append("")
+    L.append(f"- 全库点名行 **{rt}** 条：行内带强锚点 **{rs}** 条、带文书用语 **{rd_}** 条；其余行靠本页来源节回溯。")
+    L.append("- 行内引用缺口最大的 6 页（≥6 行、不含索引目录，按无锚点行数降序），补文号优先从这里挑：")
+    L.append("")
+    shown = 0
+    for gap, n, a, p in thin:
+        if p.replace(os.sep, "/").startswith("Spec/09-reference/"):
+            continue
+        L.append(f"  - `{p}`（{n} 行，其中 {gap} 行无强锚点）")
+        shown += 1
+        if shown >= 6:
+            break
     L.append("")
     clue_total = sum(clue_counts.values())
     keep = sum(clue_counts.get(c, 0) for c in ("S1", "S2", "S5", "S9"))

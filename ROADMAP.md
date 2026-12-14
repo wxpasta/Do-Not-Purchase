@@ -4,7 +4,7 @@
 
 ## 现状基线
 
-**本节数字由 `scripts/sync_numbers.py` 回写**（CI 跑 `--check`，手改即红），与 `STATUS.md` 同一口径，不在此手写。
+**本节数字由 `scripts/sync_numbers.py` 回写**（CI 跑 `--check`，手改即红），与 `STATUS.md` 同一口径，不在此手写。（`QA-REVIEW.md` 是本机复核记录，不入库、CI 不校验；引用它的数字前先对照 `STATUS.md`。）
 
 | 指标 | 当前值 | 查哪里 |
 | ---- | ---- | ---- |

@@ -48,6 +48,32 @@
   - `Spec/02-clothing/knitwear.md`
   - 其余 16 页见 `Spec/09-reference/backlog.md` 阶段 A 清单
 
+### 行级引用覆盖率（启发式，不参与分级）
+
+> 口径：以「点名」小节表格的**数据行**为单位，看行内有没有写清出处——**强锚点**＝文号（`〔2026〕N 号`）/ 期号 / 决定书・判决・裁定 / 官方域链接；**文书用语**＝通报、通告、公告、公示、召回、处罚、责令、立案、核查处置、风险监测、抽检、检验。两者都不带的行走「只写了事实、出处留在本页资料来源节」，引用前须回来源节核对。**本节只用来定位行内引用最薄的页，不改变 A/B/C 分级**（分级仍只看「资料来源」节）。
+
+| 目录 | 点名行 | 强锚点 | 至少含文书用语 |
+| ---- | ---: | ---: | ---: |
+| `01-food` | 980 | 541（55%） | 432（44%） |
+| `02-clothing` | 208 | 7（3%） | 56（27%） |
+| `03-living` | 600 | 37（6%） | 219（36%） |
+| `04-travel` | 28 | 1（4%） | 7（25%） |
+| `05-daily-use` | 522 | 50（10%） | 222（43%） |
+| `06-kids` | 354 | 5（1%） | 124（35%） |
+| `07-services` | 152 | 50（33%） | 75（49%） |
+| `09-reference` | 124 | 1（1%） | 18（15%） |
+| **合计** | **2968** | **692（23%）** | **1153（39%）** |
+
+- 全库点名行 **2968** 条：行内带强锚点 **692** 条、带文书用语 **1153** 条；其余行靠本页来源节回溯。
+- 行内引用缺口最大的 6 页（≥6 行、不含索引目录，按无锚点行数降序），补文号优先从这里挑：
+
+  - `Spec/06-kids/toys.md`（61 行，其中 61 行无强锚点）
+  - `Spec/06-kids/kids-clothing.md`（55 行，其中 55 行无强锚点）
+  - `Spec/02-clothing/rainwear.md`（32 行，其中 32 行无强锚点）
+  - `Spec/05-daily-use/swimwear.md`（30 行，其中 30 行无强锚点）
+  - `Spec/05-daily-use/toothbrush.md`（25 行，其中 25 行无强锚点）
+  - `Spec/03-living/lighting.md`（25 行，其中 24 行无强锚点）
+
 ## 三、证据存量分级
 
 > 口径：**线索** = 页内标注“（转载摘要，无官方原文链接，仅作线索）”的条目；按关键词与“文号/期号 / 机关 / 试过入口”字段特征自动归类——**S1** 媒体自购送检与实测、**S2** 消委会・消保委比较试验、**S3** 官方文书未上网或检索不可达、**S5** 企业声明与个案舆情、**S9** 解读 / 科普 / 方法学等无法归入前四类者。
@@ -512,7 +538,7 @@
 | [acquired-foreign-brands.md](Spec/09-reference/acquired-foreign-brands.md) | ✅ | v1.0 | 2026-11-30 |
 | [additive-ledger.md](Spec/09-reference/additive-ledger.md) | ✅ | v1.4 | 2026-12-10 |
 | [additives-abroad-banned.md](Spec/09-reference/additives-abroad-banned.md) | ✅ | v1.0 | 2026-12-10 |
-| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v5.31 | 2026-12-14 |
+| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v5.32 | 2026-12-14 |
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.1 | 2026-12-13 |
 | [catalog.md](Spec/09-reference/catalog.md) | ✅ | v1.0 | 2026-12-02 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-11-30 |
