@@ -510,7 +510,7 @@
 | [acquired-foreign-brands.md](Spec/09-reference/acquired-foreign-brands.md) | ✅ | v1.0 | 2026-11-30 |
 | [additive-ledger.md](Spec/09-reference/additive-ledger.md) | ✅ | v1.4 | 2026-12-10 |
 | [additives-abroad-banned.md](Spec/09-reference/additives-abroad-banned.md) | ✅ | v1.0 | 2026-12-10 |
-| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v5.28 | 2026-12-14 |
+| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v5.29 | 2026-12-14 |
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.1 | 2026-12-13 |
 | [catalog.md](Spec/09-reference/catalog.md) | ✅ | v1.0 | 2026-12-02 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-11-30 |

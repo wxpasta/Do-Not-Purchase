@@ -32,9 +32,35 @@ jobs:
         id: probe
         run: |
           SAMPLE="${{ github.event.inputs.sample || '0' }}"
-          set -o pipefail
+          # 批次 403：去掉 --strict。GitHub runner 在境外，抽查 30 条里就会有 5 条 blocked、
+          # 6 条 unreachable（浙江省局、厦门市局、宁波市局、中国质量报等），全是网络/反爬噪声，
+          # 保留 --strict 等于每周固定寄一封失败邮件。是否有真死链改由下一步按 404/410 判定。
+          set +e
           python3 scripts/check_external.py \
-            --sample "$SAMPLE" --timeout 10 --concurrency 16 --strict 2>&1 | tee audit.log
+            --sample "$SAMPLE" --timeout 10 --concurrency 16 2>&1 | tee audit.log
+          exit 0
+
+      - name: 真死链（404/410）必须为 0
+        run: |
+          python3 - <<'PY'
+          import re, sys
+          txt = open("audit.log", encoding="utf-8", errors="ignore").read()
+          def num(label):
+              m = re.search(rf"^{re.escape(label)}\s*:\s*(\d+)", txt, re.M)
+              return int(m.group(1)) if m else 0
+          dead = num("dead(404/410)")
+          unreach = num("unreachable")
+          ok = num("reachable(2xx)")
+          blocked = num("blocked(401/403/412/429)")
+          total = ok + dead + unreach + blocked + num("server(5xx)") + num("tls-fail") + num("error")
+          print(f"抽样 {total} 条：可达 {ok}、死链 {dead}、反爬 {blocked}、不可达 {unreach}")
+          if unreach and total and unreach / total > 0.3:
+              print(f"::warning::不可达占比 {unreach/total:.0%}，多为境外 runner 访问政府站受限，仅提示不失败")
+          if dead:
+              print(f"::error::检出 {dead} 条 404/410 真死链，见运行摘要")
+              sys.exit(1)
+          print("OK: 无 404/410 死链")
+          PY
 
       - name: 结果写进运行摘要
         if: always()
