@@ -57,11 +57,14 @@ def page_files():
 def stats():
     pages = page_files()
     a = b = c = 0
-    links = off = rep = 0
+    links = off = rep = md_links = 0
     for p in pages:
         whole = read(p)
         # 外链按全页算（与 STATUS.md 的“全库外链”同口径）；等级只看「资料来源」节
-        links += len(re.findall(r"\]\((https?://[^)]+)\)", whole)) + len(re.findall(r"<(https?://[^>]+)>", whole))
+        md_only = len(re.findall(r"\]\((https?://[^)]+)\)", whole))
+        auto = len(re.findall(r"<(https?://[^>]+)>", whole))
+        links += md_only + auto
+        md_links += md_only
         n, o, r, lv = st.evidence(st.source_segment(whole))
         off += o
         rep += r
@@ -70,8 +73,41 @@ def stats():
         c += lv == "C"
     per_dir = {d: sum(1 for p in pages if p.split("/")[1] == d) for d in DIRS}
     cards = len(glob.glob(os.path.join(ROOT, "Spec/09-reference/assets/verdict-card-*.png")))
-    return dict(total=len(pages), a=a, b=b, cc=c, links=links, off=off, rep=rep,
+    return dict(total=len(pages), a=a, b=b, cc=c, links=links, md_links=md_links, off=off, rep=rep,
                 per_dir=per_dir, cards=cards)
+
+
+def link_stats():
+    """站内互链 / 配图条数：与 check_links.py 同口径（全库 .md，跳过 .git 与 .github）。"""
+    LINK_RE = re.compile(r"\]\((?!https?://)([^)\s]+?\.md)(?:#[^)]*)?\)")
+    IMG_RE = re.compile(r"!\[[^\]]*\]\((?!https?://)([^)\s]+)\)")
+    links = images = 0
+    for dirpath, dirnames, files in os.walk(ROOT):
+        dirnames[:] = [d for d in dirnames if d not in (".git", ".github")]
+        for name in files:
+            if not name.endswith(".md"):
+                continue
+            try:
+                text = open(os.path.join(dirpath, name), encoding="utf-8").read()
+            except (UnicodeDecodeError, OSError):
+                continue
+            links += len(LINK_RE.findall(text))
+            images += len(IMG_RE.findall(text))
+    return dict(links=links, images=images)
+
+
+def cities_stats():
+    """地级市底册计数：直接读 data/cities-2026.csv，不手写。"""
+    import csv
+    from collections import Counter
+    path = os.path.join(ROOT, "data/cities-2026.csv")
+    if not os.path.exists(path):
+        return None
+    rows = list(csv.DictReader(open(path, encoding="utf-8")))
+    c = Counter(r["status"] for r in rows)
+    return dict(total=len(rows), full=c.get("已核·数齐", 0), issue=c.get("已核·仅期号", 0),
+                part=c.get("部分", 0), none=c.get("未核", 0),
+                stale=sum(1 for r in rows if r["stale90"].strip() == "1"))
 
 
 def table_rows(md, section_start, section_end=None):
@@ -154,7 +190,47 @@ def main():
         if not CHECK:
             write("Spec/09-reference/backlog.md", bl)
 
-    # ---- 8 standard-audit（标准号覆盖审计页，数字全由扫描回写） ----
+    # ---- 8 ROADMAP 现状基线（与 STATUS 同一口径，一律由本脚本回写） ----
+    ls = link_stats()
+    rm = read("ROADMAP.md")
+    old = rm
+    per = " / ".join(f"{d} {s['per_dir'][d]}" for d in DIRS)
+    rm = re.sub(r"\| 页面总数／完成状态 \| \*\*\d+ 页，✅ \d+ / 🟡 \d+ / 📄 \d+\*\*（[^）]*）",
+                f"| 页面总数／完成状态 | **{s['total']} 页，✅ {s['total']} / 🟡 0 / 📄 0**（{per}）", rm)
+    rm = re.sub(r"\| 链接校验 \| `links OK（[\d,]+ 链接、\d+ 图、死链 \d+）`",
+                f"| 链接校验 | `links OK（{ls['links']:,} 链接、{ls['images']} 图、死链 0）`", rm)
+    if rm != old:
+        changed.append("ROADMAP.md")
+        if not CHECK:
+            write("ROADMAP.md", rm)
+
+    # ---- 9 QA-REVIEW 基线表（同一口径；本地复核记录不入库，文件不存在时跳过） ----
+    if not os.path.exists(os.path.join(ROOT, "QA-REVIEW.md")):
+        qa = ""
+    else:
+        qa = read("QA-REVIEW.md")
+    old = qa
+    qa = re.sub(r"`Spec/` 全部 \d+ 个正文页", f"`Spec/` 全部 {s['total']} 个正文页", qa)
+    qa = re.sub(r"\| 正文页数 \| \*\*\d+\*\*（✅\d+／🟡\d+／📄\d+，\d+%）",
+                f"| 正文页数 | **{s['total']}**（✅{s['total']}／🟡0／📄0，100%）", qa)
+    qa = re.sub(r"\| 证据分级 \| \*\*A \d+ · B \d+ · C \d+\*\*",
+                f"| 证据分级 | **A {s['a']} · B {s['b']} · C {s['cc']}**", qa)
+    qa = re.sub(r"\| 外链 \| \*\*\d+\*\* 条", f"| 外链 | **{s['links']}** 条", qa)
+    qa = re.sub(r"\| 站内互链 \| \*\*\d+\*\* 条，死链 \*\*0\*\*",
+                f"| 站内互链 | **{ls['links']}** 条，死链 **0**", qa)
+    qa = re.sub(r"\| 配图 \| \*\*\d+\*\* 张", f"| 配图 | **{ls['images']}** 张", qa)
+    qa = re.sub(r"只数前者会少 \d+ 条（\d+ → \d+）",
+                f"只数前者会少 {s['links'] - s['md_links']} 条（{s['md_links']} → {s['links']}）", qa)
+    cs = cities_stats()
+    if cs:
+        qa = re.sub(r"\| 地级市底册 \| \*\*\d+\*\* 行：已核 \d+（数齐 \d+／仅期号 \d+）、部分 \d+、未核 \d+",
+                    f"| 地级市底册 | **{cs['total']}** 行：已核 {cs['full'] + cs['issue']}（数齐 {cs['full']}／仅期号 {cs['issue']}）、部分 {cs['part']}、未核 {cs['none']}", qa)
+    if qa and qa != old:
+        changed.append("QA-REVIEW.md")
+        if not CHECK:
+            write("QA-REVIEW.md", qa)
+
+    # ---- 10 standard-audit（标准号覆盖审计页，数字全由扫描回写） ----
     sa = read("Spec/09-reference/standard-audit.md")
     old = sa
     STD = re.compile(

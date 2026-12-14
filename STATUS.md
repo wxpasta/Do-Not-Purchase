@@ -30,6 +30,7 @@
 | C | 4 | 1% | 需补官方文书（下一阶段 P0） |
 | **合计** | **447** | **100%** | — |
 
+- 分级以**页**为单位：A 级只表示该页「资料来源」节有 ≥2 条官方原文，**不代表点名表每一行都有文书**——`08-boycott` 的用工歧视 / 价值观类条目多以媒体调查为据，按行引用前须回到原链核对。
 - 全库外链 **3740** 条；官方原始链接 **2669** 条；自媒体/短视频转载链接 **44** 条。
 - 仍含转载来源的页面 **28** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
@@ -63,6 +64,7 @@
 - **可升级存量（S3）**：**16** 条 —— 其中**需登录态可升级 6** 条、**已封死 15** 条（KPI 线：需登录态 ≤10，当前 6）。逐条机关、文号、已试入口与结论见 `Spec/09-reference/evidence-backlog.md`。
 - **永久保留量（S1＋S2＋S5＋S9）**：**41** 条（S1 7 / S2 8 / S5 12 / S9 14）——这些档位不产机关文书，永久作线索保留，不参与点名。
 - 线索总数 **57** 条 ＝ 各档之和，随页面增删自动重算。
+- 本节是 S1–S9 各档条数的**唯一出处**；`backlog.md`、`ROADMAP.md` 等处只引用本节，不另存数字。
 
 ## 四、P0 / P1 任务完成情况
 
@@ -497,10 +499,10 @@
 
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
-| [boycott-discrimination.md](Spec/08-boycott/boycott-discrimination.md) | ✅ | v1.0 | 2026-11-30 |
-| [china-boycott.md](Spec/08-boycott/china-boycott.md) | ✅ | v1.0 | 2026-11-30 |
-| [pyramid-scheme.md](Spec/08-boycott/pyramid-scheme.md) | ✅ | v1.0 | 2026-11-30 |
-| [toxic-celebrities.md](Spec/08-boycott/toxic-celebrities.md) | ✅ | v1.0 | 2026-11-30 |
+| [boycott-discrimination.md](Spec/08-boycott/boycott-discrimination.md) | ✅ | v1.1 | 2026-12-14 |
+| [china-boycott.md](Spec/08-boycott/china-boycott.md) | ✅ | v1.1 | 2026-12-14 |
+| [pyramid-scheme.md](Spec/08-boycott/pyramid-scheme.md) | ✅ | v1.1 | 2026-12-14 |
+| [toxic-celebrities.md](Spec/08-boycott/toxic-celebrities.md) | ✅ | v1.1 | 2026-12-14 |
 
 ### 方法与索引（`09-reference`）
 
@@ -510,7 +512,7 @@
 | [acquired-foreign-brands.md](Spec/09-reference/acquired-foreign-brands.md) | ✅ | v1.0 | 2026-11-30 |
 | [additive-ledger.md](Spec/09-reference/additive-ledger.md) | ✅ | v1.4 | 2026-12-10 |
 | [additives-abroad-banned.md](Spec/09-reference/additives-abroad-banned.md) | ✅ | v1.0 | 2026-12-10 |
-| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v5.29 | 2026-12-14 |
+| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v5.30 | 2026-12-14 |
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.1 | 2026-12-13 |
 | [catalog.md](Spec/09-reference/catalog.md) | ✅ | v1.0 | 2026-12-02 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-11-30 |

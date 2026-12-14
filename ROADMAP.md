@@ -1,18 +1,19 @@
 # 项目路线图（下一阶段设计）
 
-> 版本：v2.1｜制定：2026-12-01｜更新：2026-12-12｜阶段 A–D 已收尾（A：C 21→4 且剩余全为索引页；B：07-services 19→33；C：速查 49 条＋结论卡 50 条＋5 张图卡；D：CI 已落地）
+> 版本：v2.2｜制定：2026-12-01｜更新：2026-12-14｜阶段 A–D 已收尾（A：C 21→4 且剩余全为索引页；B：07-services 19→33；C：速查 49 条＋结论卡 50 条＋5 张图卡；D：CI 已落地）
 
-## 现状基线（2026-12-12 复核）
+## 现状基线
 
-**本节不再手写数字**，一律以 `STATUS.md`（`scripts/status.py` 生成）与 `Spec/09-reference/backlog.md` 第 9 行为准，避免再次出现与本页对不上的过期基线。
+**本节数字由 `scripts/sync_numbers.py` 回写**（CI 跑 `--check`，手改即红），与 `STATUS.md` 同一口径，不在此手写。
 
 | 指标 | 当前值 | 查哪里 |
 | ---- | ---- | ---- |
-| 页面总数／完成状态 | **413 页，✅ 413 / 🟡 0 / 📄 0**（01-food 102 / 02-clothing 33 / 03-living 90 / 04-travel 4 / 05-daily-use 60 / 06-kids 33 / 07-services 33 / 08-boycott 4 / 09-reference 54） | `STATUS.md` 一、看板；`backlog.md` 一、现状表 |
+| 页面总数／完成状态 | **447 页，✅ 447 / 🟡 0 / 📄 0**（01-food 102 / 02-clothing 33 / 03-living 91 / 04-travel 4 / 05-daily-use 60 / 06-kids 33 / 07-services 33 / 08-boycott 4 / 09-reference 87） | `STATUS.md` 一、看板；`backlog.md` 一、现状表 |
 | 总局通报口径 | **2026 年 23 期全年全量**：50,420 批／1,029 条不合格／2.04% | `09-reference/samr/samr-2026-index.md` |
-| 链接校验 | `links OK（2,856 链接、5 图、死链 0）` | `scripts/check_links.py` |
-| CI | `.github/workflows/ci.yml` 四检全绿 | 仓库 Actions |
-| **推送积压** | 本机 git 无凭证（HTTPS 无 PAT、SSH 无密钥），`batch 372` 起的提交仍在本地，需用户侧 `git push` 或提供凭据 | `git log origin/main..HEAD` |
+| 链接校验 | `links OK（3,130 链接、5 图、死链 0）` | `scripts/check_links.py` |
+| CI | `.github/workflows/ci.yml` 八类检查全绿（清单见 `README.md` CI 节） | 仓库 Actions |
+| 证据分级 | 见 `STATUS.md` 二、证据质量看板（A / B / C 页数） | `STATUS.md` |
+| **推送积压** | 本机跑 `git log --oneline origin/main..HEAD`：输出为空即已同步（2026-12-14 复核为 0 个） | `git log origin/main..HEAD` |
 
 > 历史基线（2026-12-01，阶段 A–D 验收时）：282 页 / ✅282 / 外链 2,122（官方 1,303＝61.4%）/ 证据 A 242 · B 36 · C 4。该组数字仅作历史对照，不要当现状引用。
 
