@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **450** 页：✅ 完成 **450**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
+> 自动生成：`python3 scripts/status.py`。共 **451** 页：✅ 完成 **451**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 > 当前阶段：**E**（E1 发布闭环 → E2 证据存量分级 → E3 覆盖矩阵＋补页 → E4 月度官方 feed → E5 可读性 → E6 质量守门）；阶段 A–D 已收尾，设计见 `ROADMAP.md` v2.0。
 
@@ -10,14 +10,14 @@
 | ---- | ---: | ---: | ---: | ---: | ---: |
 | 食品 / 入口（`01-food`） | 102 | 102 | 0 | 0 | 100% |
 | 服装（`02-clothing`） | 33 | 33 | 0 | 0 | 100% |
-| 居家 / 家电 / 出行硬件（`03-living`） | 93 | 93 | 0 | 0 | 100% |
+| 居家 / 家电 / 出行硬件（`03-living`） | 94 | 94 | 0 | 0 | 100% |
 | 出行（`04-travel`） | 4 | 4 | 0 | 0 | 100% |
 | 日化 / 日用（`05-daily-use`） | 61 | 61 | 0 | 0 | 100% |
 | 儿童（`06-kids`） | 33 | 33 | 0 | 0 | 100% |
 | 服务 / 预付（`07-services`） | 33 | 33 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 87 | 87 | 0 | 0 | 100% |
-| **合计** | **450** | **450** | **0** | **0** | **100%** |
+| **合计** | **451** | **451** | **0** | **0** | **100%** |
 
 ## 二、证据质量看板
 
@@ -26,13 +26,13 @@
 | 证据等级 | 页数 | 占比 | 含义 |
 | ---- | ---: | ---: | ---- |
 | A | 397 | 88% | 可直接引用原始文书 |
-| B | 49 | 11% | 权威媒体转述，可作依据 |
+| B | 50 | 11% | 权威媒体转述，可作依据 |
 | C | 4 | 1% | 需补官方文书（下一阶段 P0） |
-| **合计** | **450** | **100%** | — |
+| **合计** | **451** | **100%** | — |
 
 - 分级以**页**为单位：A 级只表示该页「资料来源」节有 ≥2 条官方原文，**不代表点名表每一行都有文书**——`08-boycott` 的用工歧视 / 价值观类条目多以媒体调查为据，按行引用前须回到原链核对。
-- 全库外链 **3775** 条；官方原始链接 **2691** 条；自媒体/短视频转载链接 **44** 条。
-- 仍含转载来源的页面 **28** 页，清单见 `README.md` 末尾说明；优先处理清单：
+- 全库外链 **3782** 条；官方原始链接 **2694** 条；自媒体/短视频转载链接 **45** 条。
+- 仍含转载来源的页面 **29** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/biscuit.md`
   - `Spec/01-food/canned-food.md`
@@ -46,7 +46,7 @@
   - `Spec/02-clothing/chinese-style.md`
   - `Spec/02-clothing/hosiery-leggings.md`
   - `Spec/02-clothing/knitwear.md`
-  - 其余 16 页见 `Spec/09-reference/backlog.md` 阶段 A 清单
+  - 其余 17 页见 `Spec/09-reference/backlog.md` 阶段 A 清单
 
 ### 行级引用覆盖率（启发式，不参与分级）
 
@@ -58,13 +58,13 @@
 | `02-clothing` | 207 | 7（3%） | 56（27%） |
 | `03-living` | 601 | 38（6%） | 223（37%） |
 | `04-travel` | 28 | 1（4%） | 7（25%） |
-| `05-daily-use` | 523 | 50（10%） | 230（44%） |
+| `05-daily-use` | 526 | 51（10%） | 233（44%） |
 | `06-kids` | 346 | 5（1%） | 123（36%） |
 | `07-services` | 150 | 50（33%） | 75（50%） |
 | `09-reference` | 120 | 1（1%） | 18（15%） |
-| **合计** | **2937** | **738（25%）** | **1158（39%）** |
+| **合计** | **2940** | **739（25%）** | **1161（39%）** |
 
-- 全库点名行 **2937** 条：行内带强锚点 **738** 条、带文书用语 **1158** 条；其余行靠本页来源节回溯。
+- 全库点名行 **2940** 条：行内带强锚点 **739** 条、带文书用语 **1161** 条；其余行靠本页来源节回溯。
 - 行内引用缺口最大的 6 页（≥6 行、不含索引目录，按无锚点行数降序），补文号优先从这里挑：
 
   - `Spec/06-kids/toys.md`（57 行，其中 57 行无强锚点）
@@ -283,6 +283,7 @@
 | [air-conditioner.md](Spec/03-living/air-conditioner.md) | ✅ | v1.1 | 2026-11-30 |
 | [air-freshener.md](Spec/03-living/air-freshener.md) | ✅ | v1.1 | 2026-12-10 |
 | [air-fryer.md](Spec/03-living/air-fryer.md) | ✅ | v1.1 | 2026-11-30 |
+| [air-monitor.md](Spec/03-living/air-monitor.md) | ✅ | v1.0 | 2026-12-15 |
 | [air-purifier.md](Spec/03-living/air-purifier.md) | ✅ | v0.8 | 2026-11-30 |
 | [bathroom-cabinet.md](Spec/03-living/bathroom-cabinet.md) | ✅ | v1.0 | 2026-11-30 |
 | [bed-sheet.md](Spec/03-living/bed-sheet.md) | ✅ | v1.0 | 2026-11-30 |
@@ -413,7 +414,7 @@
 | [gold.md](Spec/05-daily-use/gold.md) | ✅ | v1.1 | 2026-12-10 |
 | [hairdryer.md](Spec/05-daily-use/hairdryer.md) | ✅ | v1.1 | 2026-12-10 |
 | [hand-wash.md](Spec/05-daily-use/hand-wash.md) | ✅ | v1.1 | 2026-12-10 |
-| [home-medkit.md](Spec/05-daily-use/home-medkit.md) | ✅ | v1.0 | 2026-12-15 |
+| [home-medkit.md](Spec/05-daily-use/home-medkit.md) | ✅ | v1.1 | 2026-12-15 |
 | [huawei.md](Spec/05-daily-use/huawei.md) | ✅ | v1.1 | 2026-12-10 |
 | [kao.md](Spec/05-daily-use/kao.md) | ✅ | v1.0 | 2026-11-30 |
 | [kids-toothpaste.md](Spec/05-daily-use/kids-toothpaste.md) | ✅ | v1.1 | 2026-12-11 |
@@ -541,7 +542,7 @@
 | [acquired-foreign-brands.md](Spec/09-reference/acquired-foreign-brands.md) | ✅ | v1.0 | 2026-11-30 |
 | [additive-ledger.md](Spec/09-reference/additive-ledger.md) | ✅ | v1.4 | 2026-12-10 |
 | [additives-abroad-banned.md](Spec/09-reference/additives-abroad-banned.md) | ✅ | v1.0 | 2026-12-10 |
-| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v5.39 | 2026-12-15 |
+| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v5.40 | 2026-12-15 |
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.1 | 2026-12-13 |
 | [catalog.md](Spec/09-reference/catalog.md) | ✅ | v1.0 | 2026-12-02 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-11-30 |
