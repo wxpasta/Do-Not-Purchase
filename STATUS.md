@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **447** 页：✅ 完成 **447**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
+> 自动生成：`python3 scripts/status.py`。共 **449** 页：✅ 完成 **449**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 > 当前阶段：**E**（E1 发布闭环 → E2 证据存量分级 → E3 覆盖矩阵＋补页 → E4 月度官方 feed → E5 可读性 → E6 质量守门）；阶段 A–D 已收尾，设计见 `ROADMAP.md` v2.0。
 
@@ -10,14 +10,14 @@
 | ---- | ---: | ---: | ---: | ---: | ---: |
 | 食品 / 入口（`01-food`） | 102 | 102 | 0 | 0 | 100% |
 | 服装（`02-clothing`） | 33 | 33 | 0 | 0 | 100% |
-| 居家 / 家电 / 出行硬件（`03-living`） | 91 | 91 | 0 | 0 | 100% |
+| 居家 / 家电 / 出行硬件（`03-living`） | 93 | 93 | 0 | 0 | 100% |
 | 出行（`04-travel`） | 4 | 4 | 0 | 0 | 100% |
 | 日化 / 日用（`05-daily-use`） | 60 | 60 | 0 | 0 | 100% |
 | 儿童（`06-kids`） | 33 | 33 | 0 | 0 | 100% |
 | 服务 / 预付（`07-services`） | 33 | 33 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 87 | 87 | 0 | 0 | 100% |
-| **合计** | **447** | **447** | **0** | **0** | **100%** |
+| **合计** | **449** | **449** | **0** | **0** | **100%** |
 
 ## 二、证据质量看板
 
@@ -25,13 +25,13 @@
 
 | 证据等级 | 页数 | 占比 | 含义 |
 | ---- | ---: | ---: | ---- |
-| A | 394 | 88% | 可直接引用原始文书 |
+| A | 396 | 88% | 可直接引用原始文书 |
 | B | 49 | 11% | 权威媒体转述，可作依据 |
 | C | 4 | 1% | 需补官方文书（下一阶段 P0） |
-| **合计** | **447** | **100%** | — |
+| **合计** | **449** | **100%** | — |
 
 - 分级以**页**为单位：A 级只表示该页「资料来源」节有 ≥2 条官方原文，**不代表点名表每一行都有文书**——`08-boycott` 的用工歧视 / 价值观类条目多以媒体调查为据，按行引用前须回到原链核对。
-- 全库外链 **3757** 条；官方原始链接 **2674** 条；自媒体/短视频转载链接 **44** 条。
+- 全库外链 **3766** 条；官方原始链接 **2683** 条；自媒体/短视频转载链接 **44** 条。
 - 仍含转载来源的页面 **28** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/biscuit.md`
@@ -56,15 +56,15 @@
 | ---- | ---: | ---: | ---: |
 | `01-food` | 962 | 586（61%） | 426（44%） |
 | `02-clothing` | 207 | 7（3%） | 56（27%） |
-| `03-living` | 590 | 38（6%） | 217（37%） |
+| `03-living` | 601 | 38（6%） | 223（37%） |
 | `04-travel` | 28 | 1（4%） | 7（25%） |
 | `05-daily-use` | 516 | 50（10%） | 223（43%） |
 | `06-kids` | 346 | 5（1%） | 123（36%） |
 | `07-services` | 150 | 50（33%） | 75（50%） |
 | `09-reference` | 120 | 1（1%） | 18（15%） |
-| **合计** | **2919** | **738（25%）** | **1145（39%）** |
+| **合计** | **2930** | **738（25%）** | **1151（39%）** |
 
-- 全库点名行 **2919** 条：行内带强锚点 **738** 条、带文书用语 **1145** 条；其余行靠本页来源节回溯。
+- 全库点名行 **2930** 条：行内带强锚点 **738** 条、带文书用语 **1151** 条；其余行靠本页来源节回溯。
 - 行内引用缺口最大的 6 页（≥6 行、不含索引目录，按无锚点行数降序），补文号优先从这里挑：
 
   - `Spec/06-kids/toys.md`（57 行，其中 57 行无强锚点）
@@ -297,7 +297,7 @@
 | [ciyun.md](Spec/03-living/ciyun.md) | ✅ | v1.0 | 2026-11-30 |
 | [clothes-dryer.md](Spec/03-living/clothes-dryer.md) | ✅ | v1.1 | 2026-12-10 |
 | [coffee-juicer.md](Spec/03-living/coffee-juicer.md) | ✅ | v1.1 | 2026-12-10 |
-| [curtain-rug.md](Spec/03-living/curtain-rug.md) | ✅ | v0.8 | 2026-11-30 |
+| [curtain-rug.md](Spec/03-living/curtain-rug.md) | ✅ | v0.9 | 2026-12-15 |
 | [dehumidifier.md](Spec/03-living/dehumidifier.md) | ✅ | v0.8 | 2026-11-30 |
 | [dishwasher.md](Spec/03-living/dishwasher.md) | ✅ | v1.1 | 2026-11-30 |
 | [dji.md](Spec/03-living/dji.md) | ✅ | v1.0 | 2026-12-13 |
@@ -315,6 +315,7 @@
 | [floor-scrubber.md](Spec/03-living/floor-scrubber.md) | ✅ | v1.1 | 2026-12-10 |
 | [fuanna.md](Spec/03-living/fuanna.md) | ✅ | v1.1 | 2026-12-10 |
 | [furniture.md](Spec/03-living/furniture.md) | ✅ | v1.0 | 2026-11-30 |
+| [gas-alarm.md](Spec/03-living/gas-alarm.md) | ✅ | v1.0 | 2026-12-15 |
 | [gas-appliance.md](Spec/03-living/gas-appliance.md) | ✅ | v1.1 | 2026-12-10 |
 | [gas-stove.md](Spec/03-living/gas-stove.md) | ✅ | v1.0 | 2026-11-30 |
 | [gas-water-heater.md](Spec/03-living/gas-water-heater.md) | ✅ | v1.1 | 2026-12-10 |
@@ -325,6 +326,7 @@
 | [helmet.md](Spec/03-living/helmet.md) | ✅ | v1.0 | 2026-11-30 |
 | [hengyuanxiang.md](Spec/03-living/hengyuanxiang.md) | ✅ | v1.0 | 2026-11-30 |
 | [home-appliance.md](Spec/03-living/home-appliance.md) | ✅ | v1.1 | 2026-11-30 |
+| [home-fire-kit.md](Spec/03-living/home-fire-kit.md) | ✅ | v1.0 | 2026-12-15 |
 | [home-renovation.md](Spec/03-living/home-renovation.md) | ✅ | v1.1 | 2026-12-10 |
 | [humidifier.md](Spec/03-living/humidifier.md) | ✅ | v1.4 | 2026-12-10 |
 | [induction-cooker.md](Spec/03-living/induction-cooker.md) | ✅ | v1.0 | 2026-11-30 |
@@ -538,7 +540,7 @@
 | [acquired-foreign-brands.md](Spec/09-reference/acquired-foreign-brands.md) | ✅ | v1.0 | 2026-11-30 |
 | [additive-ledger.md](Spec/09-reference/additive-ledger.md) | ✅ | v1.4 | 2026-12-10 |
 | [additives-abroad-banned.md](Spec/09-reference/additives-abroad-banned.md) | ✅ | v1.0 | 2026-12-10 |
-| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v5.37 | 2026-12-15 |
+| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v5.38 | 2026-12-15 |
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.1 | 2026-12-13 |
 | [catalog.md](Spec/09-reference/catalog.md) | ✅ | v1.0 | 2026-12-02 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-11-30 |
