@@ -1,0 +1,17 @@
+#!/bin/sh
+# 提交前跑一遍本地 CI 全链，红就不让提交（批次 411 加）。
+# 应急跳过：SKIP_CI=1 git commit -m "..."
+# 安装：git config core.hooksPath .githooks（一次性，仓库级配置）
+
+[ -n "$SKIP_CI" ] && exit 0
+
+python3 scripts/ci_local.py
+code=$?
+
+if [ "$code" = "2" ]; then
+  echo ""
+  echo "生成物已自动回写，但还没进暂存区。执行：git add -A && git commit（内容无需改动）"
+  exit 1
+fi
+
+exit "$code"

@@ -177,7 +177,10 @@ def main():
     # ---- 6 coverage-matrix ----
     cm = read("Spec/09-reference/coverage-matrix.md")
     old = cm
-    cm = re.sub(r"（\d{4}-\d{2}-\d{2}，\d+ 页）", f"（{st_date()!s}，{s['total']} 页）", cm)
+    # 批次 411：这里原来回写「（YYYY-MM-DD，N 页）」。日期取的是**跑脚本那天**，
+    # 一旦「本地跑脚本」与「提交」跨零点（批次 409 就是这样：12-14 跑、12-15 提交），
+    # CI 必红。日期对读者没有增量信息（STATUS.md 自带生成日），直接去掉，只留页数。
+    cm = re.sub(r"（(?:\d{4}-\d{2}-\d{2}，)?\d+ 页）", f"（{s['total']} 页，口径与 STATUS.md 同源）", cm)
     cm = re.sub(r"为准：\*\*\d+ 页\*\*", f"为准：**{s['total']} 页**", cm)
     cm = re.sub(r"为准：A \d+ / B \d+ / C \d+", f"为准：A {s['a']} / B {s['b']} / C {s['cc']}", cm)
     if cm != old:

@@ -52,7 +52,20 @@
 本地复跑同一套校验（一条命令，在仓库根目录）：
 
 ```bash
-python3 scripts/check_links.py && python3 scripts/status.py && git diff --exit-code -- STATUS.md && python3 scripts/check_style.py && python3 scripts/check_item_coverage.py && python3 scripts/gen_cite_index.py --check && echo "CI OK"
+python3 scripts/ci_local.py     # 顺序由脚本负责，生成物自动回写并收敛到稳定
+# 返回 2 表示「生成物已回写、还没 git add」，照提示重新 commit 即可
+```
+
+一次性装钩子（之后每次 `git commit` 自动跑上面这条，红就提交不了；应急用 `SKIP_CI=1 git commit`）：
+
+```bash
+git config core.hooksPath .githooks
+```
+
+逐条手跑等价于（CI 里就是这么排的，**顺序不能颠倒**）：
+
+```bash
+python3 scripts/check_links.py && python3 scripts/status.py && git diff --exit-code -- STATUS.md && python3 scripts/check_style.py && python3 scripts/check_item_coverage.py && python3 scripts/gen_cite_index.py --check && python3 scripts/sync_numbers.py --check && python3 scripts/gen_cities.py --check && echo "CI OK"
 ```
 
 外链可达性为可选抽样检查，不进默认 CI 门禁（避免公网波动染红）：`python3 scripts/check_external.py --sample 120`（`--strict` 才按不可达判失败）。

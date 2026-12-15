@@ -1,6 +1,6 @@
 # 覆盖地图与待办（无方向时按此自跑）
 
-> 版本：v5.35｜状态：✅ 完成｜更新：2026-12-15｜口径：本表状态＝文件是否真实存在（已逐条 os.path.exists 核过）
+> 版本：v5.36｜状态：✅ 完成｜更新：2026-12-15｜口径：本表状态＝文件是否真实存在（已逐条 os.path.exists 核过）
 
 > 结论：**本页是索引/口径页，不直接下“不能买”结论；按表中入口与顺位去查原始文书。**
 
@@ -143,6 +143,10 @@
 | 汽车用品 | `Spec/03-living/car-accessories.md` | ✅ **v1.0**（5 具名：盯盯拍、江山亮鑫、白城车翼酷车、襄阳嘉儿美妆、固铂轮胎） |
 | 宠物用品 | `Spec/05-daily-use/pet-supplies.md` | ✅ **v1.0**（3 具名：江西小巴、河北诺凡、临沂浩宇；粮的指标归 `01-food/pet-food.md`） |
 | 孕产用品 | `Spec/05-daily-use/maternity.md` | ✅ **v1.0**（3 具名：高梵稚芽、湖南道多发芽时光、合肥陶陶乐 mitaobei） |
+
+## 收尾记录（v5.36）
+
+- **2026-12-15 批次 411（把"顺序"从记忆搬进脚本，批次 409 的 CI 失败不会再犯）**：① 根因不是内容错，而是**生成物有依赖顺序**——批次 409 里「先跑同步 → 再改 backlog → 直接 commit」，改文件改了链接数，同步脚本的输出当场过期；② 新增 `scripts/ci_local.py`：按 `check_links → check_style → check_item_coverage → status → gen_cite_index → sync_numbers → gen_cities` 跑，并**循环到生成物互相收敛为止**，退出码 0＝通过、1＝真错误、2＝生成物已回写但没 `git add`；③ 新增 `.githooks/pre-commit`（`git config core.hooksPath .githooks` 装上，`SKIP_CI=1` 可应急跳过），红就提交不了——把门禁从 CI 前移到提交前；④ **去掉一处日期耦合**：`coverage-matrix.md` 的口径句原写「（YYYY-MM-DD，N 页）」，日期取"跑脚本那天"，跨零点提交必红（409 正是 12-14 跑、12-15 提交），现改为「（N 页，口径与 STATUS.md 同源）」，日期信息由 `STATUS.md` 自带；⑤ README 的逐条复跑命令补上漏掉的 `sync_numbers.py` / `gen_cities.py`（原命令只跑 6 步，与"13 个校验步骤"对不上）。页数不变，仍 447 页。
 
 ## 收尾记录（v5.35）
 
