@@ -31,7 +31,7 @@
 | **合计** | **447** | **100%** | — |
 
 - 分级以**页**为单位：A 级只表示该页「资料来源」节有 ≥2 条官方原文，**不代表点名表每一行都有文书**——`08-boycott` 的用工歧视 / 价值观类条目多以媒体调查为据，按行引用前须回到原链核对。
-- 全库外链 **3749** 条；官方原始链接 **2670** 条；自媒体/短视频转载链接 **44** 条。
+- 全库外链 **3757** 条；官方原始链接 **2674** 条；自媒体/短视频转载链接 **44** 条。
 - 仍含转载来源的页面 **28** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/biscuit.md`
@@ -58,13 +58,13 @@
 | `02-clothing` | 207 | 7（3%） | 56（27%） |
 | `03-living` | 590 | 38（6%） | 217（37%） |
 | `04-travel` | 28 | 1（4%） | 7（25%） |
-| `05-daily-use` | 514 | 50（10%） | 222（43%） |
+| `05-daily-use` | 516 | 50（10%） | 223（43%） |
 | `06-kids` | 346 | 5（1%） | 123（36%） |
 | `07-services` | 150 | 50（33%） | 75（50%） |
 | `09-reference` | 120 | 1（1%） | 18（15%） |
-| **合计** | **2917** | **738（25%）** | **1144（39%）** |
+| **合计** | **2919** | **738（25%）** | **1145（39%）** |
 
-- 全库点名行 **2917** 条：行内带强锚点 **738** 条、带文书用语 **1144** 条；其余行靠本页来源节回溯。
+- 全库点名行 **2919** 条：行内带强锚点 **738** 条、带文书用语 **1145** 条；其余行靠本页来源节回溯。
 - 行内引用缺口最大的 6 页（≥6 行、不含索引目录，按无锚点行数降序），补文号优先从这里挑：
 
   - `Spec/06-kids/toys.md`（57 行，其中 57 行无强锚点）
@@ -434,7 +434,7 @@
 | [sandals.md](Spec/05-daily-use/sandals.md) | ✅ | v1.0 | 2026-12-08 |
 | [shampoo.md](Spec/05-daily-use/shampoo.md) | ✅ | v1.1 | 2026-12-10 |
 | [shaver.md](Spec/05-daily-use/shaver.md) | ✅ | v1.0 | 2026-11-30 |
-| [slippers.md](Spec/05-daily-use/slippers.md) | ✅ | v1.3 | 2026-12-08 |
+| [slippers.md](Spec/05-daily-use/slippers.md) | ✅ | v1.4 | 2026-12-15 |
 | [smartphone.md](Spec/05-daily-use/smartphone.md) | ✅ | v0.9 | 2026-12-15 |
 | [sunscreen.md](Spec/05-daily-use/sunscreen.md) | ✅ | v1.2 | 2026-12-10 |
 | [swim-gear.md](Spec/05-daily-use/swim-gear.md) | ✅ | v2.0 | 2026-12-11 |
@@ -538,7 +538,7 @@
 | [acquired-foreign-brands.md](Spec/09-reference/acquired-foreign-brands.md) | ✅ | v1.0 | 2026-11-30 |
 | [additive-ledger.md](Spec/09-reference/additive-ledger.md) | ✅ | v1.4 | 2026-12-10 |
 | [additives-abroad-banned.md](Spec/09-reference/additives-abroad-banned.md) | ✅ | v1.0 | 2026-12-10 |
-| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v5.36 | 2026-12-15 |
+| [backlog.md](Spec/09-reference/backlog.md) | ✅ | v5.37 | 2026-12-15 |
 | [beijing-notices.md](Spec/09-reference/beijing-notices.md) | ✅ | v1.1 | 2026-12-13 |
 | [catalog.md](Spec/09-reference/catalog.md) | ✅ | v1.0 | 2026-12-02 |
 | [cca-tests.md](Spec/09-reference/cca-tests.md) | ✅ | v1.0 | 2026-11-30 |
