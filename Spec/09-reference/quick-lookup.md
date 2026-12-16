@@ -569,9 +569,10 @@
 - [儿童手表 / 电话手表：哪些不能买](../06-kids/watch.md)
 - [婴幼儿手口湿巾：哪些不能买](../06-kids/wipes.md)
 
-### 服务 / 预付（07-services，33 页）
+### 服务 / 预付（07-services，34 页）
 
-- [美容美发预付卡闭店：哪些不能买](../07-services/beauty-salon-prepaid.md)
+
+- [年货礼盒怎么送：按品类可送清单（GB 23350-2021）](../07-services/gift-box.md)- [美容美发预付卡闭店：哪些不能买](../07-services/beauty-salon-prepaid.md)
 - [蓝色星球（儿童乐园 / 亲子场馆）：哪些不能买](../07-services/blue-planet.md)
 - [凯德 MALL / 凯德广场 / 来福士：哪些不能买](../07-services/capitaland.md)
 - [租车 / 代驾：哪些不能买](../07-services/car-rental.md)
