@@ -34,6 +34,7 @@ STATIC = [
     ("外链与内链", ["scripts/check_links.py"]),
     ("样式与术语", ["scripts/check_style.py"]),
     ("条目覆盖", ["scripts/check_item_coverage.py"]),
+    ("跨页一致性", ["scripts/audit_branches.py"]),
 ]
 
 GEN = [
