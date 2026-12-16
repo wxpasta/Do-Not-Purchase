@@ -221,7 +221,7 @@
 | 宠物医院 | 不能买（人药用于动物） | 鹤壁市农业农村局 鹤农〔诊疗〕罚〔2026〕1 号（2026-08）：康淇宠物医院将人用药品用于动物等，罚 4.31 万元 | [服务 / 宠物医院](./../07-services/pet-hospital.md) |
 | 研学组团 | 不能买（无证经营旅行社业务） | 文旅部 2026 年第四批典型案例：广西正步研学，2025-08 隆林县文旅局没收违法所得并罚 3.1 万元 | [服务 / 研学](./../07-services/study-tour.md) |
 
-## 六、全量页入口（453 条，按目录）
+## 六、全量页入口（450 条，按目录）
 
 > 每个正文页一条直达链接；场景表里没有的，按目录往下翻。页码不含台账页 `evidence-backlog.md`。
 
@@ -366,7 +366,7 @@
 - [内衣 / 文胸 / 塑身衣：哪些不能买](../02-clothing/underwear.md)
 - [优衣库（UNIQLO）：哪些商品别买](../02-clothing/uniqlo.md)
 
-### 居家 / 家电 / 出行硬件（03-living，92 页）
+### 居家 / 家电 / 出行硬件（03-living，89 页）
 
 - [大疆（DJI）：哪些不能买](../03-living/dji.md)
 - [爱玛（AIMA）：哪些不能买](../03-living/aima.md)
@@ -406,7 +406,6 @@
 - [温湿度计 / 甲醛检测仪：哪些不能买](../03-living/air-monitor.md)
 - [可燃气体报警器 / 一氧化碳报警器：哪些不能买](../03-living/gas-alarm.md)
 - [家用灭火器 / 灭火毯：哪些不能买](../03-living/home-fire-kit.md)
-- [燃气灶 / 燃气热水器：哪些不能买](../03-living/gas-appliance.md)
 - [燃气灶 / 家用燃气灶具：哪些不能买](../03-living/gas-stove.md)
 - [燃气热水器 / 燃气灶 / 采暖炉：哪些不能买](../03-living/gas-water-heater.md)
 - [干手器 / 自动感应烘手机：哪些不能买](../03-living/hand-dryer.md)
@@ -416,7 +415,6 @@
 - [头盔（摩托车 / 电动自行车）：哪些不能买](../03-living/helmet.md)
 - [冰雪运动装备（滑雪服 / 滑雪鞋 / 滑雪手套）：哪些不能买](../03-living/winter-sports.md)
 - [恒源祥：哪些不能买](../03-living/hengyuanxiang.md)
-- [小家电 / 电热水壶 / 电饭锅 / 取暖器：哪些不能买](../03-living/home-appliance.md)
 - [少买——装修 / 家居避坑](../03-living/home-renovation.md)
 - [加湿器：哪些不能买](../03-living/humidifier.md)
 - [电磁灶 / 电磁炉：哪些不能买](../03-living/induction-cooker.md)
@@ -424,7 +422,6 @@
 - [电水壶 / 电热水壶 / 养生壶：哪些不能买](../03-living/kettle.md)
 - [灯具 / 筒灯 / 读写台灯：哪些不能买](../03-living/lighting.md)
 - [罗莱（罗莱生活 LUOLAI）：哪些不能买](../03-living/luolai.md)
-- [大家电 / 空调 / 冰箱 / 洗衣机 / 油烟机：哪些不能买](../03-living/major-appliance.md)
 - [床垫（弹簧 / 棕垫 / 乳胶）：哪些不能买](../03-living/mattress.md)
 - [微波炉 / 微波烤箱一体机：哪些不能买](../03-living/microwave.md)
 - [除螨仪 / 紫外线除螨灯：哪些不能买](../03-living/mite-cleaner.md)

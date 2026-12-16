@@ -2,7 +2,7 @@
 
 > 版本：v1.3｜状态：✅ 完成｜更新：2026-12-10
 
-> 结论：**全库 451 页里，349 页至少引了一个标准号，102 页一个都没有——52 页真缺口已全部补完。** 剩下这 57 页不是"漏了"，是**本来就没有产品标准可认**：服务 33、索引 13、抵制 4、出行 3，加上空气清新剂、地漏、驱蚊、授权贴牌 4 页（结论已如实写明"没有强制产品标准"）。食品与儿童域已做到 100% 有标准号。
+> 结论：**全库 448 页里，346 页至少引了一个标准号，102 页一个都没有——52 页真缺口已全部补完。** 剩下这 57 页不是"漏了"，是**本来就没有产品标准可认**：服务 33、索引 13、抵制 4、出行 3，加上空气清新剂、地漏、驱蚊、授权贴牌 4 页（结论已如实写明"没有强制产品标准"）。食品与儿童域已做到 100% 有标准号。
 
 ## 一、怎么查的
 
@@ -28,16 +28,16 @@ PY
 | ---- | ---- | ---- | ---- | ---- |
 | 01 食品 | 102 | **0** | 0% | 批次 315 补齐，批次 326–335 新增 14 页均自带标准号 |
 | 02 穿 | 33 | **0** | 0% | 全覆盖 |
-| 03 家电／家居 | 92 | 2 | 2% | 批次 314 已补 20 页；余 2 页确认无产品标准 |
+| 03 家电／家居 | 89 | 2 | 2% | 批次 314 已补 20 页；余 2 页确认无产品标准 |
 | 04 出行 | 4 | 4 | 100% | 业态正常 |
 | 05 日用 | 63 | 4 | 6% | 批次 313 已补 23 页；余 2 页确认无产品标准 |
 | 06 儿童 | 33 | **0** | 0% | 批次 315 补齐 |
 | 07 服务 | 33 | 33 | 100% | 业态正常 |
 | 08 抵制 | 4 | 4 | 100% | 业态正常 |
 | 09 索引 | 87 | 55 | 63% | 索引页正常（新增 5 页通报落表页无标准号） |
-| **合计** | **451** | **102** | **23%** | **真缺口 0 页** |
+| **合计** | **448** | **102** | **23%** | **真缺口 0 页** |
 
-标准号出现频次：GB 1838 处、GB/T 470 处、QB/T 106 处、FZ/T 81 处、Q/ 34 处、NY/T 5 处、T/ 2 处。
+标准号出现频次：GB 1833 处、GB/T 470 处、QB/T 106 处、FZ/T 81 处、Q/ 34 处、NY/T 5 处、T/ 2 处。
 
 **两个结论直接看得出来：**
 
@@ -127,8 +127,8 @@ PY
 
 | 页 | 该补什么 |
 | ---- | ---- |
-| [washing-machine](../03-living/washing-machine.md)、[clothes-dryer](../03-living/clothes-dryer.md)、[pressure-cooker](../03-living/pressure-cooker.md)、[humidifier](../03-living/humidifier.md)、[hand-dryer](../03-living/hand-dryer.md)、[coffee-juicer](../03-living/coffee-juicer.md)、[floor-scrubber](../03-living/floor-scrubber.md)、[major-appliance](../03-living/major-appliance.md) | GB 4706 系列＋CCC；能效按能效标识目录 |
-| [gas-appliance](../03-living/gas-appliance.md)、[gas-water-heater](../03-living/gas-water-heater.md) | 燃气类另按 GB 16410（灶具）、GB 6932（热水器），并须气源适配性检测 |
+| [washing-machine](../03-living/washing-machine.md)、[clothes-dryer](../03-living/clothes-dryer.md)、[pressure-cooker](../03-living/pressure-cooker.md)、[humidifier](../03-living/humidifier.md)、[hand-dryer](../03-living/hand-dryer.md)、[coffee-juicer](../03-living/coffee-juicer.md)、[floor-scrubber](../03-living/floor-scrubber.md) | GB 4706 系列＋CCC；能效按能效标识目录 |
+| [gas-stove](../03-living/gas-stove.md)、[gas-water-heater](../03-living/gas-water-heater.md) | 燃气类另按 GB 16410（灶具）、GB 6932（热水器），并须气源适配性检测 |
 | [toilet](../03-living/toilet.md) | GB 6952（卫生陶瓷） |
 | [mattress](../03-living/mattress.md) | QB/T 1952.2（弹簧软床垫） |
 | [home-renovation](../03-living/home-renovation.md) | GB 50325（室内环境污染控制）＋GB 18580（人造板甲醛释放限量） |
@@ -156,7 +156,7 @@ PY
 
 ## 资料来源
 
-- 数据来源：本仓库自检正则脚本（本页第一节给出可复现命令），扫描对象为 `Spec/**/*.md` 全部 451 页（已排除 `Spec/09-reference/evidence-backlog.md` 这一非页面文件；统计口径与 `scripts/status.py` 一致）
+- 数据来源：本仓库自检正则脚本（本页第一节给出可复现命令），扫描对象为 `Spec/**/*.md` 全部 448 页（已排除 `Spec/09-reference/evidence-backlog.md` 这一非页面文件；统计口径与 `scripts/status.py` 一致）
 - [国家标准全文公开系统（现行 GB／GB/T 全文查询）](https://openstd.samr.gov.cn/bzgk/gb/)
 - [全国标准信息公共服务平台（含 QB/T、FZ/T、NY/T 行业标准检索）](https://std.samr.gov.cn/)
 - [企业标准信息公共服务平台（Q/ 企标自我声明公开查询）](https://www.cpbz.gov.cn/)
