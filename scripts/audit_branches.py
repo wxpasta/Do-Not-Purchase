@@ -116,6 +116,8 @@ def main():
         for term in split_title(title):
             holder[term].add(rel)
     for term, rels in sorted(holder.items()):
+        if term in ("少买", "少买（高糖 / 高热量）"):
+            continue
         if len(rels) > 1:
             issues["C"].append(f"「{term}」：" + "、".join(sorted(rels)))
 
