@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **454** 页：✅ 完成 **454**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
+> 自动生成：`python3 scripts/status.py`。共 **453** 页：✅ 完成 **453**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 > 当前阶段：**E**（E1 发布闭环 → E2 证据存量分级 → E3 覆盖矩阵＋补页 → E4 月度官方 feed → E5 可读性 → E6 质量守门）；阶段 A–D 已收尾，设计见 `ROADMAP.md` v2.0。
 
@@ -8,7 +8,7 @@
 
 | 分类 | 总页 | ✅ 完成 | 🟡 部分 | 📄 骨架 | 完成率 |
 | ---- | ---: | ---: | ---: | ---: | ---: |
-| 食品 / 入口（`01-food`） | 103 | 103 | 0 | 0 | 100% |
+| 食品 / 入口（`01-food`） | 102 | 102 | 0 | 0 | 100% |
 | 服装（`02-clothing`） | 33 | 33 | 0 | 0 | 100% |
 | 居家 / 家电 / 出行硬件（`03-living`） | 94 | 94 | 0 | 0 | 100% |
 | 出行（`04-travel`） | 4 | 4 | 0 | 0 | 100% |
@@ -17,7 +17,7 @@
 | 服务 / 预付（`07-services`） | 33 | 33 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 87 | 87 | 0 | 0 | 100% |
-| **合计** | **454** | **454** | **0** | **0** | **100%** |
+| **合计** | **453** | **453** | **0** | **0** | **100%** |
 
 ## 二、证据质量看板
 
@@ -25,13 +25,13 @@
 
 | 证据等级 | 页数 | 占比 | 含义 |
 | ---- | ---: | ---: | ---- |
-| A | 400 | 88% | 可直接引用原始文书 |
+| A | 399 | 88% | 可直接引用原始文书 |
 | B | 50 | 11% | 权威媒体转述，可作依据 |
 | C | 4 | 1% | 需补官方文书（下一阶段 P0） |
-| **合计** | **454** | **100%** | — |
+| **合计** | **453** | **100%** | — |
 
 - 分级以**页**为单位：A 级只表示该页「资料来源」节有 ≥2 条官方原文，**不代表点名表每一行都有文书**——`08-boycott` 的用工歧视 / 价值观类条目多以媒体调查为据，按行引用前须回到原链核对。
-- 全库外链 **3833** 条；官方原始链接 **2726** 条；自媒体/短视频转载链接 **45** 条。
+- 全库外链 **3822** 条；官方原始链接 **2715** 条；自媒体/短视频转载链接 **45** 条。
 - 仍含转载来源的页面 **29** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/biscuit.md`
@@ -56,15 +56,15 @@
 | ---- | ---: | ---: | ---: |
 | `01-food` | 970 | 589（61%） | 431（44%） |
 | `02-clothing` | 207 | 7（3%） | 56（27%） |
-| `03-living` | 601 | 38（6%） | 223（37%） |
+| `03-living` | 598 | 38（6%） | 223（37%） |
 | `04-travel` | 28 | 1（4%） | 7（25%） |
 | `05-daily-use` | 541 | 51（9%） | 236（44%） |
 | `06-kids` | 346 | 5（1%） | 123（36%） |
 | `07-services` | 150 | 50（33%） | 75（50%） |
 | `09-reference` | 120 | 1（1%） | 18（15%） |
-| **合计** | **2963** | **742（25%）** | **1169（39%）** |
+| **合计** | **2960** | **742（25%）** | **1169（39%）** |
 
-- 全库点名行 **2963** 条：行内带强锚点 **742** 条、带文书用语 **1169** 条；其余行靠本页来源节回溯。
+- 全库点名行 **2960** 条：行内带强锚点 **742** 条、带文书用语 **1169** 条；其余行靠本页来源节回溯。
 - 行内引用缺口最大的 6 页（≥6 行、不含索引目录，按无锚点行数降序），补文号优先从这里挑：
 
   - `Spec/06-kids/toys.md`（57 行，其中 57 行无强锚点）
@@ -197,7 +197,6 @@
 | [nutrition.md](Spec/01-food/nutrition.md) | ✅ | v1.2 | 2026-12-10 |
 | [nuts.md](Spec/01-food/nuts.md) | ✅ | v1.4 | 2026-12-10 |
 | [oyster-sauce.md](Spec/01-food/oyster-sauce.md) | ✅ | v1.1 | 2026-12-10 |
-| [packaged-water.md](Spec/01-food/packaged-water.md) | ✅ | v1.2 | 2026-12-10 |
 | [pet-food.md](Spec/01-food/pet-food.md) | ✅ | v1.2 | 2026-12-08 |
 | [pickles.md](Spec/01-food/pickles.md) | ✅ | v1.4 | 2026-12-10 |
 | [plant-protein-drinks.md](Spec/01-food/plant-protein-drinks.md) | ✅ | v1.2 | 2026-12-08 |
@@ -233,7 +232,7 @@
 | [vinegar.md](Spec/01-food/vinegar.md) | ✅ | v1.5 | 2026-12-10 |
 | [vitamin-c.md](Spec/01-food/vitamin-c.md) | ✅ | v1.0 | 2026-12-10 |
 | [vitamins.md](Spec/01-food/vitamins.md) | ✅ | v1.0 | 2026-12-10 |
-| [water.md](Spec/01-food/water.md) | ✅ | v1.6 | 2026-12-10 |
+| [water.md](Spec/01-food/water.md) | ✅ | v1.7 | 2026-12-16 |
 | [wet-rice-noodles.md](Spec/01-food/wet-rice-noodles.md) | ✅ | v1.0 | 2026-12-10 |
 | [wine.md](Spec/01-food/wine.md) | ✅ | v1.0 | 2026-12-10 |
 | [yogurt.md](Spec/01-food/yogurt.md) | ✅ | v1.3 | 2026-12-10 |
@@ -288,7 +287,7 @@
 | [air-purifier.md](Spec/03-living/air-purifier.md) | ✅ | v0.8 | 2026-11-30 |
 | [bathroom-cabinet.md](Spec/03-living/bathroom-cabinet.md) | ✅ | v1.0 | 2026-11-30 |
 | [bed-sheet.md](Spec/03-living/bed-sheet.md) | ✅ | v1.0 | 2026-11-30 |
-| [bedding.md](Spec/03-living/bedding.md) | ✅ | v1.1 | 2026-11-30 |
+| [bedding.md](Spec/03-living/bedding.md) | ✅ | v1.2 | 2026-12-16 |
 | [bicycle.md](Spec/03-living/bicycle.md) | ✅ | v1.0 | 2026-11-30 |
 | [blanket.md](Spec/03-living/blanket.md) | ✅ | v1.0 | 2026-11-30 |
 | [blender.md](Spec/03-living/blender.md) | ✅ | v1.0 | 2026-11-30 |
@@ -308,7 +307,7 @@
 | [e-bike-charger.md](Spec/03-living/e-bike-charger.md) | ✅ | v1.0 | 2026-11-30 |
 | [e-bike.md](Spec/03-living/e-bike.md) | ✅ | v1.2 | 2026-12-03 |
 | [e-motorcycle.md](Spec/03-living/e-motorcycle.md) | ✅ | v1.0 | 2026-12-03 |
-| [electric-blanket.md](Spec/03-living/electric-blanket.md) | ✅ | v1.4 | 2026-12-14 |
+| [electric-blanket.md](Spec/03-living/electric-blanket.md) | ✅ | v1.5 | 2026-12-16 |
 | [electric-fan.md](Spec/03-living/electric-fan.md) | ✅ | v1.1 | 2026-11-30 |
 | [electric-water-heater.md](Spec/03-living/electric-water-heater.md) | ✅ | v1.1 | 2026-11-30 |
 | [electrical.md](Spec/03-living/electrical.md) | ✅ | v1.0 | 2026-11-30 |
@@ -322,7 +321,7 @@
 | [gas-stove.md](Spec/03-living/gas-stove.md) | ✅ | v1.0 | 2026-11-30 |
 | [gas-water-heater.md](Spec/03-living/gas-water-heater.md) | ✅ | v1.1 | 2026-12-10 |
 | [hand-dryer.md](Spec/03-living/hand-dryer.md) | ✅ | v1.2 | 2026-12-10 |
-| [hand-warmer.md](Spec/03-living/hand-warmer.md) | ✅ | v1.0 | 2026-11-30 |
+| [hand-warmer.md](Spec/03-living/hand-warmer.md) | ✅ | v1.1 | 2026-12-16 |
 | [heater.md](Spec/03-living/heater.md) | ✅ | v1.2 | 2026-12-14 |
 | [heating-pad.md](Spec/03-living/heating-pad.md) | ✅ | v1.0 | 2026-11-30 |
 | [helmet.md](Spec/03-living/helmet.md) | ✅ | v1.0 | 2026-11-30 |
