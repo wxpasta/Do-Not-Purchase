@@ -391,7 +391,7 @@
 | [apple-accessory.md](Spec/05-daily-use/apple-accessory.md) | ✅ | v1.1 | 2026-12-10 |
 | [bath-towel.md](Spec/05-daily-use/bath-towel.md) | ✅ | v1.0 | 2026-12-11 |
 | [beauty-device.md](Spec/05-daily-use/beauty-device.md) | ✅ | v1.1 | 2026-12-10 |
-| [body-wash.md](Spec/05-daily-use/body-wash.md) | ✅ | v1.2 | 2026-12-16 |
+| [body-wash.md](Spec/05-daily-use/body-wash.md) | ✅ | v1.3 | 2026-12-16 |
 | [ceramics.md](Spec/05-daily-use/ceramics.md) | ✅ | v1.0 | 2026-11-30 |
 | [charging-cable.md](Spec/05-daily-use/charging-cable.md) | ✅ | v1.1 | 2026-12-10 |
 | [clogs.md](Spec/05-daily-use/clogs.md) | ✅ | v1.0 | 2026-12-08 |
