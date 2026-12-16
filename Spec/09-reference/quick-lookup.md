@@ -221,7 +221,7 @@
 | 宠物医院 | 不能买（人药用于动物） | 鹤壁市农业农村局 鹤农〔诊疗〕罚〔2026〕1 号（2026-08）：康淇宠物医院将人用药品用于动物等，罚 4.31 万元 | [服务 / 宠物医院](./../07-services/pet-hospital.md) |
 | 研学组团 | 不能买（无证经营旅行社业务） | 文旅部 2026 年第四批典型案例：广西正步研学，2025-08 隆林县文旅局没收违法所得并罚 3.1 万元 | [服务 / 研学](./../07-services/study-tour.md) |
 
-## 六、全量页入口（455 条，按目录）
+## 六、全量页入口（453 条，按目录）
 
 > 每个正文页一条直达链接；场景表里没有的，按目录往下翻。页码不含台账页 `evidence-backlog.md`。
 
@@ -366,7 +366,7 @@
 - [内衣 / 文胸 / 塑身衣：哪些不能买](../02-clothing/underwear.md)
 - [优衣库（UNIQLO）：哪些商品别买](../02-clothing/uniqlo.md)
 
-### 居家 / 家电 / 出行硬件（03-living，94 页）
+### 居家 / 家电 / 出行硬件（03-living，92 页）
 
 - [大疆（DJI）：哪些不能买](../03-living/dji.md)
 - [爱玛（AIMA）：哪些不能买](../03-living/aima.md)
@@ -375,8 +375,6 @@
 - [空气炸锅：哪些不能买](../03-living/air-fryer.md)
 - [空气净化器 / 新风机：哪些不能买](../03-living/air-purifier.md)
 - [浴室柜 / 卫浴家具：哪些不能买](../03-living/bathroom-cabinet.md)
-- [床单 / 床笠：哪些不能买＋怎么选（选购指南）](../03-living/bed-sheet.md)
-- [床品 / 四件套 / 枕芯：哪些不能买](../03-living/bedding.md)
 - [自行车：哪些不能买](../03-living/bicycle.md)
 - [毛毯 / 珊瑚绒 / 法兰绒 / 被芯：哪些不能买](../03-living/blanket.md)
 - [破壁机 / 料理机 / 豆浆机：哪些不能买](../03-living/blender.md)
@@ -395,7 +393,8 @@
 - [电动自行车充电器 / 锂电池充电器：哪些不能买](../03-living/e-bike-charger.md)
 - [电动自行车（小电驴）：哪些不能买](../03-living/e-bike.md)
 - [电动摩托车 / 轻便摩托车 / 正三轮车：哪些不能买](../03-living/e-motorcycle.md)
-- [电热毯 / 暖手宝 / 取暖小电器：哪些不能买](../03-living/electric-blanket.md)
+- [床上用品 / 四件套 / 床单 / 枕芯：哪些不能买＋怎么选](../03-living/bedding.md)
+- [电热毯 / 取暖小电器：哪些不能买](../03-living/electric-blanket.md)
 - [电风扇 / 空调扇 / 循环扇：哪些不能买](../03-living/electric-fan.md)
 - [电热水器 / 储水式热水器：哪些不能买](../03-living/electric-water-heater.md)
 - [电线电缆 / 开关插座 / 延长线：哪些不能买](../03-living/electrical.md)
@@ -434,7 +433,6 @@
 - [小牛电动（NIU）：哪些不能买](../03-living/niu.md)
 - [办公椅 / 人体工学椅：哪些不能买](../03-living/office-chair.md)
 - [电烤箱 / 烘烤器具 / 空气炸烤箱：哪些不能买](../03-living/oven.md)
-- [枕头 / 枕芯：哪些不能买](../03-living/pillow.md)
 - [电压力锅 / 多用途锅 / 电炖锅：哪些不能买](../03-living/pressure-cooker.md)
 - [钱皇（Kingsilk）：哪些不能买](../03-living/qianhuang.md)
 - [吸油烟机 / 集成灶：哪些不能买](../03-living/range-hood.md)
