@@ -31,7 +31,7 @@
 | **合计** | **453** | **100%** | — |
 
 - 分级以**页**为单位：A 级只表示该页「资料来源」节有 ≥2 条官方原文，**不代表点名表每一行都有文书**——`08-boycott` 的用工歧视 / 价值观类条目多以媒体调查为据，按行引用前须回到原链核对。
-- 全库外链 **3816** 条；官方原始链接 **2717** 条；自媒体/短视频转载链接 **45** 条。
+- 全库外链 **3820** 条；官方原始链接 **2717** 条；自媒体/短视频转载链接 **45** 条。
 - 仍含转载来源的页面 **29** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/biscuit.md`
@@ -368,7 +368,7 @@
 | [toilet.md](Spec/03-living/toilet.md) | ✅ | v1.2 | 2026-12-10 |
 | [ventilation-fan.md](Spec/03-living/ventilation-fan.md) | ✅ | v1.0 | 2026-11-30 |
 | [washing-machine.md](Spec/03-living/washing-machine.md) | ✅ | v1.1 | 2026-12-10 |
-| [water-dispenser.md](Spec/03-living/water-dispenser.md) | ✅ | v1.2 | 2026-12-16 |
+| [water-dispenser.md](Spec/03-living/water-dispenser.md) | ✅ | v1.3 | 2026-12-16 |
 | [water-purifier.md](Spec/03-living/water-purifier.md) | ✅ | v1.1 | 2026-11-30 |
 | [winter-sports.md](Spec/03-living/winter-sports.md) | ✅ | v1.0 | 2026-12-06 |
 | [xinyuan.md](Spec/03-living/xinyuan.md) | ✅ | v1.0 | 2026-11-30 |
