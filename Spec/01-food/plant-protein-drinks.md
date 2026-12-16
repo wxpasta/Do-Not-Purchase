@@ -87,6 +87,7 @@
 
 ## 相关
 
+- [coconut-water.md](coconut-water.md)：椰子水（真假椰子水，T/CNLI 001-2025）
 - [soy-products.md](soy-products.md)：豆腐 / 豆干 / 腐竹 / 豆浆 / 豆皮
 - [juice.md](juice.md)：果汁 / NFC / 果汁饮料
 - [carbonated-drinks.md](carbonated-drinks.md)：碳酸饮料 / 汽水 / 苏打水

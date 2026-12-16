@@ -14,6 +14,7 @@
 | 茶饮料（茶汤/调味/果汁茶） | GB/T 21733 | 茶多酚数值、咖啡因 ≥25 mg/kg（茶汤饮料） | [bottled-tea.md](./bottled-tea.md) |
 | 果汁 / NFC / 果汁饮料 | GB/T 31121 | 果汁含量 100%、棒曲霉素 ≤50 µg/kg | [juice.md](./juice.md) |
 | 植物蛋白饮料（豆奶、椰汁、杏仁露） | GB/T 30885、GB/T 31325 等 | 蛋白质不得低于标签标示 | [plant-protein-drinks.md](./plant-protein-drinks.md) |
+| 椰子水（含复原/NFC） | T/CNLI 001-2025（团体）＋GB 7101 | 配料仅"椰子水"；复原须标"复原"；不得含防腐剂/甜味剂 | [coconut-water.md](./coconut-water.md) |
 | 含乳饮料 / 乳酸菌饮料 | **GB/T 21732** | 蛋白 1.0 / 0.7 g/100g；活菌 ≥1×10⁶ CFU/mL | [dairy-drinks.md](./dairy-drinks.md) |
 | 含乳固态制品（奶片、干噎酸奶、奶皮） | DBS 15/002 等地方标准 | 蛋白质 **≥6.5 g/100g** | [dairy-drinks.md](./dairy-drinks.md) |
 | 咖啡类饮料（即饮） | **GB/T 30767** | 咖啡因 ≥200 mg/kg、固形物 ≥0.5 g/100 mL、须标咖啡因 | [coffee-drinks.md](./coffee-drinks.md) |
