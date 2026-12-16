@@ -107,7 +107,7 @@
 
 ## 相关
 
-- [phone-accessory.md](phone-accessory.md)：手机配件总页（充电器 / 数据线 / 充电宝）
+- [phone-charger.md](phone-charger.md)：手机配件总页（充电器 / 数据线 / 充电宝）
 - [phone-case.md](phone-case.md)：手机壳避坑页
 - [power-bank.md](power-bank.md)：充电宝 / 移动电源
 - [apple-accessory.md](apple-accessory.md)：苹果配件专页（MFi / MFM / 假冒原装）

@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **448** 页：✅ 完成 **448**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
+> 自动生成：`python3 scripts/status.py`。共 **446** 页：✅ 完成 **446**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 > 当前阶段：**E**（E1 发布闭环 → E2 证据存量分级 → E3 覆盖矩阵＋补页 → E4 月度官方 feed → E5 可读性 → E6 质量守门）；阶段 A–D 已收尾，设计见 `ROADMAP.md` v2.0。
 
@@ -8,16 +8,16 @@
 
 | 分类 | 总页 | ✅ 完成 | 🟡 部分 | 📄 骨架 | 完成率 |
 | ---- | ---: | ---: | ---: | ---: | ---: |
-| 食品 / 入口（`01-food`） | 102 | 102 | 0 | 0 | 100% |
+| 食品 / 入口（`01-food`） | 101 | 101 | 0 | 0 | 100% |
 | 服装（`02-clothing`） | 33 | 33 | 0 | 0 | 100% |
 | 居家 / 家电 / 出行硬件（`03-living`） | 89 | 89 | 0 | 0 | 100% |
 | 出行（`04-travel`） | 4 | 4 | 0 | 0 | 100% |
-| 日化 / 日用（`05-daily-use`） | 63 | 63 | 0 | 0 | 100% |
+| 日化 / 日用（`05-daily-use`） | 62 | 62 | 0 | 0 | 100% |
 | 儿童（`06-kids`） | 33 | 33 | 0 | 0 | 100% |
 | 服务 / 预付（`07-services`） | 33 | 33 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 87 | 87 | 0 | 0 | 100% |
-| **合计** | **448** | **448** | **0** | **0** | **100%** |
+| **合计** | **446** | **446** | **0** | **0** | **100%** |
 
 ## 二、证据质量看板
 
@@ -25,13 +25,13 @@
 
 | 证据等级 | 页数 | 占比 | 含义 |
 | ---- | ---: | ---: | ---- |
-| A | 395 | 88% | 可直接引用原始文书 |
+| A | 393 | 88% | 可直接引用原始文书 |
 | B | 49 | 11% | 权威媒体转述，可作依据 |
 | C | 4 | 1% | 需补官方文书（下一阶段 P0） |
-| **合计** | **448** | **100%** | — |
+| **合计** | **446** | **100%** | — |
 
 - 分级以**页**为单位：A 级只表示该页「资料来源」节有 ≥2 条官方原文，**不代表点名表每一行都有文书**——`08-boycott` 的用工歧视 / 价值观类条目多以媒体调查为据，按行引用前须回到原链核对。
-- 全库外链 **3814** 条；官方原始链接 **2708** 条；自媒体/短视频转载链接 **45** 条。
+- 全库外链 **3810** 条；官方原始链接 **2706** 条；自媒体/短视频转载链接 **45** 条。
 - 仍含转载来源的页面 **29** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/biscuit.md`
@@ -54,17 +54,17 @@
 
 | 目录 | 点名行 | 强锚点 | 至少含文书用语 |
 | ---- | ---: | ---: | ---: |
-| `01-food` | 970 | 589（61%） | 431（44%） |
+| `01-food` | 966 | 582（60%） | 428（44%） |
 | `02-clothing` | 207 | 7（3%） | 56（27%） |
 | `03-living` | 587 | 37（6%） | 218（37%） |
 | `04-travel` | 28 | 1（4%） | 7（25%） |
-| `05-daily-use` | 541 | 51（9%） | 236（44%） |
+| `05-daily-use` | 536 | 49（9%） | 234（44%） |
 | `06-kids` | 346 | 5（1%） | 123（36%） |
 | `07-services` | 150 | 50（33%） | 75（50%） |
 | `09-reference` | 120 | 1（1%） | 18（15%） |
-| **合计** | **2949** | **741（25%）** | **1164（39%）** |
+| **合计** | **2940** | **732（25%）** | **1159（39%）** |
 
-- 全库点名行 **2949** 条：行内带强锚点 **741** 条、带文书用语 **1164** 条；其余行靠本页来源节回溯。
+- 全库点名行 **2940** 条：行内带强锚点 **732** 条、带文书用语 **1159** 条；其余行靠本页来源节回溯。
 - 行内引用缺口最大的 6 页（≥6 行、不含索引目录，按无锚点行数降序），补文号优先从这里挑：
 
   - `Spec/06-kids/toys.md`（57 行，其中 57 行无强锚点）
@@ -109,7 +109,7 @@
 | P0 | 宠物食品 | [pet-food.md](Spec/01-food/pet-food.md) | ✅ | v1.2 | 2026-12-08 |
 | P1 | 食用油 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.2 | 2026-12-08 |
 | P1 | 大米 | [rice.md](Spec/01-food/rice.md) | ✅ | v1.2 | 2026-12-08 |
-| P1 | 酱油 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.5 | 2026-12-10 |
+| P1 | 酱油 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.6 | 2026-12-16 |
 | P1 | 蜂蜜 | [honey.md](Spec/01-food/honey.md) | ✅ | v1.6 | 2026-12-10 |
 | P1 | 月饼粽子包装 | [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | ✅ | v1.1 | 2026-12-08 |
 | P1 | 空气炸锅 | [air-fryer.md](Spec/03-living/air-fryer.md) | ✅ | v1.1 | 2026-11-30 |
@@ -149,7 +149,7 @@
 | [coffee.md](Spec/01-food/coffee.md) | ✅ | v2.2 | 2026-12-08 |
 | [cold-noodles.md](Spec/01-food/cold-noodles.md) | ✅ | v1.1 | 2026-12-10 |
 | [colorants.md](Spec/01-food/colorants.md) | ✅ | v1.0 | 2026-12-16 |
-| [condiment.md](Spec/01-food/condiment.md) | ✅ | v1.9 | 2026-12-10 |
+| [condiment.md](Spec/01-food/condiment.md) | ✅ | v1.10 | 2026-12-16 |
 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.2 | 2026-12-08 |
 | [cooking-wine.md](Spec/01-food/cooking-wine.md) | ✅ | v1.2 | 2026-12-10 |
 | [cotti.md](Spec/01-food/cotti.md) | ✅ | v1.1 | 2026-12-08 |
@@ -182,7 +182,7 @@
 | [jellyfish.md](Spec/01-food/jellyfish.md) | ✅ | v1.2 | 2026-12-10 |
 | [jubaoyuan.md](Spec/01-food/jubaoyuan.md) | ✅ | v1.0 | 2026-12-09 |
 | [juice.md](Spec/01-food/juice.md) | ✅ | v1.5 | 2026-12-08 |
-| [kids-snacks.md](Spec/01-food/kids-snacks.md) | ✅ | v1.3 | 2026-12-08 |
+| [kids-snacks.md](Spec/01-food/kids-snacks.md) | ✅ | v1.4 | 2026-12-16 |
 | [lamb-skewers.md](Spec/01-food/lamb-skewers.md) | ✅ | v1.0 | 2026-12-08 |
 | [lemon-water.md](Spec/01-food/lemon-water.md) | ✅ | v1.1 | 2026-12-08 |
 | [liquor.md](Spec/01-food/liquor.md) | ✅ | v1.6 | 2026-12-10 |
@@ -213,14 +213,13 @@
 | [rice.md](Spec/01-food/rice.md) | ✅ | v1.2 | 2026-12-08 |
 | [salt.md](Spec/01-food/salt.md) | ✅ | v1.0 | 2026-12-10 |
 | [sams.md](Spec/01-food/sams.md) | ✅ | v1.2 | 2026-12-08 |
-| [seasoning.md](Spec/01-food/seasoning.md) | ✅ | v1.3 | 2026-12-10 |
 | [seaweed.md](Spec/01-food/seaweed.md) | ✅ | v1.0 | 2026-12-10 |
 | [shanzhai-food.md](Spec/01-food/shanzhai-food.md) | ✅ | v1.1 | 2026-12-08 |
 | [shrimp.md](Spec/01-food/shrimp.md) | ✅ | v1.1 | 2026-12-08 |
 | [solid-beverage.md](Spec/01-food/solid-beverage.md) | ✅ | v1.0 | 2026-12-10 |
 | [soy-products.md](Spec/01-food/soy-products.md) | ✅ | v1.4 | 2026-12-08 |
-| [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.5 | 2026-12-10 |
-| [spice.md](Spec/01-food/spice.md) | ✅ | v1.3 | 2026-12-10 |
+| [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.6 | 2026-12-16 |
+| [spice.md](Spec/01-food/spice.md) | ✅ | v1.4 | 2026-12-16 |
 | [spicy-strips.md](Spec/01-food/spicy-strips.md) | ✅ | v1.1 | 2026-12-08 |
 | [steamed-bun.md](Spec/01-food/steamed-bun.md) | ✅ | v1.1 | 2026-12-10 |
 | [sugar-coated-fruit.md](Spec/01-food/sugar-coated-fruit.md) | ✅ | v1.0 | 2026-12-10 |
@@ -425,7 +424,6 @@
 | [oem-licensed.md](Spec/05-daily-use/oem-licensed.md) | ✅ | v1.1 | 2026-12-10 |
 | [pc-parts.md](Spec/05-daily-use/pc-parts.md) | ✅ | v1.0 | 2026-11-30 |
 | [pet-supplies.md](Spec/05-daily-use/pet-supplies.md) | ✅ | v1.0 | 2026-12-01 |
-| [phone-accessory.md](Spec/05-daily-use/phone-accessory.md) | ✅ | v1.1 | 2026-12-10 |
 | [phone-case.md](Spec/05-daily-use/phone-case.md) | ✅ | v1.1 | 2026-12-10 |
 | [phone-charger.md](Spec/05-daily-use/phone-charger.md) | ✅ | v1.0 | 2026-12-03 |
 | [power-bank.md](Spec/05-daily-use/power-bank.md) | ✅ | v1.1 | 2026-12-03 |

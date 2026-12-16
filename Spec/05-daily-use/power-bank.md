@@ -86,4 +86,4 @@
 
 - [phone-charger.md](phone-charger.md)：手机充电头 / 电源适配器
 - [charging-cable.md](charging-cable.md)：手机充电线 / 数据线
-- [phone-accessory.md](phone-accessory.md)：手机配件总页
+- [phone-charger.md](phone-charger.md)：手机配件总页

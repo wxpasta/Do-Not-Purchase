@@ -103,6 +103,6 @@
 
 ## 相关
 
-- [phone-accessory.md](phone-accessory.md)：手机配件总页（充电器 / 数据线 / 充电宝的 CCC 与假冒问题）
+- [phone-charger.md](phone-charger.md)：手机配件总页（充电器 / 数据线 / 充电宝的 CCC 与假冒问题）
 - [apple-accessory.md](apple-accessory.md)：苹果配件专页（假冒原装、MFi / MFM）
 - [daily-items.md](daily-items.md)：日常小物件总页

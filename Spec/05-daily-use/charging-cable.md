@@ -107,6 +107,6 @@
 ## 相关
 
 - [phone-charger.md](phone-charger.md)：手机充电头 / 电源适配器
-- [phone-accessory.md](phone-accessory.md)：手机配件总页
+- [phone-charger.md](phone-charger.md)：手机配件总页
 - [phone-case.md](phone-case.md)：手机壳避坑页
 - [power-bank.md](power-bank.md)：充电宝 / 移动电源

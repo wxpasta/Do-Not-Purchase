@@ -2,7 +2,7 @@
 
 > 版本：v1.3｜状态：✅ 完成｜更新：2026-12-10
 
-> 结论：**全库 448 页里，346 页至少引了一个标准号，102 页一个都没有——52 页真缺口已全部补完。** 剩下这 57 页不是"漏了"，是**本来就没有产品标准可认**：服务 33、索引 13、抵制 4、出行 3，加上空气清新剂、地漏、驱蚊、授权贴牌 4 页（结论已如实写明"没有强制产品标准"）。食品与儿童域已做到 100% 有标准号。
+> 结论：**全库 446 页里，344 页至少引了一个标准号，102 页一个都没有——52 页真缺口已全部补完。** 剩下这 57 页不是"漏了"，是**本来就没有产品标准可认**：服务 33、索引 13、抵制 4、出行 3，加上空气清新剂、地漏、驱蚊、授权贴牌 4 页（结论已如实写明"没有强制产品标准"）。食品与儿童域已做到 100% 有标准号。
 
 ## 一、怎么查的
 
@@ -26,18 +26,18 @@ PY
 
 | 域 | 页数 | 无标准号页 | 占比 | 性质 |
 | ---- | ---- | ---- | ---- | ---- |
-| 01 食品 | 102 | **0** | 0% | 批次 315 补齐，批次 326–335 新增 14 页均自带标准号 |
+| 01 食品 | 101 | **0** | 0% | 批次 315 补齐，批次 326–335 新增 14 页均自带标准号 |
 | 02 穿 | 33 | **0** | 0% | 全覆盖 |
 | 03 家电／家居 | 89 | 2 | 2% | 批次 314 已补 20 页；余 2 页确认无产品标准 |
 | 04 出行 | 4 | 4 | 100% | 业态正常 |
-| 05 日用 | 63 | 4 | 6% | 批次 313 已补 23 页；余 2 页确认无产品标准 |
+| 05 日用 | 62 | 4 | 6% | 批次 313 已补 23 页；余 2 页确认无产品标准 |
 | 06 儿童 | 33 | **0** | 0% | 批次 315 补齐 |
 | 07 服务 | 33 | 33 | 100% | 业态正常 |
 | 08 抵制 | 4 | 4 | 100% | 业态正常 |
 | 09 索引 | 87 | 55 | 63% | 索引页正常（新增 5 页通报落表页无标准号） |
-| **合计** | **448** | **102** | **23%** | **真缺口 0 页** |
+| **合计** | **446** | **102** | **23%** | **真缺口 0 页** |
 
-标准号出现频次：GB 1833 处、GB/T 470 处、QB/T 106 处、FZ/T 81 处、Q/ 34 处、NY/T 5 处、T/ 2 处。
+标准号出现频次：GB 1825 处、GB/T 469 处、QB/T 106 处、FZ/T 81 处、Q/ 34 处、NY/T 5 处、T/ 2 处。
 
 **两个结论直接看得出来：**
 
@@ -100,7 +100,7 @@ PY
 | 页 | 补进的关键依据 |
 | ---- | ---- |
 | [infant-formula](../01-food/infant-formula.md) | GB 10765／GB 10767／GB 10769＋配方注册号"国食注字 YP" |
-| [seasoning](../01-food/seasoning.md) | GB 2717 酱油／GB 2719 食醋／GB 2718 酱／GB 31644 复合调味料／GB 2721 食盐／GB 2720 味精 |
+| [seasoning](../01-food/spice.md) | GB 2717 酱油／GB 2719 食醋／GB 2718 酱／GB 31644 复合调味料／GB 2721 食盐／GB 2720 味精 |
 | [restaurant-food](../01-food/restaurant-food.md) | 经营许可项目＋GB 31654＋GB 14934 消毒餐饮具 |
 | [supplements](../01-food/supplements.md) | 注册"国食健注"／备案"食健备"＋GB 17405 |
 | [mixue](../01-food/mixue.md) | 门店许可＋GB 31654；如实说明"没有现制饮品产品国标" |
@@ -118,7 +118,7 @@ PY
 | [shampoo](../05-daily-use/shampoo.md)、[body-wash](../05-daily-use/body-wash.md)、[face-cream](../05-daily-use/face-cream.md)、[sunscreen](../05-daily-use/sunscreen.md)、[mask](../05-daily-use/mask.md)、[cosmetics](../05-daily-use/cosmetics.md) | 《化妆品安全技术规范（2015 年版）》为强制依据；标签须符合 GB 5296.3（消费品使用说明·化妆品通用标签） |
 | [contact-lens](../05-daily-use/contact-lens.md) | 属第三类医疗器械，按《医疗器械监督管理条例》＋注册证号验真 |
 | [toothbrush](../05-daily-use/toothbrush.md) | GB 19342（牙刷）为产品标准，毛束强度与规格是硬项 |
-| [charging-cable](../05-daily-use/charging-cable.md)、[phone-case](../05-daily-use/phone-case.md)、[phone-accessory](../05-daily-use/phone-accessory.md)、[apple-accessory](../05-daily-use/apple-accessory.md)、[earphones](../05-daily-use/earphones.md) | GB 4943.1（音视频、信息技术设备安全）＋GB 31241（便携式电子产品锂电池安全） |
+| [charging-cable](../05-daily-use/charging-cable.md)、[phone-case](../05-daily-use/phone-case.md)、[phone-charger](../05-daily-use/phone-charger.md)、[apple-accessory](../05-daily-use/apple-accessory.md)、[earphones](../05-daily-use/earphones.md) | GB 4943.1（音视频、信息技术设备安全）＋GB 31241（便携式电子产品锂电池安全） |
 | [hairdryer](../05-daily-use/hairdryer.md)、[garment-steamer](../05-daily-use/garment-steamer.md)、[beauty-device](../05-daily-use/beauty-device.md)、[foot-bath](../05-daily-use/foot-bath.md) | GB 4706 系列（家用和类似用途电器的安全），CCC 强制认证 |
 | [gold](../05-daily-use/gold.md) | GB 11887（首饰 贵金属纯度的规定及命名方法） |
 | [mosquito](../05-daily-use/mosquito.md) | 卫生杀虫剂须农药登记证号，非普通日用品 |
@@ -138,7 +138,7 @@ PY
 | 页 | 该补什么 |
 | ---- | ---- |
 | [infant-formula](../01-food/infant-formula.md) | GB 10765（婴儿配方食品）、GB 10767（较大婴儿和幼儿配方食品）——**这是本清单里最该立刻补的一页**，婴配是配方注册＋强制国标双约束的品类 |
-| [seasoning](../01-food/seasoning.md) | 酱油 GB 2717、食醋 GB 2719、酱 GB 2718 |
+| [seasoning](../01-food/spice.md) | 酱油 GB 2717、食醋 GB 2719、酱 GB 2718 |
 | [restaurant-food](../01-food/restaurant-food.md) | GB 31654（餐饮服务通用卫生规范） |
 | [supplements](../01-food/supplements.md) | 保健食品须"蓝帽子"＋GB 17405（保健食品良好生产规范） |
 | [study-lamp](../06-kids/study-lamp.md) | GB 7000.1 系列＋GB/T 9473（读写作业台灯性能） |
@@ -156,7 +156,7 @@ PY
 
 ## 资料来源
 
-- 数据来源：本仓库自检正则脚本（本页第一节给出可复现命令），扫描对象为 `Spec/**/*.md` 全部 448 页（已排除 `Spec/09-reference/evidence-backlog.md` 这一非页面文件；统计口径与 `scripts/status.py` 一致）
+- 数据来源：本仓库自检正则脚本（本页第一节给出可复现命令），扫描对象为 `Spec/**/*.md` 全部 446 页（已排除 `Spec/09-reference/evidence-backlog.md` 这一非页面文件；统计口径与 `scripts/status.py` 一致）
 - [国家标准全文公开系统（现行 GB／GB/T 全文查询）](https://openstd.samr.gov.cn/bzgk/gb/)
 - [全国标准信息公共服务平台（含 QB/T、FZ/T、NY/T 行业标准检索）](https://std.samr.gov.cn/)
 - [企业标准信息公共服务平台（Q/ 企标自我声明公开查询）](https://www.cpbz.gov.cn/)
