@@ -221,7 +221,7 @@
 | 宠物医院 | 不能买（人药用于动物） | 鹤壁市农业农村局 鹤农〔诊疗〕罚〔2026〕1 号（2026-08）：康淇宠物医院将人用药品用于动物等，罚 4.31 万元 | [服务 / 宠物医院](./../07-services/pet-hospital.md) |
 | 研学组团 | 不能买（无证经营旅行社业务） | 文旅部 2026 年第四批典型案例：广西正步研学，2025-08 隆林县文旅局没收违法所得并罚 3.1 万元 | [服务 / 研学](./../07-services/study-tour.md) |
 
-## 六、全量页入口（448 条，按目录）
+## 六、全量页入口（450 条，按目录）
 
 > 每个正文页一条直达链接；场景表里没有的，按目录往下翻。页码不含台账页 `evidence-backlog.md`。
 
@@ -465,7 +465,7 @@
 - [少买——出行 / 交通避坑](../04-travel/travel-pitfalls.md)
 - [跟团游 / 旅行社 / 低价团：哪些不能买](../04-travel/travel-agency.md)
 
-### 日化 / 日用（05-daily-use，62 页）
+### 日化 / 日用（05-daily-use，63 页）
 
 - [苹果配件（数据线 / 充电头 / MagSafe / 耳机 / 壳膜）：哪些不能买](../05-daily-use/apple-accessory.md)
 - [家用美容仪 / 射频仪 / 脱毛仪：哪些不能买](../05-daily-use/beauty-device.md)
@@ -477,7 +477,7 @@
 - [锅具 / 不粘锅 / “纯钛锅”：哪些不能买](../05-daily-use/cookware.md)
 - [化妆品 / 护肤品 / 染发防晒：哪些不能买](../05-daily-use/cosmetics.md)
 - [砧板 / 菜板：哪些不能买](../05-daily-use/cutting-board.md)
-- [日化（洗衣液 / 洗护 / 牙膏 / 抑菌消毒）：哪些不能买](../05-daily-use/daily-chemical.md)
+- [日化（洗衣液 / 洗护 / 牙膏 / 抑菌消毒）：哪些不能买](../05-daily-use/detergent-liquid.md)
 - [少买——日常小物件避坑](../05-daily-use/daily-items.md)
 - [洗衣液 / 洗衣凝珠：哪些不能买](../05-daily-use/detergent-liquid.md)
 - [一次性杯 / 餐具 / 打包盒：哪些不能买](../05-daily-use/disposable-tableware.md)
@@ -514,6 +514,8 @@
 - [插线板 / 延长线插座 / 转换器：哪些不能买](../05-daily-use/power-strip.md)
 - [电焊防护服 / 焊接面罩 / 安全帽：哪些不能买](../05-daily-use/protective-gear.md)
 - [洗发水 / 护发素 / 发膜：哪些不能买](../05-daily-use/shampoo.md)
+- [牙膏：哪些不能买](../05-daily-use/toothpaste.md)
+- [消毒产品 / 抑菌剂：哪些不能买](../05-daily-use/disinfectant.md)
 - [电动剃须刀 / 理发器：哪些不能买](../05-daily-use/shaver.md)
 - [拖鞋（家居 / 浴室 / 外穿）：哪些不能买](../05-daily-use/slippers.md)
 - [凉鞋 / 凉拖（儿童与成人）：哪些不能买](../05-daily-use/sandals.md)
