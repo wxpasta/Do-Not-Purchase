@@ -221,7 +221,7 @@
 | 宠物医院 | 不能买（人药用于动物） | 鹤壁市农业农村局 鹤农〔诊疗〕罚〔2026〕1 号（2026-08）：康淇宠物医院将人用药品用于动物等，罚 4.31 万元 | [服务 / 宠物医院](./../07-services/pet-hospital.md) |
 | 研学组团 | 不能买（无证经营旅行社业务） | 文旅部 2026 年第四批典型案例：广西正步研学，2025-08 隆林县文旅局没收违法所得并罚 3.1 万元 | [服务 / 研学](./../07-services/study-tour.md) |
 
-## 六、全量页入口（453 条，按目录）
+## 六、全量页入口（454 条，按目录）
 
 > 每个正文页一条直达链接；场景表里没有的，按目录往下翻。页码不含台账页 `evidence-backlog.md`。
 
@@ -371,7 +371,7 @@
 - [内衣 / 文胸 / 塑身衣：哪些不能买](../02-clothing/underwear.md)
 - [优衣库（UNIQLO）：哪些商品别买](../02-clothing/uniqlo.md)
 
-### 居家 / 家电 / 出行硬件（03-living，89 页）
+### 居家 / 家电 / 出行硬件（03-living，90 页）
 
 - [大疆（DJI）：哪些不能买](../03-living/dji.md)
 - [爱玛（AIMA）：哪些不能买](../03-living/aima.md)
@@ -404,7 +404,8 @@
 - [电热水器 / 储水式热水器：哪些不能买](../03-living/electric-water-heater.md)
 - [电线电缆 / 开关插座 / 延长线：哪些不能买](../03-living/electrical.md)
 - [倒闭 / 停摆车企：哪些牌子、哪些车不能买](../03-living/ev-bankrupt-brands.md)
-- [水龙头 / 花洒：哪些不能买](../03-living/faucet-shower.md)
+- [水龙头 / 水嘴：哪些不能买](../03-living/faucet-shower.md)
+- [花洒 / 淋浴器 / 花洒套装：哪些不能买（GB 28378-2019）](../03-living/shower-set.md)
 - [洗地机 / 吸拖一体机 / 电动拖把：哪些不能买](../03-living/floor-scrubber.md)
 - [富安娜（FUANNA）：哪些不能买](../03-living/fuanna.md)
 - [家具 / 板材 / 定制柜：哪些不能买](../03-living/furniture.md)
