@@ -545,3 +545,10 @@
 - **2026-11-30 全库清零**：`253 pages | done 253 part 0 skeleton 0`，🟡 0 页。
 - 本轮最后清零的 7 页：`03-living/humidifier`(v1.3)、`03-living/dehumidifier`(v0.8)、`03-living/curtain-rug`(v0.8)、`03-living/microwave`(v0.8)、`03-living/air-purifier`(v0.8)、`03-living/mite-cleaner`(v0.8)、`03-living/robot-vacuum`(v0.9)、`03-living/hand-dryer`(v1.1)、`05-daily-use/laptop`(v0.8)、`05-daily-use/smartphone`(v0.8)、`05-daily-use/wearable`(v0.8)、`07-services/marriage-agency`(v1.0)、`06-kids/kids-cup`(v0.8)、`06-kids/watch`(v0.8)、`06-kids/diapers`(v0.9)。
 - 口径不变：抽检不合格＝单批次/单型号；召回按批次；媒体/投诉类只作线索，不进“不能买”结论。
+
+### 生产属性缺口（2026-12-17 新增体检项）
+
+`scripts/audit_production.py` 已挂进 `ci_local.py`（只报告）：判据是「品牌 ≠ 标称生产单位，且行内未写 代工/贴牌/委托/自产」。首轮结果 **19 行 / 11 页**。
+- 已修：`03-living/shower-set.md`（古牛、超人、金源达三行标注贴牌/代工，并新增第五节「生产属性」表）；`BRANDS.md` 第四节扩到花洒品类 7 个品牌。
+- 待人工判断：`01-food/jubaoyuan.md`（店名而非品牌，可豁免）、`05-daily-use/hand-wash.md`、`soap.md`、`towel.md`、`01-food/dairy-guide.md`、`bottled-tea.md`、`condiment.md`、`03-living/heater.md` 等——需按通报"标称生产单位"一栏逐条补，不能靠脚本猜。
+
