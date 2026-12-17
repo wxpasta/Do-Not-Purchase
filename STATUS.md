@@ -102,7 +102,7 @@
 | P0 | 婴儿纸尿裤 | [diapers.md](Spec/06-kids/diapers.md) | ✅ | v0.9 | 2026-11-30 |
 | P0 | 学生文具/书包/书皮 | [school-supplies.md](Spec/06-kids/school-supplies.md) | ✅ | v1.3 | 2026-12-17 |
 | P0 | 护眼台灯 | [study-lamp.md](Spec/06-kids/study-lamp.md) | ✅ | v1.1 | 2026-12-10 |
-| P0 | 充电宝/锂电池 | [power-bank.md](Spec/05-daily-use/power-bank.md) | ✅ | v1.2 | 2026-12-17 |
+| P0 | 充电宝/锂电池 | [power-bank.md](Spec/05-daily-use/power-bank.md) | ✅ | v1.3 | 2026-12-17 |
 | P0 | 燃气灶/热水器 | `Spec/03-living/gas-appliance.md` | ❌ 未建 | — | — |
 | P0 | 家用净水器 | [water-purifier.md](Spec/03-living/water-purifier.md) | ✅ | v1.1 | 2026-11-30 |
 | P0 | 保健品 | [supplements.md](Spec/01-food/supplements.md) | ✅ | v1.6 | 2026-12-10 |
@@ -432,7 +432,7 @@
 | [pet-supplies.md](Spec/05-daily-use/pet-supplies.md) | ✅ | v1.0 | 2026-12-01 |
 | [phone-case.md](Spec/05-daily-use/phone-case.md) | ✅ | v1.1 | 2026-12-10 |
 | [phone-charger.md](Spec/05-daily-use/phone-charger.md) | ✅ | v1.0 | 2026-12-03 |
-| [power-bank.md](Spec/05-daily-use/power-bank.md) | ✅ | v1.2 | 2026-12-17 |
+| [power-bank.md](Spec/05-daily-use/power-bank.md) | ✅ | v1.3 | 2026-12-17 |
 | [power-strip.md](Spec/05-daily-use/power-strip.md) | ✅ | v1.0 | 2026-11-30 |
 | [protective-gear.md](Spec/05-daily-use/protective-gear.md) | ✅ | v1.2 | 2026-12-14 |
 | [sandals.md](Spec/05-daily-use/sandals.md) | ✅ | v1.0 | 2026-12-08 |
