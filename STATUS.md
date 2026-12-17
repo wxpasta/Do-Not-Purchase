@@ -31,7 +31,7 @@
 | **合计** | **456** | **100%** | — |
 
 - 分级以**页**为单位：A 级只表示该页「资料来源」节有 ≥2 条官方原文，**不代表点名表每一行都有文书**——`08-boycott` 的用工歧视 / 价值观类条目多以媒体调查为据，按行引用前须回到原链核对。
-- 全库外链 **3880** 条；官方原始链接 **2748** 条；自媒体/短视频转载链接 **47** 条。
+- 全库外链 **3883** 条；官方原始链接 **2750** 条；自媒体/短视频转载链接 **47** 条。
 - 仍含转载来源的页面 **31** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/biscuit.md`
@@ -435,7 +435,7 @@
 | [power-bank.md](Spec/05-daily-use/power-bank.md) | ✅ | v1.3 | 2026-12-17 |
 | [power-strip.md](Spec/05-daily-use/power-strip.md) | ✅ | v1.0 | 2026-11-30 |
 | [protective-gear.md](Spec/05-daily-use/protective-gear.md) | ✅ | v1.2 | 2026-12-14 |
-| [router.md](Spec/05-daily-use/router.md) | ✅ | v1.0 | 2026-12-18 |
+| [router.md](Spec/05-daily-use/router.md) | ✅ | v1.1 | 2026-12-18 |
 | [sandals.md](Spec/05-daily-use/sandals.md) | ✅ | v1.0 | 2026-12-08 |
 | [shampoo.md](Spec/05-daily-use/shampoo.md) | ✅ | v1.1 | 2026-12-10 |
 | [shaver.md](Spec/05-daily-use/shaver.md) | ✅ | v1.0 | 2026-11-30 |
