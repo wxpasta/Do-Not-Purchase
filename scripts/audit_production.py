@@ -33,7 +33,8 @@ SECTION = re.compile(r"^##\s+([一二三四五六七八九十]+)、", re.M)
 ROMAN = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5,
          "六": 6, "七": 7, "八": 8, "九": 9, "十": 10}
 
-MARK_WORDS = ("代工", "贴牌", "委托", "授权", "自产", "生产商", "持证", "品牌方即", "同一主体")
+MARK_WORDS = ("代工", "贴牌", "委托", "授权", "自产", "生产商", "持证", "品牌方即",
+              "同一主体", "品牌方非制造方")
 # 品牌后缀，用来把「古牛」这类名字从主体里比对
 STRIP = ("有限公司", "股份", "集团", "科技", "实业", "卫浴", "电器", "厨卫", "发展")
 
@@ -41,6 +42,11 @@ STRIP = ("有限公司", "股份", "集团", "科技", "实业", "卫浴", "电�
 def norm(s):
     s = s.strip().strip("*").replace("（", "(").replace("）", ")")
     return s
+
+
+def core_name(s):
+    """去掉括号补充（如「聚宝源(牛街)」「聊城顺香园调味品厂(拼多多)」）再比对。"""
+    return re.sub(r"[（(][^）)]*[）)]", "", s).strip()
 
 
 MAKER = ("有限公司", "股份", "集团", "厂", "科技", "实业", "制造", "工业")
@@ -86,7 +92,7 @@ def main():
                 continue  # 主体不是生产企业名，跳过（受检/销售/试验来源不算）
             if any(w in subject for w in SELLER):
                 continue
-            b = brand.split()[0]
+            b = core_name(brand.split()[0]) or brand.split()[0]
             core = b
             for suf in STRIP:
                 core = core.replace(suf, "")
