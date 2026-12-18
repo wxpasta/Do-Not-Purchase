@@ -31,7 +31,7 @@
 | **合计** | **468** | **100%** | — |
 
 - 分级以**页**为单位：A 级只表示该页「资料来源」节有 ≥2 条官方原文，**不代表点名表每一行都有文书**——`08-boycott` 的用工歧视 / 价值观类条目多以媒体调查为据，按行引用前须回到原链核对。
-- 全库外链 **3977** 条；官方原始链接 **2795** 条；自媒体/短视频转载链接 **53** 条。
+- 全库外链 **3981** 条；官方原始链接 **2799** 条；自媒体/短视频转载链接 **53** 条。
 - 仍含转载来源的页面 **37** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/biscuit.md`
@@ -294,7 +294,7 @@
 | [bedding.md](Spec/03-living/bedding.md) | ✅ | v1.3 | 2026-12-16 |
 | [bicycle.md](Spec/03-living/bicycle.md) | ✅ | v1.0 | 2026-11-30 |
 | [blanket.md](Spec/03-living/blanket.md) | ✅ | v1.0 | 2026-11-30 |
-| [blender.md](Spec/03-living/blender.md) | ✅ | v1.0 | 2026-11-30 |
+| [blender.md](Spec/03-living/blender.md) | ✅ | v1.1 | 2026-12-18 |
 | [board-paint.md](Spec/03-living/board-paint.md) | ✅ | v1.0 | 2026-11-30 |
 | [boyang.md](Spec/03-living/boyang.md) | ✅ | v1.0 | 2026-11-30 |
 | [canhuaniangniang.md](Spec/03-living/canhuaniangniang.md) | ✅ | v1.0 | 2026-11-30 |
@@ -362,7 +362,7 @@
 | [shower-set.md](Spec/03-living/shower-set.md) | ✅ | v1.0 | 2026-12-17 |
 | [shuixing.md](Spec/03-living/shuixing.md) | ✅ | v1.1 | 2026-12-10 |
 | [silk-quilt.md](Spec/03-living/silk-quilt.md) | ✅ | v1.0 | 2026-11-30 |
-| [small-heater.md](Spec/03-living/small-heater.md) | ✅ | v1.0 | 2026-11-30 |
+| [small-heater.md](Spec/03-living/small-heater.md) | ✅ | v1.1 | 2026-12-18 |
 | [smart-lock.md](Spec/03-living/smart-lock.md) | ✅ | v1.1 | 2026-11-30 |
 | [sofa.md](Spec/03-living/sofa.md) | ✅ | v1.0 | 2026-11-30 |
 | [sterilizer-cabinet.md](Spec/03-living/sterilizer-cabinet.md) | ✅ | v1.0 | 2026-12-18 |
@@ -417,7 +417,7 @@
 | [food-container.md](Spec/05-daily-use/food-container.md) | ✅ | v1.1 | 2026-12-18 |
 | [food-wrap.md](Spec/05-daily-use/food-wrap.md) | ✅ | v1.0 | 2026-11-30 |
 | [foot-bath.md](Spec/05-daily-use/foot-bath.md) | ✅ | v1.2 | 2026-12-18 |
-| [garment-steamer.md](Spec/05-daily-use/garment-steamer.md) | ✅ | v1.1 | 2026-12-10 |
+| [garment-steamer.md](Spec/05-daily-use/garment-steamer.md) | ✅ | v1.2 | 2026-12-18 |
 | [glasses.md](Spec/05-daily-use/glasses.md) | ✅ | v1.2 | 2026-12-18 |
 | [gold.md](Spec/05-daily-use/gold.md) | ✅ | v1.1 | 2026-12-10 |
 | [hairdryer.md](Spec/05-daily-use/hairdryer.md) | ✅ | v1.2 | 2026-12-18 |
@@ -442,7 +442,7 @@
 | [phone-case.md](Spec/05-daily-use/phone-case.md) | ✅ | v1.1 | 2026-12-10 |
 | [phone-charger.md](Spec/05-daily-use/phone-charger.md) | ✅ | v1.0 | 2026-12-03 |
 | [power-bank.md](Spec/05-daily-use/power-bank.md) | ✅ | v1.3 | 2026-12-17 |
-| [power-strip.md](Spec/05-daily-use/power-strip.md) | ✅ | v1.0 | 2026-11-30 |
+| [power-strip.md](Spec/05-daily-use/power-strip.md) | ✅ | v1.1 | 2026-12-18 |
 | [protective-gear.md](Spec/05-daily-use/protective-gear.md) | ✅ | v1.2 | 2026-12-14 |
 | [router.md](Spec/05-daily-use/router.md) | ✅ | v1.1 | 2026-12-18 |
 | [sandals.md](Spec/05-daily-use/sandals.md) | ✅ | v1.0 | 2026-12-08 |
