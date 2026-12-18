@@ -170,7 +170,7 @@
 | [flour-noodles.md](Spec/01-food/flour-noodles.md) | ✅ | v1.6 | 2026-12-18 |
 | [food-safety.md](Spec/01-food/food-safety.md) | ✅ | v1.2 | 2026-12-08 |
 | [frozen-food.md](Spec/01-food/frozen-food.md) | ✅ | v1.2 | 2026-12-08 |
-| [fruits.md](Spec/01-food/fruits.md) | ✅ | v1.2 | 2026-12-14 |
+| [fruits.md](Spec/01-food/fruits.md) | ✅ | v1.3 | 2026-12-18 |
 | [fsmp.md](Spec/01-food/fsmp.md) | ✅ | v1.1 | 2026-12-10 |
 | [grilled-fish.md](Spec/01-food/grilled-fish.md) | ✅ | v1.0 | 2026-12-08 |
 | [ham-sausage.md](Spec/01-food/ham-sausage.md) | ✅ | v1.5 | 2026-12-13 |
@@ -212,7 +212,7 @@
 | [qixian.md](Spec/01-food/qixian.md) | ✅ | v1.1 | 2026-12-08 |
 | [quick-rice-noodles.md](Spec/01-food/quick-rice-noodles.md) | ✅ | v1.1 | 2026-12-08 |
 | [ready-to-eat-salad.md](Spec/01-food/ready-to-eat-salad.md) | ✅ | v1.0 | 2026-12-10 |
-| [restaurant-food.md](Spec/01-food/restaurant-food.md) | ✅ | v1.4 | 2026-12-10 |
+| [restaurant-food.md](Spec/01-food/restaurant-food.md) | ✅ | v1.5 | 2026-12-18 |
 | [reusable-tableware.md](Spec/01-food/reusable-tableware.md) | ✅ | v1.4 | 2026-12-18 |
 | [rice-cake.md](Spec/01-food/rice-cake.md) | ✅ | v1.0 | 2026-12-10 |
 | [rice.md](Spec/01-food/rice.md) | ✅ | v1.2 | 2026-12-08 |
