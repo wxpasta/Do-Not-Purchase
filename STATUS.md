@@ -31,7 +31,7 @@
 | **合计** | **468** | **100%** | — |
 
 - 分级以**页**为单位：A 级只表示该页「资料来源」节有 ≥2 条官方原文，**不代表点名表每一行都有文书**——`08-boycott` 的用工歧视 / 价值观类条目多以媒体调查为据，按行引用前须回到原链核对。
-- 全库外链 **3981** 条；官方原始链接 **2799** 条；自媒体/短视频转载链接 **53** 条。
+- 全库外链 **3984** 条；官方原始链接 **2802** 条；自媒体/短视频转载链接 **53** 条。
 - 仍含转载来源的页面 **37** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/biscuit.md`
@@ -115,7 +115,7 @@
 | P1 | 空气炸锅 | [air-fryer.md](Spec/03-living/air-fryer.md) | ✅ | v1.1 | 2026-11-30 |
 | P1 | 电饭煲/压力锅 | [rice-cooker.md](Spec/03-living/rice-cooker.md) | ✅ | v1.2 | 2026-12-18 |
 | P1 | 取暖器 | [heater.md](Spec/03-living/heater.md) | ✅ | v1.3 | 2026-12-17 |
-| P1 | 加湿器 | [humidifier.md](Spec/03-living/humidifier.md) | ✅ | v1.4 | 2026-12-10 |
+| P1 | 加湿器 | [humidifier.md](Spec/03-living/humidifier.md) | ✅ | v1.5 | 2026-12-18 |
 | P1 | 洗手液/消毒液 | [hand-wash.md](Spec/05-daily-use/hand-wash.md) | ✅ | v1.2 | 2026-12-17 |
 | P1 | 防晒霜 | [sunscreen.md](Spec/05-daily-use/sunscreen.md) | ✅ | v1.2 | 2026-12-10 |
 | P1 | 面膜 | [mask.md](Spec/05-daily-use/mask.md) | ✅ | v1.2 | 2026-12-14 |
@@ -288,7 +288,7 @@
 | [air-freshener.md](Spec/03-living/air-freshener.md) | ✅ | v1.1 | 2026-12-10 |
 | [air-fryer.md](Spec/03-living/air-fryer.md) | ✅ | v1.1 | 2026-11-30 |
 | [air-monitor.md](Spec/03-living/air-monitor.md) | ✅ | v1.0 | 2026-12-15 |
-| [air-purifier.md](Spec/03-living/air-purifier.md) | ✅ | v0.8 | 2026-11-30 |
+| [air-purifier.md](Spec/03-living/air-purifier.md) | ✅ | v0.9 | 2026-12-18 |
 | [bath-heater.md](Spec/03-living/bath-heater.md) | ✅ | v1.0 | 2026-12-18 |
 | [bathroom-cabinet.md](Spec/03-living/bathroom-cabinet.md) | ✅ | v1.0 | 2026-11-30 |
 | [bedding.md](Spec/03-living/bedding.md) | ✅ | v1.3 | 2026-12-16 |
@@ -314,7 +314,7 @@
 | [electric-blanket.md](Spec/03-living/electric-blanket.md) | ✅ | v1.5 | 2026-12-16 |
 | [electric-fan.md](Spec/03-living/electric-fan.md) | ✅ | v1.2 | 2026-12-18 |
 | [electric-water-blanket.md](Spec/03-living/electric-water-blanket.md) | ✅ | v1.0 | 2026-12-18 |
-| [electric-water-heater.md](Spec/03-living/electric-water-heater.md) | ✅ | v1.2 | 2026-12-18 |
+| [electric-water-heater.md](Spec/03-living/electric-water-heater.md) | ✅ | v1.3 | 2026-12-18 |
 | [electrical.md](Spec/03-living/electrical.md) | ✅ | v1.0 | 2026-11-30 |
 | [ev-bankrupt-brands.md](Spec/03-living/ev-bankrupt-brands.md) | ✅ | v1.1 | 2026-12-10 |
 | [faucet-shower.md](Spec/03-living/faucet-shower.md) | ✅ | v1.1 | 2026-12-17 |
@@ -333,7 +333,7 @@
 | [hengyuanxiang.md](Spec/03-living/hengyuanxiang.md) | ✅ | v1.0 | 2026-11-30 |
 | [home-fire-kit.md](Spec/03-living/home-fire-kit.md) | ✅ | v1.0 | 2026-12-15 |
 | [home-renovation.md](Spec/03-living/home-renovation.md) | ✅ | v1.1 | 2026-12-10 |
-| [humidifier.md](Spec/03-living/humidifier.md) | ✅ | v1.4 | 2026-12-10 |
+| [humidifier.md](Spec/03-living/humidifier.md) | ✅ | v1.5 | 2026-12-18 |
 | [induction-cooker.md](Spec/03-living/induction-cooker.md) | ✅ | v1.1 | 2026-12-18 |
 | [iron.md](Spec/03-living/iron.md) | ✅ | v1.2 | 2026-12-16 |
 | [kettle.md](Spec/03-living/kettle.md) | ✅ | v1.4 | 2026-12-16 |
@@ -396,7 +396,7 @@
 | ---- | ---- | ---- | ---- |
 | [apple-accessory.md](Spec/05-daily-use/apple-accessory.md) | ✅ | v1.1 | 2026-12-10 |
 | [bath-towel.md](Spec/05-daily-use/bath-towel.md) | ✅ | v1.0 | 2026-12-11 |
-| [beauty-device.md](Spec/05-daily-use/beauty-device.md) | ✅ | v1.1 | 2026-12-10 |
+| [beauty-device.md](Spec/05-daily-use/beauty-device.md) | ✅ | v1.2 | 2026-12-18 |
 | [body-wash.md](Spec/05-daily-use/body-wash.md) | ✅ | v1.4 | 2026-12-16 |
 | [ceramics.md](Spec/05-daily-use/ceramics.md) | ✅ | v1.0 | 2026-11-30 |
 | [charging-cable.md](Spec/05-daily-use/charging-cable.md) | ✅ | v1.1 | 2026-12-10 |
