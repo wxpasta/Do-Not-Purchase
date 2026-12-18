@@ -31,8 +31,8 @@
 | **合计** | **468** | **100%** | — |
 
 - 分级以**页**为单位：A 级只表示该页「资料来源」节有 ≥2 条官方原文，**不代表点名表每一行都有文书**——`08-boycott` 的用工歧视 / 价值观类条目多以媒体调查为据，按行引用前须回到原链核对。
-- 全库外链 **3965** 条；官方原始链接 **2791** 条；自媒体/短视频转载链接 **49** 条。
-- 仍含转载来源的页面 **33** 页，清单见 `README.md` 末尾说明；优先处理清单：
+- 全库外链 **3973** 条；官方原始链接 **2791** 条；自媒体/短视频转载链接 **53** 条。
+- 仍含转载来源的页面 **37** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/biscuit.md`
   - `Spec/01-food/canned-food.md`
@@ -46,7 +46,7 @@
   - `Spec/02-clothing/chinese-style.md`
   - `Spec/02-clothing/hosiery-leggings.md`
   - `Spec/02-clothing/knitwear.md`
-  - 其余 21 页见 `Spec/09-reference/backlog.md` 阶段 A 清单
+  - 其余 25 页见 `Spec/09-reference/backlog.md` 阶段 A 清单
 
 ### 行级引用覆盖率（启发式，不参与分级）
 
@@ -113,7 +113,7 @@
 | P1 | 蜂蜜 | [honey.md](Spec/01-food/honey.md) | ✅ | v1.6 | 2026-12-10 |
 | P1 | 月饼粽子包装 | [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | ✅ | v1.1 | 2026-12-08 |
 | P1 | 空气炸锅 | [air-fryer.md](Spec/03-living/air-fryer.md) | ✅ | v1.1 | 2026-11-30 |
-| P1 | 电饭煲/压力锅 | [rice-cooker.md](Spec/03-living/rice-cooker.md) | ✅ | v1.1 | 2026-11-30 |
+| P1 | 电饭煲/压力锅 | [rice-cooker.md](Spec/03-living/rice-cooker.md) | ✅ | v1.2 | 2026-12-18 |
 | P1 | 取暖器 | [heater.md](Spec/03-living/heater.md) | ✅ | v1.3 | 2026-12-17 |
 | P1 | 加湿器 | [humidifier.md](Spec/03-living/humidifier.md) | ✅ | v1.4 | 2026-12-10 |
 | P1 | 洗手液/消毒液 | [hand-wash.md](Spec/05-daily-use/hand-wash.md) | ✅ | v1.2 | 2026-12-17 |
@@ -312,7 +312,7 @@
 | [e-bike.md](Spec/03-living/e-bike.md) | ✅ | v1.2 | 2026-12-03 |
 | [e-motorcycle.md](Spec/03-living/e-motorcycle.md) | ✅ | v1.0 | 2026-12-03 |
 | [electric-blanket.md](Spec/03-living/electric-blanket.md) | ✅ | v1.5 | 2026-12-16 |
-| [electric-fan.md](Spec/03-living/electric-fan.md) | ✅ | v1.1 | 2026-11-30 |
+| [electric-fan.md](Spec/03-living/electric-fan.md) | ✅ | v1.2 | 2026-12-18 |
 | [electric-water-blanket.md](Spec/03-living/electric-water-blanket.md) | ✅ | v1.0 | 2026-12-18 |
 | [electric-water-heater.md](Spec/03-living/electric-water-heater.md) | ✅ | v1.1 | 2026-11-30 |
 | [electrical.md](Spec/03-living/electrical.md) | ✅ | v1.0 | 2026-11-30 |
@@ -334,7 +334,7 @@
 | [home-fire-kit.md](Spec/03-living/home-fire-kit.md) | ✅ | v1.0 | 2026-12-15 |
 | [home-renovation.md](Spec/03-living/home-renovation.md) | ✅ | v1.1 | 2026-12-10 |
 | [humidifier.md](Spec/03-living/humidifier.md) | ✅ | v1.4 | 2026-12-10 |
-| [induction-cooker.md](Spec/03-living/induction-cooker.md) | ✅ | v1.0 | 2026-11-30 |
+| [induction-cooker.md](Spec/03-living/induction-cooker.md) | ✅ | v1.1 | 2026-12-18 |
 | [iron.md](Spec/03-living/iron.md) | ✅ | v1.2 | 2026-12-16 |
 | [kettle.md](Spec/03-living/kettle.md) | ✅ | v1.4 | 2026-12-16 |
 | [lighting.md](Spec/03-living/lighting.md) | ✅ | v1.1 | 2026-12-14 |
@@ -347,12 +347,12 @@
 | [ninebot.md](Spec/03-living/ninebot.md) | ✅ | v1.0 | 2026-11-30 |
 | [niu.md](Spec/03-living/niu.md) | ✅ | v1.1 | 2026-12-10 |
 | [office-chair.md](Spec/03-living/office-chair.md) | ✅ | v1.1 | 2026-11-30 |
-| [oven.md](Spec/03-living/oven.md) | ✅ | v1.0 | 2026-11-30 |
+| [oven.md](Spec/03-living/oven.md) | ✅ | v1.1 | 2026-12-18 |
 | [pressure-cooker.md](Spec/03-living/pressure-cooker.md) | ✅ | v1.1 | 2026-12-10 |
 | [qianhuang.md](Spec/03-living/qianhuang.md) | ✅ | v1.0 | 2026-11-30 |
 | [range-hood.md](Spec/03-living/range-hood.md) | ✅ | v1.2 | 2026-12-18 |
 | [refrigerator.md](Spec/03-living/refrigerator.md) | ✅ | v1.2 | 2026-12-17 |
-| [rice-cooker.md](Spec/03-living/rice-cooker.md) | ✅ | v1.1 | 2026-11-30 |
+| [rice-cooker.md](Spec/03-living/rice-cooker.md) | ✅ | v1.2 | 2026-12-18 |
 | [robot-vacuum.md](Spec/03-living/robot-vacuum.md) | ✅ | v0.9 | 2026-11-30 |
 | [ruibai.md](Spec/03-living/ruibai.md) | ✅ | v1.0 | 2026-11-30 |
 | [ruide.md](Spec/03-living/ruide.md) | ✅ | v1.0 | 2026-11-30 |
