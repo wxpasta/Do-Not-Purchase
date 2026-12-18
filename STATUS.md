@@ -105,7 +105,7 @@
 | P0 | 充电宝/锂电池 | [power-bank.md](Spec/05-daily-use/power-bank.md) | ✅ | v1.3 | 2026-12-17 |
 | P0 | 燃气灶/热水器 | `Spec/03-living/gas-appliance.md` | ❌ 未建 | — | — |
 | P0 | 家用净水器 | [water-purifier.md](Spec/03-living/water-purifier.md) | ✅ | v1.2 | 2026-12-18 |
-| P0 | 保健品 | [supplements.md](Spec/01-food/supplements.md) | ✅ | v1.6 | 2026-12-10 |
+| P0 | 保健品 | [supplements.md](Spec/01-food/supplements.md) | ✅ | v1.7 | 2026-12-18 |
 | P0 | 宠物食品 | [pet-food.md](Spec/01-food/pet-food.md) | ✅ | v1.2 | 2026-12-08 |
 | P1 | 食用油 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.2 | 2026-12-08 |
 | P1 | 大米 | [rice.md](Spec/01-food/rice.md) | ✅ | v1.2 | 2026-12-08 |
@@ -164,9 +164,9 @@
 | [dried-noodles.md](Spec/01-food/dried-noodles.md) | ✅ | v1.1 | 2026-12-10 |
 | [dried-seafood.md](Spec/01-food/dried-seafood.md) | ✅ | v1.0 | 2026-12-10 |
 | [dried-vegetables.md](Spec/01-food/dried-vegetables.md) | ✅ | v1.2 | 2026-12-13 |
-| [eggs.md](Spec/01-food/eggs.md) | ✅ | v1.1 | 2026-12-08 |
+| [eggs.md](Spec/01-food/eggs.md) | ✅ | v1.2 | 2026-12-18 |
 | [energy-drinks.md](Spec/01-food/energy-drinks.md) | ✅ | v1.3 | 2026-12-08 |
-| [fish.md](Spec/01-food/fish.md) | ✅ | v1.3 | 2026-12-14 |
+| [fish.md](Spec/01-food/fish.md) | ✅ | v1.4 | 2026-12-18 |
 | [flour-noodles.md](Spec/01-food/flour-noodles.md) | ✅ | v1.6 | 2026-12-18 |
 | [food-safety.md](Spec/01-food/food-safety.md) | ✅ | v1.2 | 2026-12-08 |
 | [frozen-food.md](Spec/01-food/frozen-food.md) | ✅ | v1.2 | 2026-12-08 |
@@ -229,7 +229,7 @@
 | [steamed-bun.md](Spec/01-food/steamed-bun.md) | ✅ | v1.1 | 2026-12-10 |
 | [sugar-coated-fruit.md](Spec/01-food/sugar-coated-fruit.md) | ✅ | v1.0 | 2026-12-10 |
 | [sugar.md](Spec/01-food/sugar.md) | ✅ | v1.2 | 2026-12-10 |
-| [supplements.md](Spec/01-food/supplements.md) | ✅ | v1.6 | 2026-12-10 |
+| [supplements.md](Spec/01-food/supplements.md) | ✅ | v1.7 | 2026-12-18 |
 | [tea.md](Spec/01-food/tea.md) | ✅ | v1.5 | 2026-12-08 |
 | [vegetables.md](Spec/01-food/vegetables.md) | ✅ | v1.8 | 2026-12-14 |
 | [vermicelli.md](Spec/01-food/vermicelli.md) | ✅ | v1.1 | 2026-12-10 |
