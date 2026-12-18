@@ -1,6 +1,6 @@
 # 全局进度看板
 
-> 自动生成：`python3 scripts/status.py`。共 **457** 页：✅ 完成 **457**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
+> 自动生成：`python3 scripts/status.py`。共 **459** 页：✅ 完成 **459**｜🟡 部分点名 **0**｜📄 骨架 **0**，完成率 **100%**。
 > 版本规则：v0.1 骨架（无点名）→ v0.5 部分点名（≥1 主体）→ v1.0 完成（≥3 主体＋官方来源）→ 每轮 +0.1。
 > 当前阶段：**E**（E1 发布闭环 → E2 证据存量分级 → E3 覆盖矩阵＋补页 → E4 月度官方 feed → E5 可读性 → E6 质量守门）；阶段 A–D 已收尾，设计见 `ROADMAP.md` v2.0。
 
@@ -10,14 +10,14 @@
 | ---- | ---: | ---: | ---: | ---: | ---: |
 | 食品 / 入口（`01-food`） | 106 | 106 | 0 | 0 | 100% |
 | 服装（`02-clothing`） | 33 | 33 | 0 | 0 | 100% |
-| 居家 / 家电 / 出行硬件（`03-living`） | 90 | 90 | 0 | 0 | 100% |
+| 居家 / 家电 / 出行硬件（`03-living`） | 91 | 91 | 0 | 0 | 100% |
 | 出行（`04-travel`） | 4 | 4 | 0 | 0 | 100% |
-| 日化 / 日用（`05-daily-use`） | 65 | 65 | 0 | 0 | 100% |
+| 日化 / 日用（`05-daily-use`） | 66 | 66 | 0 | 0 | 100% |
 | 儿童（`06-kids`） | 33 | 33 | 0 | 0 | 100% |
 | 服务 / 预付（`07-services`） | 34 | 34 | 0 | 0 | 100% |
 | 抵制类（`08-boycott`） | 4 | 4 | 0 | 0 | 100% |
 | 方法与索引（`09-reference`） | 88 | 88 | 0 | 0 | 100% |
-| **合计** | **457** | **457** | **0** | **0** | **100%** |
+| **合计** | **459** | **459** | **0** | **0** | **100%** |
 
 ## 二、证据质量看板
 
@@ -25,14 +25,14 @@
 
 | 证据等级 | 页数 | 占比 | 含义 |
 | ---- | ---: | ---: | ---- |
-| A | 400 | 88% | 可直接引用原始文书 |
-| B | 53 | 12% | 权威媒体转述，可作依据 |
+| A | 401 | 87% | 可直接引用原始文书 |
+| B | 54 | 12% | 权威媒体转述，可作依据 |
 | C | 4 | 1% | 需补官方文书（下一阶段 P0） |
-| **合计** | **457** | **100%** | — |
+| **合计** | **459** | **100%** | — |
 
 - 分级以**页**为单位：A 级只表示该页「资料来源」节有 ≥2 条官方原文，**不代表点名表每一行都有文书**——`08-boycott` 的用工歧视 / 价值观类条目多以媒体调查为据，按行引用前须回到原链核对。
-- 全库外链 **3890** 条；官方原始链接 **2751** 条；自媒体/短视频转载链接 **47** 条。
-- 仍含转载来源的页面 **31** 页，清单见 `README.md` 末尾说明；优先处理清单：
+- 全库外链 **3903** 条；官方原始链接 **2756** 条；自媒体/短视频转载链接 **48** 条。
+- 仍含转载来源的页面 **32** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/biscuit.md`
   - `Spec/01-food/canned-food.md`
@@ -46,7 +46,7 @@
   - `Spec/02-clothing/chinese-style.md`
   - `Spec/02-clothing/hosiery-leggings.md`
   - `Spec/02-clothing/knitwear.md`
-  - 其余 19 页见 `Spec/09-reference/backlog.md` 阶段 A 清单
+  - 其余 20 页见 `Spec/09-reference/backlog.md` 阶段 A 清单
 
 ### 行级引用覆盖率（启发式，不参与分级）
 
@@ -55,21 +55,21 @@
 | 目录 | 点名行 | 强锚点 | 至少含文书用语 |
 | ---- | ---: | ---: | ---: |
 | `01-food` | 980 | 586（60%） | 433（44%） |
-| `02-clothing` | 208 | 7（3%） | 56（27%） |
-| `03-living` | 595 | 38（6%） | 218（37%） |
+| `02-clothing` | 213 | 7（3%） | 57（27%） |
+| `03-living` | 599 | 38（6%） | 218（36%） |
 | `04-travel` | 28 | 1（4%） | 7（25%） |
-| `05-daily-use` | 557 | 50（9%） | 242（43%） |
+| `05-daily-use` | 558 | 50（9%） | 242（43%） |
 | `06-kids` | 341 | 5（1%） | 122（36%） |
 | `07-services` | 150 | 50（33%） | 75（50%） |
 | `09-reference` | 130 | 1（1%） | 22（17%） |
-| **合计** | **2989** | **738（25%）** | **1175（39%）** |
+| **合计** | **2999** | **738（25%）** | **1176（39%）** |
 
-- 全库点名行 **2989** 条：行内带强锚点 **738** 条、带文书用语 **1175** 条；其余行靠本页来源节回溯。
+- 全库点名行 **2999** 条：行内带强锚点 **738** 条、带文书用语 **1176** 条；其余行靠本页来源节回溯。
 - 行内引用缺口最大的 6 页（≥6 行、不含索引目录，按无锚点行数降序），补文号优先从这里挑：
 
   - `Spec/06-kids/toys.md`（57 行，其中 57 行无强锚点）
   - `Spec/06-kids/kids-clothing.md`（51 行，其中 51 行无强锚点）
-  - `Spec/02-clothing/rainwear.md`（32 行，其中 32 行无强锚点）
+  - `Spec/02-clothing/rainwear.md`（37 行，其中 37 行无强锚点）
   - `Spec/05-daily-use/toothbrush.md`（25 行，其中 25 行无强锚点）
   - `Spec/05-daily-use/swimwear.md`（25 行，其中 25 行无强锚点）
   - `Spec/03-living/bedding.md`（25 行，其中 25 行无强锚点）
@@ -263,7 +263,7 @@
 | [nike.md](Spec/02-clothing/nike.md) | ✅ | v1.1 | 2026-12-08 |
 | [outerwear-suit.md](Spec/02-clothing/outerwear-suit.md) | ✅ | v1.1 | 2026-12-08 |
 | [outlet-vs-counter.md](Spec/02-clothing/outlet-vs-counter.md) | ✅ | v1.1 | 2026-12-08 |
-| [rainwear.md](Spec/02-clothing/rainwear.md) | ✅ | v1.3 | 2026-12-15 |
+| [rainwear.md](Spec/02-clothing/rainwear.md) | ✅ | v1.4 | 2026-12-18 |
 | [school-uniform.md](Spec/02-clothing/school-uniform.md) | ✅ | v1.2 | 2026-12-08 |
 | [sevenwolves.md](Spec/02-clothing/sevenwolves.md) | ✅ | v1.1 | 2026-12-08 |
 | [shirt.md](Spec/02-clothing/shirt.md) | ✅ | v1.1 | 2026-12-08 |
@@ -365,6 +365,7 @@
 | [taihuxue.md](Spec/03-living/taihuxue.md) | ✅ | v1.0 | 2026-11-30 |
 | [tile.md](Spec/03-living/tile.md) | ✅ | v1.0 | 2026-11-30 |
 | [toilet.md](Spec/03-living/toilet.md) | ✅ | v1.2 | 2026-12-10 |
+| [tv-projector.md](Spec/03-living/tv-projector.md) | ✅ | v1.0 | 2026-12-18 |
 | [ventilation-fan.md](Spec/03-living/ventilation-fan.md) | ✅ | v1.0 | 2026-11-30 |
 | [washing-machine.md](Spec/03-living/washing-machine.md) | ✅ | v1.1 | 2026-12-10 |
 | [water-dispenser.md](Spec/03-living/water-dispenser.md) | ✅ | v1.3 | 2026-12-16 |
@@ -446,6 +447,7 @@
 | [sunscreen.md](Spec/05-daily-use/sunscreen.md) | ✅ | v1.2 | 2026-12-10 |
 | [swim-gear.md](Spec/05-daily-use/swim-gear.md) | ✅ | v2.0 | 2026-12-11 |
 | [swimwear.md](Spec/05-daily-use/swimwear.md) | ✅ | v1.0 | 2026-12-11 |
+| [thermos.md](Spec/05-daily-use/thermos.md) | ✅ | v1.0 | 2026-12-18 |
 | [tissue.md](Spec/05-daily-use/tissue.md) | ✅ | v1.1 | 2026-11-30 |
 | [toothbrush.md](Spec/05-daily-use/toothbrush.md) | ✅ | v1.2 | 2026-12-11 |
 | [toothpaste.md](Spec/05-daily-use/toothpaste.md) | ✅ | v1.1 | 2026-12-17 |
