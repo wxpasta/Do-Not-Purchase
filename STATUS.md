@@ -107,7 +107,7 @@
 | P0 | 家用净水器 | [water-purifier.md](Spec/03-living/water-purifier.md) | ✅ | v1.2 | 2026-12-18 |
 | P0 | 保健品 | [supplements.md](Spec/01-food/supplements.md) | ✅ | v1.7 | 2026-12-18 |
 | P0 | 宠物食品 | [pet-food.md](Spec/01-food/pet-food.md) | ✅ | v1.2 | 2026-12-08 |
-| P1 | 食用油 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.2 | 2026-12-08 |
+| P1 | 食用油 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.3 | 2026-12-18 |
 | P1 | 大米 | [rice.md](Spec/01-food/rice.md) | ✅ | v1.2 | 2026-12-08 |
 | P1 | 酱油 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.6 | 2026-12-16 |
 | P1 | 蜂蜜 | [honey.md](Spec/01-food/honey.md) | ✅ | v1.6 | 2026-12-10 |
@@ -154,7 +154,7 @@
 | [cold-noodles.md](Spec/01-food/cold-noodles.md) | ✅ | v1.1 | 2026-12-10 |
 | [colorants.md](Spec/01-food/colorants.md) | ✅ | v1.0 | 2026-12-16 |
 | [condiment.md](Spec/01-food/condiment.md) | ✅ | v1.11 | 2026-12-17 |
-| [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.2 | 2026-12-08 |
+| [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.3 | 2026-12-18 |
 | [cooking-wine.md](Spec/01-food/cooking-wine.md) | ✅ | v1.2 | 2026-12-10 |
 | [cotti.md](Spec/01-food/cotti.md) | ✅ | v1.1 | 2026-12-08 |
 | [cured-meat.md](Spec/01-food/cured-meat.md) | ✅ | v1.5 | 2026-12-13 |
@@ -166,7 +166,7 @@
 | [dried-vegetables.md](Spec/01-food/dried-vegetables.md) | ✅ | v1.2 | 2026-12-13 |
 | [eggs.md](Spec/01-food/eggs.md) | ✅ | v1.2 | 2026-12-18 |
 | [energy-drinks.md](Spec/01-food/energy-drinks.md) | ✅ | v1.3 | 2026-12-08 |
-| [fish.md](Spec/01-food/fish.md) | ✅ | v1.4 | 2026-12-18 |
+| [fish.md](Spec/01-food/fish.md) | ✅ | v1.5 | 2026-12-18 |
 | [flour-noodles.md](Spec/01-food/flour-noodles.md) | ✅ | v1.6 | 2026-12-18 |
 | [food-safety.md](Spec/01-food/food-safety.md) | ✅ | v1.2 | 2026-12-08 |
 | [frozen-food.md](Spec/01-food/frozen-food.md) | ✅ | v1.2 | 2026-12-08 |
@@ -206,21 +206,21 @@
 | [pickles.md](Spec/01-food/pickles.md) | ✅ | v1.4 | 2026-12-10 |
 | [plant-protein-drinks.md](Spec/01-food/plant-protein-drinks.md) | ✅ | v1.2 | 2026-12-08 |
 | [pork.md](Spec/01-food/pork.md) | ✅ | v1.2 | 2026-12-13 |
-| [poultry.md](Spec/01-food/poultry.md) | ✅ | v1.1 | 2026-12-08 |
+| [poultry.md](Spec/01-food/poultry.md) | ✅ | v1.2 | 2026-12-18 |
 | [prepared-food.md](Spec/01-food/prepared-food.md) | ✅ | v1.3 | 2026-12-08 |
 | [puffed-food.md](Spec/01-food/puffed-food.md) | ✅ | v1.0 | 2026-12-10 |
 | [qixian.md](Spec/01-food/qixian.md) | ✅ | v1.1 | 2026-12-08 |
 | [quick-rice-noodles.md](Spec/01-food/quick-rice-noodles.md) | ✅ | v1.1 | 2026-12-08 |
 | [ready-to-eat-salad.md](Spec/01-food/ready-to-eat-salad.md) | ✅ | v1.0 | 2026-12-10 |
-| [restaurant-food.md](Spec/01-food/restaurant-food.md) | ✅ | v1.5 | 2026-12-18 |
-| [reusable-tableware.md](Spec/01-food/reusable-tableware.md) | ✅ | v1.4 | 2026-12-18 |
+| [restaurant-food.md](Spec/01-food/restaurant-food.md) | ✅ | v1.6 | 2026-12-18 |
+| [reusable-tableware.md](Spec/01-food/reusable-tableware.md) | ✅ | v1.5 | 2026-12-18 |
 | [rice-cake.md](Spec/01-food/rice-cake.md) | ✅ | v1.0 | 2026-12-10 |
 | [rice.md](Spec/01-food/rice.md) | ✅ | v1.2 | 2026-12-08 |
 | [salt.md](Spec/01-food/salt.md) | ✅ | v1.0 | 2026-12-10 |
 | [sams.md](Spec/01-food/sams.md) | ✅ | v1.2 | 2026-12-08 |
 | [seaweed.md](Spec/01-food/seaweed.md) | ✅ | v1.0 | 2026-12-10 |
 | [shanzhai-food.md](Spec/01-food/shanzhai-food.md) | ✅ | v1.1 | 2026-12-08 |
-| [shrimp.md](Spec/01-food/shrimp.md) | ✅ | v1.1 | 2026-12-08 |
+| [shrimp.md](Spec/01-food/shrimp.md) | ✅ | v1.2 | 2026-12-18 |
 | [solid-beverage.md](Spec/01-food/solid-beverage.md) | ✅ | v1.1 | 2026-12-18 |
 | [soy-products.md](Spec/01-food/soy-products.md) | ✅ | v1.4 | 2026-12-08 |
 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.6 | 2026-12-16 |
@@ -231,7 +231,7 @@
 | [sugar.md](Spec/01-food/sugar.md) | ✅ | v1.2 | 2026-12-10 |
 | [supplements.md](Spec/01-food/supplements.md) | ✅ | v1.7 | 2026-12-18 |
 | [tea.md](Spec/01-food/tea.md) | ✅ | v1.5 | 2026-12-08 |
-| [vegetables.md](Spec/01-food/vegetables.md) | ✅ | v1.9 | 2026-12-18 |
+| [vegetables.md](Spec/01-food/vegetables.md) | ✅ | v2.0 | 2026-12-18 |
 | [vermicelli.md](Spec/01-food/vermicelli.md) | ✅ | v1.1 | 2026-12-10 |
 | [vinegar.md](Spec/01-food/vinegar.md) | ✅ | v1.5 | 2026-12-10 |
 | [vitamin-c.md](Spec/01-food/vitamin-c.md) | ✅ | v1.0 | 2026-12-10 |
