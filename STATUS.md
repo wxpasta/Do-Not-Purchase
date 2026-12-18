@@ -25,13 +25,13 @@
 
 | 证据等级 | 页数 | 占比 | 含义 |
 | ---- | ---: | ---: | ---- |
-| A | 406 | 87% | 可直接引用原始文书 |
-| B | 55 | 12% | 权威媒体转述，可作依据 |
+| A | 407 | 87% | 可直接引用原始文书 |
+| B | 54 | 12% | 权威媒体转述，可作依据 |
 | C | 5 | 1% | 需补官方文书（下一阶段 P0） |
 | **合计** | **466** | **100%** | — |
 
 - 分级以**页**为单位：A 级只表示该页「资料来源」节有 ≥2 条官方原文，**不代表点名表每一行都有文书**——`08-boycott` 的用工歧视 / 价值观类条目多以媒体调查为据，按行引用前须回到原链核对。
-- 全库外链 **3938** 条；官方原始链接 **2776** 条；自媒体/短视频转载链接 **49** 条。
+- 全库外链 **3946** 条；官方原始链接 **2780** 条；自媒体/短视频转载链接 **49** 条。
 - 仍含转载来源的页面 **33** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/biscuit.md`
@@ -58,13 +58,13 @@
 | `02-clothing` | 213 | 7（3%） | 57（27%） |
 | `03-living` | 617 | 42（7%） | 223（36%） |
 | `04-travel` | 28 | 1（4%） | 7（25%） |
-| `05-daily-use` | 563 | 51（9%） | 245（44%） |
+| `05-daily-use` | 582 | 51（9%） | 245（42%） |
 | `06-kids` | 341 | 5（1%） | 122（36%） |
 | `07-services` | 150 | 50（33%） | 75（50%） |
 | `09-reference` | 130 | 1（1%） | 22（17%） |
-| **合计** | **3022** | **743（25%）** | **1184（39%）** |
+| **合计** | **3041** | **743（24%）** | **1184（39%）** |
 
-- 全库点名行 **3022** 条：行内带强锚点 **743** 条、带文书用语 **1184** 条；其余行靠本页来源节回溯。
+- 全库点名行 **3041** 条：行内带强锚点 **743** 条、带文书用语 **1184** 条；其余行靠本页来源节回溯。
 - 行内引用缺口最大的 6 页（≥6 行、不含索引目录，按无锚点行数降序），补文号优先从这里挑：
 
   - `Spec/06-kids/toys.md`（57 行，其中 57 行无强锚点）
@@ -413,7 +413,7 @@
 | [disposable-underwear.md](Spec/05-daily-use/disposable-underwear.md) | ✅ | v1.0 | 2026-11-30 |
 | [earphones.md](Spec/05-daily-use/earphones.md) | ✅ | v1.1 | 2026-12-10 |
 | [face-cream.md](Spec/05-daily-use/face-cream.md) | ✅ | v1.2 | 2026-12-11 |
-| [food-container.md](Spec/05-daily-use/food-container.md) | ✅ | v1.0 | 2026-11-30 |
+| [food-container.md](Spec/05-daily-use/food-container.md) | ✅ | v1.1 | 2026-12-18 |
 | [food-wrap.md](Spec/05-daily-use/food-wrap.md) | ✅ | v1.0 | 2026-11-30 |
 | [foot-bath.md](Spec/05-daily-use/foot-bath.md) | ✅ | v1.2 | 2026-12-18 |
 | [garment-steamer.md](Spec/05-daily-use/garment-steamer.md) | ✅ | v1.1 | 2026-12-10 |
@@ -433,7 +433,7 @@
 | [mask.md](Spec/05-daily-use/mask.md) | ✅ | v1.2 | 2026-12-14 |
 | [maternity.md](Spec/05-daily-use/maternity.md) | ✅ | v1.0 | 2026-12-01 |
 | [medicated-patch.md](Spec/05-daily-use/medicated-patch.md) | ✅ | v1.0 | 2026-12-10 |
-| [mosquito.md](Spec/05-daily-use/mosquito.md) | ✅ | v1.1 | 2026-12-10 |
+| [mosquito.md](Spec/05-daily-use/mosquito.md) | ✅ | v1.2 | 2026-12-18 |
 | [oem-licensed.md](Spec/05-daily-use/oem-licensed.md) | ✅ | v1.1 | 2026-12-10 |
 | [pc-desk-setup.md](Spec/05-daily-use/pc-desk-setup.md) | ✅ | v1.0 | 2026-12-18 |
 | [pc-parts.md](Spec/05-daily-use/pc-parts.md) | ✅ | v1.0 | 2026-11-30 |
