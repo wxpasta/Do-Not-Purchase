@@ -107,6 +107,7 @@
 | **497** | **广东省局 2026 年第 31 期（103 号，06-30，16 批）**：调味品 1、酒类 1、水果制品 3、糕点 2、餐饮 7、保健食品 2 | **7 页升级（vinegar v1.6、liquor v2.1、dried-fruit v2.9、bakery v3.1、restaurant-food v3.2、reusable-tableware v3.5、supplements v2.0）** | ✅ |
 | **498** | **广东省局 2026 年第 29 期（101 号，06-26，18 批）**：肉制品 2、蔬菜制品 2、餐饮 7、农产品 7 | **7 页升级（braised-deli v1.4、dried-vegetables v1.6、restaurant-food v3.3、reusable-tableware v3.6、vegetables v2.5、fruits v2.1、eggs v1.4）** | ✅ |
 | **499** | **广东省局 2026 年第 27 期（81 号，06-26，24 批）**：水 18（铜绿 16／溴酸盐 3）、酒 1、特膳 1、湿粉条 4 | **4 页升级（water v2.3、liquor v2.2、fsmp v1.2、wet-rice-noodles v1.1）；单期水不合格 18 批创本库新高** | ✅ |
+| **500** | **广东省局 2026 年第 28 期（75 号，06-12，16 批）**：水果制品 4、餐饮 7（自制菜 3＋餐具 4）、农产品 5 | **5 页升级（dried-fruit v3.0、restaurant-food v3.4、reusable-tableware v3.7、vegetables v2.6、fruits v2.2）；首例白切鸡沙门氏菌、赤岗路第三次** | ✅ |
 
 ## 相关
 
