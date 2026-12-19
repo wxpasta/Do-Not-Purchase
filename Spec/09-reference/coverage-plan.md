@@ -111,6 +111,7 @@
 | **501** | **广东省局 2026 年第 26 期（73 号，06-10，15 批）**：水果制品 2、餐饮 7（自制菜 3＋餐具 4）、农产品 6 | **5 页升级（dried-fruit v3.1、restaurant-food v3.5、reusable-tableware v3.8、vegetables v2.7、fruits v2.3）；白切鸡累计 30 起、珠海占 5 起** | ✅ |
 | **502** | **广东省局 2026 年第 25 期（71 号，06-05，14 批）**：餐饮 8（自制鸡 4＋餐具 4）、农产品 6 | **5 页升级（restaurant-food v3.6、reusable-tableware v3.9、vegetables v2.8、fruits v2.4、pork v1.3）；白切鸡菌落 6.2×10⁷ 本库最高、首例猪肉硝基呋喃** | ✅ |
 | **503** | **广东省局 2026 年第 24 期（68 号，05-29，13 批）**：餐饮 8（自制菜 5＋餐具 3）、农产品 5 | **5 页升级（restaurant-food v3.7、reusable-tableware v4.0、fruits v2.5、vegetables v2.9、shellfish v1.2）；乙酰甲胺磷 134 倍本库最高、凉拌菜首例、贝类首例硝基呋喃** | ✅ |
+| **504** | **广东省局 2026 年第 23 期（64 号，05-21，15 批）**：餐饮 8（自制菜 5＋餐具 3）、农产品 5、保健食品 2 | **6 页升级（restaurant-food v3.8、reusable-tableware v4.1、fruits v2.6、poultry v1.5、shellfish v1.3、supplements v2.1）；大肠埃希 5.4×10⁴ 本库最高、蘸料碟首例、保健食品铁仅 0.7%** | ✅ |
 
 ## 相关
 
