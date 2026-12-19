@@ -135,7 +135,7 @@
 | 页面 | 状态 | 版本 | 最近更新 |
 | ---- | ---- | ---- | ---- |
 | [additive-gap.md](Spec/01-food/additive-gap.md) | ✅ | v1.1 | 2026-12-08 |
-| [bakery.md](Spec/01-food/bakery.md) | ✅ | v2.8 | 2026-12-19 |
+| [bakery.md](Spec/01-food/bakery.md) | ✅ | v2.9 | 2026-12-19 |
 | [bean-paste.md](Spec/01-food/bean-paste.md) | ✅ | v1.0 | 2026-12-10 |
 | [beef.md](Spec/01-food/beef.md) | ✅ | v1.1 | 2026-12-08 |
 | [beverage-index.md](Spec/01-food/beverage-index.md) | ✅ | v1.0 | 2026-12-16 |
@@ -160,7 +160,7 @@
 | [cured-meat.md](Spec/01-food/cured-meat.md) | ✅ | v1.5 | 2026-12-13 |
 | [dairy-drinks.md](Spec/01-food/dairy-drinks.md) | ✅ | v1.0 | 2026-12-16 |
 | [dairy-guide.md](Spec/01-food/dairy-guide.md) | ✅ | v1.6 | 2026-12-17 |
-| [dried-fruit.md](Spec/01-food/dried-fruit.md) | ✅ | v2.6 | 2026-12-19 |
+| [dried-fruit.md](Spec/01-food/dried-fruit.md) | ✅ | v2.7 | 2026-12-19 |
 | [dried-noodles.md](Spec/01-food/dried-noodles.md) | ✅ | v1.1 | 2026-12-10 |
 | [dried-seafood.md](Spec/01-food/dried-seafood.md) | ✅ | v1.1 | 2026-12-19 |
 | [dried-vegetables.md](Spec/01-food/dried-vegetables.md) | ✅ | v1.5 | 2026-12-19 |
@@ -190,7 +190,7 @@
 | [kids-snacks.md](Spec/01-food/kids-snacks.md) | ✅ | v1.4 | 2026-12-16 |
 | [lamb-skewers.md](Spec/01-food/lamb-skewers.md) | ✅ | v1.0 | 2026-12-08 |
 | [lemon-water.md](Spec/01-food/lemon-water.md) | ✅ | v1.2 | 2026-12-19 |
-| [liquor.md](Spec/01-food/liquor.md) | ✅ | v1.9 | 2026-12-19 |
+| [liquor.md](Spec/01-food/liquor.md) | ✅ | v2.0 | 2026-12-19 |
 | [luckin.md](Spec/01-food/luckin.md) | ✅ | v2.1 | 2026-12-08 |
 | [meat-skewers.md](Spec/01-food/meat-skewers.md) | ✅ | v1.0 | 2026-12-08 |
 | [milk-powder.md](Spec/01-food/milk-powder.md) | ✅ | v1.1 | 2026-12-10 |
@@ -208,12 +208,12 @@
 | [pork.md](Spec/01-food/pork.md) | ✅ | v1.2 | 2026-12-13 |
 | [poultry.md](Spec/01-food/poultry.md) | ✅ | v1.4 | 2026-12-19 |
 | [prepared-food.md](Spec/01-food/prepared-food.md) | ✅ | v1.5 | 2026-12-19 |
-| [puffed-food.md](Spec/01-food/puffed-food.md) | ✅ | v1.3 | 2026-12-19 |
+| [puffed-food.md](Spec/01-food/puffed-food.md) | ✅ | v1.4 | 2026-12-19 |
 | [qixian.md](Spec/01-food/qixian.md) | ✅ | v1.1 | 2026-12-08 |
 | [quick-rice-noodles.md](Spec/01-food/quick-rice-noodles.md) | ✅ | v1.1 | 2026-12-08 |
 | [ready-to-eat-salad.md](Spec/01-food/ready-to-eat-salad.md) | ✅ | v1.0 | 2026-12-10 |
-| [restaurant-food.md](Spec/01-food/restaurant-food.md) | ✅ | v2.9 | 2026-12-19 |
-| [reusable-tableware.md](Spec/01-food/reusable-tableware.md) | ✅ | v3.2 | 2026-12-19 |
+| [restaurant-food.md](Spec/01-food/restaurant-food.md) | ✅ | v3.0 | 2026-12-19 |
+| [reusable-tableware.md](Spec/01-food/reusable-tableware.md) | ✅ | v3.3 | 2026-12-19 |
 | [rice-cake.md](Spec/01-food/rice-cake.md) | ✅ | v1.1 | 2026-12-19 |
 | [rice.md](Spec/01-food/rice.md) | ✅ | v1.2 | 2026-12-08 |
 | [salt.md](Spec/01-food/salt.md) | ✅ | v1.0 | 2026-12-10 |
