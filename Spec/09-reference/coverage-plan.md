@@ -109,6 +109,7 @@
 | **499** | **广东省局 2026 年第 27 期（81 号，06-26，24 批）**：水 18（铜绿 16／溴酸盐 3）、酒 1、特膳 1、湿粉条 4 | **4 页升级（water v2.3、liquor v2.2、fsmp v1.2、wet-rice-noodles v1.1）；单期水不合格 18 批创本库新高** | ✅ |
 | **500** | **广东省局 2026 年第 28 期（75 号，06-12，16 批）**：水果制品 4、餐饮 7（自制菜 3＋餐具 4）、农产品 5 | **5 页升级（dried-fruit v3.0、restaurant-food v3.4、reusable-tableware v3.7、vegetables v2.6、fruits v2.2）；首例白切鸡沙门氏菌、赤岗路第三次** | ✅ |
 | **501** | **广东省局 2026 年第 26 期（73 号，06-10，15 批）**：水果制品 2、餐饮 7（自制菜 3＋餐具 4）、农产品 6 | **5 页升级（dried-fruit v3.1、restaurant-food v3.5、reusable-tableware v3.8、vegetables v2.7、fruits v2.3）；白切鸡累计 30 起、珠海占 5 起** | ✅ |
+| **502** | **广东省局 2026 年第 25 期（71 号，06-05，14 批）**：餐饮 8（自制鸡 4＋餐具 4）、农产品 6 | **5 页升级（restaurant-food v3.6、reusable-tableware v3.9、vegetables v2.8、fruits v2.4、pork v1.3）；白切鸡菌落 6.2×10⁷ 本库最高、首例猪肉硝基呋喃** | ✅ |
 
 ## 相关
 
