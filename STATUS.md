@@ -54,7 +54,7 @@
 
 | 目录 | 点名行 | 强锚点 | 至少含文书用语 |
 | ---- | ---: | ---: | ---: |
-| `01-food` | 990 | 586（59%） | 438（44%） |
+| `01-food` | 992 | 586（59%） | 438（44%） |
 | `02-clothing` | 213 | 7（3%） | 57（27%） |
 | `03-living` | 617 | 42（7%） | 223（36%） |
 | `04-travel` | 41 | 1（2%） | 9（22%） |
@@ -62,9 +62,9 @@
 | `06-kids` | 341 | 5（1%） | 122（36%） |
 | `07-services` | 160 | 50（31%） | 81（51%） |
 | `09-reference` | 130 | 1（1%） | 22（17%） |
-| **合计** | **3074** | **743（24%）** | **1197（39%）** |
+| **合计** | **3076** | **743（24%）** | **1197（39%）** |
 
-- 全库点名行 **3074** 条：行内带强锚点 **743** 条、带文书用语 **1197** 条；其余行靠本页来源节回溯。
+- 全库点名行 **3076** 条：行内带强锚点 **743** 条、带文书用语 **1197** 条；其余行靠本页来源节回溯。
 - 行内引用缺口最大的 6 页（≥6 行、不含索引目录，按无锚点行数降序），补文号优先从这里挑：
 
   - `Spec/06-kids/toys.md`（57 行，其中 57 行无强锚点）
@@ -143,7 +143,7 @@
 | [boiled-fish.md](Spec/01-food/boiled-fish.md) | ✅ | v1.0 | 2026-12-08 |
 | [bottled-tea.md](Spec/01-food/bottled-tea.md) | ✅ | v1.1 | 2026-12-17 |
 | [braised-deli.md](Spec/01-food/braised-deli.md) | ✅ | v1.2 | 2026-12-19 |
-| [candy.md](Spec/01-food/candy.md) | ✅ | v1.5 | 2026-12-19 |
+| [candy.md](Spec/01-food/candy.md) | ✅ | v1.6 | 2026-12-19 |
 | [canned-food.md](Spec/01-food/canned-food.md) | ✅ | v1.5 | 2026-12-19 |
 | [carbonated-drinks.md](Spec/01-food/carbonated-drinks.md) | ✅ | v1.5 | 2026-12-08 |
 | [cereal-flour.md](Spec/01-food/cereal-flour.md) | ✅ | v1.2 | 2026-12-10 |
@@ -153,14 +153,14 @@
 | [coffee.md](Spec/01-food/coffee.md) | ✅ | v2.2 | 2026-12-08 |
 | [cold-noodles.md](Spec/01-food/cold-noodles.md) | ✅ | v1.1 | 2026-12-10 |
 | [colorants.md](Spec/01-food/colorants.md) | ✅ | v1.0 | 2026-12-16 |
-| [condiment.md](Spec/01-food/condiment.md) | ✅ | v1.12 | 2026-12-19 |
+| [condiment.md](Spec/01-food/condiment.md) | ✅ | v1.13 | 2026-12-19 |
 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.5 | 2026-12-19 |
 | [cooking-wine.md](Spec/01-food/cooking-wine.md) | ✅ | v1.2 | 2026-12-10 |
 | [cotti.md](Spec/01-food/cotti.md) | ✅ | v1.1 | 2026-12-08 |
 | [cured-meat.md](Spec/01-food/cured-meat.md) | ✅ | v1.5 | 2026-12-13 |
 | [dairy-drinks.md](Spec/01-food/dairy-drinks.md) | ✅ | v1.0 | 2026-12-16 |
 | [dairy-guide.md](Spec/01-food/dairy-guide.md) | ✅ | v1.6 | 2026-12-17 |
-| [dried-fruit.md](Spec/01-food/dried-fruit.md) | ✅ | v2.1 | 2026-12-19 |
+| [dried-fruit.md](Spec/01-food/dried-fruit.md) | ✅ | v2.2 | 2026-12-19 |
 | [dried-noodles.md](Spec/01-food/dried-noodles.md) | ✅ | v1.1 | 2026-12-10 |
 | [dried-seafood.md](Spec/01-food/dried-seafood.md) | ✅ | v1.0 | 2026-12-10 |
 | [dried-vegetables.md](Spec/01-food/dried-vegetables.md) | ✅ | v1.4 | 2026-12-19 |
@@ -183,7 +183,7 @@
 | [infant-food.md](Spec/01-food/infant-food.md) | ✅ | v1.2 | 2026-12-08 |
 | [infant-formula.md](Spec/01-food/infant-formula.md) | ✅ | v1.2 | 2026-12-10 |
 | [instant-noodles.md](Spec/01-food/instant-noodles.md) | ✅ | v2.1 | 2026-12-08 |
-| [jelly.md](Spec/01-food/jelly.md) | ✅ | v1.1 | 2026-12-08 |
+| [jelly.md](Spec/01-food/jelly.md) | ✅ | v1.2 | 2026-12-19 |
 | [jellyfish.md](Spec/01-food/jellyfish.md) | ✅ | v1.2 | 2026-12-10 |
 | [jubaoyuan.md](Spec/01-food/jubaoyuan.md) | ✅ | v1.0 | 2026-12-09 |
 | [juice.md](Spec/01-food/juice.md) | ✅ | v1.5 | 2026-12-08 |
@@ -222,7 +222,7 @@
 | [shanzhai-food.md](Spec/01-food/shanzhai-food.md) | ✅ | v1.1 | 2026-12-08 |
 | [shellfish.md](Spec/01-food/shellfish.md) | ✅ | v1.1 | 2026-12-19 |
 | [shrimp.md](Spec/01-food/shrimp.md) | ✅ | v1.4 | 2026-12-19 |
-| [solid-beverage.md](Spec/01-food/solid-beverage.md) | ✅ | v1.2 | 2026-12-19 |
+| [solid-beverage.md](Spec/01-food/solid-beverage.md) | ✅ | v1.3 | 2026-12-19 |
 | [soy-products.md](Spec/01-food/soy-products.md) | ✅ | v1.6 | 2026-12-19 |
 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.7 | 2026-12-19 |
 | [spice.md](Spec/01-food/spice.md) | ✅ | v1.6 | 2026-12-19 |
