@@ -101,6 +101,7 @@
 | **491** | **广东省局 2026 年第 40 期（114 号，09-11，884 批/15 批）**：调味品 2、食糖 1、糕点 2、餐饮 6、农产品 4 | **6 页升级（sugar v1.3、condiment v1.14、restaurant-food v2.6、bakery v2.7、reusable-tableware v2.9、fruits v1.9）** | ✅ |
 | **492** | **广东省局 2026 年第 39 期（112 号，09-07，635 批/16 批）**：粮食 1、酒类 5、糖果 1、餐饮 5、农产品 4 | **6 页升级（cereal-flour v1.3、liquor v1.9、candy v1.7、restaurant-food v2.7、reusable-tableware v3.0、fruits v2.0）** | ✅ |
 | **493** | **广东省局 2026 年第 38 期（109 号，08-25，613 批/17 批）**：饮料 4（桶装水铜绿）、茶叶 2（三色素）、水产 1（淡菜铅 14.2）、糕点 2、餐饮 8 | **6 页升级（water v2.2、tea v1.6、dried-seafood v1.1、bakery v2.8、restaurant-food v2.8、reusable-tableware v3.1）** | ✅ |
+| **494** | **广东省局 2026 年第 34 期（107 号，07-23，18 批）**：调味品 1、方便食品 1、水果制品 4、炒货 2、豆制品 2、餐饮 8 | **7 页升级（cooking-oil v1.6、solid-beverage v1.5、dried-fruit v2.6、nuts v2.0、soy-products v1.7、restaurant-food v2.9、reusable-tableware v3.2）** | ✅ |
 
 ## 相关
 
