@@ -99,6 +99,7 @@
 | **489** | **广东 2026 年第 41 期（117 号，09-18，835 批/17 批）前半：罐头 1＋膨化 1＋水果制品 5＋糕点 2＋自制菜 2** | **5 页升级（canned-food v1.6、puffed-food v1.3、dried-fruit v2.5、bakery v2.6、restaurant-food v2.5）** | ✅ |
 | **490** | **广东 41 期后半：餐饮具 4（南头 3 店同批）＋保健食品 2（海马酒检出西地那非，本库首例非法添加）** | **2 页升级（reusable-tableware v2.8、supplements v1.9）** | ✅ |
 | **491** | **广东省局 2026 年第 40 期（114 号，09-11，884 批/15 批）**：调味品 2、食糖 1、糕点 2、餐饮 6、农产品 4 | **6 页升级（sugar v1.3、condiment v1.14、restaurant-food v2.6、bakery v2.7、reusable-tableware v2.9、fruits v1.9）** | ✅ |
+| **492** | **广东省局 2026 年第 39 期（112 号，09-07，635 批/16 批）**：粮食 1、酒类 5、糖果 1、餐饮 5、农产品 4 | **6 页升级（cereal-flour v1.3、liquor v1.9、candy v1.7、restaurant-food v2.7、reusable-tableware v3.0、fruits v2.0）** | ✅ |
 
 ## 相关
 
