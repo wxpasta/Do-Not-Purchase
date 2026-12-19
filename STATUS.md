@@ -142,7 +142,7 @@
 | [biscuit.md](Spec/01-food/biscuit.md) | ✅ | v1.6 | 2026-12-19 |
 | [boiled-fish.md](Spec/01-food/boiled-fish.md) | ✅ | v1.0 | 2026-12-08 |
 | [bottled-tea.md](Spec/01-food/bottled-tea.md) | ✅ | v1.1 | 2026-12-17 |
-| [braised-deli.md](Spec/01-food/braised-deli.md) | ✅ | v1.2 | 2026-12-19 |
+| [braised-deli.md](Spec/01-food/braised-deli.md) | ✅ | v1.3 | 2026-12-19 |
 | [candy.md](Spec/01-food/candy.md) | ✅ | v1.6 | 2026-12-19 |
 | [canned-food.md](Spec/01-food/canned-food.md) | ✅ | v1.5 | 2026-12-19 |
 | [carbonated-drinks.md](Spec/01-food/carbonated-drinks.md) | ✅ | v1.5 | 2026-12-08 |
@@ -160,7 +160,7 @@
 | [cured-meat.md](Spec/01-food/cured-meat.md) | ✅ | v1.5 | 2026-12-13 |
 | [dairy-drinks.md](Spec/01-food/dairy-drinks.md) | ✅ | v1.0 | 2026-12-16 |
 | [dairy-guide.md](Spec/01-food/dairy-guide.md) | ✅ | v1.6 | 2026-12-17 |
-| [dried-fruit.md](Spec/01-food/dried-fruit.md) | ✅ | v2.2 | 2026-12-19 |
+| [dried-fruit.md](Spec/01-food/dried-fruit.md) | ✅ | v2.3 | 2026-12-19 |
 | [dried-noodles.md](Spec/01-food/dried-noodles.md) | ✅ | v1.1 | 2026-12-10 |
 | [dried-seafood.md](Spec/01-food/dried-seafood.md) | ✅ | v1.0 | 2026-12-10 |
 | [dried-vegetables.md](Spec/01-food/dried-vegetables.md) | ✅ | v1.4 | 2026-12-19 |
@@ -200,7 +200,7 @@
 | [msg.md](Spec/01-food/msg.md) | ✅ | v1.1 | 2026-12-10 |
 | [mutton.md](Spec/01-food/mutton.md) | ✅ | v1.1 | 2026-12-08 |
 | [nutrition.md](Spec/01-food/nutrition.md) | ✅ | v1.2 | 2026-12-10 |
-| [nuts.md](Spec/01-food/nuts.md) | ✅ | v1.8 | 2026-12-19 |
+| [nuts.md](Spec/01-food/nuts.md) | ✅ | v1.9 | 2026-12-19 |
 | [oyster-sauce.md](Spec/01-food/oyster-sauce.md) | ✅ | v1.1 | 2026-12-10 |
 | [pet-food.md](Spec/01-food/pet-food.md) | ✅ | v1.2 | 2026-12-08 |
 | [pickles.md](Spec/01-food/pickles.md) | ✅ | v1.8 | 2026-12-19 |
@@ -222,7 +222,7 @@
 | [shanzhai-food.md](Spec/01-food/shanzhai-food.md) | ✅ | v1.1 | 2026-12-08 |
 | [shellfish.md](Spec/01-food/shellfish.md) | ✅ | v1.1 | 2026-12-19 |
 | [shrimp.md](Spec/01-food/shrimp.md) | ✅ | v1.4 | 2026-12-19 |
-| [solid-beverage.md](Spec/01-food/solid-beverage.md) | ✅ | v1.3 | 2026-12-19 |
+| [solid-beverage.md](Spec/01-food/solid-beverage.md) | ✅ | v1.4 | 2026-12-19 |
 | [soy-products.md](Spec/01-food/soy-products.md) | ✅ | v1.6 | 2026-12-19 |
 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.7 | 2026-12-19 |
 | [spice.md](Spec/01-food/spice.md) | ✅ | v1.6 | 2026-12-19 |
@@ -237,7 +237,7 @@
 | [vinegar.md](Spec/01-food/vinegar.md) | ✅ | v1.5 | 2026-12-10 |
 | [vitamin-c.md](Spec/01-food/vitamin-c.md) | ✅ | v1.0 | 2026-12-10 |
 | [vitamins.md](Spec/01-food/vitamins.md) | ✅ | v1.0 | 2026-12-10 |
-| [water.md](Spec/01-food/water.md) | ✅ | v2.0 | 2026-12-19 |
+| [water.md](Spec/01-food/water.md) | ✅ | v2.1 | 2026-12-19 |
 | [wet-rice-noodles.md](Spec/01-food/wet-rice-noodles.md) | ✅ | v1.0 | 2026-12-10 |
 | [wine.md](Spec/01-food/wine.md) | ✅ | v1.0 | 2026-12-10 |
 | [yogurt.md](Spec/01-food/yogurt.md) | ✅ | v1.3 | 2026-12-10 |
