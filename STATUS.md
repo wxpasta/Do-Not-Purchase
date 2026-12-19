@@ -170,10 +170,10 @@
 | [flour-noodles.md](Spec/01-food/flour-noodles.md) | ✅ | v1.8 | 2026-12-19 |
 | [food-safety.md](Spec/01-food/food-safety.md) | ✅ | v1.2 | 2026-12-08 |
 | [frozen-food.md](Spec/01-food/frozen-food.md) | ✅ | v1.2 | 2026-12-08 |
-| [fruits.md](Spec/01-food/fruits.md) | ✅ | v2.8 | 2026-12-19 |
+| [fruits.md](Spec/01-food/fruits.md) | ✅ | v2.9 | 2026-12-19 |
 | [fsmp.md](Spec/01-food/fsmp.md) | ✅ | v1.2 | 2026-12-19 |
 | [grilled-fish.md](Spec/01-food/grilled-fish.md) | ✅ | v1.0 | 2026-12-08 |
-| [ham-sausage.md](Spec/01-food/ham-sausage.md) | ✅ | v1.8 | 2026-12-19 |
+| [ham-sausage.md](Spec/01-food/ham-sausage.md) | ✅ | v1.9 | 2026-12-19 |
 | [hema.md](Spec/01-food/hema.md) | ✅ | v1.1 | 2026-12-08 |
 | [herbal-tea.md](Spec/01-food/herbal-tea.md) | ✅ | v1.1 | 2026-12-10 |
 | [high-calorie.md](Spec/01-food/high-calorie.md) | ✅ | v1.1 | 2026-12-08 |
@@ -200,7 +200,7 @@
 | [msg.md](Spec/01-food/msg.md) | ✅ | v1.1 | 2026-12-10 |
 | [mutton.md](Spec/01-food/mutton.md) | ✅ | v1.1 | 2026-12-08 |
 | [nutrition.md](Spec/01-food/nutrition.md) | ✅ | v1.2 | 2026-12-10 |
-| [nuts.md](Spec/01-food/nuts.md) | ✅ | v2.0 | 2026-12-19 |
+| [nuts.md](Spec/01-food/nuts.md) | ✅ | v2.1 | 2026-12-19 |
 | [oyster-sauce.md](Spec/01-food/oyster-sauce.md) | ✅ | v1.1 | 2026-12-10 |
 | [pet-food.md](Spec/01-food/pet-food.md) | ✅ | v1.2 | 2026-12-08 |
 | [pickles.md](Spec/01-food/pickles.md) | ✅ | v1.8 | 2026-12-19 |
@@ -210,10 +210,10 @@
 | [prepared-food.md](Spec/01-food/prepared-food.md) | ✅ | v1.5 | 2026-12-19 |
 | [puffed-food.md](Spec/01-food/puffed-food.md) | ✅ | v1.4 | 2026-12-19 |
 | [qixian.md](Spec/01-food/qixian.md) | ✅ | v1.1 | 2026-12-08 |
-| [quick-rice-noodles.md](Spec/01-food/quick-rice-noodles.md) | ✅ | v1.1 | 2026-12-08 |
+| [quick-rice-noodles.md](Spec/01-food/quick-rice-noodles.md) | ✅ | v1.2 | 2026-12-19 |
 | [ready-to-eat-salad.md](Spec/01-food/ready-to-eat-salad.md) | ✅ | v1.0 | 2026-12-10 |
 | [restaurant-food.md](Spec/01-food/restaurant-food.md) | ✅ | v4.0 | 2026-12-19 |
-| [reusable-tableware.md](Spec/01-food/reusable-tableware.md) | ✅ | v4.3 | 2026-12-19 |
+| [reusable-tableware.md](Spec/01-food/reusable-tableware.md) | ✅ | v4.4 | 2026-12-19 |
 | [rice-cake.md](Spec/01-food/rice-cake.md) | ✅ | v1.1 | 2026-12-19 |
 | [rice.md](Spec/01-food/rice.md) | ✅ | v1.2 | 2026-12-08 |
 | [salt.md](Spec/01-food/salt.md) | ✅ | v1.0 | 2026-12-10 |
@@ -232,7 +232,7 @@
 | [sugar.md](Spec/01-food/sugar.md) | ✅ | v1.3 | 2026-12-19 |
 | [supplements.md](Spec/01-food/supplements.md) | ✅ | v2.1 | 2026-12-19 |
 | [tea.md](Spec/01-food/tea.md) | ✅ | v1.7 | 2026-12-19 |
-| [vegetables.md](Spec/01-food/vegetables.md) | ✅ | v3.1 | 2026-12-19 |
+| [vegetables.md](Spec/01-food/vegetables.md) | ✅ | v3.2 | 2026-12-19 |
 | [vermicelli.md](Spec/01-food/vermicelli.md) | ✅ | v1.1 | 2026-12-10 |
 | [vinegar.md](Spec/01-food/vinegar.md) | ✅ | v1.6 | 2026-12-19 |
 | [vitamin-c.md](Spec/01-food/vitamin-c.md) | ✅ | v1.0 | 2026-12-10 |
