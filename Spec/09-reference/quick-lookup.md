@@ -632,7 +632,7 @@
 - [不要买——传销 / 已被司法定性](../08-boycott/pyramid-scheme.md)
 - [少买——塌房艺人 / 代言风险品牌](../08-boycott/toxic-celebrities.md)
 
-### 方法与索引（09-reference，89 页）
+### 方法与索引（09-reference，88 页）
 
 - [品类覆盖计划：缺口台账 P0/P1/P2 与批次排期](../09-reference/coverage-plan.md)
 - [不能买——2026-12-17 消费风险日报（四维度 top10；成都"汽车召回理赔"连环套单案 26,100 元）](../09-reference/daily-risk-2026-12-17.md)

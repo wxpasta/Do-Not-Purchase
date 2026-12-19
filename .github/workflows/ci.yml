@@ -134,6 +134,10 @@ jobs:
               "Spec/02-clothing/nike.md",
               "Spec/03-living/hand-dryer.md",
               "Spec/05-daily-use/protective-gear.md",
+              # 通报未列商标/型号，点名表只能给"批次口径"，不足 3 行具名
+              "Spec/03-living/electric-water-blanket.md",
+              "Spec/03-living/bath-heater.md",
+              "Spec/05-daily-use/thermos.md",
           }
 
           # 纯索引页：正文即入口清单，不要求“资料来源”章节

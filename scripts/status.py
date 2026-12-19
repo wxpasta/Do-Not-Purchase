@@ -290,7 +290,10 @@ def parse(path):
     return "✅", "v1.0"
 
 # 台账页：只登记线索取证结论，不计入正文页数，也不参与 A/B/C 与官方占比统计
-NON_PAGE = ("Spec/09-reference/evidence-backlog.md",)
+NON_PAGE = (
+    "Spec/09-reference/evidence-backlog.md",
+    "Spec/09-reference/coverage-plan.md",  # 台账页：记录批次进度，本身不是品类页
+)
 
 def main():
     pages = []
