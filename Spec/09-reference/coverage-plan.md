@@ -100,6 +100,7 @@
 | **490** | **广东 41 期后半：餐饮具 4（南头 3 店同批）＋保健食品 2（海马酒检出西地那非，本库首例非法添加）** | **2 页升级（reusable-tableware v2.8、supplements v1.9）** | ✅ |
 | **491** | **广东省局 2026 年第 40 期（114 号，09-11，884 批/15 批）**：调味品 2、食糖 1、糕点 2、餐饮 6、农产品 4 | **6 页升级（sugar v1.3、condiment v1.14、restaurant-food v2.6、bakery v2.7、reusable-tableware v2.9、fruits v1.9）** | ✅ |
 | **492** | **广东省局 2026 年第 39 期（112 号，09-07，635 批/16 批）**：粮食 1、酒类 5、糖果 1、餐饮 5、农产品 4 | **6 页升级（cereal-flour v1.3、liquor v1.9、candy v1.7、restaurant-food v2.7、reusable-tableware v3.0、fruits v2.0）** | ✅ |
+| **493** | **广东省局 2026 年第 38 期（109 号，08-25，613 批/17 批）**：饮料 4（桶装水铜绿）、茶叶 2（三色素）、水产 1（淡菜铅 14.2）、糕点 2、餐饮 8 | **6 页升级（water v2.2、tea v1.6、dried-seafood v1.1、bakery v2.8、restaurant-food v2.8、reusable-tableware v3.1）** | ✅ |
 
 ## 相关
 
