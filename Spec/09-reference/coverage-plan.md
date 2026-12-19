@@ -103,6 +103,7 @@
 | **493** | **广东省局 2026 年第 38 期（109 号，08-25，613 批/17 批）**：饮料 4（桶装水铜绿）、茶叶 2（三色素）、水产 1（淡菜铅 14.2）、糕点 2、餐饮 8 | **6 页升级（water v2.2、tea v1.6、dried-seafood v1.1、bakery v2.8、restaurant-food v2.8、reusable-tableware v3.1）** | ✅ |
 | **494** | **广东省局 2026 年第 34 期（107 号，07-23，18 批）**：调味品 1、方便食品 1、水果制品 4、炒货 2、豆制品 2、餐饮 8 | **7 页升级（cooking-oil v1.6、solid-beverage v1.5、dried-fruit v2.6、nuts v2.0、soy-products v1.7、restaurant-food v2.9、reusable-tableware v3.2）** | ✅ |
 | **495** | **广东省局 2026 年第 33 期（106 号，07-14，23 批）**：薯类膨化 3、酒类 4、水果制品 4、糕点 4、餐饮 8 | **6 页升级（puffed-food v1.4、liquor v2.0、dried-fruit v2.7、bakery v2.9、restaurant-food v3.0、reusable-tableware v3.3）** | ✅ |
+| **496** | **广东省局 2026 年第 32 期（105 号，07-09，21 批）**：糖果 3、水果制品 4、茶叶 2、糕点 4、餐饮 8 | **7 页升级（jelly v1.3、candy v1.8、dried-fruit v2.8、tea v1.7、bakery v3.0、restaurant-food v3.1、reusable-tableware v3.4）** | ✅ |
 
 ## 相关
 
