@@ -25,13 +25,13 @@
 
 | 证据等级 | 页数 | 占比 | 含义 |
 | ---- | ---: | ---: | ---- |
-| A | 410 | 88% | 可直接引用原始文书 |
+| A | 406 | 87% | 可直接引用原始文书 |
 | B | 54 | 12% | 权威媒体转述，可作依据 |
-| C | 4 | 1% | 需补官方文书（下一阶段 P0） |
+| C | 8 | 2% | 需补官方文书（下一阶段 P0） |
 | **合计** | **468** | **100%** | — |
 
 - 分级以**页**为单位：A 级只表示该页「资料来源」节有 ≥2 条官方原文，**不代表点名表每一行都有文书**——`08-boycott` 的用工歧视 / 价值观类条目多以媒体调查为据，按行引用前须回到原链核对。
-- 全库外链 **3990** 条；官方原始链接 **2808** 条；自媒体/短视频转载链接 **53** 条。
+- 全库外链 **3947** 条；官方原始链接 **2775** 条；自媒体/短视频转载链接 **53** 条。
 - 仍含转载来源的页面 **37** 页，清单见 `README.md` 末尾说明；优先处理清单：
 
   - `Spec/01-food/biscuit.md`
@@ -108,7 +108,7 @@
 | P0 | 保健品 | [supplements.md](Spec/01-food/supplements.md) | ✅ | v2.4 | 2026-12-19 |
 | P0 | 宠物食品 | [pet-food.md](Spec/01-food/pet-food.md) | ✅ | v1.2 | 2026-12-08 |
 | P1 | 食用油 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.16 | 2026-12-19 |
-| P1 | 大米 | [rice.md](Spec/01-food/rice.md) | ✅ | v1.3 | 2026-12-19 |
+| P1 | 大米 | [rice.md](Spec/01-food/rice.md) | ✅ | v1.5 | 2026-12-19 |
 | P1 | 酱油 | [soy-sauce.md](Spec/01-food/soy-sauce.md) | ✅ | v1.17 | 2026-12-19 |
 | P1 | 蜂蜜 | [honey.md](Spec/01-food/honey.md) | ✅ | v1.15 | 2026-12-19 |
 | P1 | 月饼粽子包装 | [mooncake-packaging.md](Spec/01-food/mooncake-packaging.md) | ✅ | v1.1 | 2026-12-08 |
@@ -137,7 +137,7 @@
 | [additive-gap.md](Spec/01-food/additive-gap.md) | ✅ | v1.6 | 2026-12-19 |
 | [bakery.md](Spec/01-food/bakery.md) | ✅ | v3.14 | 2026-12-19 |
 | [bean-paste.md](Spec/01-food/bean-paste.md) | ✅ | v1.0 | 2026-12-10 |
-| [beef.md](Spec/01-food/beef.md) | ✅ | v1.10 | 2026-12-19 |
+| [beef.md](Spec/01-food/beef.md) | ✅ | v1.11 | 2026-12-19 |
 | [beverage-index.md](Spec/01-food/beverage-index.md) | ✅ | v1.1 | 2026-12-19 |
 | [biscuit.md](Spec/01-food/biscuit.md) | ✅ | v1.8 | 2026-12-19 |
 | [boiled-fish.md](Spec/01-food/boiled-fish.md) | ✅ | v1.0 | 2026-12-08 |
@@ -169,7 +169,7 @@
 | [fish.md](Spec/01-food/fish.md) | ✅ | v1.22 | 2026-12-19 |
 | [flour-noodles.md](Spec/01-food/flour-noodles.md) | ✅ | v1.19 | 2026-12-19 |
 | [food-safety.md](Spec/01-food/food-safety.md) | ✅ | v1.2 | 2026-12-08 |
-| [frozen-food.md](Spec/01-food/frozen-food.md) | ✅ | v1.3 | 2026-12-19 |
+| [frozen-food.md](Spec/01-food/frozen-food.md) | ✅ | v1.5 | 2026-12-19 |
 | [fruits.md](Spec/01-food/fruits.md) | ✅ | v2.25 | 2026-12-19 |
 | [fsmp.md](Spec/01-food/fsmp.md) | ✅ | v1.3 | 2026-12-19 |
 | [grilled-fish.md](Spec/01-food/grilled-fish.md) | ✅ | v1.0 | 2026-12-08 |
@@ -215,7 +215,7 @@
 | [restaurant-food.md](Spec/01-food/restaurant-food.md) | ✅ | v4.2 | 2026-12-19 |
 | [reusable-tableware.md](Spec/01-food/reusable-tableware.md) | ✅ | v4.17 | 2026-12-19 |
 | [rice-cake.md](Spec/01-food/rice-cake.md) | ✅ | v1.6 | 2026-12-19 |
-| [rice.md](Spec/01-food/rice.md) | ✅ | v1.3 | 2026-12-19 |
+| [rice.md](Spec/01-food/rice.md) | ✅ | v1.5 | 2026-12-19 |
 | [salt.md](Spec/01-food/salt.md) | ✅ | v1.1 | 2026-12-19 |
 | [sams.md](Spec/01-food/sams.md) | ✅ | v1.2 | 2026-12-08 |
 | [seaweed.md](Spec/01-food/seaweed.md) | ✅ | v1.0 | 2026-12-10 |
