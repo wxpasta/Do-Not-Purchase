@@ -59,10 +59,10 @@
 
 ## 五、资料来源
 
-- 贵州省市场监督管理局 · 食品安全抽检通告 2026 年第 3–26 期：http://amr.guizhou.gov.cn/zwgk/xxgkml/zdlyxx/sjspcjtg/
-- 云南省市场监督管理局 · 食品安全监督抽检信息通告 2026 年第 1–9 期：https://amr.yn.gov.cn/zfxxgk/fdzdgknr/spjg/spcj/
-- 四川省市场监督管理局 · 食品安全监督抽检情况通告 2026 年第 4、8、14 号：https://scjgj.sc.gov.cn/scsjgj/c104536/list.shtml
-- 海南省市场监督管理局 · 食品抽检信息 2026 年第 12–21 期：https://amr.hainan.gov.cn/zw/spcjxx/
-- 广西壮族自治区市场监督管理局 · 食品安全抽检信息（2026 年 25 期）：http://scjdglj.gxzf.gov.cn/zwgk/fdzdgk/zdxx/spaq/
-- 广东省市场监督管理局 · 食品抽检信息（2026 年 49 期）：https://amr.gd.gov.cn/zwgk/zdlyxxgk/cjjc/spcj/
-- 黑龙江省市场监督管理局 · 食品抽检公告（2026 年 4–18 期）：http://amr.hlj.gov.cn/amr/c103775/public_list.shtml
+- 贵州省市场监督管理局 · 食品安全抽检通告 2026 年第 3–26 期：<http://amr.guizhou.gov.cn/zwgk/xxgkml/zdlyxx/sjspcjtg/>
+- 云南省市场监督管理局 · 食品安全监督抽检信息通告 2026 年第 1–9 期：<https://amr.yn.gov.cn/zfxxgk/fdzdgknr/spjg/spcj/>
+- 四川省市场监督管理局 · 食品安全监督抽检情况通告 2026 年第 4、8、14 号：<https://scjgj.sc.gov.cn/scsjgj/c104536/list.shtml>
+- 海南省市场监督管理局 · 食品抽检信息 2026 年第 12–21 期：<https://amr.hainan.gov.cn/zw/spcjxx/>
+- 广西壮族自治区市场监督管理局 · 食品安全抽检信息（2026 年 25 期）：<http://scjdglj.gxzf.gov.cn/zwgk/fdzdgk/zdxx/spaq/>
+- 广东省市场监督管理局 · 食品抽检信息（2026 年 49 期）：<https://amr.gd.gov.cn/zwgk/zdlyxxgk/cjjc/spcj/>
+- 黑龙江省市场监督管理局 · 食品抽检公告（2026 年 4–18 期）：<http://amr.hlj.gov.cn/amr/c103775/public_list.shtml>

@@ -91,6 +91,6 @@
 
 本页“速冻食品”结论取自下列官方一手文书（省级通告逐期核对，实测值║限值见对应「追加」段）：
 
-- 国家市场监督管理总局 · 食品安全抽检监测：https://www.samr.gov.cn/spcjs/spcj/
-- 四川省市场监督管理局 · 食品安全监督抽检通告：https://scjgj.sc.gov.cn/scsjgj/c104536/list.shtml
-- 海南省市场监督管理局 · 食品抽检信息：https://amr.hainan.gov.cn/zw/spcjxx/
+- 国家市场监督管理总局 · 食品安全抽检监测：<https://www.samr.gov.cn/spcjs/spcj/>
+- 四川省市场监督管理局 · 食品安全监督抽检通告：<https://scjgj.sc.gov.cn/scsjgj/c104536/list.shtml>
+- 海南省市场监督管理局 · 食品抽检信息：<https://amr.hainan.gov.cn/zw/spcjxx/>

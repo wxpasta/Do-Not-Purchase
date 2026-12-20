@@ -186,6 +186,6 @@
 
 本页“牛肉”结论取自下列官方一手文书（省级通告逐期核对，实测值║限值见对应「追加」段）：
 
-- 国家市场监督管理总局 · 食品安全抽检监测：https://www.samr.gov.cn/spcjs/spcj/
-- 贵州省市场监督管理局 · 食品安全抽检通告：http://amr.guizhou.gov.cn/zwgk/xxgkml/zdlyxx/sjspcjtg/
-- 云南省市场监督管理局 · 食品安全监督抽检信息通告：https://amr.yn.gov.cn/zfxxgk/fdzdgknr/spjg/spcj/
+- 国家市场监督管理总局 · 食品安全抽检监测：<https://www.samr.gov.cn/spcjs/spcj/>
+- 贵州省市场监督管理局 · 食品安全抽检通告：<http://amr.guizhou.gov.cn/zwgk/xxgkml/zdlyxx/sjspcjtg/>
+- 云南省市场监督管理局 · 食品安全监督抽检信息通告：<https://amr.yn.gov.cn/zfxxgk/fdzdgknr/spjg/spcj/>
