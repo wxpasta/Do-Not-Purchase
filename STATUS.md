@@ -54,7 +54,7 @@
 
 | 目录 | 点名行 | 强锚点 | 至少含文书用语 |
 | ---- | ---: | ---: | ---: |
-| `01-food` | 1026 | 590（58%） | 438（43%） |
+| `01-food` | 1027 | 590（57%） | 438（43%） |
 | `02-clothing` | 213 | 7（3%） | 57（27%） |
 | `03-living` | 617 | 42（7%） | 223（36%） |
 | `04-travel` | 41 | 1（2%） | 9（22%） |
@@ -62,9 +62,9 @@
 | `06-kids` | 341 | 5（1%） | 122（36%） |
 | `07-services` | 160 | 50（31%） | 81（51%） |
 | `09-reference` | 130 | 1（1%） | 22（17%） |
-| **合计** | **3110** | **747（24%）** | **1197（38%）** |
+| **合计** | **3111** | **747（24%）** | **1197（38%）** |
 
-- 全库点名行 **3110** 条：行内带强锚点 **747** 条、带文书用语 **1197** 条；其余行靠本页来源节回溯。
+- 全库点名行 **3111** 条：行内带强锚点 **747** 条、带文书用语 **1197** 条；其余行靠本页来源节回溯。
 - 行内引用缺口最大的 6 页（≥6 行、不含索引目录，按无锚点行数降序），补文号优先从这里挑：
 
   - `Spec/06-kids/toys.md`（57 行，其中 57 行无强锚点）
@@ -142,7 +142,7 @@
 | [biscuit.md](Spec/01-food/biscuit.md) | ✅ | v1.8 | 2026-12-19 |
 | [boiled-fish.md](Spec/01-food/boiled-fish.md) | ✅ | v1.0 | 2026-12-08 |
 | [bottled-tea.md](Spec/01-food/bottled-tea.md) | ✅ | v1.1 | 2026-12-17 |
-| [braised-deli.md](Spec/01-food/braised-deli.md) | ✅ | v1.19 | 2026-12-20 |
+| [braised-deli.md](Spec/01-food/braised-deli.md) | ✅ | v1.21 | 2026-12-20 |
 | [candy.md](Spec/01-food/candy.md) | ✅ | v1.13 | 2026-12-19 |
 | [canned-food.md](Spec/01-food/canned-food.md) | ✅ | v1.8 | 2026-12-19 |
 | [carbonated-drinks.md](Spec/01-food/carbonated-drinks.md) | ✅ | v1.8 | 2026-12-19 |
@@ -166,7 +166,7 @@
 | [dried-vegetables.md](Spec/01-food/dried-vegetables.md) | ✅ | v1.23 | 2026-12-19 |
 | [eggs.md](Spec/01-food/eggs.md) | ✅ | v1.14 | 2026-12-20 |
 | [energy-drinks.md](Spec/01-food/energy-drinks.md) | ✅ | v1.3 | 2026-12-08 |
-| [fish.md](Spec/01-food/fish.md) | ✅ | v1.29 | 2026-12-20 |
+| [fish.md](Spec/01-food/fish.md) | ✅ | v1.31 | 2026-12-20 |
 | [flour-noodles.md](Spec/01-food/flour-noodles.md) | ✅ | v1.21 | 2026-12-20 |
 | [food-safety.md](Spec/01-food/food-safety.md) | ✅ | v1.2 | 2026-12-08 |
 | [frozen-food.md](Spec/01-food/frozen-food.md) | ✅ | v1.11 | 2026-12-19 |
@@ -205,7 +205,7 @@
 | [pet-food.md](Spec/01-food/pet-food.md) | ✅ | v1.2 | 2026-12-08 |
 | [pickles.md](Spec/01-food/pickles.md) | ✅ | v1.24 | 2026-12-19 |
 | [plant-protein-drinks.md](Spec/01-food/plant-protein-drinks.md) | ✅ | v1.3 | 2026-12-19 |
-| [pork.md](Spec/01-food/pork.md) | ✅ | v1.9 | 2026-12-19 |
+| [pork.md](Spec/01-food/pork.md) | ✅ | v1.11 | 2026-12-20 |
 | [poultry.md](Spec/01-food/poultry.md) | ✅ | v1.12 | 2026-12-20 |
 | [prepared-food.md](Spec/01-food/prepared-food.md) | ✅ | v1.8 | 2026-12-19 |
 | [puffed-food.md](Spec/01-food/puffed-food.md) | ✅ | v1.11 | 2026-12-20 |
@@ -213,7 +213,7 @@
 | [quick-rice-noodles.md](Spec/01-food/quick-rice-noodles.md) | ✅ | v1.7 | 2026-12-20 |
 | [ready-to-eat-salad.md](Spec/01-food/ready-to-eat-salad.md) | ✅ | v1.0 | 2026-12-10 |
 | [restaurant-food.md](Spec/01-food/restaurant-food.md) | ✅ | v4.2 | 2026-12-19 |
-| [reusable-tableware.md](Spec/01-food/reusable-tableware.md) | ✅ | v4.24 | 2026-12-20 |
+| [reusable-tableware.md](Spec/01-food/reusable-tableware.md) | ✅ | v4.26 | 2026-12-20 |
 | [rice-cake.md](Spec/01-food/rice-cake.md) | ✅ | v1.10 | 2026-12-19 |
 | [rice.md](Spec/01-food/rice.md) | ✅ | v1.7 | 2026-12-19 |
 | [salt.md](Spec/01-food/salt.md) | ✅ | v1.1 | 2026-12-19 |
@@ -232,7 +232,7 @@
 | [sugar.md](Spec/01-food/sugar.md) | ✅ | v1.19 | 2026-12-20 |
 | [supplements.md](Spec/01-food/supplements.md) | ✅ | v2.4 | 2026-12-19 |
 | [tea.md](Spec/01-food/tea.md) | ✅ | v1.15 | 2026-12-20 |
-| [vegetables.md](Spec/01-food/vegetables.md) | ✅ | v3.24 | 2026-12-20 |
+| [vegetables.md](Spec/01-food/vegetables.md) | ✅ | v3.26 | 2026-12-20 |
 | [vermicelli.md](Spec/01-food/vermicelli.md) | ✅ | v1.15 | 2026-12-20 |
 | [vinegar.md](Spec/01-food/vinegar.md) | ✅ | v1.22 | 2026-12-20 |
 | [vitamin-c.md](Spec/01-food/vitamin-c.md) | ✅ | v1.0 | 2026-12-10 |
