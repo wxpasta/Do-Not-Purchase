@@ -137,7 +137,7 @@
 | [additive-gap.md](Spec/01-food/additive-gap.md) | ✅ | v1.6 | 2026-12-19 |
 | [bakery.md](Spec/01-food/bakery.md) | ✅ | v3.14 | 2026-12-19 |
 | [bean-paste.md](Spec/01-food/bean-paste.md) | ✅ | v1.0 | 2026-12-10 |
-| [beef.md](Spec/01-food/beef.md) | ✅ | v1.9 | 2026-12-19 |
+| [beef.md](Spec/01-food/beef.md) | ✅ | v1.10 | 2026-12-19 |
 | [beverage-index.md](Spec/01-food/beverage-index.md) | ✅ | v1.1 | 2026-12-19 |
 | [biscuit.md](Spec/01-food/biscuit.md) | ✅ | v1.8 | 2026-12-19 |
 | [boiled-fish.md](Spec/01-food/boiled-fish.md) | ✅ | v1.0 | 2026-12-08 |
@@ -157,7 +157,7 @@
 | [cooking-oil.md](Spec/01-food/cooking-oil.md) | ✅ | v1.16 | 2026-12-19 |
 | [cooking-wine.md](Spec/01-food/cooking-wine.md) | ✅ | v1.3 | 2026-12-19 |
 | [cotti.md](Spec/01-food/cotti.md) | ✅ | v1.1 | 2026-12-08 |
-| [cured-meat.md](Spec/01-food/cured-meat.md) | ✅ | v1.12 | 2026-12-19 |
+| [cured-meat.md](Spec/01-food/cured-meat.md) | ✅ | v1.13 | 2026-12-19 |
 | [dairy-drinks.md](Spec/01-food/dairy-drinks.md) | ✅ | v1.0 | 2026-12-16 |
 | [dairy-guide.md](Spec/01-food/dairy-guide.md) | ✅ | v1.8 | 2026-12-19 |
 | [dried-fruit.md](Spec/01-food/dried-fruit.md) | ✅ | v3.9 | 2026-12-19 |
