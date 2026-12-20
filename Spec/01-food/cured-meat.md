@@ -150,3 +150,10 @@
 
 1. 本页 1 批，项目分布：脱氢乙酸及其钠盐(以脱氢乙酸计)‖0.122g/kg‖不得使用 1 起。
 
+## 资料来源
+
+本页“腌腊肉制品”结论取自下列官方一手文书（省级通告逐期核对，实测值║限值见对应「追加」段）：
+
+- 国家市场监督管理总局 · 食品安全抽检监测：https://www.samr.gov.cn/spcjs/spcj/
+- 广西壮族自治区市场监督管理局 · 食品安全抽检信息：http://scjdglj.gxzf.gov.cn/zwgk/fdzdgk/zdxx/spaq/
+- 贵州省市场监督管理局 · 食品安全抽检通告：http://amr.guizhou.gov.cn/zwgk/xxgkml/zdlyxx/sjspcjtg/
