@@ -131,3 +131,10 @@
 - 生产日期列可能是 Excel 序列号（如 46244），需 `xlrd.xldate_as_datetime` 转换。
 - 第 1、2 期只挂「食品抽检产品合格信息」，无不合格附件（正文亦无不合格计数），作缺口。
 - 映射补充：凉面／凉拌面→`cold-noodles`、泉水·天然水·碱性水→`water`、消毒餐具→`reusable-tableware`、毛尖·毛峰→`tea`、豆豉→`soy-products`、砂糖→`sugar`、绿豆·豌豆→`cereal-flour`、羊肉→`mutton`、鲜牛奶→`dairy-drinks`、火鸡面→`instant-noodles`、山奈·辣椒面→`spice`、猪脚→`braised-deli`。仍余 49 行边角品名（小米辣、天麻、竹荪等）未映射。
+
+### 四川（部分完成：第 4、8、14 号，235 批／28 页）
+- 栏目 `scjgj.sc.gov.cn/scsjgj/c104536/list.shtml`（静态，`list_2..6.shtml` 仍有条目；`list_1` 空）。
+- 列表标题被截断，期号要从**正文**里取：`2026年第(\d+)号`，已定位 1–14 号。
+- 附件是 PDF，页数多（第 8 号 195 批、第 14 号 60 批），表 12 列，第 10 列是合并的 `不合格项目‖检验结果‖标准值`。
+- **坑**：同站 PDF 有两种排版——第 4、8、14 号有表格线，`extract_table()` 正常；其余（1–3、5、7、10–12 号）无表格线，`extract_table()` 返回 None，需换 `table_settings={vertical_strategy:'text',horizontal_strategy:'text'}` 或按正文行切。
+- 第 6、9、13 号页面只有 1–2 个 PDF 且不含「不合格」字样（只有合格表），需回头核。
