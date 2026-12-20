@@ -221,7 +221,7 @@
 | 宠物医院 | 不能买（人药用于动物） | 鹤壁市农业农村局 鹤农〔诊疗〕罚〔2026〕1 号（2026-08）：康淇宠物医院将人用药品用于动物等，罚 4.31 万元 | [服务 / 宠物医院](./../07-services/pet-hospital.md) |
 | 研学组团 | 不能买（无证经营旅行社业务） | 文旅部 2026 年第四批典型案例：广西正步研学，2025-08 隆林县文旅局没收违法所得并罚 3.1 万元 | [服务 / 研学](./../07-services/study-tour.md) |
 
-## 六、全量页入口（469 条，按目录）
+## 六、全量页入口（470 条，按目录）
 
 > 每个正文页一条直达链接；场景表里没有的，按目录往下翻。页码不含台账页 `evidence-backlog.md`。
 
@@ -632,7 +632,7 @@
 - [不要买——传销 / 已被司法定性](../08-boycott/pyramid-scheme.md)
 - [少买——塌房艺人 / 代言风险品牌](../08-boycott/toxic-celebrities.md)
 
-### 方法与索引（09-reference，88 页）
+### 方法与索引（09-reference，89 页）
 
 - [品类覆盖计划：缺口台账 P0/P1/P2 与批次排期](../09-reference/coverage-plan.md)
 - [不能买——2026-12-17 消费风险日报（四维度 top10；成都"汽车召回理赔"连环套单案 26,100 元）](../09-reference/daily-risk-2026-12-17.md)
@@ -674,6 +674,7 @@
 - [目录（catalog）](../09-reference/catalog.md)
 - [消协比较试验：点名到牌子的"不能买 / 少买"](../09-reference/cca-tests.md)
 - [覆盖矩阵：10 个消费域 × 页数 × 证据等级 × 缺口](../09-reference/coverage-matrix.md)
+- [抽检不合格项目排行：3625 条记录的项目分布](../09-reference/risk-ranking.md)
 - [电商平台 / 直播间（淘宝·天猫·京东·拼多多·抖音·快手）：哪些不能买](../09-reference/e-platforms.md)
 - [配料表黑名单词表（filler-list）](../09-reference/filler-list.md)
 - [广东 / 广州监管通告速查：点名到牌子的那些](../09-reference/guangdong-notices.md)
