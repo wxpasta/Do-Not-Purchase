@@ -21,7 +21,7 @@
 | 吉林 | ⬜ 未开始 | — | 7 期，附件竖排多列 PDF |
 | 黑龙江 | ◐ 部分（16 期） | 521 | 29 条、11 页；信息表 PDF 经 pdfplumber 取表，口径只报项目名 |
 | 江苏 | ⬜ 未开始 | — | 2026 年第 8／10／12／13／14 号，每期约 26 批 |
-| 浙江 | ⬜ 未开始 | — | 待侦察 |
+| 浙江 | ✅ 完成（省级 12–40 期） | 554 | 270 批，36 页；第 23／25 期附件加密／缺失 |
 | 安徽 | ◐ 已做 42 期（历史批） | 460 | 2026 年新增期次待补 |
 | 福建 | ⬜ 未开始 | — | 待侦察 |
 | 江西 | ⬜ 未开始 | — | 待侦察 |
@@ -177,3 +177,11 @@
 - 栏目 `fnanqu.gov.cn/tsfengnan/scjdjxingzhengjiancha/`；每期挂两个 xls（合格 1831 行 / 不合格 26 行），**文件名不含「合格/不合格」**，靠行数区分。
 - xls 表头 16 列，关键列名是 `不合格项目║检验结果║标准值`（不是「不合格项目」），**必须用 startswith 匹配**，否则 item 取空。
 - 唐山整体是「市局不发、区县各发」：路南区发 PDF（含实测值）、丰南发 xls、迁西/海港各自发，逐区抓成本高，建议只挑数据形态好的区。
+
+### 浙江（批次 554，第 12–40 期，缺 23／25／31 期＋中秋／端午专项，270 批／36 页）
+- 栏目：`https://zjamr.zj.gov.cn/col/col1228969898/index.html`（「食品安全抽检」）。**HTML 是空壳**，列表由 jpaas 接口渲染：
+  `GET https://zjamr.zj.gov.cn/api-gateway/jpaas-publish-server/front/page/build/unit?parseType=bulidstatic&webId=3397&tplSetId=HY0yYLsFsvdNlOBfv9pIB&pageType=column&tagId=右侧标题列表&editType=null&pageId=1228969898&paramJson={"pageNo":2,"pageSize":15}`
+- 分页必须走 `paramJson={"pageNo":N,"pageSize":15}`；直接传 `pageNo=` / `page=` / `currentPage=` 全部无效（返回第一页）。
+- 文章页静态可读：`/col/col1228969898/art/2026/art_<32hex>.html`。
+- 附件两套形态：第 39／40 期为 PDF（3 个：不合格信息／合格信息／项目说明，**按首页含「产品不合格信息」识别**）；其余期为 xls（**表头第 11 列是 `不合格项目║检验结果║标准值`**，合格表无此列，据此区分）。日期是 Excel 序列号，需 `xlrd.xldate_as_datetime`。
+- 缺口：第 23 期 xls 加密（msoffcrypto 空密码验证失败，16 批）；第 25 期页面无任何附件链接（正文标 7 批）；第 31 期未在栏目出现；第 1–11 期不在该栏目（疑在「公告公示」另一栏目）。
