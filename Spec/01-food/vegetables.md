@@ -1378,7 +1378,7 @@
 
 - [乳山市市场监管局：1 批次不合格食品风险控制及核查处置通告（2026-02-26；乳山家家悦胜利街店韭菜腐霉利／氯氟氰菊酯，履行进货查验义务不予处罚）](http://www.rushan.gov.cn/module/download/downfile.jsp?classid=0&filename=214cbe06a8d140ae89910c41a45fcbda.pdf)
 - [深圳市市场监管局：2026 年食用农产品质量安全监督抽检结果通告（第 5 期，深市监通告〔2026〕75 号；龙岗李勇强蔬菜档韭菜氯氟氰菊酯，明细见附件）](https://amr.sz.gov.cn/xxgk/qt/ztlm/zdlygk/sygk/spzl_zd/content/post_12862346.html)
-- [永宁县市场监管局：2026 年第 19 期食品安全抽检核查处置公示（2026-08-27；乐威生活超市绿豆芽亚硫酸盐）](http://www.nxyn.gov.cn/zwgk/gkbm/ynxscjgj/xxgkmn/spypaq/jdjcjg_60079/202608/t20260827_5324295.html)
+- [永宁县市场监管局：2026 年第 19 期食品安全抽检核查处置公示（2026-08-27；乐威生活超市绿豆芽亚硫酸盐）（原链 404，改指栏目页）](http://www.nxyn.gov.cn/zwgk/gkbm/ynxscjgj/xxgkmn/spypaq/jdjcjg_60079/)
 - [赤峰市红山区市监局《关于不合格食品风险防控情况的通告》（2026-06-30；京优特生鲜超市韭菜毒死蜱、克百威）](http://www.hongshanqu.gov.cn/zwgk/xxgkzl/fdzdgknr/shgysyjsly/wsspaq/202606/t20260630_2786108.html)
 - [土默特左旗市监局《关于不合格食品核查处置情况的通告》（2026-10-28；韭菜毒死蜱，免罚）](http://www.tmtzq.gov.cn/zwgk/zfxxgk/fdzdgknr/bmwj/202610/t20261028_2046042.html)
 - [桦甸市市监局《关于 2 批次不合格食品核查处置情况的通告》（2026-12-11；芹菜噻虫胺、氧乐果，韭菜毒死蜱）](http://xxgk.huadian.gov.cn/gzbm/gxj/xxgkml/202612/t20261211_1348523.html)

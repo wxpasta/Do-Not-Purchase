@@ -186,7 +186,7 @@
 - [人民日报：上半年总体不合格率 2.22%](http://paper.people.com.cn/rmrb/pad/content/202608/06/content_30173452.html)
 
 **各省 2026 年通告与专栏**
-- 北京：[第 6 期（12-04，2762／2）](https://scjgj.beijing.gov.cn/zwxx/gs/cpzlgs/202612/t20261204_4968263.html)
+- 北京：[第 6 期（12-04，2762／2）（原链 404，改指栏目页）](https://scjgj.beijing.gov.cn/zwxx/gs/cpzlgs/)
 - 天津：[第 9 期（11-20，811／14）](https://scjg.tj.gov.cn/tjsscjdglwyh_52651/xwdt/gs/spcjxx/cjgg/202611/t20261120_7659877.html)
 - 河北：[省局站](http://scjg.hebei.gov.cn/)（无省级汇总通告）／[省本级抽检第二批 3,950 批招标](https://szj.hebei.gov.cn/hbggfwpt/jydt/003001/003001001/003001001001/20261028/e30ca220-3e11-46d9-8dac-786c931bbb24.html)／[省局答复：2025 全省抽检 24.14 万批、合格率 98.68%](http://scjg.hebei.gov.cn/info/120893)／[石家庄第 6 号（2085 批，市级）](https://scjg.sjz.gov.cn/columns/f2eedc84-24d7-431e-9d0b-3cc1df772c02/index.html)／[沧州第 6 期（2039／18，市级）](https://www.cangzhou.gov.cn/cangzhou/spypaq/202611/23ea5806e3724e049ded4d11a9ca7780.shtml)
 - 山西：[第 14 期（12-07，378／8）](https://scjgj.shanxi.gov.cn/zwgk/jgfl/gstg/202612/t20261207_10280638.shtml)

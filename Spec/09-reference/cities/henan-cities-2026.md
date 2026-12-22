@@ -48,7 +48,7 @@
 - 156 许昌：2026 年食品安全抽检信息发布第 11 期 07-27 —— <https://scjg.xuchang.gov.cn/zwgk/002008/20260728/f40ca951-0a88-4817-9001-d86224ce1eb7.html>
 - 158 三门峡：2026 年第 14 期 12-02 —— <http://scjg.smx.gov.cn/706/2026/12/2339696.html>
 - 159 南阳：2026 年第 4 期 12-08 —— <https://amr.nanyang.gov.cn/2026/12-08/1462699.html>
-- 160 商丘：2026 年第 09 期 07-06 —— <https://www.shangqiu.gov.cn/zwgk/fdzdgknr/zdlygk/spypjg__zwgk/fdzdgknr/zdlygk12sqsscjdglj/spaqxx12sqsscjdglj/spypjdcjxx12sqsscjdglj/content_251830>
+- 160 商丘：2026 年第 09 期 07-06 —— <https://www.shangqiu.gov.cn/>（原链 404，改指栏目页）
 - 161 信阳：2026 年第八期 11-19 —— <https://scjgj.xinyang.gov.cn/2026/11-19/814108.html>
 - 162 周口：2026 年第 5 期 09-30 —— <https://scjg.zhoukou.gov.cn/sitesources/scjdglj/page_pc/zwgk/zwzdgkml/zdlygk/spypaq/articled0a0bfd88edc498bbd5534bb7d67b655.html>
 - 163 驻马店：2026 年第 6 期 11-27 —— <https://www.zhumadian.gov.cn/zwgk/zfxxgk/fdzdgknr/spypaq/202611/P020261127316659184169.pdf>

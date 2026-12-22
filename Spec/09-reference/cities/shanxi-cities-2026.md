@@ -37,9 +37,9 @@
 - 14 阳泉：2026 年第 6 期（通告编号 202606） 10-28 —— <https://xxgk.yq.gov.cn/gsj/fdzdgknr/gzdt/202611/t20261125_2260829.shtml>
 - 15 长治：2026 年第 8 期 12-08 —— <http://www.changzhi.gov.cn/xxgkml/zfxxgkml/szfgzbm/czsscjdglj/czsrmzf/spjdcjxx/202612/t20261208_3279177.shtml>
 - 16 晋城：2026 年第 7 期 11-23（另 12-11 发校园专项第 2 期，见来源） —— <https://xxgk.jcgov.gov.cn/szfgzbm/jcsscjdglj/fdzdgknr_31503/spypjgly/202611/t20261123_2415158.shtml>
-- 17 朔州：2026 年第 2 期 11-26 —— <http://szxxgk.shuozhou.gov.cn/szfgzbm/szsgsxzglj/zfxxgkml_11410/gzdt/202611/t20261126_815803.shtml>
+- 17 朔州：2026 年第 2 期 11-26 —— <http://szxxgk.shuozhou.gov.cn/szfgzbm/szsgsxzglj/zfxxgkml_11410/gzdt/>（原链 404，改指栏目页）
 - 18 晋中：2026 年第 6 期 12-09 —— <https://scj.sxjz.gov.cn/ztzl1/sgs2/sjbj/content_587937>
-- 19 运城：2026 年第七期 12-08 —— <https://scjgj.yuncheng.gov.cn/doc/2026/12/08/649376.shtml>
+- 19 运城：2026 年第七期 12-08 —— <https://scjgj.yuncheng.gov.cn/>（原链 404，改指栏目页）
 - 20 忻州：2026 年第 8 期（公告编号 2026 年第 8 号） 12-03 —— <https://zwgk.sxxz.gov.cn/szfgzbm/sspypjdglj/cjgg/202612/t20261203_4220820.shtml>
 - 21 临汾：— —— <http://scjgj.linfen.gov.cn/channels/18065.html>
 - 22 吕梁：2026 年食品及农产品专项监督抽检第三期（通告 2026 年第 4 号） 09-21 —— <http://www.lvliang.gov.cn/llxxgk/zfxxgk/xxgkml/ggjgxx/szjg/202609/t20260922_2062409.html>

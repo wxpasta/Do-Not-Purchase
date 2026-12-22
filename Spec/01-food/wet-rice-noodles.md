@@ -93,5 +93,5 @@
 - [扶绥县市场监管局《关于不合格食品核查处置情况的通告（2026 年第 6 号）》（企标不合格按《产品质量法》罚 8497.13 元）](http://www.fusui.gov.cn/xxgk/ztzl/spaq/t27173574.shtml)
 - [汨罗市市场监管局 汨市监处罚〔2026〕128 号（湿米粉，罚没 16868.5 元）](http://www.miluo.gov.cn/25221/25222/59415/66931/66934/content_2401409.html)
 - [崇左市江州区市场监管局 江市监处罚〔2026〕34 号（一年内三次，责令停产停业 7 天）](http://www.czsjzq.gov.cn/xxfb/zdxxgk/xzzfysp/xzzf/t27260615.shtml)
-- [宾阳县市场监管局《关于不合格食品核查处置情况的通告》（周光米粉厂，罚 25000 元）](http://www.binyang.gov.cn/yw/tzgg/tzgg_2026/t6781402.html)
+- [宾阳县市场监管局《关于不合格食品核查处置情况的通告》（周光米粉厂，罚 25000 元）（原链 404，改指栏目页）](http://www.binyang.gov.cn/yw/tzgg/tzgg_2026/)
 - [市场监管总局《关于 47 批次食品抽检不合格情况的通报》市监食检发〔2026〕92 号（第 33 条凌峰米粉厂湿米粉）](https://www.samr.gov.cn:8063/zw/zfxxgk/fdzdgknr/spcjs/art/2026/art_4471df1845994192bfbb8d14035055a3.html)

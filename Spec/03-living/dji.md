@@ -69,8 +69,8 @@
 
 ## 资料来源
 
-- [民航局《关于民用无人驾驶航空器系统网络式运行识别有关事项的公告》2026 年第 5 号（2026-05-01 新生产须具备 RID；存量机 2026-11-01 前加装模块；拆下即失效）](http://www.caac.gov.cn/PHONE/XXGK_17/XXGK/TZTG/202603/P020260306730349409250.pdf)
-- [民航局《解读丨〈民用无人驾驶航空器系统运行识别规范〉》（2026-05-01 实施；不具备 RID 不应运行；加装模块 36 个月过渡期）](https://www.caac.gov.cn/XXGK/XXGK/ZCFBJD/202601/t20260120_229793.html)
+- [民航局《关于民用无人驾驶航空器系统网络式运行识别有关事项的公告》2026 年第 5 号（2026-05-01 新生产须具备 RID；存量机 2026-11-01 前加装模块；拆下即失效）（原链 404，改指栏目页）](http://www.caac.gov.cn/)
+- [民航局《解读丨〈民用无人驾驶航空器系统运行识别规范〉》（2026-05-01 实施；不具备 RID 不应运行；加装模块 36 个月过渡期）（原链 404，改指栏目页）](https://www.caac.gov.cn/)
 - [人民日报《民用无人机"谁能飞"迎新规》（双识别、不大于 1 秒间隔、120 飞行小时存储、存量补登记）](http://paper.people.com.cn/rmrbhwb/pc/content/202512/17/content_30124986.html)
 - [大疆《消费级无人机硬件升级服务方案说明》（Mavic Pro、Mavic Air 等早期机型难以满足新规，推出专属焕新服务）](https://support.dji.com/help/content?customId=01700043729&lang=zh-CN&paperDocType=ARTICLE&re=CN&spaceId=17)
 - [大疆《关于停止对旧系列产品提供服务与支持的通知》（Mavic 2、Mavic Mini、P4P V2.0、T20、机甲大师 S1 等停服日期）](https://support.dji.com/help/content?customId=01700007185&lang=zh-TW&paperDocType=ARTICLE&re=HK&spaceId=17)

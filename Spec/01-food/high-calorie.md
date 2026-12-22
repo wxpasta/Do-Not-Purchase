@@ -106,7 +106,7 @@
 - [南宁市兴宁区市监局处罚决定书（西贡二合一速溶咖啡能量 NRV% 虚假标注，南兴市监处罚〔2023〕182号）](http://www.nnxn.gov.cn/xxgk/fdzdgknr/shgysyjs/spypan/spzlcc/t5698789.html)
 - [澳门消费者委员会《二合一与三合一即溶咖啡营养成分比较调查》（2026 年第 396 期，糖 / 脂肪实测区间）](https://consumer.dsedt.gov.mo/News/Data/PDF/CH/2026/8/08202609163628_%E4%BA%8C%E5%90%88%E4%B8%80%E8%88%87%E4%B8%89%E5%90%88%E4%B8%80%E5%8D%B3%E6%BA%B6%E5%92%96%E5%95%A1%E7%87%9F%E9%A4%8A%E6%88%90%E5%88%86%E6%AF%94%E8%BC%83%E8%AA%BF%E6%9F%A5.pdf)
 - [央广网《上海奶茶比较试验："无糖"均含糖 咖啡因含量最高的 1 杯=8 罐红牛》（上海市消保委 27 家店 51 件）](https://www.cnr.cn/shanghai/tt/20170725/t20170725_523867239.shtml)
-- [中国宁波网《平均每杯奶茶含糖量 33g》（人在茶在 62 g、卡旺卡 52 g、乐乐茶 51 g）](https://daily.cnnb.com.cn/nbwb/images/2017-10/30/A6/nbwb20171030A6.pdf)
+- [中国宁波网《平均每杯奶茶含糖量 33g》（人在茶在 62 g、卡旺卡 52 g、乐乐茶 51 g）（原链 404，改指栏目页）](https://daily.cnnb.com.cn/)
 
 **新加坡 / 英国 / WHO**
 - [Singapore Food Regulations（第十六附表 Nutri-Grade 含糖与饱和脂肪分级；184F 广告禁令）](https://sso.agc.gov.sg/SL/SFA1973-RG1?ProvIds=sc16-)

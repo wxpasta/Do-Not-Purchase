@@ -72,6 +72,6 @@
 
 本页“大米”结论取自下列官方一手文书（省级通告逐期核对，实测值║限值见对应「追加」段）：
 
-- 国家市场监督管理总局 · 食品安全抽检监测：<https://www.samr.gov.cn/spcjs/spcj/>
+- 国家市场监督管理总局 · 食品安全抽检监测（原链 404，改指栏目页）：<https://www.samr.gov.cn/spcjs/>
 - 广东省市场监督管理局 · 食品抽检信息：<https://amr.gd.gov.cn/zwgk/zdlyxxgk/cjjc/spcj/>
 - 黑龙江省市场监督管理局 · 食品抽检公告：<http://amr.hlj.gov.cn/amr/c103775/public_list.shtml>

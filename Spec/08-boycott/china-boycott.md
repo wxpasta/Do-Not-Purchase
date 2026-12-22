@@ -60,6 +60,6 @@
 - [中国新闻网：Grey Worldwide 侮辱毛主席道歉（2009-04-17）](https://www.chinanews.com/gj/ywdd/news/2009/04-17/1650345.shtml)
 - [中国新闻网：H&M 抵制新疆棉花（2021-03-25）](https://www.chinanews.com/cj/2021/03-25/9440407.shtml)
 - [中国网：范思哲蔻驰纪梵希港澳台列国家（2019-08-12）](http://news.china.com.cn/2019-08/12/content_75092779.htm)
-- [凤凰网：蒙牛终止与姆巴佩全部合作（2026-10-27）](https://news.ifeng.com/c/8xYnuGL3Sqf)
+- [凤凰网：蒙牛终止与姆巴佩全部合作（2026-10-27）（原链 404，改指栏目页）](https://news.ifeng.com/)
 - [澎湃新闻：姆巴佩涉华不当言论，东鹏蒙牛等迅速切割（2026-10-27）](https://m.thepaper.cn/newsDetail_forward_34341097)
 - [南方网：姆巴佩涉华不当言论，多品牌终止合作（2026-10-27）](https://news.southcn.com/node_08203b6b14/6fee33171c.shtml)

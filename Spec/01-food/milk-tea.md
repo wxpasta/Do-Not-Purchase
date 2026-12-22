@@ -163,7 +163,7 @@
 - [央广网《上海奶茶比较试验："无糖"均含糖 咖啡因含量最高的 1 杯=8 罐红牛》（51 件、428 mg/杯、乐堂口）](https://www.cnr.cn/shanghai/tt/20170725/t20170725_523867239.shtml)
 - [中国消费者报《一杯奶茶咖啡因含量抵 8 罐红牛》（乐堂口 428、米芝莲、人在茶在、猫的天空之城；仅桂源铺提示）](https://zxb.ccn.com.cn/html/zxb/20170726/85631.html)
 - [新浪新闻《市消保委通报比较试验结果》（27 家店 51 件、20 件"无糖"全含糖、奶盖脂肪）](https://news.sina.com.cn/c/2017-07-25/doc-ifyihmmm8478145.shtml)
-- [中国宁波网《平均每杯奶茶含糖量 33g》（人在茶在 62g、卡旺卡 52g、乐乐茶 51g；平均 270 mg/L、最高 828 mg/L）](https://daily.cnnb.com.cn/nbwb/images/2017-10/30/A6/nbwb20171030A6.pdf)
+- [中国宁波网《平均每杯奶茶含糖量 33g》（人在茶在 62g、卡旺卡 52g、乐乐茶 51g；平均 270 mg/L、最高 828 mg/L）（原链 404，改指栏目页）](https://daily.cnnb.com.cn/)
 - [央视网《市场监管总局通报 46 批次食品抽检不合格 涉及奶茶、酱油、土豆粉等》（嗨tea-泰式奶茶 日落黄）](https://news.cctv.cn/2026/03/28/ARTIQPOFpMYIMy00dfhrER8R260328.shtml)
 - [鹿寨县市监局《关于不合格食品核查处置情况的通告（梦幻冰城奶茶店）》（糖精钠 0.0872 g/kg，不得使用）](http://www.luzhai.gov.cn/bmjy/bmjygg/202611/t20261119_3816929.shtml)
 - [环球网《蜜雪冰城，被立案调查》（宜昌凝聚新天地店：隔夜柠檬橙子切片、杯盖飞虫、原料标签不规范）](https://society.huanqiu.com/article/4LrwIL1VGP2)

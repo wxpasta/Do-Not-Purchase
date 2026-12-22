@@ -133,6 +133,12 @@ def main():
         print("http 状态码分布:", dict(sorted(code_hist.items(), key=lambda x: str(x[0]))))
 
     bad = [(u, k, c) for u, k, c in results if k in ("DEAD", "UNREACHABLE", "TLS_FAIL", "ERROR")]
+    dead = [(u, c) for u, k, c in results if k == "DEAD"]
+    if dead:
+        print("\n=== 真死链（404/410，最多列 40 条）===")
+        for u, c in dead[:40]:
+            print(f"  {c} {u}")
+
     if bad:
         print("\n=== 死链 / 不可达 / 证书异常（最多列 30 条）===")
         for u, k, c in bad[:30]:
