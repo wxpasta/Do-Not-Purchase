@@ -81,3 +81,4 @@
 - [outerwear-suit.md](outerwear-suit.md)：大衣/风衣/西装（里料、粘合衬、撕破强力）
 - [shoes.md](shoes.md)：皮鞋/靴（皮革撕裂、甲醛、邻苯）
 - [bags.md](bags.md)：皮包/箱包（皮革材质、振荡冲击）
+- [synthetic-fabric.md](synthetic-fabric.md)：塑料／化纤材质怎么挑（PVC／PU 人造革的材质判断依据）

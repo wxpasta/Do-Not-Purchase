@@ -60,3 +60,7 @@
 - [市场监管总局《2024年密胺塑料餐具等14种食品相关产品质量国家监督抽查情况通报》密胺段（47 批：生产 25 批全合格、流通 22 批 1 批耐污染性不合格）](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/zljds/art/2025/art_25a8f33eb9ed42d6a84ae2b026632f6d.html)
 - [市场监管总局《2025年食品接触用纸容器等18种产品质量国家监督抽查情况通报》密胺段（53 批，1 批材质违规添加植物纤维不符合食品安全国家标准）](https://big5.cctv.com/gate/big5/news.cctv.cn/2026/01/26/ARTIQlhc2ia73Jv6FbUuVtU3260126.shtml)
 - [中国消费网《杭州市消保委检测 20 款密胺餐具：13 款样品表现较好》](https://www.ccn.com.cn/Content/2026/10-29/1703510452.html)
+
+## 相关
+
+- [化纤 / “塑料面料”专页](../02-clothing/synthetic-fabric.md)：塑料／化纤材质怎么挑（法定纤维名、商品名对照、贴身与食用场景原则）

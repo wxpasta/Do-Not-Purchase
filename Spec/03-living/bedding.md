@@ -143,3 +143,7 @@
 - [山东省人民政府：2026 年絮用纤维制品“你点我查”省级监督抽查结果（2026-11-02）](http://www.shandong.gov.cn/art/2026/11/2/art_305299_10369174.html)
 - [CPSC：Little Grape Land 召回哺乳枕（2026-06-04）](https://www.cpsc.gov/Recalls/2026/Little-Grape-Land-Recalls-Nursing-Pillows-Due-to-Risk-of-Serious-Injury-or-Death-from-Suffocation-Violate-Mandatory-Standards-for-Nursing-Pillows-and-Infant-Support-Cushions)
 - [CPSC：AMASKY 召回哺乳枕（2026-07-02）](https://www.cpsc.gov/Recalls/2026/AMASKY-Nursing-Pillows-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Suffocation-Violate-Mandatory-Standards-for-Nursing-Pillows-and-Infant-Support-Cushions-Sold-on-Amazon-by-Pretty-Life)
+
+## 相关
+
+- [化纤 / “塑料面料”专页](../02-clothing/synthetic-fabric.md)：塑料／化纤材质怎么挑（法定纤维名、商品名对照、贴身与食用场景原则）

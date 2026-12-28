@@ -273,7 +273,7 @@
 | [socks.md](Spec/02-clothing/socks.md) | ✅ | v1.2 | 2026-12-08 |
 | [sun-protective-clothing.md](Spec/02-clothing/sun-protective-clothing.md) | ✅ | v1.1 | 2026-12-08 |
 | [sweatshirt.md](Spec/02-clothing/sweatshirt.md) | ✅ | v1.1 | 2026-12-08 |
-| [synthetic-fabric.md](Spec/02-clothing/synthetic-fabric.md) | ✅ | v1.3 | 2026-12-08 |
+| [synthetic-fabric.md](Spec/02-clothing/synthetic-fabric.md) | ✅ | v1.4 | 2026-12-28 |
 | [trousers.md](Spec/02-clothing/trousers.md) | ✅ | v1.2 | 2026-12-08 |
 | [tshirt.md](Spec/02-clothing/tshirt.md) | ✅ | v1.1 | 2026-12-08 |
 | [underwear-pants.md](Spec/02-clothing/underwear-pants.md) | ✅ | v1.3 | 2026-12-08 |

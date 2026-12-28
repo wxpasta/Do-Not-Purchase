@@ -358,7 +358,7 @@
 - [袜子：哪些不能买](../02-clothing/socks.md)
 - [防晒衣 / 防晒面罩：哪些不能买](../02-clothing/sun-protective-clothing.md)
 - [卫衣（连帽 / 套头 / 加绒）：哪些不能买](../02-clothing/sweatshirt.md)
-- [化纤 / “塑料面料”：衣服与床品哪些不能买](../02-clothing/synthetic-fabric.md)
+- [化纤 / “塑料面料”：衣服与床品哪些不能买；塑料制品（餐具 / 保鲜膜 / 砧板 / 玩具 / 爬行垫 / 雨衣 / 人造革）材质判断见其「塑料相关制品索引」](../02-clothing/synthetic-fabric.md)
 - [裤子（长裤 / 牛仔裤 / 休闲裤 / 短裤）：哪些不能买](../02-clothing/trousers.md)
 - [针织衫 / 毛衣 / 羊绒衫：哪些不能买](../02-clothing/knitwear.md)
 - [打底裤 / 连裤袜 / 丝袜：哪些不能买](../02-clothing/hosiery-leggings.md)
